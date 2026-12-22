@@ -9,7 +9,16 @@ const Equipment = {
     ["Fittings", /.*/],
   ],
 
+  missileGroups: [
+    ["Weapons", /_warhead$/],
+    ["Sensors and control", /_guidance$/],
+    ["Protection", /_countermeasures$|_reentry$/],
+    ["Power and mobility", /_(motor|propulsion|booster)$/],
+    ["Fittings", /.*/],
+  ],
+
   group(category) {
+    if (category.startsWith("sc_")) return this.missileGroups.find(([, pattern]) => pattern.test(category))[0];
     if (/stealth_(mr_)?weapons/.test(category)) return "Weapons";
     if (/tank_(heavy_|nera_|composite_)?armor|additional_armor|_armor_type/.test(category)) return "Protection";
     return this.groups.find(([, pattern]) => pattern.test(category))[0];
@@ -30,6 +39,7 @@ const Equipment = {
 
   origin(variant) {
     const { basis } = variant;
+    if (variant.design.startsWith("sc_")) return "Loadout built by hand from the real missile's main features. The frame year is only a starting point: research unlocks newer frames, so you can move the same loadout up.";
     if (basis === "fixed") return "Fixed equipment in the game, so there is nothing to design.";
     if (basis === "mod") return "Loadout taken from Millennium Dawn's own design of this vehicle.";
     if (basis?.startsWith("adapted:")) return `Loadout based on the ${basis.slice(8)} design, the closest match.`;
@@ -47,7 +57,7 @@ const Equipment = {
 <div class="flex flex-wrap items-baseline justify-between gap-x-4"><h4 class="font-sign text-xl leading-tight">${e(variant.name)}</h4><p class="text-sm">${Archive.status(variant.status)}</p></div>
 <p class="text-sm text-dust">${e(variant.service)}. Shown for ${years}.</p>
 ${variant.note ? `<p class="mt-1 text-sm leading-relaxed">${e(variant.note)}</p>` : ""}
-<p class="mt-2 text-sm">${e(hull.role)}${hull.role === hull.name ? "" : ` on ${e(hull.name)}`} <code class="break-all text-xs text-dust">${e(variant.design)}</code></p>
+<p class="mt-2 text-sm">${e(variant.design.startsWith("sc_") || hull.role === hull.name ? hull.name : `${hull.role} on ${hull.name}`)} <code class="break-all text-xs text-dust">${e(variant.design)}</code></p>
 <p class="text-xs text-dust">${e(this.origin(variant))}</p>
 ${loadout}
 </li>`;

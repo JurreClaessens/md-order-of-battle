@@ -900,6 +900,36 @@ Archive.addNation({
    "note": "Trained for landings from navy ships."
   },
   {
+   "id": "integrated-battle-group-2020",
+   "type": "Experimental",
+   "era": 2020,
+   "name": "Integrated Battle Group",
+   "designation": "Trial formation, larger than a brigade",
+   "role": "Rapid border offensive",
+   "status": "Experimental",
+   "targetWidth": 36,
+   "columns": [
+    {
+     "label": "Infantry Battalions",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+    },
+    {
+     "label": "Armour and Mechanised Infantry",
+     "battalions": ["armor_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "Tested in exercises from 2019. Each group was to be tailored to its sector, so this mix is an example."
+  },
+  {
    "id": "31st-armoured-division-white-tiger-2030",
    "type": "Armoured",
    "era": 2030,
@@ -3286,6 +3316,573 @@ Archive.addNation({
      "service": "In service from the 1990s",
      "modules": {},
      "note": ""
+    },
+    {
+     "name": "9P148 Konkurs",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Heavy_Anti_tank_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {},
+     "note": "BRDM-2 missile carrier."
+    }
+   ]
+  },
+  {
+   "id": "missiles-sam",
+   "name": "Surface-to-air missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "5V27 (S-125 Pechora)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_boost",
+      "avionics_type_slot": "sc_sam_gd_cmd",
+      "wingform_type_slot": "sc_sam_af_canard"
+     },
+     "note": ""
+    },
+    {
+     "name": "3M9 (Kvadrat)",
+     "eras": [2000, 2010, 2020],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_ramjet",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "9M33 (Osa-AK)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_cmd",
+      "wingform_type_slot": "sc_sam_af_canard"
+     },
+     "note": ""
+    },
+    {
+     "name": "Barak 1",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2001",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_cmd",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "9M38M1 / 9M317 (Shtil)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the late 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_strake"
+     },
+     "note": ""
+    },
+    {
+     "name": "Akash",
+     "eras": [2020, 2030],
+     "design": "sc_sam_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the mid-2010s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_ramjet",
+      "avionics_type_slot": "sc_sam_gd_cmd",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "Barak 8 / MRSAM",
+     "eras": [2020, 2030],
+     "design": "sc_sam_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2016–2021",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_dual",
+      "avionics_type_slot": "sc_sam_gd_arh",
+      "wingform_type_slot": "sc_sam_af_tvc",
+      "special_slot_type_2": "sc_mis_sp_cold"
+     },
+     "note": ""
+    },
+    {
+     "name": "48N6E3 (S-400)",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from December 2021",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_tvm",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "QRSAM",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Procurement cleared in 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_arh",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "VL-SRSAM",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "Planned",
+     "service": "In trials for the Navy",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_arh",
+      "wingform_type_slot": "sc_sam_af_tvc",
+      "special_slot_type_2": "sc_mis_sp_cold"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-cm",
+   "name": "Cruise and anti-ship missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "P-15 Termit",
+     "eras": [2000],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_rocket",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "Kh-35 Uran",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the late 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "3M54E / 3M14E Klub",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2000",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "BrahMos",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2005–2007",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_pen",
+      "engine_type_slot": "sc_cm_pr_ramjet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_super"
+     },
+     "note": ""
+    },
+    {
+     "name": "BrahMos-A",
+     "eras": [2020, 2030],
+     "design": "sc_cruise_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Squadron formed January 2020",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_pen",
+      "engine_type_slot": "sc_cm_pr_ramjet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_super"
+     },
+     "note": "Air-launched from the Su-30MKI."
+    },
+    {
+     "name": "Kh-59M",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2000",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_link",
+      "wingform_type_slot": "sc_cm_af_compact"
+     },
+     "note": ""
+    },
+    {
+     "name": "Kh-31",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2000",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_ramjet",
+      "avionics_type_slot": "sc_cm_gd_arh",
+      "wingform_type_slot": "sc_cm_af_super"
+     },
+     "note": ""
+    },
+    {
+     "name": "Sea Eagle",
+     "eras": [2000, 2010],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "AGM-84 Harpoon",
+     "eras": [2020, 2030],
+     "design": "sc_cruise_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from around 2012",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "SCALP-EG",
+     "eras": [2020, 2030],
+     "design": "sc_cruise_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered with the Rafale",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_tandem",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_iir",
+      "wingform_type_slot": "sc_cm_af_lo"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-bm",
+   "name": "Ballistic missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Prithvi I / II",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_ballistic_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 1994",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_liquid",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_std"
+     },
+     "note": "Prithvi II is also a nuclear missile."
+    },
+    {
+     "name": "Pralay",
+     "eras": [2030],
+     "design": "sc_ballistic_missile_frame_4",
+     "basis": "built",
+     "status": "Planned",
+     "service": "In late trials, order approved",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_two",
+      "avionics_type_slot": "sc_bm_gd_radar",
+      "wingform_type_slot": "sc_bm_re_quasi"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-nt",
+   "name": "Nuclear theatre missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Agni-I",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_nirbm_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the mid-2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_bm_mo_single",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_marv"
+     },
+     "note": ""
+    },
+    {
+     "name": "Agni-II",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_nirbm_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "First deliveries in the early 2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_bm_mo_mobile",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_marv"
+     },
+     "note": ""
+    },
+    {
+     "name": "Agni-III",
+     "eras": [2020, 2030],
+     "design": "sc_nirbm_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2011",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_bm_mo_mobile",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_std"
+     },
+     "note": ""
+    },
+    {
+     "name": "Agni-P",
+     "eras": [2030],
+     "design": "sc_nirbm_missile_frame_4",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "In late trials and first deliveries",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_bm_mo_mobile",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_marv"
+     },
+     "note": ""
+    },
+    {
+     "name": "K-15 Sagarika",
+     "eras": [2020, 2030],
+     "design": "sc_nirbm_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Carried by INS Arihant",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_bm_mo_two",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_std"
+     },
+     "note": ""
+    },
+    {
+     "name": "K-4",
+     "eras": [2030],
+     "design": "sc_nirbm_missile_frame_4",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Tested from INS Arighaat, November 2024",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_bm_mo_two",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_std"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-nm",
+   "name": "Strategic nuclear missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Agni-IV",
+     "eras": [2020, 2030],
+     "design": "sc_nuclear_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 2010s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_nm_bo_road",
+      "avionics_type_slot": "sc_nm_gd_stellar",
+      "wingform_type_slot": "sc_nm_re_std"
+     },
+     "note": ""
+    },
+    {
+     "name": "Agni-V",
+     "eras": [2030],
+     "design": "sc_nuclear_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Tested with several warheads, March 2024",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_mirv3",
+      "engine_type_slot": "sc_nm_bo_road",
+      "avionics_type_slot": "sc_nm_gd_stellar",
+      "wingform_type_slot": "sc_nm_re_std"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-sd",
+   "name": "Suicide drones",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "IAI Harpy",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_suicide_drone_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Bought in the 1990s or 2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_wankel",
+      "avionics_type_slot": "sc_sd_gd_arm",
+      "wingform_type_slot": "sc_sd_af_delta",
+      "special_slot_type_2": "sc_sd_sp_rack"
+     },
+     "note": ""
+    },
+    {
+     "name": "IAI Harop",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_suicide_drone_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Bought from around 2009",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_wankel",
+      "avionics_type_slot": "sc_sd_gd_eo",
+      "wingform_type_slot": "sc_sd_af_delta",
+      "special_slot_type_2": "sc_sd_sp_rack"
+     },
+     "note": ""
+    },
+    {
+     "name": "Nagastra-1",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from June 2024",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_electric",
+      "avionics_type_slot": "sc_sd_gd_eo",
+      "wingform_type_slot": "sc_sd_af_xwing"
+     },
+     "note": ""
+    },
+    {
+     "name": "SkyStriker",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Used in May 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_electric",
+      "avionics_type_slot": "sc_sd_gd_eo",
+      "wingform_type_slot": "sc_sd_af_xwing",
+      "special_slot_type_2": "sc_sd_sp_cat"
+     },
+     "note": ""
     }
    ]
   }
@@ -3435,6 +4032,65 @@ Archive.addNation({
      "note": "Jet trainer delayed by spin problems."
     }
    ]
+  },
+  {
+   "id": "proto-missiles-cm",
+   "name": "Cruise and anti-ship missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Nirbhay / LRLACM",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_2",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Tested from 2013",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_tercom",
+      "wingform_type_slot": "sc_cm_af_std"
+     },
+     "note": "Several failed tests, now followed by a longer-range version."
+    }
+   ]
+  },
+  {
+   "id": "proto-missiles-hm",
+   "name": "Hypersonic missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "LRAShM",
+     "eras": [2030],
+     "design": "sc_hypersonic_missile_frame_4",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Tested November 2024",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_hm_wh_ship",
+      "engine_type_slot": "sc_hm_pr_glide",
+      "avionics_type_slot": "sc_bm_gd_seek",
+      "wingform_type_slot": "sc_hm_af_wave"
+     },
+     "note": "Anti-ship glide missile."
+    },
+    {
+     "name": "HSTDV",
+     "eras": [2020],
+     "design": "sc_hypersonic_missile_frame_3",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Flown September 2020",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_hm_wh_kinetic",
+      "engine_type_slot": "sc_hm_pr_scram",
+      "avionics_type_slot": "sc_bm_gd_ins",
+      "wingform_type_slot": "sc_hm_af_wave"
+     },
+     "note": "Scramjet demonstrator."
+    }
+   ]
   }
  ],
  "sources": [
@@ -3445,6 +4101,10 @@ Archive.addNation({
   {
    "title": "ThePrint: First Tejas Mk1A squadron",
    "url": "https://theprint.in/defence/first-tejas-mk1a-squadron-to-be-formed-by-end-of-march-2027-says-iaf-chief-dixit/3099856/"
+  },
+  {
+   "title": "Tribune: Rudra brigades explained",
+   "url": "https://www.tribuneindia.com/news/defence/explainer-high-on-mobility-and-firepower-rudra-brigades-align-with-post-op-sindoor-strategy"
   }
  ]
 });

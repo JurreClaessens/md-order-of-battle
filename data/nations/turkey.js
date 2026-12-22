@@ -1721,7 +1721,7 @@ Archive.addNation({
      "modules": {
       "main_armament_slot": "spaa_autocannon_2",
       "turret_type_slot": "tank_base_tank_turret",
-      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
       "engine_type_slot": "tank_diesel_engine_gen3",
       "reload_type_slot": "automatic_loading",
       "special_type_slot_1": "smoke_launchers",
@@ -1996,6 +1996,23 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen2"
      },
      "note": ""
+    },
+    {
+     "name": "Mi-17-1V",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Delivered from the mid-1990s",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": "Used by the Gendarmerie."
     }
    ]
   },
@@ -2163,6 +2180,25 @@ Archive.addNation({
       "special_slot_type_2": "spec_tgp_1"
      },
      "note": "Supersonic trainer and light attack aircraft."
+    },
+    {
+     "name": "F-16C Block 70",
+     "eras": [2030],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:F-16C Blk 50/52",
+     "status": "Planned",
+     "service": "Offer accepted 2024, production contract still unsigned in late 2026",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_2"
+     },
+     "note": "Forty new aircraft are planned. Deliveries are not expected before 2027."
     }
    ]
   },
@@ -2271,6 +2307,23 @@ Archive.addNation({
       "special_slot_type_3": "spec_redundant_2"
      },
      "note": "Four-engine turboprop, shown with the nearest heavy transport loadout."
+    },
+    {
+     "name": "C-130J Super Hercules",
+     "eras": [2030],
+     "design": "large_plane_air_transport_airframe_1",
+     "basis": "mod",
+     "status": "Contracted",
+     "service": "Twelve ex-RAF aircraft bought in 2025, deliveries from late 2026 to 2028",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_prop_quad_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_3": "spec_refuel_1"
+     },
+     "note": "Refurbished in the UK."
     }
    ]
   },
@@ -2783,6 +2836,452 @@ Archive.addNation({
      "note": ""
     }
    ]
+  },
+  {
+   "id": "vehicles",
+   "name": "Light vehicles and trucks",
+   "class": "Utility vehicle",
+   "variants": [
+    {
+     "name": "HMMWV (Humvee)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {},
+     "note": "Light vehicle supplied by the US."
+    },
+    {
+     "name": "Unimog",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1970s or 1980s",
+     "modules": {},
+     "note": "Light truck, also built in Turkey."
+    }
+   ]
+  },
+  {
+   "id": "missiles-sam",
+   "name": "Surface-to-air missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "MIM-14 Nike Hercules",
+     "eras": [2000, 2010],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1960s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_boost",
+      "avionics_type_slot": "sc_sam_gd_cmd",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "MIM-23 HAWK XXI",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Upgraded in the 2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "Rapier",
+     "eras": [2000, 2010, 2020],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_cmd",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "FIM-92 Stinger",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_ir",
+      "wingform_type_slot": "sc_sam_af_canard"
+     },
+     "note": ""
+    },
+    {
+     "name": "SM-1",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service with ex-US frigates",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_dual",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_strake"
+     },
+     "note": ""
+    },
+    {
+     "name": "RIM-162 ESSM",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2010",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "RIM-116 RAM",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_ir",
+      "wingform_type_slot": "sc_sam_af_canard"
+     },
+     "note": ""
+    },
+    {
+     "name": "48N6E3 (S-400)",
+     "eras": [2020, 2030],
+     "design": "sc_sam_missile_frame_3",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Delivered from July 2019",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_tvm",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": "Bought but kept largely inactive."
+    },
+    {
+     "name": "HİSAR-A+",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2021",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_dual",
+      "avionics_type_slot": "sc_sam_gd_iir",
+      "wingform_type_slot": "sc_sam_af_tvc"
+     },
+     "note": ""
+    },
+    {
+     "name": "HİSAR-O+",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the early 2020s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_dual",
+      "avionics_type_slot": "sc_sam_gd_iir",
+      "wingform_type_slot": "sc_sam_af_tvc"
+     },
+     "note": ""
+    },
+    {
+     "name": "SİPER Block 1",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2023–2024",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_dual",
+      "avionics_type_slot": "sc_sam_gd_arh",
+      "wingform_type_slot": "sc_sam_af_tvc"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-cm",
+   "name": "Cruise and anti-ship missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "AGM-84 Harpoon",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "Penguin",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_rocket",
+      "avionics_type_slot": "sc_cm_gd_iir",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "Popeye (AGM-142)",
+     "eras": [2000, 2010],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from around 2000",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_pen",
+      "engine_type_slot": "sc_cm_pr_rocket",
+      "avionics_type_slot": "sc_cm_gd_iir",
+      "wingform_type_slot": "sc_cm_af_compact"
+     },
+     "note": ""
+    },
+    {
+     "name": "AGM-84H/K SLAM-ER",
+     "eras": [2020, 2030],
+     "design": "sc_cruise_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered around 2011–2012",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_pen",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_iir",
+      "wingform_type_slot": "sc_cm_af_compact"
+     },
+     "note": ""
+    },
+    {
+     "name": "AGM-88 HARM",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_rocket",
+      "avionics_type_slot": "sc_cm_gd_arh",
+      "wingform_type_slot": "sc_cm_af_super"
+     },
+     "note": ""
+    },
+    {
+     "name": "SOM",
+     "eras": [2020, 2030],
+     "design": "sc_cruise_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the early 2010s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_pen",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_iir",
+      "wingform_type_slot": "sc_cm_af_lo"
+     },
+     "note": ""
+    },
+    {
+     "name": "Atmaca",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the early 2020s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-bm",
+   "name": "Ballistic missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "J-600T Yıldırım",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_ballistic_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the early 2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_single",
+      "avionics_type_slot": "sc_bm_gd_ins",
+      "wingform_type_slot": "sc_bm_re_std"
+     },
+     "note": ""
+    },
+    {
+     "name": "MGM-140 ATACMS",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_ballistic_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from the late 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_cluster",
+      "engine_type_slot": "sc_bm_mo_single",
+      "avionics_type_slot": "sc_bm_gd_ins",
+      "wingform_type_slot": "sc_bm_re_quasi"
+     },
+     "note": ""
+    },
+    {
+     "name": "Bora",
+     "eras": [2020, 2030],
+     "design": "sc_ballistic_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 2017",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_single",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_quasi"
+     },
+     "note": ""
+    },
+    {
+     "name": "Tayfun",
+     "eras": [2030],
+     "design": "sc_ballistic_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Tested October 2022, delivered from the mid-2020s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_single",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_quasi"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-sd",
+   "name": "Suicide drones",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "IAI Harpy",
+     "eras": [2000, 2010, 2020],
+     "design": "sc_suicide_drone_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Bought around 1999",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_wankel",
+      "avionics_type_slot": "sc_sd_gd_arm",
+      "wingform_type_slot": "sc_sd_af_delta",
+      "special_slot_type_2": "sc_sd_sp_rack"
+     },
+     "note": ""
+    },
+    {
+     "name": "STM Kargu",
+     "eras": [2020, 2030],
+     "design": "sc_suicide_drone_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2018–2020",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_quad",
+      "avionics_type_slot": "sc_sd_gd_eo",
+      "wingform_type_slot": "sc_sd_af_multi"
+     },
+     "note": ""
+    },
+    {
+     "name": "STM Alpagu",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2023",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_electric",
+      "avionics_type_slot": "sc_sd_gd_eo",
+      "wingform_type_slot": "sc_sd_af_tube"
+     },
+     "note": ""
+    },
+    {
+     "name": "Kemankeş",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service in the mid-2020s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_microjet",
+      "avionics_type_slot": "sc_sd_gd_ai",
+      "wingform_type_slot": "sc_sd_af_canard"
+     },
+     "note": "Small jet-powered munition for Bayraktar drones."
+    }
+   ]
   }
  ],
  "prototypes": [
@@ -2916,6 +3415,50 @@ Archive.addNation({
      "note": "Planned air-defence destroyer."
     }
    ]
+  },
+  {
+   "id": "proto-missiles-bm",
+   "name": "Ballistic missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Cenk",
+     "eras": [2030],
+     "design": "sc_ballistic_missile_frame_4",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "In development",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_two",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_marv"
+     },
+     "note": "Medium-range missile."
+    }
+   ]
+  },
+  {
+   "id": "proto-missiles-cm",
+   "name": "Cruise and anti-ship missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Gezgin",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_4",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "In development",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_tercom",
+      "wingform_type_slot": "sc_cm_af_std"
+     },
+     "note": "Long-range missile for ships and submarines."
+    }
+   ]
   }
  ],
  "sources": [
@@ -2926,6 +3469,10 @@ Archive.addNation({
   {
    "title": "Janes: Türkiye receives first Altay MBT",
    "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/turkiye-receives-first-altay-mbt"
+  },
+  {
+   "title": "The Aviationist: Turkey buys ex-RAF C-130Js",
+   "url": "https://theaviationist.com/2025/10/27/turkey-buys-rafs-retired-c-130js/"
   }
  ]
 });

@@ -1544,6 +1544,69 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_2_thermal"
      },
      "note": ""
+    },
+    {
+     "name": "FV107 Scimitar",
+     "eras": [2030],
+     "design": "medium_tank_destroyer_chassis_1",
+     "basis": "mod",
+     "status": "Limited service",
+     "service": "23 supplied, listed August 2023",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "special_type_slot_2": "smoke_launchers_2",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": "British light reconnaissance vehicle with a 30 mm gun."
+    },
+    {
+     "name": "M7 Bradley BFIST",
+     "eras": [2030],
+     "design": "medium_tank_destroyer_chassis_2",
+     "basis": "adapted:M3A2 Bradley CFV",
+     "status": "Limited service",
+     "service": "Four delivered from April 2023",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "secondary_armament_slot": "afv_atgm_gen2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_autocannon_ammo_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "special_type_slot_2": "smoke_launchers_2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "spaced_armor_gen2"
+     },
+     "note": "Artillery observation Bradley."
+    },
+    {
+     "name": "M1117 Guardian",
+     "eras": [2030],
+     "design": "medium_tank_destroyer_chassis_0",
+     "basis": "adapted:V150 Cadillac Commando",
+     "status": "In service",
+     "service": "Around 400 pledged, delivered from 2022–2023",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "machine_gun_ammo_3"
+     },
+     "note": "American armoured car."
     }
    ]
   },
@@ -1963,6 +2026,48 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_1"
      },
      "note": ""
+    },
+    {
+     "name": "FV103 Spartan",
+     "eras": [2030],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Supplied from 2022",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "afv_troop_capacity",
+      "special_type_slot_2": "smoke_launchers_2",
+      "special_type_slot_3": "afv_reverse_doors",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": "British light tracked carrier."
+    },
+    {
+     "name": "XA-185",
+     "eras": [2030],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "adapted:XA-180",
+     "status": "Limited service",
+     "service": "Supplied from 2022–2023",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": "Finnish six-wheeled carrier."
     }
    ]
   },
@@ -2241,6 +2346,27 @@ Archive.addNation({
       "special_type_slot_5": "multiple_rounds_medium_gen1"
      },
      "note": ""
+    },
+    {
+     "name": "M1064A3",
+     "eras": [2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "adapted:2S9 Nona-S",
+     "status": "Limited service",
+     "service": "Supplied from 2022–2023",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "heat_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1",
+      "special_type_slot_5": "mortar_barrel_conversion",
+      "ammunition_load_slot": "artillery_light_ammo_2"
+     },
+     "note": "American 120 mm mortar carrier."
     }
    ]
   },
@@ -2662,6 +2788,64 @@ Archive.addNation({
       "ammunition_load_slot": "spaa_long_range_missiles_3"
      },
      "note": ""
+    },
+    {
+     "name": "S-300PT / S-300PS",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:S-300V",
+     "status": "In service",
+     "service": "Inherited in 1991",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen2",
+      "ammunition_load_slot": "spaa_long_range_missiles_2"
+     },
+     "note": "Backbone of Ukrainian air defence, now worn down by losses and missile shortages."
+    },
+    {
+     "name": "IRIS-T SLM",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:NASAM 1",
+     "status": "In service",
+     "service": "First delivered October 2022",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_medium_range_missiles_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "special_type_slot_2": "tank_aux_engine",
+      "special_type_slot_3": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3"
+     },
+     "note": "German medium-range system."
+    },
+    {
+     "name": "BTR-ZD Skrezhet",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Inherited in 1991",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_1",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_4": "spaa_optical_guidance_gen1"
+     },
+     "note": "Airborne vehicle with a 23 mm twin gun."
     }
    ]
   },
@@ -2975,6 +3159,23 @@ Archive.addNation({
       "sc_cockpit_slot": "sc_cockpit_single"
      },
      "note": "First new-build Western fighter ordered by Ukraine."
+    },
+    {
+     "name": "L-39 Albatros",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "small_plane_strike_airframe_1",
+     "basis": "adapted:Aero L-39",
+     "status": "In service",
+     "service": "Inherited in 1991",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_1"
+     },
+     "note": "Jet trainer that can carry light weapons."
     }
    ]
   },
@@ -3242,6 +3443,643 @@ Archive.addNation({
      "service": "Delivered from early 2022",
      "modules": {},
      "note": ""
+    },
+    {
+     "name": "9P149 Shturm-S",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Heavy_Anti_tank_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Inherited in 1991",
+     "modules": {},
+     "note": "MT-LB missile carrier."
+    },
+    {
+     "name": "9P148 Konkurs",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Heavy_Anti_tank_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Inherited in 1991",
+     "modules": {},
+     "note": "BRDM-2 missile carrier."
+    }
+   ]
+  },
+  {
+   "id": "vehicles",
+   "name": "Light vehicles and trucks",
+   "class": "Utility vehicle",
+   "variants": [
+    {
+     "name": "HMMWV (Humvee)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Small numbers from around 2000, thousands from 2022",
+     "modules": {},
+     "note": "Main American light vehicle in service."
+    },
+    {
+     "name": "UAZ-469 / 3151",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Inherited in 1991",
+     "modules": {},
+     "note": "Soviet light vehicle."
+    },
+    {
+     "name": "Ural-4320",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Inherited in 1991",
+     "modules": {},
+     "note": "Standard six-wheeled truck."
+    },
+    {
+     "name": "LMTV and MTV trucks",
+     "eras": [2030],
+     "design": "util_vehicle_4",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Supplied from 2022",
+     "modules": {},
+     "note": "American medium trucks."
+    }
+   ]
+  },
+  {
+   "id": "missiles-sam",
+   "name": "Surface-to-air missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "5V55R (S-300PT and S-300PS)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Inherited in 1991",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_tvm",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "5V28 (S-200)",
+     "eras": [2000, 2010, 2020],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Inherited in 1991",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_boost",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": "A few were later used against ground and air targets."
+    },
+    {
+     "name": "9M83 (S-300V1)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Inherited in 1991",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_dir",
+      "engine_type_slot": "sc_sam_mo_boost",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "9M38M1 (Buk-M1)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Inherited in 1991",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_strake"
+     },
+     "note": ""
+    },
+    {
+     "name": "9M33 (Osa)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Inherited in 1991",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_cmd",
+      "wingform_type_slot": "sc_sam_af_canard"
+     },
+     "note": ""
+    },
+    {
+     "name": "9M330 (Tor)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Inherited in 1991",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_cmd",
+      "wingform_type_slot": "sc_sam_af_canard"
+     },
+     "note": ""
+    },
+    {
+     "name": "5V27 (S-125)",
+     "eras": [2020, 2030],
+     "design": "sc_sam_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Returned to service with modern electronics",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_boost",
+      "avionics_type_slot": "sc_sam_gd_cmd",
+      "wingform_type_slot": "sc_sam_af_canard"
+     },
+     "note": ""
+    },
+    {
+     "name": "9K38 Igla",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Inherited in 1991",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_ir",
+      "wingform_type_slot": "sc_sam_af_canard"
+     },
+     "note": ""
+    },
+    {
+     "name": "PAC-2 GEM-T",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Supplied from April 2023",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_tvm",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "PAC-3",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Supplied from 2023",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_htk",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_arh",
+      "wingform_type_slot": "sc_sam_af_dacs"
+     },
+     "note": ""
+    },
+    {
+     "name": "IRIS-T SLM",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "First delivered October 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_iir",
+      "wingform_type_slot": "sc_sam_af_tvc"
+     },
+     "note": ""
+    },
+    {
+     "name": "AIM-120 (NASAMS)",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "First delivered November 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_arh",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "MIM-23 HAWK",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Supplied from late 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "Aster 30 (SAMP/T)",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Supplied from 2023",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_boost",
+      "avionics_type_slot": "sc_sam_gd_arh",
+      "wingform_type_slot": "sc_sam_af_dacs"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-cm",
+   "name": "Cruise and anti-ship missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Kh-59",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Inherited in 1991",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_link",
+      "wingform_type_slot": "sc_cm_af_compact"
+     },
+     "note": ""
+    },
+    {
+     "name": "R-360 Neptune",
+     "eras": [2020, 2030],
+     "design": "sc_cruise_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Accepted August 2020",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "Long Neptune",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "First used in the mid-2020s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_iir",
+      "wingform_type_slot": "sc_cm_af_std",
+      "special_slot_type_2": "sc_mis_sp_fuel"
+     },
+     "note": "Land-attack version with longer range."
+    },
+    {
+     "name": "Storm Shadow / SCALP-EG",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Supplied from May 2023",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_pen",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_iir",
+      "wingform_type_slot": "sc_cm_af_lo"
+     },
+     "note": ""
+    },
+    {
+     "name": "AGM-84 Harpoon",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Supplied from 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "AGM-88 HARM",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "In use from August 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_rocket",
+      "avionics_type_slot": "sc_cm_gd_arh",
+      "wingform_type_slot": "sc_cm_af_super"
+     },
+     "note": ""
+    },
+    {
+     "name": "FP-5 Flamingo",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_4",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Shown August 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_ins",
+      "wingform_type_slot": "sc_cm_af_std",
+      "special_slot_type_2": "sc_mis_sp_fuel"
+     },
+     "note": "Large ground-launched missile with a claimed range of 3,000 km."
+    }
+   ]
+  },
+  {
+   "id": "missiles-bm",
+   "name": "Ballistic missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "OTR-21 Tochka-U",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_ballistic_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Inherited in 1991",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_cluster",
+      "engine_type_slot": "sc_bm_mo_single",
+      "avionics_type_slot": "sc_bm_gd_ins",
+      "wingform_type_slot": "sc_bm_re_quasi"
+     },
+     "note": ""
+    },
+    {
+     "name": "R-17 Elbrus (Scud-B)",
+     "eras": [2000],
+     "design": "sc_ballistic_missile_frame_1",
+     "basis": "built",
+     "status": "Reserve",
+     "service": "Inherited in 1991, scrapped by 2011",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_liquid",
+      "avionics_type_slot": "sc_bm_gd_ins",
+      "wingform_type_slot": "sc_bm_re_std"
+     },
+     "note": ""
+    },
+    {
+     "name": "MGM-140 ATACMS",
+     "eras": [2030],
+     "design": "sc_ballistic_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "First used October 2023",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_cluster",
+      "engine_type_slot": "sc_bm_mo_single",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_quasi"
+     },
+     "note": ""
+    },
+    {
+     "name": "Hrim-2 / Sapsan",
+     "eras": [2030],
+     "design": "sc_ballistic_missile_frame_4",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Reported in use around 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_single",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_quasi"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-sd",
+   "name": "Suicide drones",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Switchblade 300",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Supplied from 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_electric",
+      "avionics_type_slot": "sc_sd_gd_eo",
+      "wingform_type_slot": "sc_sd_af_tube"
+     },
+     "note": ""
+    },
+    {
+     "name": "Phoenix Ghost",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Supplied from 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_electric",
+      "avionics_type_slot": "sc_sd_gd_eo",
+      "wingform_type_slot": "sc_sd_af_tube"
+     },
+     "note": ""
+    },
+    {
+     "name": "Warmate",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Bought from Poland",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_electric",
+      "avionics_type_slot": "sc_sd_gd_eo",
+      "wingform_type_slot": "sc_sd_af_xwing"
+     },
+     "note": ""
+    },
+    {
+     "name": "RAM II",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Used from 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_electric",
+      "avionics_type_slot": "sc_sd_gd_eo",
+      "wingform_type_slot": "sc_sd_af_xwing"
+     },
+     "note": ""
+    },
+    {
+     "name": "FPV drones",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Used in large numbers from 2023",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_heat",
+      "engine_type_slot": "sc_sd_pr_quad",
+      "avionics_type_slot": "sc_sd_gd_fpv",
+      "wingform_type_slot": "sc_sd_af_multi"
+     },
+     "note": ""
+    },
+    {
+     "name": "UJ-26 Bober",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Used from 2023",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_twostroke",
+      "avionics_type_slot": "sc_sd_gd_gps",
+      "wingform_type_slot": "sc_sd_af_canard"
+     },
+     "note": ""
+    },
+    {
+     "name": "An-196 Liutyi",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Used from 2023–2024",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_twostroke",
+      "avionics_type_slot": "sc_sd_gd_gps",
+      "wingform_type_slot": "sc_sd_af_foam"
+     },
+     "note": ""
+    },
+    {
+     "name": "FP-1",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Used from 2024–2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_twostroke",
+      "avionics_type_slot": "sc_sd_gd_crpa",
+      "wingform_type_slot": "sc_sd_af_foam"
+     },
+     "note": ""
+    },
+    {
+     "name": "Palianytsia",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Announced August 2024",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_microjet",
+      "avionics_type_slot": "sc_sd_gd_crpa",
+      "wingform_type_slot": "sc_sd_af_jet"
+     },
+     "note": ""
+    },
+    {
+     "name": "Peklo",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown December 2024",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_microjet",
+      "avionics_type_slot": "sc_sd_gd_gps",
+      "wingform_type_slot": "sc_sd_af_jet"
+     },
+     "note": ""
+    },
+    {
+     "name": "HX-2",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Supplied by Germany from 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_tandem",
+      "engine_type_slot": "sc_sd_pr_electric",
+      "avionics_type_slot": "sc_sd_gd_ai",
+      "wingform_type_slot": "sc_sd_af_xwing"
+     },
+     "note": ""
     }
    ]
   }
@@ -3448,6 +4286,28 @@ Archive.addNation({
      "note": "About 95 percent complete and left in Mykolaiv for lack of money."
     }
    ]
+  },
+  {
+   "id": "proto-missiles-bm",
+   "name": "Ballistic missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Hrim-2 prototype",
+     "eras": [2010, 2020],
+     "design": "sc_ballistic_missile_frame_2",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Developed in the 2010s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_single",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_quasi"
+     },
+     "note": "Early version of the Sapsan, slowed by lack of money."
+    }
+   ]
   }
  ],
  "sources": [
@@ -3458,6 +4318,10 @@ Archive.addNation({
   {
    "title": "Militaryland: 68th Airmobile Brigade",
    "url": "https://militaryland.net/ukraine/air-assault-forces/68th-airmobile-brigade/"
+  },
+  {
+   "title": "Oryx: heavy weaponry supplied to Ukraine",
+   "url": "https://www.oryxspioenkop.com/2022/04/answering-call-heavy-weaponry-supplied.html"
   }
  ]
 });

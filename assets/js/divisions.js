@@ -108,9 +108,12 @@ ${this.recipe(division)}
   render(nation, eras) {
     return eras.map((era) => {
       const listed = nation.divisions.filter((d) => d.era === era);
-      const cards = listed.map((d) => this.card(d)).join("");
+      const fielded = listed.filter((d) => d.type !== "Experimental");
+      const trials = listed.filter((d) => d.type === "Experimental");
+      const cards = (items) => items.map((d) => this.card(d)).join("");
       const jumps = Archive.jumps(`Jump to a formation, ${era}`, listed.map((d) => [d.id, `${d.type}: ${d.name}`]));
-      return `<section><h2 class="mb-3 font-sign text-3xl text-brass">${era}</h2>${jumps}${cards || '<p class="mb-8 text-dust">No division template recorded for this year.</p>'}</section>`;
+      const extra = trials.length ? `<h3 class="font-sign text-2xl text-brass">Experimental formations, ${era}</h3><p class="mb-6 mt-1 max-w-prose text-sm leading-relaxed">Real formations that armies tested or planned. They were not standard units in this year.</p>${cards(trials)}` : "";
+      return `<section><h2 class="mb-3 font-sign text-3xl text-brass">${era}</h2>${jumps}${cards(fielded) || '<p class="mb-8 text-dust">No division template recorded for this year.</p>'}${extra}</section>`;
     }).join("");
   },
 };

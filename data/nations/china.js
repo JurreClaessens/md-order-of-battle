@@ -2259,6 +2259,63 @@ Archive.addNation({
       "special_type_slot_4": "spaa_off_vehicle_radar_gen2"
      },
      "note": "Long-range system on truck launchers."
+    },
+    {
+     "name": "9K331 Tor-M1",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from the late 1990s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "spaa_short_range_missiles_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_radar_gen2"
+     },
+     "note": "Bought from Russia and later copied as the HQ-17."
+    },
+    {
+     "name": "S-300PMU2",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:S-300V",
+     "status": "In service",
+     "service": "Delivered from the late 2000s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_long_range_missiles_2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen2"
+     },
+     "note": "Bought from Russia."
+    },
+    {
+     "name": "S-400 Triumf",
+     "eras": [2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:S-300V",
+     "status": "In service",
+     "service": "First regiment accepted July 2018, second delivered by early 2020",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen2",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": "Two regiments bought from Russia."
     }
    ]
   },
@@ -2381,6 +2438,25 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen2"
      },
      "note": ""
+    },
+    {
+     "name": "S-70C Black Hawk",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Bought in 1984",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_minigun",
+      "helicopter_body_mount_2": "defensive_minigun",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": "American helicopters used in Tibet until the Z-20 arrived."
     }
    ]
   },
@@ -2636,6 +2712,26 @@ Archive.addNation({
       "special_slot_type_1": "spec_countermeasures_1"
      },
      "note": "Land-based medium stealth fighter."
+    },
+    {
+     "name": "Su-27SK",
+     "eras": [2000, 2010],
+     "design": "medium_plane_fighter_airframe_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from 1992",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_refuel_1"
+     },
+     "note": "Bought from Russia and later built in China as the J-11."
     }
    ]
   },
@@ -3730,6 +3826,718 @@ Archive.addNation({
      "note": ""
     }
    ]
+  },
+  {
+   "id": "missiles-sam",
+   "name": "Surface-to-air missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "HQ-2",
+     "eras": [2000, 2010],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the late 1960s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_boost",
+      "avionics_type_slot": "sc_sam_gd_cmd",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "HQ-7",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 1990",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_cmd",
+      "wingform_type_slot": "sc_sam_af_canard"
+     },
+     "note": ""
+    },
+    {
+     "name": "HQ-9",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the late 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_boost",
+      "avionics_type_slot": "sc_sam_gd_tvm",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "HQ-9B",
+     "eras": [2020, 2030],
+     "design": "sc_sam_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the mid-2010s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_dual",
+      "avionics_type_slot": "sc_sam_gd_dual",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "HQ-16",
+     "eras": [2020, 2030],
+     "design": "sc_sam_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the early 2010s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_strake"
+     },
+     "note": ""
+    },
+    {
+     "name": "HQ-17",
+     "eras": [2020, 2030],
+     "design": "sc_sam_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown 2015",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_cmd",
+      "wingform_type_slot": "sc_sam_af_canard"
+     },
+     "note": ""
+    },
+    {
+     "name": "HQ-22",
+     "eras": [2020, 2030],
+     "design": "sc_sam_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2017",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "48N6E / 48N6E2",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Bought with the S-300PMU1 and PMU2",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_tvm",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "48N6E3 (S-400)",
+     "eras": [2020, 2030],
+     "design": "sc_sam_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from 2018",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_tvm",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "HQ-19",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Shown November 2024",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_kkv",
+      "engine_type_slot": "sc_sam_mo_exo",
+      "avionics_type_slot": "sc_sam_gd_iir",
+      "wingform_type_slot": "sc_sam_af_dacs"
+     },
+     "note": "Missile defence interceptor."
+    }
+   ]
+  },
+  {
+   "id": "missiles-cm",
+   "name": "Cruise and anti-ship missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "CJ-10",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown 2009",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_tercom",
+      "wingform_type_slot": "sc_cm_af_std"
+     },
+     "note": ""
+    },
+    {
+     "name": "CJ-100",
+     "eras": [2020, 2030],
+     "design": "sc_cruise_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown October 2019",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_ramjet",
+      "avionics_type_slot": "sc_cm_gd_tercom",
+      "wingform_type_slot": "sc_cm_af_super"
+     },
+     "note": ""
+    },
+    {
+     "name": "CJ-20",
+     "eras": [2020, 2030],
+     "design": "sc_cruise_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 2010s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_tercom",
+      "wingform_type_slot": "sc_cm_af_std",
+      "special_slot_type_2": "sc_mis_sp_fuel"
+     },
+     "note": "Air-launched, carried by the H-6K."
+    },
+    {
+     "name": "YJ-83",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2000",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "YJ-62",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the mid-2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "YJ-12",
+     "eras": [2020, 2030],
+     "design": "sc_cruise_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown 2015",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_ramjet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_super"
+     },
+     "note": ""
+    },
+    {
+     "name": "YJ-18",
+     "eras": [2020, 2030],
+     "design": "sc_cruise_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the mid-2010s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "YJ-91",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the mid-2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_ramjet",
+      "avionics_type_slot": "sc_cm_gd_arh",
+      "wingform_type_slot": "sc_cm_af_super"
+     },
+     "note": ""
+    },
+    {
+     "name": "AKD-20 / KD-63",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_link",
+      "wingform_type_slot": "sc_cm_af_std"
+     },
+     "note": ""
+    },
+    {
+     "name": "P-270 Moskit",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered with Sovremenny destroyers from 2000",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_ramjet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_super"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-bm",
+   "name": "Ballistic missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "DF-11A",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_ballistic_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2000",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_single",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_std"
+     },
+     "note": ""
+    },
+    {
+     "name": "DF-15 / DF-15B",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_ballistic_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the early 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_single",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_marv"
+     },
+     "note": ""
+    },
+    {
+     "name": "DF-16",
+     "eras": [2020, 2030],
+     "design": "sc_ballistic_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown 2015",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_two",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_marv"
+     },
+     "note": ""
+    },
+    {
+     "name": "DF-21C",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_ballistic_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the mid-2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_mobile",
+      "avionics_type_slot": "sc_bm_gd_radar",
+      "wingform_type_slot": "sc_bm_re_marv"
+     },
+     "note": ""
+    },
+    {
+     "name": "DF-21D",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_ballistic_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2010",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_asbm",
+      "engine_type_slot": "sc_bm_mo_mobile",
+      "avionics_type_slot": "sc_bm_gd_seek",
+      "wingform_type_slot": "sc_bm_re_marv"
+     },
+     "note": "Built to hit aircraft carriers."
+    },
+    {
+     "name": "DF-26",
+     "eras": [2020, 2030],
+     "design": "sc_ballistic_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown 2015",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_asbm",
+      "engine_type_slot": "sc_bm_mo_mobile",
+      "avionics_type_slot": "sc_bm_gd_seek",
+      "wingform_type_slot": "sc_bm_re_marv"
+     },
+     "note": "Also has a nuclear version, listed separately."
+    }
+   ]
+  },
+  {
+   "id": "missiles-hm",
+   "name": "Hypersonic missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "DF-17",
+     "eras": [2020, 2030],
+     "design": "sc_hypersonic_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown October 2019",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_hm_wh_kinetic",
+      "engine_type_slot": "sc_hm_pr_glide",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_hm_af_wave"
+     },
+     "note": ""
+    },
+    {
+     "name": "YJ-21",
+     "eras": [2030],
+     "design": "sc_hypersonic_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "First seen in 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_hm_wh_ship",
+      "engine_type_slot": "sc_bm_mo_two",
+      "avionics_type_slot": "sc_bm_gd_seek",
+      "wingform_type_slot": "sc_bm_re_marv"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-nt",
+   "name": "Nuclear theatre missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "DF-3A",
+     "eras": [2000, 2010],
+     "design": "sc_nirbm_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_bm_mo_liquid",
+      "avionics_type_slot": "sc_bm_gd_ins",
+      "wingform_type_slot": "sc_bm_re_std"
+     },
+     "note": ""
+    },
+    {
+     "name": "DF-21A",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_nirbm_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_bm_mo_mobile",
+      "avionics_type_slot": "sc_bm_gd_ins",
+      "wingform_type_slot": "sc_bm_re_std"
+     },
+     "note": ""
+    },
+    {
+     "name": "DF-26 (nuclear)",
+     "eras": [2020, 2030],
+     "design": "sc_nirbm_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown 2015",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_bm_mo_mobile",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_marv"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-nm",
+   "name": "Strategic nuclear missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "DF-4",
+     "eras": [2000, 2010],
+     "design": "sc_nuclear_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 1980",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_nm_bo_liquid",
+      "avionics_type_slot": "sc_nm_gd_ins",
+      "wingform_type_slot": "sc_nm_re_std"
+     },
+     "note": ""
+    },
+    {
+     "name": "DF-5A",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_nuclear_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_nm_bo_heavy",
+      "avionics_type_slot": "sc_nm_gd_ins",
+      "wingform_type_slot": "sc_nm_re_std"
+     },
+     "note": ""
+    },
+    {
+     "name": "DF-5B",
+     "eras": [2020, 2030],
+     "design": "sc_nuclear_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown 2015",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_mirv3",
+      "engine_type_slot": "sc_nm_bo_heavy",
+      "avionics_type_slot": "sc_nm_gd_bus",
+      "wingform_type_slot": "sc_nm_re_penaid"
+     },
+     "note": ""
+    },
+    {
+     "name": "DF-31",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_nuclear_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 2006",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_nm_bo_road",
+      "avionics_type_slot": "sc_nm_gd_ins",
+      "wingform_type_slot": "sc_nm_re_std"
+     },
+     "note": ""
+    },
+    {
+     "name": "DF-31A / DF-31AG",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_nuclear_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 2007",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_nm_bo_road",
+      "avionics_type_slot": "sc_nm_gd_stellar",
+      "wingform_type_slot": "sc_nm_re_penaid"
+     },
+     "note": ""
+    },
+    {
+     "name": "DF-41",
+     "eras": [2020, 2030],
+     "design": "sc_nuclear_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown October 2019",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_mirv3",
+      "engine_type_slot": "sc_nm_bo_road",
+      "avionics_type_slot": "sc_nm_gd_bus",
+      "wingform_type_slot": "sc_nm_re_penaid"
+     },
+     "note": ""
+    },
+    {
+     "name": "JL-1",
+     "eras": [2000, 2010],
+     "design": "sc_nuclear_missile_frame_1",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "One submarine, limited patrols",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_nm_bo_slbm",
+      "avionics_type_slot": "sc_nm_gd_ins",
+      "wingform_type_slot": "sc_nm_re_std"
+     },
+     "note": ""
+    },
+    {
+     "name": "JL-2",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_nuclear_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 2010s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_nm_bo_slbm",
+      "avionics_type_slot": "sc_nm_gd_stellar",
+      "wingform_type_slot": "sc_nm_re_std"
+     },
+     "note": ""
+    },
+    {
+     "name": "JL-3",
+     "eras": [2030],
+     "design": "sc_nuclear_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the early 2020s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_mirv3",
+      "engine_type_slot": "sc_nm_bo_slbm",
+      "avionics_type_slot": "sc_nm_gd_stellar",
+      "wingform_type_slot": "sc_nm_re_penaid"
+     },
+     "note": ""
+    },
+    {
+     "name": "DF-61",
+     "eras": [2030],
+     "design": "sc_nuclear_missile_frame_4",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Shown September 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_mirv3",
+      "engine_type_slot": "sc_nm_bo_road",
+      "avionics_type_slot": "sc_nm_gd_bus",
+      "wingform_type_slot": "sc_nm_re_penaid"
+     },
+     "note": "Little is known about it."
+    }
+   ]
+  },
+  {
+   "id": "missiles-sd",
+   "name": "Suicide drones",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "IAI Harpy",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_suicide_drone_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Bought from Israel in the 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_wankel",
+      "avionics_type_slot": "sc_sd_gd_arm",
+      "wingform_type_slot": "sc_sd_af_delta",
+      "special_slot_type_2": "sc_sd_sp_rack"
+     },
+     "note": ""
+    },
+    {
+     "name": "ASN-301",
+     "eras": [2020, 2030],
+     "design": "sc_suicide_drone_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown around 2017",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_wankel",
+      "avionics_type_slot": "sc_sd_gd_arm",
+      "wingform_type_slot": "sc_sd_af_delta",
+      "special_slot_type_2": "sc_sd_sp_rack"
+     },
+     "note": ""
+    },
+    {
+     "name": "CH-901",
+     "eras": [2020, 2030],
+     "design": "sc_suicide_drone_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown in the 2010s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_electric",
+      "avionics_type_slot": "sc_sd_gd_eo",
+      "wingform_type_slot": "sc_sd_af_tube"
+     },
+     "note": ""
+    }
+   ]
   }
  ],
  "prototypes": [
@@ -3910,6 +4718,10 @@ Archive.addNation({
   {
    "title": "Army Recognition: Type 100 enters service",
    "url": "https://armyrecognition.com/news/army-news/2026/china-officially-deploys-new-type-100-tank-as-race-with-us-over-future-warfare-accelerates"
+  },
+  {
+   "title": "CSIS: China accepts S-400 delivery",
+   "url": "https://missilethreat.csis.org/china-accepts-s-400-delivery/"
   }
  ]
 });

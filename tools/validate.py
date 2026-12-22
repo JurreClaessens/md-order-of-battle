@@ -4,6 +4,7 @@ from rules import ROOT, Rules, unwrap
 
 ERAS = (2000, 2010, 2020, 2030)
 STATUSES = {"In service", "Limited service", "Contracted", "Planned", "Projected", "Reserve"}
+TRIALS = {"Experimental", "Cancelled", "Planned"}
 SHELVED = {"Cancelled", "Prototype", "Export only"}
 BASIS = ("built", "mod", "fixed", "adapted:")
 NATION = {"id": str, "tag": str, "name": str, "summary": str, "divisions": list, "equipment": list, "prototypes": list, "sources": list}
@@ -24,7 +25,7 @@ def check_division(rules, division):
     errors = [f"{where}: {e}" for e in rules.division(division)]
     if division["era"] not in ERAS:
         errors.append(f"{where}: unknown era")
-    if division["status"] not in STATUSES:
+    if division["status"] not in (TRIALS if division["type"] == "Experimental" else STATUSES):
         errors.append(f"{where}: unknown status {division['status']}")
     width = rules.width(division)
     if width != division["targetWidth"]:

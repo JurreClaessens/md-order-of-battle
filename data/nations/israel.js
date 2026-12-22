@@ -730,6 +730,36 @@ Archive.addNation({
    "note": "Battalions rotate through its sectors, so numbers vary."
   },
   {
+   "id": "gideon-brigade-combat-team-2020",
+   "type": "Experimental",
+   "era": 2020,
+   "name": "Gideon Brigade Combat Team",
+   "designation": "7th Armoured Brigade, 2018 trial",
+   "role": "Combined arms manoeuvre",
+   "status": "Experimental",
+   "targetWidth": 25,
+   "columns": [
+    {
+     "label": "Tank Battalions",
+     "battalions": ["armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Golani Battalion",
+     "battalions": ["Arm_Inf_Bat"]
+    },
+    {
+     "label": "603rd Engineer Battalion",
+     "battalions": ["Armored_Engi_Bat"]
+    },
+    {
+     "label": "Artillery Battalion",
+     "battalions": ["SP_Arty_Bat"]
+    }
+   ],
+   "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "Tanks, infantry and engineers under one permanent brigade command, tested on the Golan Heights in 2018. The artillery battalion is an assumption."
+  },
+  {
    "id": "36th-division-ga-ash-2030",
    "type": "Armoured division",
    "era": 2030,
@@ -2133,22 +2163,6 @@ Archive.addNation({
       "wingform_type_slot": "wing_straight"
      },
      "note": ""
-    },
-    {
-     "name": "Harop",
-     "eras": [2010, 2020, 2030],
-     "design": "small_plane_suicide_airframe_1",
-     "basis": "adapted:Grypas",
-     "status": "In service",
-     "service": "Shown 2009",
-     "modules": {
-      "fixed_main_weapon_slot": "avionics_drone_1",
-      "engine_type_slot": "engine_prop_single_2",
-      "avionics_type_slot": "avionics_manned_3",
-      "wingform_type_slot": "wing_straight",
-      "special_slot_type_2": "spec_recon_2"
-     },
-     "note": "Loitering munition."
     }
    ]
   },
@@ -2314,6 +2328,442 @@ Archive.addNation({
      "note": ""
     }
    ]
+  },
+  {
+   "id": "vehicles",
+   "name": "Light vehicles and trucks",
+   "class": "Utility vehicle",
+   "variants": [
+    {
+     "name": "HMMWV (Humvee)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {},
+     "note": "Standard light vehicle."
+    },
+    {
+     "name": "HEMTT",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1980s or 1990s",
+     "modules": {},
+     "note": "Heavy truck used for tank ammunition and fuel."
+    }
+   ]
+  },
+  {
+   "id": "missiles-sam",
+   "name": "Surface-to-air missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "MIM-23 HAWK",
+     "eras": [2000, 2010],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1960s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "PAC-2 GEM (Yahalom)",
+     "eras": [2000, 2010, 2020],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 1991, withdrawn 2024",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_tvm",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "Arrow 2",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Operational 2000",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_dir",
+      "engine_type_slot": "sc_sam_mo_boost",
+      "avionics_type_slot": "sc_sam_gd_dual",
+      "wingform_type_slot": "sc_sam_af_tvc"
+     },
+     "note": ""
+    },
+    {
+     "name": "Arrow 3",
+     "eras": [2020, 2030],
+     "design": "sc_sam_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Operational January 2017",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_kkv",
+      "engine_type_slot": "sc_sam_mo_exo",
+      "avionics_type_slot": "sc_sam_gd_iir",
+      "wingform_type_slot": "sc_sam_af_dacs"
+     },
+     "note": ""
+    },
+    {
+     "name": "Stunner (David’s Sling)",
+     "eras": [2020, 2030],
+     "design": "sc_sam_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Operational April 2017",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_htk",
+      "engine_type_slot": "sc_sam_mo_dual",
+      "avionics_type_slot": "sc_sam_gd_dual",
+      "wingform_type_slot": "sc_sam_af_dacs"
+     },
+     "note": ""
+    },
+    {
+     "name": "Tamir (Iron Dome)",
+     "eras": [2020, 2030],
+     "design": "sc_sam_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Operational March 2011",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_arh",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "Barak 1",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_cmd",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "Barak 8 / LRAD",
+     "eras": [2020, 2030],
+     "design": "sc_sam_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 2010s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_dual",
+      "avionics_type_slot": "sc_sam_gd_arh",
+      "wingform_type_slot": "sc_sam_af_tvc",
+      "special_slot_type_2": "sc_mis_sp_cold"
+     },
+     "note": ""
+    },
+    {
+     "name": "FIM-92 Stinger",
+     "eras": [2000, 2010, 2020],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_ir",
+      "wingform_type_slot": "sc_sam_af_canard"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-cm",
+   "name": "Cruise and anti-ship missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Popeye (AGM-142)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_pen",
+      "engine_type_slot": "sc_cm_pr_rocket",
+      "avionics_type_slot": "sc_cm_gd_iir",
+      "wingform_type_slot": "sc_cm_af_compact"
+     },
+     "note": ""
+    },
+    {
+     "name": "Popeye Turbo",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Reported submarine-launched missile, never confirmed",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_pen",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_tercom",
+      "wingform_type_slot": "sc_cm_af_std"
+     },
+     "note": "Israel does not comment on it."
+    },
+    {
+     "name": "Delilah",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_iir",
+      "wingform_type_slot": "sc_cm_af_compact",
+      "special_slot_type_2": "sc_mis_sp_loiter"
+     },
+     "note": ""
+    },
+    {
+     "name": "Gabriel",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_rocket",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "Gabriel V",
+     "eras": [2020, 2030],
+     "design": "sc_cruise_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service in the 2020s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim",
+      "special_slot_type_2": "sc_mis_cm_ecm"
+     },
+     "note": ""
+    },
+    {
+     "name": "AGM-84 Harpoon",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-bm",
+   "name": "Ballistic missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Rampage",
+     "eras": [2020, 2030],
+     "design": "sc_ballistic_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown 2018",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_pen",
+      "engine_type_slot": "sc_bm_mo_single",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_quasi"
+     },
+     "note": "Air-launched."
+    },
+    {
+     "name": "ROCKS",
+     "eras": [2030],
+     "design": "sc_ballistic_missile_frame_4",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Shown 2019",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_pen",
+      "engine_type_slot": "sc_bm_mo_air",
+      "avionics_type_slot": "sc_bm_gd_vision",
+      "wingform_type_slot": "sc_bm_re_quasi"
+     },
+     "note": "Air-launched."
+    }
+   ]
+  },
+  {
+   "id": "missiles-nt",
+   "name": "Nuclear theatre missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Jericho II",
+     "eras": [2000, 2010, 2020],
+     "design": "sc_nirbm_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 1990",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_bm_mo_two",
+      "avionics_type_slot": "sc_bm_gd_ins",
+      "wingform_type_slot": "sc_bm_re_std"
+     },
+     "note": "Israel neither confirms nor denies nuclear weapons."
+    }
+   ]
+  },
+  {
+   "id": "missiles-nm",
+   "name": "Strategic nuclear missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Jericho III",
+     "eras": [2020, 2030],
+     "design": "sc_nuclear_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Reported in service from around 2011",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_nm_bo_road",
+      "avionics_type_slot": "sc_nm_gd_ins",
+      "wingform_type_slot": "sc_nm_re_std"
+     },
+     "note": "Israel neither confirms nor denies nuclear weapons."
+    }
+   ]
+  },
+  {
+   "id": "missiles-sd",
+   "name": "Suicide drones",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "IAI Harpy",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_suicide_drone_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_wankel",
+      "avionics_type_slot": "sc_sd_gd_arm",
+      "wingform_type_slot": "sc_sd_af_delta",
+      "special_slot_type_2": "sc_sd_sp_rack"
+     },
+     "note": ""
+    },
+    {
+     "name": "IAI Harop",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_suicide_drone_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the late 2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_wankel",
+      "avionics_type_slot": "sc_sd_gd_eo",
+      "wingform_type_slot": "sc_sd_af_delta",
+      "special_slot_type_2": "sc_sd_sp_rack"
+     },
+     "note": ""
+    },
+    {
+     "name": "Hero-30 / Hero-120",
+     "eras": [2020, 2030],
+     "design": "sc_suicide_drone_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the late 2010s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_heat",
+      "engine_type_slot": "sc_sd_pr_electric",
+      "avionics_type_slot": "sc_sd_gd_eo",
+      "wingform_type_slot": "sc_sd_af_xwing",
+      "special_slot_type_2": "sc_sd_sp_cat"
+     },
+     "note": ""
+    },
+    {
+     "name": "FireFly (Maoz)",
+     "eras": [2020, 2030],
+     "design": "sc_suicide_drone_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Ordered 2020",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_electric",
+      "avionics_type_slot": "sc_sd_gd_eo",
+      "wingform_type_slot": "sc_sd_af_multi"
+     },
+     "note": ""
+    },
+    {
+     "name": "SkyStriker",
+     "eras": [2020, 2030],
+     "design": "sc_suicide_drone_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2020",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_electric",
+      "avionics_type_slot": "sc_sd_gd_eo",
+      "wingform_type_slot": "sc_sd_af_xwing",
+      "special_slot_type_2": "sc_sd_sp_cat"
+     },
+     "note": ""
+    }
+   ]
   }
  ],
  "prototypes": [
@@ -2414,12 +2864,38 @@ Archive.addNation({
      "note": "Canard-delta fighter stopped because of cost and American pressure."
     }
    ]
+  },
+  {
+   "id": "proto-missiles-bm",
+   "name": "Ballistic missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "LORA",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_ballistic_missile_frame_2",
+     "basis": "built",
+     "status": "Export only",
+     "service": "Tested from the 2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_single",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_quasi"
+     },
+     "note": "Sold to Azerbaijan."
+    }
+   ]
   }
  ],
  "sources": [
   {
    "title": "Israel MOD: Approval of F-35 and F-15IA squadrons",
    "url": "https://mod.gov.il/en/press-releases/press-room/idf-to-receive-two-new-fighter-squadrons-ministerial-procurement-committee-approves-acquisition-of-f-35-and-f-15ia-squadrons"
+  },
+  {
+   "title": "Armor IL: IDF reveals brigade combat team",
+   "url": "https://armor-il.blogspot.com/2018/08/idf-reveals-brigade-combat-team.html"
   }
  ]
 });

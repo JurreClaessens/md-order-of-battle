@@ -799,6 +799,32 @@ Archive.addNation({
    ],
    "support": ["logistics_company", "communications_company", "military_police_attachment"],
    "note": "Mostly reservists."
+  },
+  {
+   "id": "panzergrenadierbrigade-41-medium-forces-2030",
+   "type": "Experimental",
+   "era": 2030,
+   "name": "Panzergrenadierbrigade 41 (Medium Forces)",
+   "designation": "Planned wheeled brigade",
+   "role": "Fast road-mobile combat",
+   "status": "Planned",
+   "targetWidth": 23,
+   "columns": [
+    {
+     "label": "Wheeled Panzergrenadier Battalion",
+     "battalions": ["Arm_Inf_Bat"]
+    },
+    {
+     "label": "Jäger Battalions",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Artillery Battalion",
+     "battalions": ["SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "The third planned Medium Forces brigade, with one wheeled panzergrenadier battalion, two jäger battalions and its own reconnaissance, artillery, engineer and supply battalions."
   }
  ],
  "equipment": [
@@ -1415,6 +1441,27 @@ Archive.addNation({
       "ammunition_load_slot": "artillery_heavy_ammo_2"
      },
      "note": "Remote-controlled 155 mm gun on a Boxer chassis."
+    },
+    {
+     "name": "M113 Panzermörser",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "adapted:2S9 Nona-S",
+     "status": "In service",
+     "service": "In service from the 1960s",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "heat_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1",
+      "special_type_slot_5": "mortar_barrel_conversion",
+      "ammunition_load_slot": "artillery_light_ammo_2"
+     },
+     "note": "120 mm mortar carrier on the M113."
     }
    ]
   },
@@ -2413,6 +2460,369 @@ Archive.addNation({
      "note": ""
     }
    ]
+  },
+  {
+   "id": "vehicles",
+   "name": "Light vehicles and trucks",
+   "class": "Utility vehicle",
+   "variants": [
+    {
+     "name": "Mercedes G-Class (Wolf)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_4",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from 1990",
+     "modules": {},
+     "note": "Standard light vehicle."
+    },
+    {
+     "name": "Unimog U1300L",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the late 1970s",
+     "modules": {},
+     "note": "Standard two-tonne truck."
+    }
+   ]
+  },
+  {
+   "id": "missiles-sam",
+   "name": "Surface-to-air missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "MIM-23 HAWK",
+     "eras": [2000],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Retired by 2005",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "Roland 3",
+     "eras": [2000],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Retired in the mid-2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_cmd",
+      "wingform_type_slot": "sc_sam_af_canard"
+     },
+     "note": ""
+    },
+    {
+     "name": "MIM-104 PAC-2 GEM",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_tvm",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "PAC-3",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2010",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_htk",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_arh",
+      "wingform_type_slot": "sc_sam_af_dacs"
+     },
+     "note": ""
+    },
+    {
+     "name": "FIM-92 Stinger",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_ir",
+      "wingform_type_slot": "sc_sam_af_canard"
+     },
+     "note": ""
+    },
+    {
+     "name": "RIM-116 RAM",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_ir",
+      "wingform_type_slot": "sc_sam_af_canard"
+     },
+     "note": ""
+    },
+    {
+     "name": "RIM-7 Sea Sparrow",
+     "eras": [2000, 2010, 2020],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_rod",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "SM-2 Block IIIA",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service with the F124 frigates",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_dual",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_strake"
+     },
+     "note": ""
+    },
+    {
+     "name": "RIM-162 ESSM",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service with the F124 frigates",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "IRIS-T SLM",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from September 2024",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_iir",
+      "wingform_type_slot": "sc_sam_af_tvc"
+     },
+     "note": ""
+    },
+    {
+     "name": "Arrow 3",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "First site operational December 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_kkv",
+      "engine_type_slot": "sc_sam_mo_exo",
+      "avionics_type_slot": "sc_sam_gd_iir",
+      "wingform_type_slot": "sc_sam_af_dacs"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-cm",
+   "name": "Cruise and anti-ship missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Taurus KEPD 350",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 2005",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_tandem",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_iir",
+      "wingform_type_slot": "sc_cm_af_lo"
+     },
+     "note": ""
+    },
+    {
+     "name": "AGM-88 HARM / AARGM",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 1990",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_rocket",
+      "avionics_type_slot": "sc_cm_gd_arh",
+      "wingform_type_slot": "sc_cm_af_super"
+     },
+     "note": ""
+    },
+    {
+     "name": "AS.34 Kormoran 2",
+     "eras": [2000, 2010],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the early 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_rocket",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "MM38 Exocet",
+     "eras": [2000, 2010, 2020],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_rocket",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "AGM-84 Harpoon",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "RBS15 Mk3",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service with the K130 corvettes",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "Naval Strike Missile",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Ordered 2021",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_iir",
+      "wingform_type_slot": "sc_cm_af_lo"
+     },
+     "note": ""
+    },
+    {
+     "name": "Taurus Neo",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_4",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Planned, deliveries from around 2029",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_tandem",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_iir",
+      "wingform_type_slot": "sc_cm_af_lo"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-sd",
+   "name": "Suicide drones",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "HX-2",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "First contracts in 2026",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_tandem",
+      "engine_type_slot": "sc_sd_pr_electric",
+      "avionics_type_slot": "sc_sd_gd_ai",
+      "wingform_type_slot": "sc_sd_af_xwing"
+     },
+     "note": ""
+    },
+    {
+     "name": "Virtus",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "First contracts in 2026",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_heat",
+      "engine_type_slot": "sc_sd_pr_electric",
+      "avionics_type_slot": "sc_sd_gd_ai",
+      "wingform_type_slot": "sc_sd_af_vtol"
+     },
+     "note": ""
+    }
+   ]
   }
  ],
  "prototypes": [
@@ -2580,6 +2990,22 @@ Archive.addNation({
       "special_slot_type_2": "spec_tgp_1"
      },
      "note": "Light stealth trainer and attack aircraft."
+    },
+    {
+     "name": "RQ-4E Euro Hawk",
+     "eras": [2010],
+     "design": "small_plane_suicide_airframe_1",
+     "basis": "adapted:Eurodrone",
+     "status": "Cancelled",
+     "service": "First flight June 2010, cancelled May 2013",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "engine_type_slot": "engine_prop_single_1",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_2": "spec_recon_1"
+     },
+     "note": "Global Hawk version for signals intelligence, stopped over certification problems. One prototype was built."
     }
    ]
   },
@@ -2629,6 +3055,50 @@ Archive.addNation({
      "note": "Six 10,000-tonne frigates stopped after long delays and rising cost."
     }
    ]
+  },
+  {
+   "id": "proto-missiles-sam",
+   "name": "Surface-to-air missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "IRIS-T SLX",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "In development",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_boost",
+      "avionics_type_slot": "sc_sam_gd_dual",
+      "wingform_type_slot": "sc_sam_af_tvc"
+     },
+     "note": "Longer-range version."
+    }
+   ]
+  },
+  {
+   "id": "proto-missiles-sd",
+   "name": "Suicide drones",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Taifun",
+     "eras": [2000],
+     "design": "sc_suicide_drone_frame_1",
+     "basis": "built",
+     "status": "Cancelled",
+     "service": "Development stopped in the early 2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_heat",
+      "engine_type_slot": "sc_sd_pr_twostroke",
+      "avionics_type_slot": "sc_sd_gd_ai",
+      "wingform_type_slot": "sc_sd_af_delta"
+     },
+     "note": "Searching attack drone of the Tucan family."
+    }
+   ]
   }
  ],
  "sources": [
@@ -2659,6 +3129,14 @@ Archive.addNation({
   {
    "title": "Bundeswehr: Fallschirmjägerregiment 26",
    "url": "https://www.bundeswehr.de/de/organisation/heer/struktur/division-schnelle-kraefte/luftlandebrigade-1/fallschirmjaegerregiment-26"
+  },
+  {
+   "title": "Bundeswehr: structure of a Medium Forces brigade",
+   "url": "https://www.bundeswehr.de/de/organisation/heer/aktuelles/so-ist-eine-brigade-mittlere-kraefte-aufgebaut-5718628"
+  },
+  {
+   "title": "AIN: Germany cancels Euro Hawk",
+   "url": "https://ainonline.com/aviation-news/2013-05-16/germany-cancels-further-euro-hawk-procurement"
   }
  ]
 });

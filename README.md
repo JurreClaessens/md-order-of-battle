@@ -99,6 +99,7 @@ One entry per type of equipment, with every main model inside it. Models that se
 - `eras`: every era in which the model really served. In-game technology years never decide this.
 - `design`: a hull or equipment ID with its number.
 - `modules`: designer slot ID to module ID. All required slots must be filled. Leave it as `{}` for equipment without a designer, such as towed guns.
+- Missile frames (`sc_`) start at the frame closest to the first listed era. Their year is not a limit, because research unlocks newer frames for the same loadout.
 - `basis`: where the loadout comes from.
   - `mod`: Millennium Dawn's own design of this vehicle.
   - `adapted:NAME`: based on the design called NAME as the closest match, and changed where a part clearly differs.
@@ -111,7 +112,7 @@ One entry per type of equipment, with every main model inside it. Models that se
 
 ### Not covered
 
-Small arms, engineering and recovery vehicles, minehunters, support ships, unarmed trainers and ballistic missiles are left out. Minor models built in very small numbers may be missing.
+Small arms, engineering and recovery vehicles, minehunters, support ships and unarmed trainers are left out. Formations without a matching unit in the game, such as ground-robot battalions, are left out too. Minor models built in very small numbers may be missing.
 
 | Design prefix | Vehicle |
 | --- | --- |
@@ -128,6 +129,14 @@ Small arms, engineering and recovery vehicles, minehunters, support ships, unarm
 | `heavy_tank_amphibious_chassis_` | Transport helicopter |
 | `large_plane_airframe_`, `large_plane_*_airframe_` | Bomber, transport, patrol and early warning aircraft |
 | `cv_small_plane_*`, `cv_medium_plane_*` | Carrier aircraft |
+| `util_vehicle_`, `heavy_util_vehicle_` | Light vehicles and trucks, and mine-resistant vehicles |
+| `Heavy_Anti_tank_` | Missile carriers |
+| `land_drone_equipment_` | Armed ground robots |
+| `sc_sam_missile_frame_` | Surface-to-air missile |
+| `sc_cruise_missile_frame_` | Cruise and anti-ship missile |
+| `sc_ballistic_missile_frame_`, `sc_hypersonic_missile_frame_` | Ballistic and hypersonic missile |
+| `sc_nirbm_missile_frame_`, `sc_nuclear_missile_frame_` | Nuclear theatre and strategic missile |
+| `sc_suicide_drone_frame_` | Suicide drone |
 | `carrier_hull_`, `helicopter_operator_hull_`, `cruiser_hull_` | Large warships |
 | `attack_submarine_hull_`, `missile_submarine_hull_` | Submarines |
 | `destroyer_hull_`, `frigate_hull_`, `corvette_hull_` | Warships, also with a `stealth_` prefix |
@@ -143,6 +152,7 @@ Small arms, engineering and recovery vehicles, minehunters, support ships, unarm
 | `Planned` | Announced programme without a confirmed production order |
 | `Projected` | Forecast of a real formation's future structure |
 | `Cancelled`, `Prototype`, `Export only` | Only for `prototypes` |
+| `Experimental`, `Cancelled`, `Planned` | The only values for divisions with the type `Experimental` |
 
 ## Mapping rules
 

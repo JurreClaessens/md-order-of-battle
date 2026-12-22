@@ -2710,6 +2710,372 @@ Archive.addNation({
      "note": ""
     }
    ]
+  },
+  {
+   "id": "missiles-sam",
+   "name": "Surface-to-air missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Aster 15",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2001 on the Charles de Gaulle",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_boost",
+      "avionics_type_slot": "sc_sam_gd_arh",
+      "wingform_type_slot": "sc_sam_af_dacs",
+      "special_slot_type_2": "sc_mis_sp_cold"
+     },
+     "note": ""
+    },
+    {
+     "name": "Aster 30",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the late 2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_boost",
+      "avionics_type_slot": "sc_sam_gd_arh",
+      "wingform_type_slot": "sc_sam_af_dacs"
+     },
+     "note": ""
+    },
+    {
+     "name": "Aster 30 B1NT",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "First deliveries in the mid-2020s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_boost",
+      "avionics_type_slot": "sc_sam_gd_aesa",
+      "wingform_type_slot": "sc_sam_af_dacs"
+     },
+     "note": "New seeker against ballistic missiles."
+    },
+    {
+     "name": "Crotale VT1",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_dir",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_cmd",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "Roland 2",
+     "eras": [2000, 2010],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the late 1970s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_cmd",
+      "wingform_type_slot": "sc_sam_af_canard"
+     },
+     "note": ""
+    },
+    {
+     "name": "MIM-23 HAWK",
+     "eras": [2000, 2010],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1960s, retired in the early 2010s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "Mistral",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 1990",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_laser",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_ir",
+      "wingform_type_slot": "sc_sam_af_canard"
+     },
+     "note": ""
+    },
+    {
+     "name": "VL MICA",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Bought from the early 2020s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_iir",
+      "wingform_type_slot": "sc_sam_af_tvc"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-cm",
+   "name": "Cruise and anti-ship missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "SCALP-EG",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the early 2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_tandem",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_iir",
+      "wingform_type_slot": "sc_cm_af_lo"
+     },
+     "note": ""
+    },
+    {
+     "name": "MdCN",
+     "eras": [2020, 2030],
+     "design": "sc_cruise_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 2017",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_pen",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_iir",
+      "wingform_type_slot": "sc_cm_af_std"
+     },
+     "note": ""
+    },
+    {
+     "name": "Exocet MM40",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_rocket",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "Exocet MM40 Block 3",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2010",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "AM39 / SM39 Exocet",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 1980",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_rocket",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "ARMAT",
+     "eras": [2000, 2010],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_rocket",
+      "avionics_type_slot": "sc_cm_gd_arh",
+      "wingform_type_slot": "sc_cm_af_super"
+     },
+     "note": ""
+    },
+    {
+     "name": "Apache",
+     "eras": [2010],
+     "design": "sc_cruise_missile_frame_2",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "In service from the early 2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_runway",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_mmw",
+      "wingform_type_slot": "sc_cm_af_lo"
+     },
+     "note": "Scatters submunitions over runways."
+    }
+   ]
+  },
+  {
+   "id": "missiles-nt",
+   "name": "Nuclear theatre missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "ASMP",
+     "eras": [2000, 2010],
+     "design": "sc_nirbm_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 1986",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_bm_mo_air",
+      "avionics_type_slot": "sc_bm_gd_ins",
+      "wingform_type_slot": "sc_bm_re_quasi"
+     },
+     "note": "Air-launched ramjet missile. The mod has no nuclear cruise missile, so this is the nearest frame."
+    },
+    {
+     "name": "ASMP-A",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_nirbm_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from October 2009",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_dial",
+      "engine_type_slot": "sc_bm_mo_air",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_quasi"
+     },
+     "note": "Same stand-in frame as the ASMP."
+    }
+   ]
+  },
+  {
+   "id": "missiles-nm",
+   "name": "Strategic nuclear missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "M45",
+     "eras": [2000, 2010, 2020],
+     "design": "sc_nuclear_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 1997",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_mirv8",
+      "engine_type_slot": "sc_nm_bo_slbm",
+      "avionics_type_slot": "sc_nm_gd_ins",
+      "wingform_type_slot": "sc_nm_re_penaid"
+     },
+     "note": "Six warheads in reality."
+    },
+    {
+     "name": "M51",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_nuclear_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 2010",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_mirv8",
+      "engine_type_slot": "sc_nm_bo_slbm",
+      "avionics_type_slot": "sc_nm_gd_stellar",
+      "wingform_type_slot": "sc_nm_re_penaid"
+     },
+     "note": "Six or more warheads in reality."
+    },
+    {
+     "name": "M51.3",
+     "eras": [2030],
+     "design": "sc_nuclear_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Commissioned October 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_mirv8",
+      "engine_type_slot": "sc_nm_bo_slbm",
+      "avionics_type_slot": "sc_nm_gd_stellar",
+      "wingform_type_slot": "sc_nm_re_penaid"
+     },
+     "note": "Longer range and better penetration aids."
+    }
+   ]
+  },
+  {
+   "id": "missiles-sd",
+   "name": "Suicide drones",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Switchblade 300",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Bought around 2023",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_electric",
+      "avionics_type_slot": "sc_sd_gd_eo",
+      "wingform_type_slot": "sc_sd_af_tube"
+     },
+     "note": ""
+    },
+    {
+     "name": "MX-10 Damoclès",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Delivered from the mid-2020s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_heat",
+      "engine_type_slot": "sc_sd_pr_quad",
+      "avionics_type_slot": "sc_sd_gd_eo",
+      "wingform_type_slot": "sc_sd_af_multi"
+     },
+     "note": ""
+    }
+   ]
   }
  ],
  "prototypes": [
@@ -2860,6 +3226,50 @@ Archive.addNation({
       "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_3"
      },
      "note": "Second carrier related to the British Queen Elizabeth design."
+    }
+   ]
+  },
+  {
+   "id": "proto-missiles-hm",
+   "name": "Hypersonic missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "V-MAX",
+     "eras": [2030],
+     "design": "sc_hypersonic_missile_frame_4",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "First flight June 2023",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_hm_wh_kinetic",
+      "engine_type_slot": "sc_hm_pr_glide",
+      "avionics_type_slot": "sc_bm_gd_ins",
+      "wingform_type_slot": "sc_hm_af_wave"
+     },
+     "note": "Glide vehicle demonstrator."
+    }
+   ]
+  },
+  {
+   "id": "proto-missiles-nt",
+   "name": "Nuclear theatre missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "ASN4G",
+     "eras": [2030],
+     "design": "sc_nirbm_missile_frame_4",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Planned for around 2035",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_dial",
+      "engine_type_slot": "sc_bm_mo_air",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_nm_re_hgv"
+     },
+     "note": "Hypersonic successor to the ASMP-A."
     }
    ]
   }

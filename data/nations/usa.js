@@ -378,6 +378,34 @@ Archive.addNation({
    "note": "Three battalions of Green Berets. A fourth battalion existed from about 2008 until the mid-2010s."
   },
   {
+   "id": "interim-brigade-combat-team-2000",
+   "type": "Experimental",
+   "era": 2000,
+   "name": "Interim Brigade Combat Team",
+   "designation": "3rd Brigade, 2nd Infantry Division, Fort Lewis",
+   "role": "Medium brigade trial",
+   "status": "Experimental",
+   "targetWidth": 27,
+   "columns": [
+    {
+     "label": "Infantry Battalions",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "Reconnaissance Squadron",
+     "battalions": ["smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Artillery Battalion",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Tested from 2000 with borrowed wheeled vehicles. It led to the Stryker brigades."
+  },
+  {
    "id": "heavy-brigade-combat-team-2010",
    "type": "Armoured",
    "era": 2010,
@@ -699,6 +727,44 @@ Archive.addNation({
    "note": "MLRS and HIMARS battalions."
   },
   {
+   "id": "future-combat-systems-brigade-2010",
+   "type": "Experimental",
+   "era": 2010,
+   "name": "Future Combat Systems Brigade",
+   "designation": "Planned brigade built around the FCS vehicle family",
+   "role": "Networked manoeuvre",
+   "status": "Cancelled",
+   "targetWidth": 41,
+   "columns": [
+    {
+     "label": "1st Combined Arms Battalion",
+     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "2nd Combined Arms Battalion",
+     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "3rd Combined Arms Battalion",
+     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "Reconnaissance Squadron",
+     "battalions": ["smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Cannon Battalion",
+     "battalions": ["SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "The FCS programme was cancelled in June 2009. The battalion structure is from general knowledge of the plan, not checked against an Army document."
+  },
+  {
    "id": "armored-brigade-combat-team-2020",
    "type": "Armoured",
    "era": 2020,
@@ -989,6 +1055,43 @@ Archive.addNation({
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
    "note": "HIMARS brigade working for a corps."
+  },
+  {
+   "id": "penetration-division-2020",
+   "type": "Experimental",
+   "era": 2020,
+   "name": "Penetration Division",
+   "designation": "Waypoint 2028 and Army 2030 design",
+   "role": "Breaching prepared defences",
+   "status": "Experimental",
+   "targetWidth": 67,
+   "columns": [
+    {
+     "label": "1st Armored Brigade",
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["Combat_engineer_company"]
+    },
+    {
+     "label": "2nd Armored Brigade",
+     "battalions": ["armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["Combat_engineer_company"]
+    },
+    {
+     "label": "3rd Armored Brigade",
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["Combat_engineer_company"]
+    },
+    {
+     "label": "Division Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_AA_Bat"]
+    },
+    {
+     "label": "Aviation Brigade",
+     "battalions": ["attack_helo_bat", "attack_helo_bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "Armoured_Assault_Bridging_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp", "Arm_HQ_Comp"],
+   "note": "Three armoured brigades with balanced tank and infantry battalions, plus division engineers, artillery and protection. The division cavalry squadron does not fit in five columns. Artillery and aviation numbers are estimates."
   },
   {
    "id": "armored-brigade-combat-team-m1e3-2030",
@@ -1323,6 +1426,76 @@ Archive.addNation({
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
    "note": "HIMARS brigade working for a corps."
+  },
+  {
+   "id": "1st-armored-brigade-3rd-infantry-division-raider-trial-2030",
+   "type": "Experimental",
+   "era": 2030,
+   "name": "1st Armored Brigade, 3rd Infantry Division (Raider trial)",
+   "designation": "Trial with two reconnaissance-strike squadrons",
+   "role": "Drone-led defence in depth",
+   "status": "Experimental",
+   "targetWidth": 35,
+   "columns": [
+    {
+     "label": "3rd Battalion, 69th Armor",
+     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_armor_Bat", "smol_armor_Bat"]
+    },
+    {
+     "label": "2nd Battalion, 7th Infantry",
+     "battalions": ["smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"]
+    },
+    {
+     "label": "Armoured Cavalry Platoons",
+     "battalions": ["smol_Arm_Inf_Bat", "smol_armor_Bat"]
+    },
+    {
+     "label": "ISV Cavalry Platoons",
+     "battalions": ["smol_Mot_Inf_Bat", "smol_Mot_Inf_Bat"],
+     "regimental": ["drone_tactical_company"]
+    },
+    {
+     "label": "Artillery Battalion",
+     "battalions": ["SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "Trades one combined arms battalion for a second cavalry squadron with Infantry Squad Vehicles, tanks and FPV drones. Planned for training rotation 27-01. The two squadrons, 5-7 and 1-64 Cavalry, are split by vehicle type because the game does not allow armour and light vehicles in one column."
+  },
+  {
+   "id": "2nd-armored-brigade-3rd-infantry-division-sparta-trial-2030",
+   "type": "Experimental",
+   "era": 2030,
+   "name": "2nd Armored Brigade, 3rd Infantry Division (Sparta trial)",
+   "designation": "Trial with one reconnaissance-strike squadron",
+   "role": "Drone-led defence in depth",
+   "status": "Experimental",
+   "targetWidth": 35,
+   "columns": [
+    {
+     "label": "1st Combined Arms Battalion",
+     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat"]
+    },
+    {
+     "label": "2nd Combined Arms Battalion",
+     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat"]
+    },
+    {
+     "label": "3rd Combined Arms Battalion",
+     "battalions": ["smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"]
+    },
+    {
+     "label": "Reconnaissance-Strike Squadron",
+     "battalions": ["smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat", "smol_armor_Bat"],
+     "regimental": ["drone_tactical_company"]
+    },
+    {
+     "label": "Artillery Battalion",
+     "battalions": ["SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "The cautious version. It keeps all three combined arms battalions and adds drones to the cavalry squadron. Its 12 Infantry Squad Vehicles are too few to show. Planned for training rotation 26-08."
   }
  ],
  "equipment": [
@@ -1469,6 +1642,28 @@ Archive.addNation({
       "ammunition_load_slot": "anti_armor_main_ammo_4"
      },
      "note": "Reduced crew, autoloader and a diesel-based powerpack replace the turbine layout. Production was expected to start around 2027."
+    },
+    {
+     "name": "M1A1 FEP Abrams",
+     "eras": [2010, 2020],
+     "design": "medium_tank_chassis_1",
+     "basis": "adapted:M1A1AIM",
+     "status": "In service",
+     "service": "Marine Corps upgrade of the 2000s, retired with the Marine tank battalions in 2020–2021",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "ammunition_load_slot": "anti_armor_main_ammo_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_gas_turbine_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_2": "smoke_launchers_2",
+      "special_type_slot_3": "wet_ammo_storage",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "tank_aux_engine_2"
+     },
+     "note": "Firepower Enhancement Package: M1A1 with better thermal sights and far-target location."
     }
    ]
   },
@@ -1541,6 +1736,92 @@ Archive.addNation({
       "ammunition_load_slot": "mixed_main_ammo_2"
      },
      "note": "Wheeled 105 mm gun system in an unmanned mount."
+    },
+    {
+     "name": "M1127 Stryker Reconnaissance Vehicle",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_2",
+     "basis": "adapted:M1126 Stryker Combat Vehicle",
+     "status": "In service",
+     "service": "Fielded from 2003",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "tank_aux_engine_2",
+      "special_type_slot_4": "tank_battlestation_3"
+     },
+     "note": "Scout version with long-range sensors."
+    },
+    {
+     "name": "M7 Bradley BFIST",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_destroyer_chassis_2",
+     "basis": "adapted:M3A2 Bradley CFV",
+     "status": "In service",
+     "service": "Fielded from the early 2000s",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "secondary_armament_slot": "afv_atgm_gen2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_autocannon_ammo_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "special_type_slot_2": "smoke_launchers_2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "spaced_armor_gen2"
+     },
+     "note": "Artillery observation version of the Bradley."
+    },
+    {
+     "name": "M981 FISTV",
+     "eras": [2000],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "adapted:M113A3",
+     "status": "In service",
+     "service": "In service from the mid-1980s",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "special_type_slot_1": "afv_gun_ports",
+      "special_type_slot_2": "smoke_launchers_2",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": "Artillery observation vehicle on the M113, replaced by the BFIST and Stryker versions."
+    },
+    {
+     "name": "M1117 Guardian",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_destroyer_chassis_0",
+     "basis": "adapted:V150 Cadillac Commando",
+     "status": "In service",
+     "service": "Fielded from 2000",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "machine_gun_ammo_3"
+     },
+     "note": "Military police armoured car with a grenade launcher and .50 cal machine gun."
     }
    ]
   },
@@ -1689,6 +1970,29 @@ Archive.addNation({
       "ammunition_load_slot": "mixed_autocannon_ammo_4"
      },
      "note": "Intended Bradley replacement."
+    },
+    {
+     "name": "ACV-30",
+     "eras": [2030],
+     "design": "medium_tank_flame_chassis_2",
+     "basis": "adapted:LAV-25",
+     "status": "In service",
+     "service": "Operational fielding began in 2026",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_reverse_doors",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "mixed_autocannon_ammo_4"
+     },
+     "note": "Amphibious Combat Vehicle with an unmanned 30 mm turret."
     }
    ]
   },
@@ -1896,6 +2200,90 @@ Archive.addNation({
       "ammunition_load_slot": "artillery_medium_ammo_3"
      },
      "note": "Bradley-based chassis and electric gun drives around the same 39-calibre gun, firing Excalibur."
+    },
+    {
+     "name": "M1129 Stryker Mortar Carrier",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "adapted:2S23 Nona-SVK",
+     "status": "In service",
+     "service": "Fielded from the mid-2000s",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "heat_ammo_1",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "mortar_barrel_conversion",
+      "ammunition_load_slot": "artillery_light_ammo_2"
+     },
+     "note": "120 mm mortar firing through roof hatches."
+    },
+    {
+     "name": "M1064A3",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "adapted:2S9 Nona-S",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "heat_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1",
+      "special_type_slot_5": "mortar_barrel_conversion",
+      "ammunition_load_slot": "artillery_light_ammo_2"
+     },
+     "note": "120 mm mortar carrier on the M113."
+    },
+    {
+     "name": "M1287 AMPV Mortar Carrier",
+     "eras": [2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "adapted:2S9 Nona-S",
+     "status": "In service",
+     "service": "Fielded with the first AMPV brigades from 2023",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "heat_ammo_1",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "mortar_barrel_conversion",
+      "ammunition_load_slot": "artillery_light_ammo_2"
+     },
+     "note": "Replaces the M1064."
+    },
+    {
+     "name": "LAV-M",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "adapted:2S23 Nona-SVK",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "heat_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1",
+      "special_type_slot_5": "mortar_barrel_conversion",
+      "ammunition_load_slot": "artillery_light_ammo_2"
+     },
+     "note": "Marine 81 mm mortar carrier."
     }
    ]
   },
@@ -2126,6 +2514,85 @@ Archive.addNation({
       "ammunition_load_slot": "proximity_fuze_autocannon_ammo_3"
      },
      "note": "Stinger missiles and a 30 mm gun on a Stryker."
+    },
+    {
+     "name": "LAV-AD",
+     "eras": [2000],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:Kentavr",
+     "status": "In service",
+     "service": "Delivered from the late 1990s, withdrawn in the 2000s",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_3",
+      "secondary_armament_slot": "spaa_short_range_missiles_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_4": "spaa_optical_guidance_gen2",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_3"
+     },
+     "note": "Marine air defence vehicle with a 25 mm Gatling gun and Stinger missiles."
+    },
+    {
+     "name": "NASAMS",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:NASAM 1",
+     "status": "In service",
+     "service": "Guards the Washington area from the mid-2000s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_medium_range_missiles_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "special_type_slot_2": "tank_aux_engine",
+      "special_type_slot_3": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3"
+     },
+     "note": "Used by the US only for the defence of the capital region."
+    },
+    {
+     "name": "Centurion C-RAM",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:Kentavr",
+     "status": "In service",
+     "service": "Deployed from 2005",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_4": "spaa_radar_gen2",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_3"
+     },
+     "note": "Trailer-mounted 20 mm Phalanx gun against rockets and mortar bombs."
+    },
+    {
+     "name": "MIM-104 Patriot PAC-3 MSE",
+     "eras": [2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:MIM-104 Patriot",
+     "status": "In service",
+     "service": "Operational 2016",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_2": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen4",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": "Longer-range PAC-3 missile."
     }
    ]
   },
@@ -2264,6 +2731,47 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen2"
      },
      "note": ""
+    },
+    {
+     "name": "AH-6M / MH-6M Little Bird",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_chassis_0",
+     "basis": "adapted:AH-6M Little Bird",
+     "status": "In service",
+     "service": "Flown by the 160th SOAR from the 1980s",
+     "modules": {
+      "chassis_type_slot": "helicopter_light_chassis",
+      "helicopter_body_layout": "light_gunship_layout",
+      "helicopter_body_mount_1": "helicopter_rocket_pod_gen2",
+      "nose_gun_type_slot": "helicopter_light_nose_gun_gen1",
+      "engine_type_slot": "helicopter_turbine_engine_gen1",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen2"
+     },
+     "note": "Armed and troop-carrying versions of the same special operations helicopter."
+    },
+    {
+     "name": "MH-60M DAP",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "MH-60M from around 2011, after the MH-60L DAP",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_minigun",
+      "helicopter_body_mount_2": "defensive_minigun",
+      "helicopter_wing_mount_1": "helicopter_rocket_pod_gen2",
+      "helicopter_wing_mount_2": "helicopter_rocket_pod_gen2",
+      "armor_type_slot": "helicopter_armor_gen1",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Black Hawk gunship of the 160th SOAR with rockets, guns and missiles."
     }
    ]
   },
@@ -2417,6 +2925,63 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen3"
      },
      "note": ""
+    },
+    {
+     "name": "MH-60M Black Hawk",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 2011, after the MH-60K and MH-60L",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_minigun",
+      "helicopter_body_mount_2": "defensive_minigun",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Special operations transport of the 160th SOAR."
+    },
+    {
+     "name": "MH-47G Chinook",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the mid-2000s",
+     "modules": {
+      "chassis_type_slot": "helicopter_heavy_chassis",
+      "helicopter_body_layout": "heavy_armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_minigun",
+      "helicopter_body_mount_2": "defensive_minigun",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Special operations Chinook with extra fuel and terrain-following radar."
+    },
+    {
+     "name": "CV-22B Osprey",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Operational March 2009",
+     "modules": {
+      "chassis_type_slot": "helicopter_heavy_chassis",
+      "helicopter_body_layout": "heavy_armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Air Force special operations tiltrotor, shown on the transport helicopter type."
     }
    ]
   },
@@ -2753,6 +3318,44 @@ Archive.addNation({
       "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_2"
      },
      "note": ""
+    },
+    {
+     "name": "F/A-18D Hornet",
+     "eras": [2000, 2010, 2020],
+     "design": "cv_medium_plane_cas_airframe_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the late 1980s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_med_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2"
+     },
+     "note": "Two-seat Hornet flown by Marine squadrons."
+    },
+    {
+     "name": "EA-6B Prowler",
+     "eras": [2000, 2010],
+     "design": "cv_medium_plane_cas_airframe_2",
+     "basis": "adapted:F/A-18D Hornet",
+     "status": "In service",
+     "service": "In service from 1971, retired 2019",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_med_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": "Carrier-based jamming aircraft with anti-radar missiles."
     }
    ]
   },
@@ -3176,6 +3779,57 @@ Archive.addNation({
       "special_slot_type_3": "spec_redundant_2"
      },
      "note": ""
+    },
+    {
+     "name": "KC-130J Harvest Hawk",
+     "eras": [2020, 2030],
+     "design": "large_plane_air_transport_airframe_1",
+     "basis": "adapted:C-130J Super Hercules",
+     "status": "In service",
+     "service": "First deployed in 2010",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_prop_quad_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_3": "spec_refuel_1"
+     },
+     "note": "Marine tanker with a missile kit. The mod's transport design cannot carry the weapons."
+    },
+    {
+     "name": "MC-130H Combat Talon II",
+     "eras": [2000, 2010, 2020],
+     "design": "large_plane_air_transport_airframe_1",
+     "basis": "adapted:C-130 Hercules",
+     "status": "In service",
+     "service": "In service from 1991, retired 2023",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_prop_quad_1",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_redundant_1"
+     },
+     "note": "Special operations transport."
+    },
+    {
+     "name": "C-27J Spartan",
+     "eras": [2010, 2020],
+     "design": "large_plane_air_transport_airframe_2",
+     "basis": "adapted:Alenia C-27J",
+     "status": "Limited service",
+     "service": "Air Force deliveries from 2008, later moved to the Army and Coast Guard",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_prop_double_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": "Small twin-engine transport used only in small numbers."
     }
    ]
   },
@@ -3215,6 +3869,71 @@ Archive.addNation({
       "wingform_type_slot": "wing_straight"
      },
      "note": ""
+    },
+    {
+     "name": "MQ-1C Gray Eagle",
+     "eras": [2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "adapted:RQ-1 Predator",
+     "status": "In service",
+     "service": "Fielded by the Army from the early 2010s",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "fixed_gun_slot": "spec_recon_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": "Army development of the Predator."
+    },
+    {
+     "name": "RQ-4 Global Hawk",
+     "eras": [2010, 2020, 2030],
+     "design": "small_plane_suicide_airframe_1",
+     "basis": "adapted:Eurodrone",
+     "status": "In service",
+     "service": "First used operationally in late 2001",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "engine_type_slot": "engine_prop_single_1",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_2": "spec_recon_1"
+     },
+     "note": "High-altitude reconnaissance drone."
+    },
+    {
+     "name": "RQ-170 Sentinel",
+     "eras": [2010, 2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "adapted:RQ-1 Predator",
+     "status": "Limited service",
+     "service": "Acknowledged December 2009",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "fixed_gun_slot": "spec_recon_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_2": "spec_stealthshape_2"
+     },
+     "note": "Stealthy reconnaissance drone. Details are classified, so the loadout is a rough match."
+    },
+    {
+     "name": "RQ-7 Shadow",
+     "eras": [2010, 2020],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "adapted:RQ-1 Predator",
+     "status": "In service",
+     "service": "Fielded from 2002, retired by the Army in 2024",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight"
+     },
+     "note": "Small brigade reconnaissance drone."
     }
    ]
   },
@@ -3886,6 +4605,755 @@ Archive.addNation({
      "service": "In service from 1981",
      "modules": {},
      "note": ""
+    },
+    {
+     "name": "M1134 Stryker ATGM",
+     "eras": [2010, 2020, 2030],
+     "design": "Heavy_Anti_tank_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Fielded from the mid-2000s",
+     "modules": {},
+     "note": "Stryker with a two-tube TOW launcher."
+    },
+    {
+     "name": "LAV-AT",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Heavy_Anti_tank_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {},
+     "note": "Marine TOW carrier on the LAV hull."
+    },
+    {
+     "name": "HMMWV with TOW",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Heavy_Anti_tank_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {},
+     "note": "Humvee missile carrier of light and airborne units."
+    }
+   ]
+  },
+  {
+   "id": "vehicles",
+   "name": "Light vehicles and trucks",
+   "class": "Utility vehicle",
+   "variants": [
+    {
+     "name": "HMMWV (Humvee)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from 1985",
+     "modules": {},
+     "note": "Standard light vehicle, partly replaced by the JLTV."
+    },
+    {
+     "name": "GMV-S",
+     "eras": [2000, 2010, 2020],
+     "design": "util_vehicle_4",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {},
+     "note": "Humvee rebuilt for special forces."
+    },
+    {
+     "name": "M1288 GMV 1.1 (Flyer 72)",
+     "eras": [2020, 2030],
+     "design": "util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Contract 2013, fielded from the mid-2010s",
+     "modules": {},
+     "note": "Open special operations vehicle that fits inside a Chinook."
+    },
+    {
+     "name": "M1301 Infantry Squad Vehicle",
+     "eras": [2030],
+     "design": "util_vehicle_7",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "First unit equipped 2021",
+     "modules": {},
+     "note": "Carries a nine-soldier squad."
+    },
+    {
+     "name": "Interim Fast Attack Vehicle",
+     "eras": [2000, 2010],
+     "design": "util_vehicle_4",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Marine Corps service from around 2000",
+     "modules": {},
+     "note": "Mercedes-based light vehicle."
+    },
+    {
+     "name": "Ranger Special Operations Vehicle",
+     "eras": [2000, 2010],
+     "design": "util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Ranger Regiment service from the 1990s",
+     "modules": {},
+     "note": "Modified Land Rover Defender."
+    },
+    {
+     "name": "LMTV and MTV trucks",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_4",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Fielded from 1996",
+     "modules": {},
+     "note": "Army medium trucks."
+    },
+    {
+     "name": "HEMTT",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the early 1980s",
+     "modules": {},
+     "note": "Army eight-wheeled heavy truck."
+    },
+    {
+     "name": "M1075 PLS",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_4",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the early 1990s",
+     "modules": {},
+     "note": "Ten-wheeled load-handling truck."
+    },
+    {
+     "name": "MTVR",
+     "eras": [2010, 2020, 2030],
+     "design": "util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Fielded from the early 2000s",
+     "modules": {},
+     "note": "Marine Corps medium truck."
+    },
+    {
+     "name": "LVSR",
+     "eras": [2010, 2020, 2030],
+     "design": "util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Fielded from 2009",
+     "modules": {},
+     "note": "Marine Corps ten-wheeled heavy truck."
+    }
+   ]
+  },
+  {
+   "id": "missiles-sam",
+   "name": "Surface-to-air missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "MIM-104 PAC-2 GEM",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the early 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_tvm",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "PAC-3",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Fielded from 2001",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_htk",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_arh",
+      "wingform_type_slot": "sc_sam_af_dacs"
+     },
+     "note": "Hits its target directly instead of exploding near it."
+    },
+    {
+     "name": "PAC-3 MSE",
+     "eras": [2020, 2030],
+     "design": "sc_sam_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Operational 2016",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_htk",
+      "engine_type_slot": "sc_sam_mo_dual",
+      "avionics_type_slot": "sc_sam_gd_arh",
+      "wingform_type_slot": "sc_sam_af_dacs"
+     },
+     "note": ""
+    },
+    {
+     "name": "THAAD interceptor",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "First battery activated 2008",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_kkv",
+      "engine_type_slot": "sc_sam_mo_boost",
+      "avionics_type_slot": "sc_sam_gd_iir",
+      "wingform_type_slot": "sc_sam_af_dacs"
+     },
+     "note": ""
+    },
+    {
+     "name": "Ground-Based Interceptor",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "On alert from 2004",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_kkv",
+      "engine_type_slot": "sc_sam_mo_exo",
+      "avionics_type_slot": "sc_sam_gd_iir",
+      "wingform_type_slot": "sc_sam_af_dacs"
+     },
+     "note": "Defends the US against a small number of long-range missiles."
+    },
+    {
+     "name": "SM-2 Block III",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the late 1980s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_dual",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_strake"
+     },
+     "note": "Main air defence missile of US cruisers and destroyers."
+    },
+    {
+     "name": "SM-3",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Fielded from the mid-2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_kkv",
+      "engine_type_slot": "sc_sam_mo_exo",
+      "avionics_type_slot": "sc_sam_gd_iir",
+      "wingform_type_slot": "sc_sam_af_dacs"
+     },
+     "note": "Ship-launched missile defence."
+    },
+    {
+     "name": "SM-6",
+     "eras": [2020, 2030],
+     "design": "sc_sam_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Operational November 2013",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_boost",
+      "avionics_type_slot": "sc_sam_gd_arh",
+      "wingform_type_slot": "sc_sam_af_strake"
+     },
+     "note": ""
+    },
+    {
+     "name": "RIM-7 Sea Sparrow",
+     "eras": [2000, 2010],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_rod",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "RIM-162 ESSM",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Operational 2004",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    },
+    {
+     "name": "RIM-116 RAM",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 1992",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_single",
+      "avionics_type_slot": "sc_sam_gd_ir",
+      "wingform_type_slot": "sc_sam_af_canard"
+     },
+     "note": ""
+    },
+    {
+     "name": "FIM-92 Stinger",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 1981",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_ir",
+      "wingform_type_slot": "sc_sam_af_canard"
+     },
+     "note": "The same missile is carried by the Avenger and by helicopters."
+    },
+    {
+     "name": "MIM-23 HAWK",
+     "eras": [2000],
+     "design": "sc_sam_missile_frame_1",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Leaving Marine Corps service around 2002",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_sarh",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-cm",
+   "name": "Cruise and anti-ship missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "BGM-109 Tomahawk",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_tercom",
+      "wingform_type_slot": "sc_cm_af_std",
+      "special_slot_type_2": "sc_mis_sp_fuel"
+     },
+     "note": ""
+    },
+    {
+     "name": "AGM-86C CALCM",
+     "eras": [2000, 2010],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Conventional version, retired 2019",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_ins",
+      "wingform_type_slot": "sc_cm_af_std"
+     },
+     "note": ""
+    },
+    {
+     "name": "AGM-129 ACM",
+     "eras": [2000, 2010],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Retired 2012",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_pen",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_tercom",
+      "wingform_type_slot": "sc_cm_af_lo"
+     },
+     "note": "Carried a nuclear warhead in reality. The mod's cruise missile frame has no nuclear option."
+    },
+    {
+     "name": "AGM-84 Harpoon",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 1977",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    },
+    {
+     "name": "AGM-84H/K SLAM-ER",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Operational around 2000",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_pen",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_iir",
+      "wingform_type_slot": "sc_cm_af_compact"
+     },
+     "note": ""
+    },
+    {
+     "name": "AGM-158A JASSM",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the mid-2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_pen",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_iir",
+      "wingform_type_slot": "sc_cm_af_lo"
+     },
+     "note": ""
+    },
+    {
+     "name": "AGM-158B JASSM-ER",
+     "eras": [2020, 2030],
+     "design": "sc_cruise_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 2014",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_pen",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_iir",
+      "wingform_type_slot": "sc_cm_af_lo",
+      "special_slot_type_2": "sc_mis_sp_fuel"
+     },
+     "note": ""
+    },
+    {
+     "name": "AGM-158C LRASM",
+     "eras": [2020, 2030],
+     "design": "sc_cruise_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Operational December 2018",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_multi",
+      "wingform_type_slot": "sc_cm_af_lo"
+     },
+     "note": ""
+    },
+    {
+     "name": "Naval Strike Missile",
+     "eras": [2020, 2030],
+     "design": "sc_cruise_missile_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Navy selection 2018, later the Marine NMESIS launcher",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_iir",
+      "wingform_type_slot": "sc_cm_af_lo"
+     },
+     "note": ""
+    },
+    {
+     "name": "AGM-88 HARM / AARGM",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_cruise_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_rocket",
+      "avionics_type_slot": "sc_cm_gd_arh",
+      "wingform_type_slot": "sc_cm_af_super"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-bm",
+   "name": "Ballistic missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "MGM-140 ATACMS",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_ballistic_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 1991",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_cluster",
+      "engine_type_slot": "sc_bm_mo_single",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_quasi"
+     },
+     "note": "Later versions carry a single explosive warhead."
+    },
+    {
+     "name": "Precision Strike Missile",
+     "eras": [2030],
+     "design": "sc_ballistic_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "First deliveries December 2023",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_single",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_quasi"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles-hm",
+   "name": "Hypersonic missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Dark Eagle (LRHW)",
+     "eras": [2030],
+     "design": "sc_hypersonic_missile_frame_4",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Fielding in the mid-2020s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_hm_wh_kinetic",
+      "engine_type_slot": "sc_hm_pr_glide",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_hm_af_thermal"
+     },
+     "note": "Truck-launched boost-glide missile."
+    }
+   ]
+  },
+  {
+   "id": "missiles-nm",
+   "name": "Strategic nuclear missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "LGM-30G Minuteman III (three warheads)",
+     "eras": [2000, 2010],
+     "design": "sc_nuclear_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 1970",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_mirv3",
+      "engine_type_slot": "sc_nm_bo_solid",
+      "avionics_type_slot": "sc_nm_gd_ins",
+      "wingform_type_slot": "sc_nm_re_penaid"
+     },
+     "note": ""
+    },
+    {
+     "name": "LGM-30G Minuteman III (single warhead)",
+     "eras": [2010, 2020, 2030],
+     "design": "sc_nuclear_missile_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Reduced step by step from the 2000s, all by 2014",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_nm_bo_solid",
+      "avionics_type_slot": "sc_nm_gd_ins",
+      "wingform_type_slot": "sc_nm_re_penaid"
+     },
+     "note": ""
+    },
+    {
+     "name": "LGM-118 Peacekeeper",
+     "eras": [2000],
+     "design": "sc_nuclear_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Retired 2005",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_mirv8",
+      "engine_type_slot": "sc_nm_bo_solid",
+      "avionics_type_slot": "sc_nm_gd_ins",
+      "wingform_type_slot": "sc_nm_re_std"
+     },
+     "note": "Carried ten warheads. The nearest module has eight."
+    },
+    {
+     "name": "UGM-133 Trident II D5",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "sc_nuclear_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 1990",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_mirv8",
+      "engine_type_slot": "sc_nm_bo_slbm",
+      "avionics_type_slot": "sc_nm_gd_stellar",
+      "wingform_type_slot": "sc_nm_re_std"
+     },
+     "note": ""
+    },
+    {
+     "name": "UGM-96 Trident I C4",
+     "eras": [2000],
+     "design": "sc_nuclear_missile_frame_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Retired in the mid-2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_mirv8",
+      "engine_type_slot": "sc_nm_bo_slbm",
+      "avionics_type_slot": "sc_nm_gd_stellar",
+      "wingform_type_slot": "sc_nm_re_std"
+     },
+     "note": ""
+    },
+    {
+     "name": "UGM-133 Trident II with W76-2",
+     "eras": [2020, 2030],
+     "design": "sc_nuclear_missile_frame_3",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Deployed by early 2020",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_low",
+      "engine_type_slot": "sc_nm_bo_slbm",
+      "avionics_type_slot": "sc_nm_gd_stellar",
+      "wingform_type_slot": "sc_nm_re_std"
+     },
+     "note": "Low-yield warhead on a small number of missiles."
+    }
+   ]
+  },
+  {
+   "id": "missiles-sd",
+   "name": "Suicide drones",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Switchblade 300",
+     "eras": [2020, 2030],
+     "design": "sc_suicide_drone_frame_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Used in Afghanistan from around 2012",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_electric",
+      "avionics_type_slot": "sc_sd_gd_eo",
+      "wingform_type_slot": "sc_sd_af_tube",
+      "special_slot_type_2": "sc_sd_sp_nv"
+     },
+     "note": ""
+    },
+    {
+     "name": "Switchblade 600",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Ordered by the Army under the LASSO programme",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_tandem",
+      "engine_type_slot": "sc_sd_pr_electric",
+      "avionics_type_slot": "sc_sd_gd_eo",
+      "wingform_type_slot": "sc_sd_af_tube",
+      "special_slot_type_2": "sc_sd_sp_nv"
+     },
+     "note": ""
+    },
+    {
+     "name": "ALTIUS-600M / 700M",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Bought in the 2020s",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_electric",
+      "avionics_type_slot": "sc_sd_gd_eo",
+      "wingform_type_slot": "sc_sd_af_tube"
+     },
+     "note": ""
+    },
+    {
+     "name": "LUCAS",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "First deployed December 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_twostroke",
+      "avionics_type_slot": "sc_sd_gd_gps",
+      "wingform_type_slot": "sc_sd_af_delta",
+      "special_slot_type_2": "sc_sd_sp_cat"
+     },
+     "note": "Low-cost one-way attack drone modelled on the Shahed-136."
+    },
+    {
+     "name": "Neros Archer FPV",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Bought from 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_heat",
+      "engine_type_slot": "sc_sd_pr_quad",
+      "avionics_type_slot": "sc_sd_gd_fpv",
+      "wingform_type_slot": "sc_sd_af_multi"
+     },
+     "note": ""
     }
    ]
   }
@@ -4042,6 +5510,101 @@ Archive.addNation({
       "ammunition_load_slot": "mixed_main_ammo_2"
      },
      "note": "105 mm assault gun for infantry divisions with a four-person crew and hand loading. At least 26 were delivered before cancellation."
+    },
+    {
+     "name": "Stryker 105 mm howitzer",
+     "eras": [2010],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "adapted:2S23 Nona-SVK",
+     "status": "Prototype",
+     "service": "Demonstrated in the mid-2000s, not adopted",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "artillery_light_ammo_2"
+     },
+     "note": "Stryker hull with a 105 mm artillery turret."
+    },
+    {
+     "name": "AM General Brutus",
+     "eras": [2020, 2030],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "adapted:M109A6 Paladin",
+     "status": "Prototype",
+     "service": "Shown around 2020, not adopted",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "cluster_ammo_1",
+      "special_type_slot_2": "laser_guided_ammo_1",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "artillery_medium_ammo_2"
+     },
+     "note": "Truck-mounted 155 mm howitzer."
+    },
+    {
+     "name": "Hawkeye MWS",
+     "eras": [2020, 2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "adapted:2S23 Nona-SVK",
+     "status": "Prototype",
+     "service": "Shown in the 2010s and tested by the Army, not adopted",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_4": "tank_battlestation_1",
+      "ammunition_load_slot": "artillery_light_ammo_2"
+     },
+     "note": "105 mm howitzer on a Humvee."
+    },
+    {
+     "name": "SLAMRAAM",
+     "eras": [2010],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:NASAM 1",
+     "status": "Cancelled",
+     "service": "Development from the 2000s, cancelled 2011",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_medium_range_missiles_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "special_type_slot_2": "tank_aux_engine",
+      "special_type_slot_3": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3"
+     },
+     "note": "AMRAAM launcher on a light truck, meant to replace the Avenger."
+    },
+    {
+     "name": "Multi-Mission Launcher",
+     "eras": [2020],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:AN/TWQ-1 Avenger",
+     "status": "Cancelled",
+     "service": "First test firings 2016, not fielded",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "sixteen_missile_pack",
+      "special_type_slot_4": "spaa_optical_guidance_gen2",
+      "ammunition_load_slot": "spaa_short_range_missiles_2"
+     },
+     "note": "Truck launcher for several small missiles."
     }
    ]
   },
@@ -4131,6 +5694,44 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen2"
      },
      "note": "Scout helicopter for the cancelled FARA programme. Never flew."
+    },
+    {
+     "name": "MH-60X Silent Hawk",
+     "eras": [2010],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Used in the May 2011 raid on Osama bin Laden",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_minigun",
+      "helicopter_body_mount_2": "defensive_minigun",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Modified stealth Black Hawk that the US has never acknowledged. The name is the one used in Broken Arrow, and the loadout leaves out the stealth changes."
+    },
+    {
+     "name": "F-16V Block 70",
+     "eras": [2020, 2030],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:F-16C Blk 50/52",
+     "status": "Export only",
+     "service": "Offered from 2012, built for export customers",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_2"
+     },
+     "note": "Newest F-16, built for customers such as Bahrain, Slovakia and Taiwan."
     }
    ]
   },
@@ -4159,6 +5760,124 @@ Archive.addNation({
       "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_4"
      },
      "note": "Frigate derived from the European FREMM. Only the two ships already being built are to be finished."
+    }
+   ]
+  },
+  {
+   "id": "proto-missiles-cm",
+   "name": "Cruise and anti-ship missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "LRSO (AGM-181)",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_4",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "In development for around 2030",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_pen",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_tercom",
+      "wingform_type_slot": "sc_cm_af_lo"
+     },
+     "note": "Nuclear in reality, which the mod's frame cannot show."
+    }
+   ]
+  },
+  {
+   "id": "proto-missiles-hm",
+   "name": "Hypersonic missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "AGM-183A ARRW",
+     "eras": [2020, 2030],
+     "design": "sc_hypersonic_missile_frame_3",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Flight tested from 2021",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_hm_wh_frag",
+      "engine_type_slot": "sc_hm_pr_glide",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_hm_af_thermal"
+     },
+     "note": "Boost-glide missile for the B-52."
+    },
+    {
+     "name": "HACM",
+     "eras": [2030],
+     "design": "sc_hypersonic_missile_frame_4",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "In development, contract September 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_hm_wh_kinetic",
+      "engine_type_slot": "sc_hm_pr_scram",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_hm_af_wave"
+     },
+     "note": "Scramjet cruise missile."
+    },
+    {
+     "name": "X-51A Waverider",
+     "eras": [2010],
+     "design": "sc_hypersonic_missile_frame_2",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Flown 2010–2013",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_hm_wh_kinetic",
+      "engine_type_slot": "sc_hm_pr_scram",
+      "avionics_type_slot": "sc_bm_gd_ins",
+      "wingform_type_slot": "sc_hm_af_wave"
+     },
+     "note": "Research vehicle without a warhead."
+    }
+   ]
+  },
+  {
+   "id": "proto-missiles-nm",
+   "name": "Strategic nuclear missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "LGM-35A Sentinel",
+     "eras": [2030],
+     "design": "sc_nuclear_missile_frame_4",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "In development to replace the Minuteman III",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_dial",
+      "engine_type_slot": "sc_nm_bo_solid",
+      "avionics_type_slot": "sc_nm_gd_stellar",
+      "wingform_type_slot": "sc_nm_re_penaid"
+     },
+     "note": "Delayed, with first service now expected in the 2030s."
+    }
+   ]
+  },
+  {
+   "id": "proto-missiles-sd",
+   "name": "Suicide drones",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Tactical one-way drone LOCAAS",
+     "eras": [2000],
+     "design": "sc_suicide_drone_frame_1",
+     "basis": "built",
+     "status": "Cancelled",
+     "service": "Tested around 2000, cancelled",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_efp",
+      "engine_type_slot": "sc_sd_pr_microjet",
+      "avionics_type_slot": "sc_sd_gd_ai",
+      "wingform_type_slot": "sc_sd_af_canard"
+     },
+     "note": "Small searching munition with its own jet engine."
     }
    ]
   }
@@ -4191,6 +5910,30 @@ Archive.addNation({
   {
    "title": "Wikipedia: RAH-66 Comanche",
    "url": "https://en.wikipedia.org/wiki/Boeing%E2%80%93Sikorsky_RAH-66_Comanche"
+  },
+  {
+   "title": "Battle Order: new US armored division experiment (2026)",
+   "url": "https://www.youtube.com/watch?v=1X8PZjD9_0Y"
+  },
+  {
+   "title": "Battle Order: mobile rifle squad and company",
+   "url": "https://www.youtube.com/watch?v=mDmfQbHYXDE"
+  },
+  {
+   "title": "Battle Order: Waypoint divisions",
+   "url": "https://www.battleorder.org/post/waypoint-divisions"
+  },
+  {
+   "title": "Military.com: FCS cancelled",
+   "url": "https://www.military.com/dodbuzz/2009/06/23/its-official-fcs-cancelled"
+  },
+  {
+   "title": "Army Recognition: ACV-30 fielding",
+   "url": "https://www.armyrecognition.com/news/navy-news/2026/u-s-marines-begin-operational-fielding-of-acv-30-bringing-30mm-firepower-to-littoral-operations"
+  },
+  {
+   "title": "Broken Arrow unit atlas",
+   "url": "https://www.brokenarrow.club/atlas-en.html"
   }
  ]
 });
