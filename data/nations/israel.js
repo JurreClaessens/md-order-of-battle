@@ -2918,8 +2918,35 @@ Archive.addNation({
    ]
   },
   {
+   "id": "imv",
+   "name": "IMVs and MRAPs",
+   "class": "IMV or MRAP",
+   "variants": [
+    {
+     "name": "David",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the mid-2000s",
+     "modules": {},
+     "note": "Armoured patrol vehicle based on the Land Rover Defender."
+    },
+    {
+     "name": "Wolf",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the mid-2000s",
+     "modules": {},
+     "note": "Armoured patrol vehicle on a Ford truck chassis."
+    }
+   ]
+  },
+  {
    "id": "vehicles",
-   "name": "Light vehicles and trucks",
+   "name": "Utility vehicles and trucks",
    "class": "Utility vehicle",
    "variants": [
     {
@@ -2941,6 +2968,16 @@ Archive.addNation({
      "service": "In service from the 1980s or 1990s",
      "modules": {},
      "note": "Heavy truck used for tank ammunition and fuel."
+    },
+    {
+     "name": "AIL Storm",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from around 1990",
+     "modules": {},
+     "note": "Israeli-built jeep."
     }
    ]
   },

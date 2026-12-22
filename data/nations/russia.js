@@ -3153,46 +3153,6 @@ Archive.addNation({
       "ammunition_load_slot": "machine_gun_ammo_1"
      },
      "note": "Heavy carrier for flamethrower squads on a T-72 hull."
-    },
-    {
-     "name": "GAZ Tigr",
-     "eras": [2010, 2020, 2030],
-     "design": "heavy_util_vehicle_5",
-     "basis": "fixed",
-     "status": "In service",
-     "service": "In service from around 2006",
-     "modules": {},
-     "note": "Light armoured vehicle."
-    },
-    {
-     "name": "Typhoon-K",
-     "eras": [2020, 2030],
-     "design": "heavy_util_vehicle_6",
-     "basis": "fixed",
-     "status": "In service",
-     "service": "Fielded from the mid-2010s",
-     "modules": {},
-     "note": "Mine-resistant KamAZ troop carrier."
-    },
-    {
-     "name": "K-4386 Typhoon-VDV",
-     "eras": [2030],
-     "design": "heavy_util_vehicle_6",
-     "basis": "fixed",
-     "status": "In service",
-     "service": "Accepted 2021",
-     "modules": {},
-     "note": "Airborne forces version with a remote 30 mm gun."
-    },
-    {
-     "name": "BPM-97 Vystrel",
-     "eras": [2010, 2020],
-     "design": "heavy_util_vehicle_4",
-     "basis": "fixed",
-     "status": "Limited service",
-     "service": "Small numbers with the Border Guards",
-     "modules": {},
-     "note": "KamAZ-based armoured vehicle."
     }
    ]
   },
@@ -6095,8 +6055,85 @@ Archive.addNation({
    ]
   },
   {
+   "id": "imv",
+   "name": "IMVs and MRAPs",
+   "class": "IMV or MRAP",
+   "variants": [
+    {
+     "name": "GAZ Tigr",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from around 2006",
+     "modules": {},
+     "note": "Light armoured vehicle."
+    },
+    {
+     "name": "Iveco LMV Rys",
+     "eras": [2020],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "Limited service",
+     "service": "Built in small numbers from around 2011",
+     "modules": {},
+     "note": "Italian design. Later replaced by the Tigr."
+    },
+    {
+     "name": "Typhoon-K",
+     "eras": [2020, 2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Fielded from the mid-2010s",
+     "modules": {},
+     "note": "Mine-resistant KamAZ troop carrier."
+    },
+    {
+     "name": "Typhoon-U",
+     "eras": [2020, 2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "Limited service",
+     "service": "Small numbers from the mid-2010s",
+     "modules": {},
+     "note": "Ural version of the Typhoon."
+    },
+    {
+     "name": "K-4386 Typhoon-VDV",
+     "eras": [2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Accepted 2021",
+     "modules": {},
+     "note": "Airborne forces version with a remote 30 mm gun."
+    },
+    {
+     "name": "BPM-97 Vystrel",
+     "eras": [2010, 2020],
+     "design": "heavy_util_vehicle_4",
+     "basis": "fixed",
+     "status": "Limited service",
+     "service": "Small numbers with the Border Guards",
+     "modules": {},
+     "note": "KamAZ-based armoured vehicle."
+    },
+    {
+     "name": "Z-STS Akhmat",
+     "eras": [2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Used in Ukraine from 2022",
+     "modules": {},
+     "note": "Simple mine-resistant vehicle on a KamAZ chassis."
+    }
+   ]
+  },
+  {
    "id": "vehicles",
-   "name": "Light vehicles and trucks",
+   "name": "Utility vehicles and trucks",
    "class": "Utility vehicle",
    "variants": [
     {

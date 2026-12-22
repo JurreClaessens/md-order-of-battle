@@ -2669,28 +2669,6 @@ Archive.addNation({
      "note": ""
     },
     {
-     "name": "M-ATV",
-     "eras": [2010, 2020],
-     "design": "medium_tank_amphibious_chassis_2",
-     "basis": "adapted:M1126 Stryker Combat Vehicle",
-     "status": "In service",
-     "service": "Fielded from late 2009",
-     "modules": {
-      "main_armament_slot": "afv_machine_gun",
-      "turret_type_slot": "tank_unmanned_turret",
-      "suspension_type_slot": "tank_wheeled_suspension_medium",
-      "armor_type_slot": "afv_alum_armor_gen2",
-      "engine_type_slot": "tank_diesel_engine_gen2",
-      "reload_type_slot": "automatic_loading",
-      "special_type_slot_1": "smoke_launchers_2",
-      "special_type_slot_2": "afv_troop_capacity",
-      "special_type_slot_3": "afv_mine_protection",
-      "special_type_slot_4": "tank_battlestation_3",
-      "ammunition_load_slot": "machine_gun_ammo_1"
-     },
-     "note": "Mine-resistant patrol vehicle for Afghanistan."
-    },
-    {
      "name": "Amphibious Combat Vehicle",
      "eras": [2020, 2030],
      "design": "medium_tank_amphibious_chassis_2",
@@ -5268,8 +5246,85 @@ Archive.addNation({
    ]
   },
   {
+   "id": "imv",
+   "name": "IMVs and MRAPs",
+   "class": "IMV or MRAP",
+   "variants": [
+    {
+     "name": "M-ATV",
+     "eras": [2010, 2020],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Fielded from late 2009",
+     "modules": {},
+     "note": "Mine-resistant patrol vehicle for Afghanistan."
+    },
+    {
+     "name": "M1114 up-armoured Humvee",
+     "eras": [2000, 2010],
+     "design": "heavy_util_vehicle_4",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Fielded from the mid-1990s",
+     "modules": {},
+     "note": "Humvee with factory-fitted armour."
+    },
+    {
+     "name": "Cougar MRAP",
+     "eras": [2010],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Bought in number from 2006",
+     "modules": {},
+     "note": "Marine Corps mine-resistant vehicle for Iraq and Afghanistan."
+    },
+    {
+     "name": "MaxxPro",
+     "eras": [2010, 2020],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Bought from 2007",
+     "modules": {},
+     "note": "Most numerous Army mine-resistant vehicle."
+    },
+    {
+     "name": "RG-31 Nyala",
+     "eras": [2010],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Bought in number from the mid-2000s",
+     "modules": {},
+     "note": "South African design used in Iraq and Afghanistan."
+    },
+    {
+     "name": "RG-33",
+     "eras": [2010],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Bought from 2007",
+     "modules": {},
+     "note": "Four- and six-wheeled mine-resistant vehicle."
+    },
+    {
+     "name": "Joint Light Tactical Vehicle (JLTV)",
+     "eras": [2020, 2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "First unit equipped 2019",
+     "modules": {},
+     "note": "Protected vehicle replacing part of the Humvee fleet."
+    }
+   ]
+  },
+  {
    "id": "vehicles",
-   "name": "Light vehicles and trucks",
+   "name": "Utility vehicles and trucks",
    "class": "Utility vehicle",
    "variants": [
     {

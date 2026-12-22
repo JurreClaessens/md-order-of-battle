@@ -228,12 +228,12 @@ Archive.addNation({
    "columns": [
     {
      "label": "German Jäger 1",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "German Jäger 2",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
@@ -250,7 +250,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "Jägerbataillon 292 with French units. A second German battalion joined in 2010, so 2000 is slightly overstated."
+   "note": "Jägerbataillon 292 with French units. A second German battalion joined in 2010, so 2000 is slightly overstated. The German battalions rode in the Fuchs carrier and later the Boxer, so they count as mechanised."
   },
   {
    "id": "kommando-spezialkr-fte-2000",
@@ -427,27 +427,27 @@ Archive.addNation({
    "targetWidth": 49,
    "columns": [
     {
-     "label": "Mountain Infantry Battalion 1",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "label": "Battalion 231",
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
-     "label": "Mountain Infantry Battalion 2",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "label": "Battalion 232",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
-     "label": "Mountain Infantry Battalion 3",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "label": "Battalion 233",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Reconnaissance",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"]
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "Three mountain infantry battalions in trucks, protected vehicles and tracked Hägglunds carriers."
+   "note": "Battalion 231 rides in Dingo and Eagle protected vehicles. Battalions 232 and 233 use the armoured, tracked Bv 206S. The reconnaissance battalion has the armoured Fennek."
   },
   {
    "id": "franco-german-brigade-2010",
@@ -461,12 +461,12 @@ Archive.addNation({
    "columns": [
     {
      "label": "German Jäger 1",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "German Jäger 2",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
@@ -483,7 +483,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "Jägerbataillon 292 with French units. A second German battalion joined in 2010, so 2000 is slightly overstated."
+   "note": "Jägerbataillon 292 with French units. A second German battalion joined in 2010, so 2000 is slightly overstated. The German battalions rode in the Fuchs carrier and later the Boxer, so they count as mechanised."
   },
   {
    "id": "kommando-spezialkr-fte-2010",
@@ -515,15 +515,17 @@ Archive.addNation({
    "columns": [
     {
      "label": "Security Battalion 1",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": []
     },
     {
      "label": "Security Battalion 2",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": []
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "military_police_attachment"],
-   "note": "Called the Objektschutzregiment."
+   "note": "Called the Objektschutzregiment. Rides in Dingo and Eagle protected vehicles."
   },
   {
    "id": "army-troops-brigade-2010",
@@ -658,21 +660,21 @@ Archive.addNation({
     },
     {
      "label": "Battalion 232",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Battalion 233",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Reconnaissance",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"]
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "Battalion 231 has the Boxer. The other two use trucks, protected vehicles and tracked Hägglunds carriers."
+   "note": "Battalion 231 has the Boxer. Battalions 232 and 233 use the armoured, tracked Bv 206S. The reconnaissance battalion has the armoured Fennek."
   },
   {
    "id": "franco-german-brigade-2020",
@@ -686,12 +688,12 @@ Archive.addNation({
    "columns": [
     {
      "label": "German Jäger 1",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "German Jäger 2",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
@@ -708,7 +710,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "Jägerbataillon 292 with French units. A second German battalion joined in 2010, so 2000 is slightly overstated."
+   "note": "Jägerbataillon 292 with French units. A second German battalion joined in 2010, so 2000 is slightly overstated. The German battalions rode in the Fuchs carrier and later the Boxer, so they count as mechanised."
   },
   {
    "id": "kommando-spezialkr-fte-2020",
@@ -740,15 +742,17 @@ Archive.addNation({
    "columns": [
     {
      "label": "Security Battalion 1",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": []
     },
     {
      "label": "Security Battalion 2",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": []
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "military_police_attachment"],
-   "note": "Called the Objektschutzregiment."
+   "note": "Called the Objektschutzregiment. Rides in Dingo and Eagle protected vehicles."
   },
   {
    "id": "panzerbrigade-45-litauen-2030",
@@ -803,11 +807,12 @@ Archive.addNation({
     },
     {
      "label": "Airborne reconnaissance",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"]
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": []
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "Drone_Recce_Comp", "Sniper_company"],
-   "note": "Two parachute regiments, with the Caracal replacing the Mungo. Each regiment is much larger than a battalion, so its column is full."
+   "note": "Two parachute regiments, with the Caracal replacing the Mungo. Each regiment is much larger than a battalion, so its column is full. The reconnaissance unit uses the armoured Fennek."
   },
   {
    "id": "panzergrenadierbrigade-37-2030",
@@ -895,21 +900,21 @@ Archive.addNation({
     },
     {
      "label": "Battalion 232",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Battalion 233",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Reconnaissance",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"]
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "Battalion 231 has the Boxer. The other two use trucks, protected vehicles and tracked Hägglunds carriers."
+   "note": "Battalion 231 has the Boxer. Battalions 232 and 233 use the armoured, tracked Bv 206S. The reconnaissance battalion has the armoured Fennek."
   },
   {
    "id": "franco-german-brigade-2030",
@@ -923,12 +928,12 @@ Archive.addNation({
    "columns": [
     {
      "label": "German Jäger 1",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "German Jäger 2",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
@@ -945,7 +950,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "Jägerbataillon 292 with French units. A second German battalion joined in 2010, so 2000 is slightly overstated."
+   "note": "Jägerbataillon 292 with French units. A second German battalion joined in 2010, so 2000 is slightly overstated. The German battalions rode in the Fuchs carrier and later the Boxer, so they count as mechanised."
   },
   {
    "id": "kommando-spezialkr-fte-2030",
@@ -977,15 +982,17 @@ Archive.addNation({
    "columns": [
     {
      "label": "Security Battalion 1",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": []
     },
     {
      "label": "Security Battalion 2",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": []
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "military_police_attachment"],
-   "note": "Called the Objektschutzregiment."
+   "note": "Called the Objektschutzregiment. Rides in Dingo and Eagle protected vehicles."
   },
   {
    "id": "homeland-defence-regiment-2030",
@@ -1573,6 +1580,26 @@ Archive.addNation({
       "special_type_slot_6": "spaced_armor_gen1"
      },
      "note": ""
+    },
+    {
+     "name": "Bv 206S",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_0",
+     "basis": "adapted:MT-LB",
+     "status": "In service",
+     "service": "Delivered from the early 2000s",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_1": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": "Armoured tracked carrier of mountain infantry battalions 232 and 233."
     }
    ]
   },
@@ -2679,8 +2706,75 @@ Archive.addNation({
    ]
   },
   {
+   "id": "imv",
+   "name": "IMVs and MRAPs",
+   "class": "IMV or MRAP",
+   "variants": [
+    {
+     "name": "ATF Dingo 1",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_util_vehicle_4",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from 2000",
+     "modules": {},
+     "note": "First German mine-protected patrol vehicle."
+    },
+    {
+     "name": "ATF Dingo 2",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from the mid-2000s",
+     "modules": {},
+     "note": "Larger Dingo used by mountain, security and support units."
+    },
+    {
+     "name": "Duro III / Yak",
+     "eras": [2010, 2020],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from the mid-2000s",
+     "modules": {},
+     "note": "Protected six-wheeled vehicle for medical, police and support units."
+    },
+    {
+     "name": "Eagle IV",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from 2009",
+     "modules": {},
+     "note": "Swiss-designed protected command vehicle."
+    },
+    {
+     "name": "Eagle V",
+     "eras": [2020, 2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from the mid-2010s",
+     "modules": {},
+     "note": "Newer Eagle version."
+    },
+    {
+     "name": "Enok",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from the late 2000s",
+     "modules": {},
+     "note": "Armoured vehicle based on the G-Class."
+    }
+   ]
+  },
+  {
    "id": "vehicles",
-   "name": "Light vehicles and trucks",
+   "name": "Utility vehicles and trucks",
    "class": "Utility vehicle",
    "variants": [
     {
@@ -2702,6 +2796,26 @@ Archive.addNation({
      "service": "In service from the late 1970s",
      "modules": {},
      "note": "Standard two-tonne truck."
+    },
+    {
+     "name": "Mungo",
+     "eras": [2010, 2020, 2030],
+     "design": "util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the mid-2000s",
+     "modules": {},
+     "note": "Air-transportable squad carrier of the airborne forces, being replaced by the Caracal."
+    },
+    {
+     "name": "Caracal",
+     "eras": [2030],
+     "design": "util_vehicle_7",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Ordered in 2023",
+     "modules": {},
+     "note": "Airborne assault vehicle based on the G-Class."
     }
    ]
   },
@@ -3354,6 +3468,18 @@ Archive.addNation({
   {
    "title": "AIN: Germany cancels Euro Hawk",
    "url": "https://ainonline.com/aviation-news/2013-05-16/germany-cancels-further-euro-hawk-procurement"
+  },
+  {
+   "title": "Bundeswehr: Gebirgsjägerbataillon 232",
+   "url": "https://www.bundeswehr.de/de/organisation/heer/struktur/division-schnelle-kraefte/gebirgsjaegerbrigade-23/gebirgsjaegerbataillon-232"
+  },
+  {
+   "title": "Bundeswehr: Jägerbataillon 292",
+   "url": "https://www.bundeswehr.de/de/organisation/heer/struktur/10-panzerdivision/deutsch-franzoesische-brigade/jaegerbataillon-292"
+  },
+  {
+   "title": "Bundeswehr: Objektschutzregiment der Luftwaffe",
+   "url": "https://www.bundeswehr.de/de/organisation/luftwaffe/organisation-/luftwaffentruppenkommando/objektschutzregiment-der-luftwaffe-friesland-"
   }
  ]
 });

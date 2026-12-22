@@ -1075,26 +1075,26 @@ Archive.addNation({
    "columns": [
     {
      "label": "Commando Battalion 1",
-     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
-     "regimental": ["Weapons_company"]
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Commando Battalion 2",
-     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
-     "regimental": ["Weapons_company"]
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Commando Battalion 3",
-     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
-     "regimental": ["Weapons_company"]
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Artillery",
      "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
-   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "Sniper_company", "pathfinder_company", "air_recon_Comp"],
-   "note": "Parachute-trained commando brigade used in Afrin and northern Iraq, moving in protected vehicles such as the Kirpi."
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "Sniper_company", "air_recon_Comp"],
+   "note": "Parachute-trained commando brigade used in Afrin and northern Iraq, moving in protected vehicles such as the Kirpi. The game has no airborne battalion with IMVs. For parachute drops, use Motorized Airborne Infantry instead."
   },
   {
    "id": "amphibious-marine-brigade-2020",
@@ -1877,27 +1877,6 @@ Archive.addNation({
    "class": "Reconnaissance vehicle",
    "variants": [
     {
-     "name": "Otokar Cobra",
-     "eras": [2000, 2010, 2020, 2030],
-     "design": "medium_tank_destroyer_chassis_1",
-     "basis": "adapted:RBY-1",
-     "status": "In service",
-     "service": "In service from 1997",
-     "modules": {
-      "main_armament_slot": "afv_machine_gun",
-      "reload_type_slot": "manual_loading",
-      "ammunition_load_slot": "machine_gun_ammo_1",
-      "turret_type_slot": "tank_base_tank_turret",
-      "suspension_type_slot": "tank_wheeled_suspension_light",
-      "engine_type_slot": "tank_diesel_engine_gen3",
-      "armor_type_slot": "afv_alum_armor_gen1",
-      "special_type_slot_2": "smoke_launchers",
-      "special_type_slot_3": "afv_atgm_gen1",
-      "special_type_slot_4": "tank_battlestation_2"
-     },
-     "note": ""
-    },
-    {
      "name": "FNSS Kaplan 10 STA",
      "eras": [2030],
      "design": "medium_tank_destroyer_chassis_2",
@@ -2045,28 +2024,6 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_1"
      },
      "note": ""
-    },
-    {
-     "name": "BMC Kirpi",
-     "eras": [2020, 2030],
-     "design": "medium_tank_amphibious_chassis_2",
-     "basis": "adapted:M1126 Stryker Combat Vehicle",
-     "status": "In service",
-     "service": "Delivered from around 2010–2013",
-     "modules": {
-      "main_armament_slot": "afv_machine_gun",
-      "reload_type_slot": "automatic_loading",
-      "ammunition_load_slot": "machine_gun_ammo_1",
-      "turret_type_slot": "tank_unmanned_turret",
-      "suspension_type_slot": "tank_wheeled_suspension_medium",
-      "armor_type_slot": "afv_alum_armor_gen2",
-      "engine_type_slot": "tank_diesel_engine_gen2",
-      "special_type_slot_1": "smoke_launchers_2",
-      "special_type_slot_2": "afv_troop_capacity",
-      "special_type_slot_3": "tank_aux_engine_2",
-      "special_type_slot_4": "tank_battlestation_3"
-     },
-     "note": "Mine-resistant vehicle."
     },
     {
      "name": "FNSS ZAHA",
@@ -3466,8 +3423,75 @@ Archive.addNation({
    ]
   },
   {
+   "id": "imv",
+   "name": "IMVs and MRAPs",
+   "class": "IMV or MRAP",
+   "variants": [
+    {
+     "name": "Otokar Cobra",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_util_vehicle_4",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from 1997",
+     "modules": {},
+     "note": "Light armoured vehicle on Humvee parts."
+    },
+    {
+     "name": "Otokar Cobra II",
+     "eras": [2020, 2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Ordered in 2015",
+     "modules": {},
+     "note": "Larger and better protected Cobra."
+    },
+    {
+     "name": "BMC Kirpi",
+     "eras": [2020, 2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from around 2010–2013",
+     "modules": {},
+     "note": "Mine-resistant vehicle."
+    },
+    {
+     "name": "BMC Kirpi II",
+     "eras": [2020, 2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from the late 2010s",
+     "modules": {},
+     "note": "Kirpi with independent suspension."
+    },
+    {
+     "name": "BMC Vuran",
+     "eras": [2020, 2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from around 2019",
+     "modules": {},
+     "note": "Four-wheeled armoured vehicle."
+    },
+    {
+     "name": "Nurol Ejder Yalçın",
+     "eras": [2020, 2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the mid-2010s",
+     "modules": {},
+     "note": "Mine-resistant vehicle used mainly by the gendarmerie and special units."
+    }
+   ]
+  },
+  {
    "id": "vehicles",
-   "name": "Light vehicles and trucks",
+   "name": "Utility vehicles and trucks",
    "class": "Utility vehicle",
    "variants": [
     {
@@ -4101,6 +4125,10 @@ Archive.addNation({
   {
    "title": "The Aviationist: Turkey buys ex-RAF C-130Js",
    "url": "https://theaviationist.com/2025/10/27/turkey-buys-rafs-retired-c-130js/"
+  },
+  {
+   "title": "SSB: tactical wheeled armoured vehicle projects",
+   "url": "https://www.ssb.gov.tr/en/project/tactical-wheeled-armored-vehicle-twav-projects"
   }
  ]
 });

@@ -4670,6 +4670,80 @@ Archive.addNation({
    ]
   },
   {
+   "id": "imv",
+   "name": "IMVs and MRAPs",
+   "class": "IMV or MRAP",
+   "variants": [
+    {
+     "name": "CSK-131",
+     "eras": [2020, 2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 2010s",
+     "modules": {},
+     "note": "Dongfeng Mengshi with light armour."
+    },
+    {
+     "name": "CSK-181",
+     "eras": [2020, 2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Paraded in 2019 and in army service by 2020",
+     "modules": {},
+     "note": "Third-generation Mengshi that carries light combined arms battalions."
+    }
+   ]
+  },
+  {
+   "id": "vehicles",
+   "name": "Utility vehicles and trucks",
+   "class": "Utility vehicle",
+   "variants": [
+    {
+     "name": "BJ2020",
+     "eras": [2000, 2010, 2020],
+     "design": "util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {},
+     "note": "Beijing light vehicle."
+    },
+    {
+     "name": "EQ2050 Mengshi",
+     "eras": [2010, 2020, 2030],
+     "design": "util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the mid-2000s",
+     "modules": {},
+     "note": "First-generation Mengshi, similar to the Humvee."
+    },
+    {
+     "name": "VP4 Lynx",
+     "eras": [2020, 2030],
+     "design": "util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 2010s",
+     "modules": {},
+     "note": "Eight-wheeled all-terrain vehicle of mountain, airborne and marine light units."
+    },
+    {
+     "name": "EQ2102 truck",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_4",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {},
+     "note": "Dongfeng six-wheeled army truck."
+    }
+   ]
+  },
+  {
    "id": "missiles-sam",
    "name": "Surface-to-air missiles",
    "class": "Missile",

@@ -293,12 +293,12 @@ Archive.addNation({
    "columns": [
     {
      "label": "German Jäger 1",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "German Jäger 2",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
@@ -315,7 +315,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "French units changed in 2014. A second German battalion joined in 2010."
+   "note": "French units changed in 2014. A second German battalion joined in 2010. The German battalions rode in the Fuchs carrier and later the Boxer, so they count as mechanised."
   },
   {
    "id": "army-special-forces-command-2000",
@@ -610,12 +610,12 @@ Archive.addNation({
    "columns": [
     {
      "label": "German Jäger 1",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "German Jäger 2",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
@@ -632,7 +632,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "French units changed in 2014. A second German battalion joined in 2010."
+   "note": "French units changed in 2014. A second German battalion joined in 2010. The German battalions rode in the Fuchs carrier and later the Boxer, so they count as mechanised."
   },
   {
    "id": "army-special-forces-command-2010",
@@ -883,12 +883,12 @@ Archive.addNation({
    "columns": [
     {
      "label": "German Jäger 1",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "German Jäger 2",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
@@ -905,7 +905,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "French units changed in 2014. A second German battalion joined in 2010."
+   "note": "French units changed in 2014. A second German battalion joined in 2010. The German battalions rode in the Fuchs carrier and later the Boxer, so they count as mechanised."
   },
   {
    "id": "army-special-forces-command-2020",
@@ -984,31 +984,32 @@ Archive.addNation({
    "columns": [
     {
      "label": "Parachute Infantry Regiment 1",
-     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Parachute Infantry Regiment 2",
-     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
-     "regimental": ["Arty_Battery"]
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
      "label": "Parachute Infantry Regiment 3",
-     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
-     "regimental": ["Arty_Battery"]
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
      "label": "Parachute Infantry Regiment 4",
-     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
-     "regimental": ["Arty_Battery"]
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
      "label": "1er Régiment de hussards parachutistes",
-     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"]
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": []
     }
    ],
-   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "pathfinder_company", "air_recon_Comp"],
-   "note": "Keeps its four parachute infantry regiments, now mounted in Serval light armoured vehicles. All five columns hold combat battalions, so the artillery sits in regiment support."
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "air_recon_Comp"],
+   "note": "Keeps its four parachute infantry regiments, now mounted in Serval light armoured vehicles. All five columns hold combat battalions, so the artillery sits in regiment support. The game has no airborne battalion with IMVs. For parachute drops, use Motorized Airborne Infantry instead."
   },
   {
    "id": "9e-brigade-d-infanterie-de-marine-2030",
@@ -1166,12 +1167,12 @@ Archive.addNation({
    "columns": [
     {
      "label": "German Jäger 1",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "German Jäger 2",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
@@ -1188,7 +1189,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "French units changed in 2014. A second German battalion joined in 2010."
+   "note": "French units changed in 2014. A second German battalion joined in 2010. The German battalions rode in the Fuchs carrier and later the Boxer, so they count as mechanised."
   },
   {
    "id": "army-special-forces-command-2030",
@@ -1601,27 +1602,6 @@ Archive.addNation({
       "special_type_slot_6": "spaced_armor_gen1"
      },
      "note": "Six-wheeled replacement for the VAB."
-    },
-    {
-     "name": "VBMR-L Serval",
-     "eras": [2030],
-     "design": "medium_tank_amphibious_chassis_1",
-     "basis": "adapted:VAB",
-     "status": "In service",
-     "service": "Delivered from May 2022",
-     "modules": {
-      "main_armament_slot": "afv_machine_gun_2",
-      "turret_type_slot": "tank_no_turret",
-      "suspension_type_slot": "tank_wheeled_suspension_light",
-      "armor_type_slot": "tank_steel_armor_gen2",
-      "engine_type_slot": "tank_diesel_engine_gen3",
-      "reload_type_slot": "manual_loading",
-      "special_type_slot_1": "afv_reverse_doors",
-      "special_type_slot_2": "afv_troop_capacity",
-      "special_type_slot_4": "tank_battlestation_4",
-      "ammunition_load_slot": "machine_gun_ammo_1"
-     },
-     "note": ""
     }
    ]
   },
@@ -2982,6 +2962,90 @@ Archive.addNation({
    ]
   },
   {
+   "id": "imv",
+   "name": "IMVs and MRAPs",
+   "class": "IMV or MRAP",
+   "variants": [
+    {
+     "name": "VBMR-L Serval",
+     "eras": [2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from May 2022",
+     "modules": {},
+     "note": "Four-wheeled protected carrier for light and airborne units."
+    },
+    {
+     "name": "Panhard VBL",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from around 1990",
+     "modules": {},
+     "note": "Small armoured scout car, being modernised as the VBL Ultima."
+    },
+    {
+     "name": "Panhard PVP",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from 2008",
+     "modules": {},
+     "note": "Small protected command and liaison vehicle."
+    },
+    {
+     "name": "Aravis",
+     "eras": [2010, 2020],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "Limited service",
+     "service": "Delivered from around 2009",
+     "modules": {},
+     "note": "Heavily protected vehicle for route clearance teams."
+    }
+   ]
+  },
+  {
+   "id": "vehicles",
+   "name": "Utility vehicles and trucks",
+   "class": "Utility vehicle",
+   "variants": [
+    {
+     "name": "Peugeot P4",
+     "eras": [2000, 2010, 2020],
+     "design": "util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the early 1980s",
+     "modules": {},
+     "note": "Standard light vehicle until the 2010s."
+    },
+    {
+     "name": "VT4 (Ford Everest)",
+     "eras": [2020, 2030],
+     "design": "util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from 2017",
+     "modules": {},
+     "note": "Current light vehicle."
+    },
+    {
+     "name": "GBC 180",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_4",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from the late 1990s",
+     "modules": {},
+     "note": "Rebuilt six-wheeled army truck."
+    }
+   ]
+  },
+  {
    "id": "missiles-sam",
    "name": "Surface-to-air missiles",
    "class": "Missile",
@@ -3556,6 +3620,10 @@ Archive.addNation({
   {
    "title": "Army Recognition: Serval for the parachute and mountain brigades",
    "url": "https://armyrecognition.com/news/army-news/army-news-2023/french-11th-parachute-brigade-and-mountain-troops-to-receive-about-200-vbmr-l-serval-armored-vehicles"
+  },
+  {
+   "title": "Bundeswehr: Jägerbataillon 292",
+   "url": "https://www.bundeswehr.de/de/organisation/heer/struktur/10-panzerdivision/deutsch-franzoesische-brigade/jaegerbataillon-292"
   }
  ]
 });

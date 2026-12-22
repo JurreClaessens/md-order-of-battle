@@ -3,7 +3,7 @@
 const Divisions = {
   rows: 5,
   columns: 5,
-  scale: '<p class="mb-6 max-w-prose text-sm leading-relaxed">Each template is one brigade or regiment, and the note says how many copies make a full division. A column is one real battalion, or a battalion-sized regiment. Each tile in it is one real company, squadron or battery. The game calls these units battalions, but gives them only 120 to 200 men, the size of a company.</p>',
+  scale: '<p class="mb-6 max-w-prose text-sm leading-relaxed">Each template is one brigade or regiment, and the note says how many copies make a full division. A column is one real battalion, or a battalion-sized regiment. Each tile in it is one real company, squadron or battery. The game calls these units battalions, but gives them only 120 to 200 men, the size of a company.</p><p class="mb-6 max-w-prose text-sm leading-relaxed">Motorized Infantry rides in trucks and unprotected utility vehicles. Heavy Motorized Infantry rides in IMVs and MRAPs, and its counter has two wheels at the bottom. Infantry in larger armoured carriers is mechanised.</p>',
 
   tile(id, kind) {
     return `<div class="min-w-0">${Symbols.counter(id, kind)}<div class="mt-1 text-center text-[11px] tracking-tight leading-tight text-dust">${Archive.escape(Archive.unit(id).name)}</div></div>`;

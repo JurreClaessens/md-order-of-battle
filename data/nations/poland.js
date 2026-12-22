@@ -2497,28 +2497,6 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_1"
      },
      "note": ""
-    },
-    {
-     "name": "M-ATV",
-     "eras": [2020, 2030],
-     "design": "medium_tank_amphibious_chassis_2",
-     "basis": "adapted:M1126 Stryker Combat Vehicle",
-     "status": "In service",
-     "service": "45 for special forces in 2015, 79 for the Land Forces from 2023",
-     "modules": {
-      "main_armament_slot": "afv_machine_gun",
-      "turret_type_slot": "tank_unmanned_turret",
-      "suspension_type_slot": "tank_wheeled_suspension_medium",
-      "armor_type_slot": "afv_alum_armor_gen2",
-      "engine_type_slot": "tank_diesel_engine_gen2",
-      "reload_type_slot": "automatic_loading",
-      "special_type_slot_1": "smoke_launchers_2",
-      "special_type_slot_2": "afv_troop_capacity",
-      "special_type_slot_3": "afv_mine_protection",
-      "special_type_slot_4": "tank_battlestation_3",
-      "ammunition_load_slot": "machine_gun_ammo_1"
-     },
-     "note": "Mine-resistant vehicle supplied by the US."
     }
    ]
   },
@@ -3585,8 +3563,35 @@ Archive.addNation({
    ]
   },
   {
+   "id": "imv",
+   "name": "IMVs and MRAPs",
+   "class": "IMV or MRAP",
+   "variants": [
+    {
+     "name": "M-ATV",
+     "eras": [2020, 2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "45 for special forces in 2015, 79 for the Land Forces from 2023",
+     "modules": {},
+     "note": "Mine-resistant vehicle supplied by the US."
+    },
+    {
+     "name": "KIA KLTV Legwan",
+     "eras": [2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Ordered in 2023",
+     "modules": {},
+     "note": "Korean light armoured vehicle for reconnaissance units."
+    }
+   ]
+  },
+  {
    "id": "vehicles",
-   "name": "Light vehicles and trucks",
+   "name": "Utility vehicles and trucks",
    "class": "Utility vehicle",
    "variants": [
     {
@@ -3608,6 +3613,36 @@ Archive.addNation({
      "service": "In service from the 1970s",
      "modules": {},
      "note": "Soviet light vehicle, gradually replaced."
+    },
+    {
+     "name": "Honker",
+     "eras": [2000, 2010, 2020],
+     "design": "util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1980s or 1990s",
+     "modules": {},
+     "note": "Polish light vehicle."
+    },
+    {
+     "name": "Star 266",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {},
+     "note": "Six-wheeled army truck, rebuilt later as the Star 266M."
+    },
+    {
+     "name": "Jelcz trucks",
+     "eras": [2020, 2030],
+     "design": "util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Bought in number from the mid-2010s",
+     "modules": {},
+     "note": "Current medium and heavy truck family."
     }
    ]
   },

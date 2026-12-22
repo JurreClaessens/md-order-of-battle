@@ -4120,6 +4120,90 @@ Archive.addNation({
    ]
   },
   {
+   "id": "imv",
+   "name": "IMVs and MRAPs",
+   "class": "IMV or MRAP",
+   "variants": [
+    {
+     "name": "Casspir",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Bought around 2000",
+     "modules": {},
+     "note": "South African mine-protected vehicle used on counter-insurgency duty."
+    },
+    {
+     "name": "Kalyani M4",
+     "eras": [2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Bought after the 2020 border clash",
+     "modules": {},
+     "note": "Mine-protected vehicle used by Northern Command in Ladakh."
+    },
+    {
+     "name": "Tata QRFV Medium",
+     "eras": [2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Inducted April 2022",
+     "modules": {},
+     "note": "Four-wheeled quick reaction vehicle."
+    },
+    {
+     "name": "Mahindra Armado",
+     "eras": [2030],
+     "design": "heavy_util_vehicle_7",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Deliveries began in 2023",
+     "modules": {},
+     "note": "Light armoured vehicle for reconnaissance and light units."
+    }
+   ]
+  },
+  {
+   "id": "vehicles",
+   "name": "Utility vehicles and trucks",
+   "class": "Utility vehicle",
+   "variants": [
+    {
+     "name": "Maruti Gypsy",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {},
+     "note": "Standard light vehicle for three decades."
+    },
+    {
+     "name": "Tata Safari Storme GS800",
+     "eras": [2020, 2030],
+     "design": "util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from the late 2010s",
+     "modules": {},
+     "note": "Hard-top light vehicle."
+    },
+    {
+     "name": "Ashok Leyland Stallion",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_4",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the late 1990s",
+     "modules": {},
+     "note": "Standard army truck."
+    }
+   ]
+  },
+  {
    "id": "missiles-sam",
    "name": "Surface-to-air missiles",
    "class": "Missile",
@@ -4895,6 +4979,10 @@ Archive.addNation({
   {
    "title": "Tribune: Rudra brigades explained",
    "url": "https://www.tribuneindia.com/news/defence/explainer-high-on-mobility-and-firepower-rudra-brigades-align-with-post-op-sindoor-strategy"
+  },
+  {
+   "title": "ThePrint: Northern Command adds the Kalyani M4",
+   "url": "https://theprint.in/india/armys-northern-command-adds-kalyani-m4-to-its-fleet-of-armoured-vehicles/1157274"
   }
  ]
 });

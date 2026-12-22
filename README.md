@@ -65,7 +65,7 @@ Every field is required unless marked optional.
 ```
 
 - `type`: the kind of formation. Each era lists one template for every main kind the nation had. The page uses it in the jump list.
-- Infantry battalions follow how the unit normally moves: `L_Inf_Bat` and other light battalions walk, parachute or fly in, `Mot_*` battalions have their own trucks or light vehicles, and `Mech_*` and `Arm_*` battalions ride in armoured carriers or fighting vehicles.
+- Infantry battalions follow how the unit normally moves: `L_Inf_Bat` and other light battalions walk, parachute or fly in, `Mot_*` battalions have their own trucks or utility vehicles, `Hvy_Mot_Inf_Bat` rides in IMVs or MRAPs, and `Mech_*` and `Arm_*` battalions ride in armoured carriers or fighting vehicles.
 - `era`: 2000, 2010, 2020 or 2030, based on when the real unit had this structure. Each nation needs at least one division per era.
 - `columns`: 1 to 5 real battalions. `battalions` lists the real companies in each one, 1 to 5 tiles from a single battalion group.
 - `regimental` (optional): up to 2 units. The first needs 2 tiles in that column, the second needs 4.
@@ -162,6 +162,7 @@ Small arms, engineering and recovery vehicles, minehunters, support ships and un
 - One tile is one real company, squadron or battery, using the full-size unit. The game calls these units battalions, but gives them only 120 to 200 men, the size of a company.
 - Company counts follow each army. A tank battalion has 4 tiles in the United States, Poland and France, and 3 in most other armies. A Russian tank battalion has 3 in a tank regiment and 4 in a motor rifle regiment.
 - Artillery that does not fit in a column is attached as regiment support, one battery per slot.
+- The game has no airborne or marine battalion with IMVs or MRAPs. Airborne units that ride in them use `Hvy_Mot_Inf_Bat`, and the note says so.
 - Counters carry echelon marks: `I` for companies, `II` for support battalions.
 - The game allows five columns, so some units are merged or left out. The note on each template says so where it matters.
 

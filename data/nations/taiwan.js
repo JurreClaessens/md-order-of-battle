@@ -2564,7 +2564,7 @@ Archive.addNation({
   },
   {
    "id": "vehicles",
-   "name": "Light vehicles and trucks",
+   "name": "Utility vehicles and trucks",
    "class": "Utility vehicle",
    "variants": [
     {
@@ -2576,6 +2576,16 @@ Archive.addNation({
      "service": "In service from the 1990s",
      "modules": {},
      "note": "Standard light vehicle."
+    },
+    {
+     "name": "M35 truck",
+     "eras": [2000, 2010],
+     "design": "util_vehicle_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service for decades",
+     "modules": {},
+     "note": "American-designed medium truck."
     }
    ]
   },

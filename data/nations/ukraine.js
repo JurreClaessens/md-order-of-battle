@@ -1233,12 +1233,12 @@ Archive.addNation({
     },
     {
      "label": "Motorised battalions (2)",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company", "SP_arty_battery"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Sniper_company", "medical_company"],
-   "note": "Projects the wartime structure of a brigade built around M2A2 Bradleys and M109 howitzers. Post-war force structure is undecided. Motorised battalions share one column, with 5 of 6 companies shown. All five columns hold combat battalions, so the artillery sits in regiment support. It has room for 3 of the 9 artillery and air defence batteries."
+   "note": "Projects the wartime structure of a brigade built around M2A2 Bradleys and M109 howitzers. Post-war force structure is undecided. Motorised battalions share one column, with 5 of 6 companies shown. All five columns hold combat battalions, so the artillery sits in regiment support. It has room for 3 of the 9 artillery and air defence batteries. The motorised battalions ride in MRAPs such as the Kozak-2M1 and MaxxPro."
   },
   {
    "id": "80th-air-assault-brigade-2030",
@@ -1515,17 +1515,17 @@ Archive.addNation({
    "columns": [
     {
      "label": "Airmobile Battalion 1",
-     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Airmobile Battalion 2",
-     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Airmobile Battalion 3",
-     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
@@ -1538,7 +1538,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "Drone_Recce_Comp"],
-   "note": "A jäger brigade from 2022, transferred to the Air Assault Forces in February 2026. Rides in MaxxPro and Humvee vehicles."
+   "note": "A jäger brigade from 2022, transferred to the Air Assault Forces in February 2026. Rides in MaxxPro and Humvee vehicles. The game has no airborne battalion with IMVs. For parachute drops, use Motorized Airborne Infantry instead."
   },
   {
    "id": "territorial-defence-brigade-2030",
@@ -4015,8 +4015,125 @@ Archive.addNation({
    ]
   },
   {
+   "id": "imv",
+   "name": "IMVs and MRAPs",
+   "class": "IMV or MRAP",
+   "variants": [
+    {
+     "name": "Kozak-2 / Kozak-2M1",
+     "eras": [2020, 2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the late 2010s",
+     "modules": {},
+     "note": "Ukrainian mine-resistant vehicle."
+    },
+    {
+     "name": "Kozak-7",
+     "eras": [2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Reported with air assault brigades in 2023",
+     "modules": {},
+     "note": "Larger successor to the Kozak-2."
+    },
+    {
+     "name": "Novator",
+     "eras": [2020, 2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from around 2019",
+     "modules": {},
+     "note": "Ukrainian armoured vehicle on a Ford chassis."
+    },
+    {
+     "name": "Varta",
+     "eras": [2020, 2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the late 2010s",
+     "modules": {},
+     "note": "Ukrainian armoured vehicle, first used by the National Guard and police."
+    },
+    {
+     "name": "MaxxPro",
+     "eras": [2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Supplied from 2022",
+     "modules": {},
+     "note": "American mine-resistant vehicle."
+    },
+    {
+     "name": "Cougar MRAP",
+     "eras": [2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Supplied from 2022",
+     "modules": {},
+     "note": "American mine-resistant vehicle."
+    },
+    {
+     "name": "M-ATV",
+     "eras": [2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Supplied from 2022 to 2023",
+     "modules": {},
+     "note": "American mine-resistant patrol vehicle."
+    },
+    {
+     "name": "Roshel Senator",
+     "eras": [2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Supplied from 2022",
+     "modules": {},
+     "note": "Canadian armoured vehicle."
+    },
+    {
+     "name": "BMC Kirpi",
+     "eras": [2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Supplied from 2022",
+     "modules": {},
+     "note": "Turkish mine-resistant vehicle, used by the marines and air assault forces."
+    },
+    {
+     "name": "ATF Dingo 2",
+     "eras": [2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Supplied from 2022",
+     "modules": {},
+     "note": "German mine-resistant vehicle."
+    },
+    {
+     "name": "Bushmaster",
+     "eras": [2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Supplied from 2022",
+     "modules": {},
+     "note": "Australian protected vehicle."
+    }
+   ]
+  },
+  {
    "id": "vehicles",
-   "name": "Light vehicles and trucks",
+   "name": "Utility vehicles and trucks",
    "class": "Utility vehicle",
    "variants": [
     {
@@ -4870,6 +4987,10 @@ Archive.addNation({
   {
    "title": "Oryx: heavy weaponry supplied to Ukraine",
    "url": "https://www.oryxspioenkop.com/2022/04/answering-call-heavy-weaponry-supplied.html"
+  },
+  {
+   "title": "Militarnyi: Magura brigade receives MaxxPro",
+   "url": "https://militarnyi.com/uk/news/brygada-magura-otrymala-bronemashyny-maxxpro/"
   }
  ]
 });

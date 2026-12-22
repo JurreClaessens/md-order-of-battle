@@ -3623,6 +3623,60 @@ Archive.addNation({
    ]
   },
   {
+   "id": "imv",
+   "name": "IMVs and MRAPs",
+   "class": "IMV or MRAP",
+   "variants": [
+    {
+     "name": "Toofan",
+     "eras": [2020, 2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Unveiled and delivered to the Guard ground forces in November 2018",
+     "modules": {},
+     "note": "Four-wheeled mine-resistant vehicle."
+    },
+    {
+     "name": "Raad",
+     "eras": [2020, 2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "Limited service",
+     "service": "Unveiled in August 2019",
+     "modules": {},
+     "note": "Six-wheeled relative of the Toofan. Numbers are not public."
+    }
+   ]
+  },
+  {
+   "id": "vehicles",
+   "name": "Utility vehicles and trucks",
+   "class": "Utility vehicle",
+   "variants": [
+    {
+     "name": "Safir",
+     "eras": [2010, 2020, 2030],
+     "design": "util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the late 2000s",
+     "modules": {},
+     "note": "Iranian light vehicle, often armed with rockets or anti-tank missiles."
+    },
+    {
+     "name": "Toyota Land Cruiser pickup",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Long in use with the army and the Guard",
+     "modules": {},
+     "note": "Common light truck."
+    }
+   ]
+  },
+  {
    "id": "missiles-sam",
    "name": "Surface-to-air missiles",
    "class": "Missile",
@@ -4357,6 +4411,10 @@ Archive.addNation({
   {
    "title": "Maritime Executive: strike on the Caspian fleet",
    "url": "https://maritime-executive.com/article/israel-protects-azerbaijan-with-strike-on-iran-s-caspian-fleet"
+  },
+  {
+   "title": "Wikipedia: Toofan (MRAP)",
+   "url": "https://en.wikipedia.org/wiki/Toofan_(MRAP)"
   }
  ]
 });
