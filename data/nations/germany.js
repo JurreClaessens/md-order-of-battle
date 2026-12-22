@@ -49,16 +49,16 @@ Archive.addNation({
    "designation": "Oldenburg",
    "role": "Airborne reaction",
    "status": "In service",
-   "targetWidth": 14,
+   "targetWidth": 17,
    "columns": [
     {
      "label": "Parachute Battalions",
-     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "pathfinder_company"],
-   "note": "Core of the light rapid-reaction forces, with Wiesel weapon carriers represented by weapons companies."
+   "note": "Paratroopers with light trucks and Wiesel weapon carriers. Weapons companies represent the Wiesels."
   },
   {
    "id": "airmobile-brigade-1-forming-2000",
@@ -118,12 +118,12 @@ Archive.addNation({
    "designation": "Mountain brigade at Bad Reichenhall",
    "role": "Mountain warfare",
    "status": "In service",
-   "targetWidth": 18,
+   "targetWidth": 21,
    "columns": [
     {
      "label": "Mountain Infantry Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company"]
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Reconnaissance",
@@ -131,7 +131,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "Three mountain infantry battalions with a mountain reconnaissance battalion."
+   "note": "Three mountain infantry battalions in trucks, protected vehicles and tracked Hägglunds carriers."
   },
   {
    "id": "franco-german-brigade-2000",
@@ -235,11 +235,11 @@ Archive.addNation({
    "designation": "Special Operations Division",
    "role": "Airborne reaction",
    "status": "In service",
-   "targetWidth": 12,
+   "targetWidth": 14,
    "columns": [
     {
      "label": "Parachute Battalions",
-     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
@@ -248,7 +248,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company"],
-   "note": "Two parachute battalions."
+   "note": "Two parachute battalions, moving on the ground in light vehicles such as the Mungo."
   },
   {
    "id": "airmobile-brigade-1-2010",
@@ -307,12 +307,12 @@ Archive.addNation({
    "designation": "Mountain brigade at Bad Reichenhall",
    "role": "Mountain warfare",
    "status": "In service",
-   "targetWidth": 18,
+   "targetWidth": 21,
    "columns": [
     {
      "label": "Mountain Infantry Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company"]
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Reconnaissance",
@@ -320,7 +320,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "Three mountain infantry battalions with a mountain reconnaissance battalion."
+   "note": "Three mountain infantry battalions in trucks, protected vehicles and tracked Hägglunds carriers."
   },
   {
    "id": "franco-german-brigade-2010",
@@ -447,21 +447,21 @@ Archive.addNation({
    "designation": "Rapid Forces Division, Saarlouis",
    "role": "Airborne reaction",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 30,
    "columns": [
     {
      "label": "Parachute Regiment 26",
-     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
      "label": "Parachute Regiment 31",
-     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "pathfinder_company", "air_recon_Comp"],
-   "note": "Two parachute regiments with airborne engineer and reconnaissance companies."
+   "note": "Two parachute regiments, moving on the ground in light vehicles such as the Mungo."
   },
   {
    "id": "panzergrenadierbrigade-37-2020",
@@ -498,12 +498,16 @@ Archive.addNation({
    "designation": "Mountain brigade at Bad Reichenhall",
    "role": "Mountain warfare",
    "status": "In service",
-   "targetWidth": 18,
+   "targetWidth": 21,
    "columns": [
     {
-     "label": "Mountain Infantry Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company"]
+     "label": "Battalion 231",
+     "battalions": ["Mech_Inf_Bat"]
+    },
+    {
+     "label": "Battalions 232 and 233",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Reconnaissance",
@@ -511,7 +515,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "Three mountain infantry battalions with a mountain reconnaissance battalion."
+   "note": "Battalion 231 has the Boxer. The other two use trucks, protected vehicles and tracked Hägglunds carriers."
   },
   {
    "id": "franco-german-brigade-2020",
@@ -615,12 +619,12 @@ Archive.addNation({
    "designation": "Light forces brigade",
    "role": "Airborne reaction",
    "status": "Projected",
-   "targetWidth": 22,
+   "targetWidth": 26,
    "columns": [
     {
      "label": "Parachute Regiments",
-     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
-     "regimental": ["Weapons_company", "AT_company"]
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Weapons_company", "Mot_AT_company"]
     },
     {
      "label": "Reconnaissance",
@@ -628,7 +632,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "Drone_Recce_Comp", "Sniper_company"],
-   "note": "Two parachute regiments, each counted as two battalions."
+   "note": "Two parachute regiments, each counted as two battalions, with the Caracal replacing the Mungo."
   },
   {
    "id": "panzergrenadierbrigade-37-2030",
@@ -692,12 +696,16 @@ Archive.addNation({
    "designation": "Mountain brigade at Bad Reichenhall",
    "role": "Mountain warfare",
    "status": "Projected",
-   "targetWidth": 18,
+   "targetWidth": 21,
    "columns": [
     {
-     "label": "Mountain Infantry Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company"]
+     "label": "Battalion 231",
+     "battalions": ["Mech_Inf_Bat"]
+    },
+    {
+     "label": "Battalions 232 and 233",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Reconnaissance",
@@ -705,7 +713,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "Three mountain infantry battalions with a mountain reconnaissance battalion."
+   "note": "Battalion 231 has the Boxer. The other two use trucks, protected vehicles and tracked Hägglunds carriers."
   },
   {
    "id": "franco-german-brigade-2030",
@@ -2643,6 +2651,14 @@ Archive.addNation({
   {
    "title": "Wikipedia: Marder and Marder 2",
    "url": "https://en.wikipedia.org/wiki/Marder_(infantry_fighting_vehicle)"
+  },
+  {
+   "title": "Bundeswehr: Gebirgsjägerbataillon 231",
+   "url": "https://www.bundeswehr.de/de/organisation/heer/struktur/division-schnelle-kraefte/gebirgsjaegerbrigade-23/gebirgsjaegerbataillon-231"
+  },
+  {
+   "title": "Bundeswehr: Fallschirmjägerregiment 26",
+   "url": "https://www.bundeswehr.de/de/organisation/heer/struktur/division-schnelle-kraefte/luftlandebrigade-1/fallschirmjaegerregiment-26"
   }
  ]
 });

@@ -175,12 +175,12 @@ Archive.addNation({
    "designation": "Mountain brigade at Varces",
    "role": "Mountain warfare",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 24,
    "columns": [
     {
      "label": "Mountain Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company"]
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Cavalry Regiment",
@@ -192,7 +192,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "The 7th, 13th and 27th chasseurs alpins, the 4th Chasseurs and the 93rd mountain artillery."
+   "note": "The 7th, 13th and 27th chasseurs alpins ride in VAB carriers and tracked all-terrain vehicles, with Griffon and Serval replacing the VAB. Supported by the 4th Chasseurs and the 93rd mountain artillery."
   },
   {
    "id": "4e-brigade-a-romobile-2000",
@@ -435,12 +435,12 @@ Archive.addNation({
    "designation": "Mountain brigade at Varces",
    "role": "Mountain warfare",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 24,
    "columns": [
     {
      "label": "Mountain Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company"]
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Cavalry Regiment",
@@ -452,7 +452,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "The 7th, 13th and 27th chasseurs alpins, the 4th Chasseurs and the 93rd mountain artillery."
+   "note": "The 7th, 13th and 27th chasseurs alpins ride in VAB carriers and tracked all-terrain vehicles, with Griffon and Serval replacing the VAB. Supported by the 4th Chasseurs and the 93rd mountain artillery."
   },
   {
    "id": "4e-brigade-a-romobile-2010",
@@ -641,12 +641,12 @@ Archive.addNation({
    "designation": "Mountain brigade at Varces",
    "role": "Mountain warfare",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 24,
    "columns": [
     {
      "label": "Mountain Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company"]
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Cavalry Regiment",
@@ -658,7 +658,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "The 7th, 13th and 27th chasseurs alpins, the 4th Chasseurs and the 93rd mountain artillery."
+   "note": "The 7th, 13th and 27th chasseurs alpins ride in VAB carriers and tracked all-terrain vehicles, with Griffon and Serval replacing the VAB. Supported by the 4th Chasseurs and the 93rd mountain artillery."
   },
   {
    "id": "4e-brigade-d-a-rocombat-2020",
@@ -771,11 +771,11 @@ Archive.addNation({
    "designation": "Balma, near Toulouse",
    "role": "Airborne assault",
    "status": "Projected",
-   "targetWidth": 25,
+   "targetWidth": 29,
    "columns": [
     {
      "label": "Parachute Infantry Regiments",
-     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
      "regimental": ["Mot_AT_company", "Arty_Battery"]
     },
     {
@@ -788,7 +788,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "pathfinder_company", "air_recon_Comp"],
-   "note": "Keeps its four infantry regiments, with Serval vehicles and new light missiles."
+   "note": "Keeps its four parachute infantry regiments, now mounted in Serval light armoured vehicles."
   },
   {
    "id": "9e-brigade-d-infanterie-de-marine-2030",
@@ -852,12 +852,12 @@ Archive.addNation({
    "designation": "Mountain brigade at Varces",
    "role": "Mountain warfare",
    "status": "Projected",
-   "targetWidth": 21,
+   "targetWidth": 24,
    "columns": [
     {
      "label": "Mountain Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company"]
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Cavalry Regiment",
@@ -869,7 +869,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "The 7th, 13th and 27th chasseurs alpins, the 4th Chasseurs and the 93rd mountain artillery."
+   "note": "The 7th, 13th and 27th chasseurs alpins ride in VAB carriers and tracked all-terrain vehicles, with Griffon and Serval replacing the VAB. Supported by the 4th Chasseurs and the 93rd mountain artillery."
   },
   {
    "id": "4e-brigade-d-a-rocombat-2030",
@@ -2872,6 +2872,10 @@ Archive.addNation({
   {
    "title": "Janes: France orders 100 upgraded Leclerc XLR tanks",
    "url": "https://www.janes.com/defence-intelligence-insights/defence-news/land/france-orders-100-upgraded-leclerc-xlr-tanks"
+  },
+  {
+   "title": "Army Recognition: Serval for the parachute and mountain brigades",
+   "url": "https://armyrecognition.com/news/army-news/army-news-2023/french-11th-parachute-brigade-and-mountain-troops-to-receive-about-200-vbmr-l-serval-armored-vehicles"
   }
  ]
 });

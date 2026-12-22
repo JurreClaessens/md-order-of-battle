@@ -353,12 +353,12 @@ Archive.addNation({
    "designation": "Mountain brigade in the Caucasus",
    "role": "Mountain warfare",
    "status": "In service",
-   "targetWidth": 16,
+   "targetWidth": 18,
    "columns": [
     {
      "label": "Mountain Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company"]
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Artillery",
@@ -370,7 +370,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "Light mountain infantry formed in 2006."
+   "note": "Mountain motor rifle brigade formed in 2006, carried in MT-LB tracked vehicles."
   },
   {
    "id": "61st-naval-infantry-brigade-2010",
@@ -680,7 +680,7 @@ Archive.addNation({
    "designation": "Mountain air assault division",
    "role": "Mountain and air assault",
    "status": "In service",
-   "targetWidth": 47,
+   "targetWidth": 50,
    "columns": [
     {
      "label": "108th Guards Regiment",
@@ -694,7 +694,7 @@ Archive.addNation({
     },
     {
      "label": "56th Guards Regiment",
-     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
@@ -707,7 +707,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "The 56th became a regiment of this division in 2021. It was a separate brigade in 2020."
+   "note": "The 56th became a regiment of this division in 2021. It was a separate brigade in 2020, with BMD, BMP and BTR vehicles. Its battalion mix is an estimate."
   },
   {
    "id": "34th-separate-mountain-motor-rifle-brigade-2020",
@@ -717,12 +717,12 @@ Archive.addNation({
    "designation": "Mountain brigade in the Caucasus",
    "role": "Mountain warfare",
    "status": "In service",
-   "targetWidth": 16,
+   "targetWidth": 18,
    "columns": [
     {
      "label": "Mountain Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company"]
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Artillery",
@@ -734,7 +734,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "Light mountain infantry formed in 2006."
+   "note": "Mountain motor rifle brigade formed in 2006, carried in MT-LB tracked vehicles."
   },
   {
    "id": "61st-naval-infantry-brigade-2020",
@@ -1006,7 +1006,7 @@ Archive.addNation({
    "designation": "Mountain air assault division",
    "role": "Mountain and air assault",
    "status": "Projected",
-   "targetWidth": 47,
+   "targetWidth": 50,
    "columns": [
     {
      "label": "108th Guards Regiment",
@@ -1020,7 +1020,7 @@ Archive.addNation({
     },
     {
      "label": "56th Guards Regiment",
-     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
@@ -1033,7 +1033,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "The 56th became a regiment of this division in 2021. It was a separate brigade in 2020."
+   "note": "The 56th became a regiment of this division in 2021. It was a separate brigade in 2020, with BMD, BMP and BTR vehicles. Its battalion mix is an estimate."
   },
   {
    "id": "34th-separate-mountain-motor-rifle-brigade-2030",
@@ -1043,12 +1043,12 @@ Archive.addNation({
    "designation": "Mountain brigade in the Caucasus",
    "role": "Mountain warfare",
    "status": "Projected",
-   "targetWidth": 16,
+   "targetWidth": 18,
    "columns": [
     {
      "label": "Mountain Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company"]
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Artillery",
@@ -1060,7 +1060,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "Light mountain infantry formed in 2006."
+   "note": "Mountain motor rifle brigade formed in 2006, carried in MT-LB tracked vehicles."
   },
   {
    "id": "55th-naval-infantry-division-2030",
@@ -4604,6 +4604,14 @@ Archive.addNation({
   {
    "title": "Frontelligence Insight: Russia’s 2026–2036 tank plans",
    "url": "https://frontelligence.substack.com/p/exclusive-inside-russias-20262036"
+  },
+  {
+   "title": "Rochan Consulting: 56th Air Assault Regiment",
+   "url": "https://rochan-consulting.com/imint-analysis-56th-air-assault-regiment-feodosia-crimea/"
+  },
+  {
+   "title": "Wikipedia: 34th Mountain Motor Rifle Brigade",
+   "url": "https://en.wikipedia.org/wiki/34th_Separate_Guards_Mountain_Motor_Rifle_Brigade"
   }
  ]
 });

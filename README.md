@@ -65,6 +65,7 @@ Every field is required unless marked optional.
 ```
 
 - `type`: the kind of formation. Each era lists one template for every main kind the nation had. The page uses it in the jump list.
+- Infantry battalions follow how the unit normally moves: `L_Inf_Bat` and other light battalions walk, parachute or fly in, `Mot_*` battalions have their own trucks or light vehicles, and `Mech_*` and `Arm_*` battalions ride in armoured carriers or fighting vehicles.
 - `era`: 2000, 2010, 2020 or 2030, based on when the real unit had this structure. Each nation needs at least one division per era.
 - `columns`: 1 to 5 regiments, each with 1 to 5 battalions from a single battalion group.
 - `regimental` (optional): up to 2 units. The first needs 2 battalions in that column, the second needs 4.

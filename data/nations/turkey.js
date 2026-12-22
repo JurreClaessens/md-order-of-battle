@@ -646,11 +646,11 @@ Archive.addNation({
    "designation": "Kayseri",
    "role": "Airborne and mountain assault",
    "status": "In service",
-   "targetWidth": 19,
+   "targetWidth": 22,
    "columns": [
     {
      "label": "Commando Battalions",
-     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
@@ -659,7 +659,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "Sniper_company", "pathfinder_company", "air_recon_Comp"],
-   "note": "Parachute-trained commando brigade used in Afrin and northern Iraq."
+   "note": "Parachute-trained commando brigade used in Afrin and northern Iraq, moving in protected vehicles such as the Kirpi."
   },
   {
    "id": "amphibious-marine-brigade-2020",

@@ -675,19 +675,19 @@ Archive.addNation({
    "note": "Re-formed after the loss of Crimea. It lost heavily at Mariupol in 2022."
   },
   {
-   "id": "68th-j-ger-brigade-2020",
+   "id": "61st-j-ger-brigade-2020",
    "type": "Jäger",
    "era": 2020,
-   "name": "68th Jäger Brigade",
+   "name": "61st Jäger Brigade",
    "designation": "Forest and light terrain infantry",
    "role": "Woodland defence",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 23,
    "columns": [
     {
      "label": "Jäger Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company"]
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Tank Company",
@@ -699,7 +699,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "Drone_Recce_Comp"],
-   "note": "The 61st was the first jäger brigade. The 68th followed in 2022, so 2020 shows the same type of unit."
+   "note": "The first jäger brigade: light infantry for forests and difficult terrain, carried in trucks."
   },
   {
    "id": "territorial-defence-brigade-2020",
@@ -881,7 +881,7 @@ Archive.addNation({
    "designation": "Tank brigade reorganised from 2025",
    "role": "Heavy counter-attack",
    "status": "Projected",
-   "targetWidth": 43,
+   "targetWidth": 45,
    "columns": [
     {
      "label": "Tank Battalions",
@@ -895,7 +895,7 @@ Archive.addNation({
     },
     {
      "label": "Rifle Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat"],
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["drone_tactical_company"]
     },
     {
@@ -1011,19 +1011,19 @@ Archive.addNation({
    "note": "Re-formed after the loss of Crimea. It lost heavily at Mariupol in 2022."
   },
   {
-   "id": "68th-j-ger-brigade-2030",
-   "type": "Jäger",
+   "id": "68th-airmobile-brigade-2030",
+   "type": "Airmobile",
    "era": 2030,
-   "name": "68th Jäger Brigade",
-   "designation": "Forest and light terrain infantry",
+   "name": "68th Airmobile Brigade",
+   "designation": "Air Assault Forces",
    "role": "Woodland defence",
    "status": "Projected",
-   "targetWidth": 20,
+   "targetWidth": 23,
    "columns": [
     {
-     "label": "Jäger Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company"]
+     "label": "Airmobile Battalions",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Tank Company",
@@ -1035,7 +1035,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "Drone_Recce_Comp"],
-   "note": "The 61st was the first jäger brigade. The 68th followed in 2022, so 2020 shows the same type of unit."
+   "note": "A jäger brigade from 2022, transferred to the Air Assault Forces in February 2026. Rides in MaxxPro and Humvee vehicles."
   },
   {
    "id": "territorial-defence-brigade-2030",
@@ -3454,6 +3454,10 @@ Archive.addNation({
   {
    "title": "Saab: Contract for Gripen E for Ukraine",
    "url": "https://www.saab.com/newsroom/press-releases/2026/saab-signs-contract-for-gripen-e-for-ukraine"
+  },
+  {
+   "title": "Militaryland: 68th Airmobile Brigade",
+   "url": "https://militaryland.net/ukraine/air-assault-forces/68th-airmobile-brigade/"
   }
  ]
 });

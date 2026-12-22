@@ -82,17 +82,17 @@ Archive.addNation({
    "designation": "Reorganised Army Plains Infantry Division",
    "role": "Combined strike and holding",
    "status": "In service",
-   "targetWidth": 51,
+   "targetWidth": 57,
    "columns": [
     {
      "label": "Infantry Brigade 1",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company"]
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Infantry Brigade 2",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company"]
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Mechanised Brigade",
@@ -109,7 +109,7 @@ Archive.addNation({
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Infantry division with one mechanised brigade."
+   "note": "One mechanised brigade and two truck-borne infantry brigades."
   },
   {
    "id": "15th-infantry-division-2000",
@@ -671,7 +671,7 @@ Archive.addNation({
    "designation": "Reorganised Army Plains Infantry Division",
    "role": "Combined strike and holding",
    "status": "In service",
-   "targetWidth": 55,
+   "targetWidth": 58,
    "columns": [
     {
      "label": "Infantry Brigade 1",
@@ -680,8 +680,8 @@ Archive.addNation({
     },
     {
      "label": "Infantry Brigade 2",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company"]
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Mechanised Brigade",
@@ -698,7 +698,7 @@ Archive.addNation({
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "One of four divisions of this kind."
+   "note": "One of four divisions of this kind, with one mechanised brigade and two truck-borne infantry brigades."
   },
   {
    "id": "15th-infantry-division-2020",
@@ -977,7 +977,7 @@ Archive.addNation({
    "designation": "Reorganised Army Plains Infantry Division",
    "role": "Combined strike and holding",
    "status": "Projected",
-   "targetWidth": 55,
+   "targetWidth": 58,
    "columns": [
     {
      "label": "Infantry Brigade 1",
@@ -986,8 +986,8 @@ Archive.addNation({
     },
     {
      "label": "Infantry Brigade 2",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company"]
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Mechanised Brigade",
@@ -1004,7 +1004,7 @@ Archive.addNation({
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "One of four divisions of this kind."
+   "note": "One of four divisions of this kind, with one mechanised brigade and two truck-borne infantry brigades."
   },
   {
    "id": "rudra-brigade-2030",
