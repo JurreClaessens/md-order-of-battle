@@ -1,0 +1,177 @@
+# Order of Battle: Millennium Dawn 2000–2030
+
+A static catalogue of real divisions and equipment, mapped to the units and designer modules in your "MD TESTBED" playset. Open `index.html` in a browser. It needs no server and no internet connection.
+
+## Folders
+
+| Path | Contents |
+| --- | --- |
+| `data/nations.js` | List of nations, in menu order |
+| `data/nations/<id>.js` | One nation: JSON inside `Archive.addNation(...)` |
+| `data/playset.js` | Units, modules and hulls read from your mods. Generated, do not edit |
+| `data/playset-modules.txt` | The same modules as a readable list, for looking up IDs |
+| `assets/js/` | Interface code |
+| `tools/` | Playset reader and data checker (Python 3, no packages needed) |
+
+## Add a nation
+
+1. Copy an existing file in `data/nations/`, for example `poland.js`, to `data/nations/<id>.js`.
+2. Set `id` to the same text as the file name, then replace the content. Keep it valid JSON: double quotes, no trailing commas.
+3. Add `"<id>"` to the list in `data/nations.js`.
+4. Run `python tools/validate.py` and fix any errors.
+5. Reload `index.html`.
+
+No interface code changes are needed.
+
+## Nation schema
+
+Every field is required unless marked optional.
+
+```json
+{
+  "id": "poland",
+  "tag": "POL",
+  "name": "Poland",
+  "summary": "One or two sentences.",
+  "divisions": [],
+  "equipment": [],
+  "prototypes": [],
+  "sources": [{ "title": "Page title", "url": "https://example.com" }]
+}
+```
+
+### Division
+
+```json
+{
+  "id": "6th-airborne-brigade-2010",
+  "type": "Airborne",
+  "era": 2010,
+  "name": "6th Airborne Brigade",
+  "designation": "Kraków",
+  "role": "Airborne reaction",
+  "status": "In service",
+  "targetWidth": 17,
+  "columns": [
+    {
+      "label": "Parachute Battalions",
+      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+      "regimental": ["Weapons_company"]
+    }
+  ],
+  "support": ["L_Engi_Comp", "communications_company"],
+  "note": "How the real unit maps to the template."
+}
+```
+
+- `type`: the kind of formation. Each era lists one template for every main kind the nation had. The page uses it in the jump list.
+- `era`: 2000, 2010, 2020 or 2030, based on when the real unit had this structure. Each nation needs at least one division per era.
+- `columns`: 1 to 5 regiments, each with 1 to 5 battalions from a single battalion group.
+- `regimental` (optional): up to 2 units. The first needs 2 battalions in that column, the second needs 4.
+- `support`: up to 16 different support units.
+- `targetWidth`: must equal the summed width of all units. The checker prints the right number if it differs.
+
+### Equipment type
+
+One entry per type of equipment, with every main model inside it. Models that served side by side are all shown for the same era.
+
+```json
+{
+  "id": "tanks",
+  "name": "Main battle tanks",
+  "class": "Main battle tank",
+  "variants": [
+    {
+      "name": "Leopard 2A4",
+      "eras": [2010, 2020, 2030],
+      "design": "medium_tank_chassis_1",
+      "basis": "built",
+      "status": "In service",
+      "service": "Received from 2002",
+      "modules": { "main_armament_slot": "tank_medium_cannon_2" },
+      "note": "What the real model is."
+    }
+  ]
+}
+```
+
+- `eras`: every era in which the model really served. In-game technology years never decide this.
+- `design`: a hull or equipment ID with its number.
+- `modules`: designer slot ID to module ID. All required slots must be filled. Leave it as `{}` for equipment without a designer, such as towed guns.
+- `basis`: where the loadout comes from.
+  - `mod`: Millennium Dawn's own design of this vehicle.
+  - `adapted:NAME`: based on the design called NAME as the closest match, and changed where a part clearly differs.
+  - `built`: put together by hand from the real vehicle's main features.
+  - `fixed`: no designer slots.
+
+### Prototypes
+
+`prototypes` uses the same format as `equipment`, with statuses `Cancelled`, `Prototype` or `Export only`. `eras` are the years in which production would have been a realistic choice. Start each `id` with `proto-` so it stays unique. Never put anything here that was in normal service with the nation.
+
+### Not covered
+
+Small arms, engineering and recovery vehicles, minehunters, support ships, unarmed trainers and ballistic missiles are left out. Minor models built in very small numbers may be missing.
+
+| Design prefix | Vehicle |
+| --- | --- |
+| `medium_tank_chassis_` | Main battle tank |
+| `medium_tank_flame_chassis_` | Infantry fighting vehicle |
+| `medium_tank_amphibious_chassis_` | Armoured personnel carrier |
+| `medium_tank_destroyer_chassis_` | Light tank |
+| `medium_tank_artillery_chassis_` | Self-propelled artillery |
+| `medium_tank_rocket_chassis_` | Rocket artillery |
+| `medium_tank_aa_chassis_` | Mobile air defence |
+| `medium_plane_airframe_`, `medium_plane_fighter_airframe_` | Medium multirole and fighter aircraft |
+| `small_plane_airframe_`, `small_plane_strike_airframe_` | Light fighter and multirole aircraft |
+| `heavy_tank_chassis_` | Attack helicopter |
+| `heavy_tank_amphibious_chassis_` | Transport helicopter |
+| `large_plane_airframe_`, `large_plane_*_airframe_` | Bomber, transport, patrol and early warning aircraft |
+| `cv_small_plane_*`, `cv_medium_plane_*` | Carrier aircraft |
+| `carrier_hull_`, `helicopter_operator_hull_`, `cruiser_hull_` | Large warships |
+| `attack_submarine_hull_`, `missile_submarine_hull_` | Submarines |
+| `destroyer_hull_`, `frigate_hull_`, `corvette_hull_` | Warships, also with a `stealth_` prefix |
+
+### Status
+
+| Value | Meaning |
+| --- | --- |
+| `In service` | Fielded |
+| `Limited service` | Fielded in small or unconfirmed numbers |
+| `Reserve` | Held in storage or reserve units |
+| `Contracted` | Ordered or being delivered, not yet fully in service |
+| `Planned` | Announced programme without a confirmed production order |
+| `Projected` | Forecast of a real formation's future structure |
+| `Cancelled`, `Prototype`, `Export only` | Only for `prototypes` |
+
+## Mapping rules
+
+- One full battalion slot is one real battalion, or one regiment in armies whose regiments are battalion-sized (France, India).
+- New Companies Expanded `smol_` units are real companies. They are used where a battalion mixes tanks and infantry.
+- Counters carry echelon marks: `II` for battalions, `I` for companies.
+- The game allows five columns, so some division-level units are merged or left out. The note on each template says so where it matters.
+
+## Check the data
+
+```
+python tools/validate.py
+```
+
+Errors are things the playset files do not allow. Add `--game-years` to also list parts the game dates later than the real equipment. That list is for information only: the real date stands, and the page does not show it.
+
+## After changing mods
+
+```
+python tools/extract_playset.py
+python tools/validate.py
+```
+
+The first command reads the active launcher playset again. The second shows which templates the change broke.
+
+## Restyle
+
+`assets/app.css` is compiled Tailwind CSS. Rebuild it only if you add new classes in `index.html` or `assets/js/`:
+
+```
+npm install --no-save tailwindcss@4 @tailwindcss/cli@4
+npx @tailwindcss/cli -i assets/app.src.css -o assets/app.css --minify
+```

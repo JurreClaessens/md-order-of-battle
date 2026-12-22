@@ -1,0 +1,1927 @@
+afv_atgm_module
+  afv_atgm_gen1  [1965]  Early Cold War ATGM
+  afv_atgm_gen2  [1985]  Late Cold War ATGM
+  afv_atgm_gen3  [2005]  Modern ATGM
+  afv_atgm_gen4  [2025]  Advanced ATGM
+  afv_atgm_gen5  [2035]  Future ATGM
+
+afv_gasoline_engine_type
+  afv_gasoline_engine_gen1  [1965]  Post WW2 Gasoline Engine
+  afv_gasoline_engine_gen2  [1975]  Early Cold War Gasoline Engine
+  afv_gasoline_engine_gen3  [1985]  Late Cold War Gasoline Engine
+
+afv_hover_suspension_type_category
+  afv_hover_suspension_1  [special project or start]  Hover Suspension I
+  afv_hover_suspension_2  [2050]  Hover Suspension II
+  afv_hover_suspension_3  [2050]  Hover Suspension III
+  afv_hover_suspension_4  [2050]  Hover Suspension IV
+
+art_gun_module
+  art_med_gun_gen1  [1965]  Early Cold War Howitzer
+  art_med_gun_gen2  [1985]  Cold War Howitzer
+  art_med_gun_gen3  [2005]  Modern Howitzer
+  art_med_gun_gen4  [2025]  Advanced Howitzer
+  art_med_gun_gen5  [2045]  Cutting-Edge Howitzer
+  art_med_gun_gen6  [2065]  Hyper Advanced Howitzer
+
+art_rocket_module
+  art_med_rocket_gen1  [1965]  Early Cold War MLRS
+  art_med_rocket_gen2  [1985]  Cold War MLRS
+  art_med_rocket_gen3  [2005]  Modern MLRS
+  art_med_rocket_gen4  [2025]  Advanced MLRS
+  art_med_rocket_gen5  [2045]  Cutting-Edge MLRS
+  art_med_rocket_gen6  [2065]  Hyper Advanced MLRS
+  land_module_drone_launcher_1  [special project or start]  Drone Launcher I
+  land_module_drone_launcher_2  [2025]  Drone Launcher II
+  land_module_drone_launcher_3  [2045]  Drone Launcher III
+  land_module_drone_launcher_4  [2065]  Drone Launcher IV
+
+artillery_heavy_ammo
+  artillery_heavy_ammo_1  [1965]  1st Gen Heavy Artillery Ammo
+  artillery_heavy_ammo_2  [1985]  2nd Gen Heavy Artillery Ammo
+  artillery_heavy_ammo_3  [2005]  3rd Gen Heavy Artillery Ammo
+  artillery_heavy_ammo_4  [2025]  4th Gen Heavy Artillery Ammo
+  artillery_heavy_ammo_5  [2045]  5th Gen Heavy Artillery Ammo
+  artillery_heavy_ammo_6  [2065]  6th Gen Heavy Artillery Ammo
+
+artillery_light_ammo
+  artillery_light_ammo_1  [1965]  1st Gen Light Artillery Ammo
+  artillery_light_ammo_2  [1985]  2nd Gen Light Artillery Ammo
+  artillery_light_ammo_3  [2005]  3rd Gen Light Artillery Ammo
+  artillery_light_ammo_4  [2025]  4th Gen Light Artillery Ammo
+  artillery_light_ammo_5  [2045]  5th Gen Light Artillery Ammo
+  artillery_light_ammo_6  [2065]  6th Gen Light Artillery Ammo
+
+artillery_medium_ammo
+  artillery_medium_ammo_1  [1965]  1st Gen Medium Artillery Ammo
+  artillery_medium_ammo_2  [1985]  2nd Gen Medium Artillery Ammo
+  artillery_medium_ammo_3  [2005]  3rd Gen Medium Artillery Ammo
+  artillery_medium_ammo_4  [2025]  4th Gen Medium Artillery Ammo
+  artillery_medium_ammo_5  [2045]  5th Gen Medium Artillery Ammo
+  artillery_medium_ammo_6  [2065]  6th Gen Medium Artillery Ammo
+
+artillery_special_ammo
+  fire_ammo_1  [1965]  Early Napalm Ammo
+  fire_ammo_2  [2005]  Improved Napalm Ammo
+  fire_ammo_3  [2025]  Advanced Napalm Ammo
+  fire_ammo_4  [2045]  Hyper Advanced Napalm Ammo
+  fire_ammo_5  [2065]  Ultra Advanced Napalm Ammo
+  cluster_ammo_1  [1965]  Early Cluster Ammo
+  cluster_ammo_2  [2005]  Improved Cluster Ammo
+  cluster_ammo_3  [2025]  Advanced Cluster Ammo
+  cluster_ammo_4  [2045]  Hyper Advanced Cluster Ammo
+  cluster_ammo_5  [2065]  Ultra Advanced Cluster Ammo
+  laser_guided_ammo_1  [1985]  Early Laser Guided Ammo
+  laser_guided_ammo_2  [2005]  Improved Laser Guided Ammo
+  laser_guided_ammo_3  [2025]  Advanced Laser Guided Ammo
+  laser_guided_ammo_4  [2045]  Hyper Advanced Laser Guided Ammo
+  laser_guided_ammo_5  [2065]  Ultra Advanced Laser Guided Ammo
+  mine_ammo_1  [1965]  Early Mining Rocket
+  mine_ammo_2  [2005]  Improved Mining Rocket
+  mine_ammo_3  [2025]  Advanced Mining Rocket
+  mine_ammo_4  [2045]  Hyper Advanced Mining Rocket
+  mine_ammo_5  [2065]  Ultra Advanced Mining Rocket
+  heat_ammo_1  [1965]  Early HEAT Ammo
+  heat_ammo_2  [2005]  Improved HEAT Ammo
+  heat_ammo_3  [2025]  Advanced HEAT Ammo
+  heat_ammo_4  [2045]  Hyper Advanced HEAT Ammo
+  heat_ammo_5  [2065]  Ultra Advanced HEAT Ammo
+
+assault_gun
+  afv_assault_gun  [1965]  Early Cold War Assault Cannon
+  afv_assault_gun_2  [1985]  Late Cold War Assault Cannon
+  afv_assault_gun_3  [2015]  Modern Assault Cannon
+  afv_assault_gun_4  [2035]  Cutting-Edge Assault Cannon
+  afv_assault_gun_5  [2055]  Hyper Advanced Assault Cannon
+  afv_assault_gun_6  [2075]  Ultra Advanced Assault Cannon
+
+autocannon_ammo
+  proximity_fuze_autocannon_ammo_1  [1965]  1st Gen Anti-Aircraft Autocannon Ammo
+  proximity_fuze_autocannon_ammo_2  [1985]  2nd Gen Anti-Aircraft Autocannon Ammo
+  proximity_fuze_autocannon_ammo_3  [2005]  3rd Gen Anti-Aircraft Autocannon Ammo
+  proximity_fuze_autocannon_ammo_4  [2025]  4th Gen Anti-Aircraft Autocannon Ammo
+  proximity_fuze_autocannon_ammo_5  [2035]  5th Gen Anti-Aircraft Autocannon Ammo
+  proximity_fuze_autocannon_ammo_6  [2045]  6th Gen Anti-Aircraft Autocannon Ammo
+  proximity_fuze_autocannon_ammo_7  [2055]  7th Gen Anti-Aircraft Autocannon Ammo
+  proximity_fuze_autocannon_ammo_8  [2065]  8th Gen Anti-Aircraft Autocannon Ammo
+  proximity_fuze_autocannon_ammo_9  [2075]  9th Gen Anti-Aircraft Autocannon Ammo
+  mixed_autocannon_ammo_1  [1970]  1st Gen Mixed Autocannon Ammo
+  mixed_autocannon_ammo_2  [1985]  2nd Gen Mixed Autocannon Ammo
+  mixed_autocannon_ammo_3  [2005]  3rd Gen Mixed Autocannon Ammo
+  mixed_autocannon_ammo_4  [2025]  4th Gen Mixed Autocannon Ammo
+  mixed_autocannon_ammo_5  [2035]  5th Gen Mixed Autocannon Ammo
+  mixed_autocannon_ammo_6  [2045]  6th Gen Mixed Autocannon Ammo
+  mixed_autocannon_ammo_7  [2055]  7th Gen Mixed Autocannon Ammo
+  mixed_autocannon_ammo_8  [2065]  8th Gen Mixed Autocannon Ammo
+  mixed_autocannon_ammo_9  [2075]  9th Gen Mixed Autocannon Ammo
+  anti_armor_autocannon_ammo_1  [1970]  1st Gen Anti-Vehicle Autocannon Ammo
+  anti_armor_autocannon_ammo_2  [1985]  2nd Gen Anti-Vehicle Autocannon Ammo
+  anti_armor_autocannon_ammo_3  [2005]  3rd Gen Anti-Vehicle Autocannon Ammo
+  anti_armor_autocannon_ammo_4  [2025]  4th Gen Anti-Vehicle Autocannon Ammo
+  anti_armor_autocannon_ammo_5  [2035]  5th Gen Anti-Vehicle Autocannon Ammo
+  anti_armor_autocannon_ammo_6  [2045]  6th Gen Anti-Vehicle Autocannon Ammo
+  anti_armor_autocannon_ammo_7  [2055]  7th Gen Anti-Vehicle Autocannon Ammo
+  anti_armor_autocannon_ammo_8  [2065]  8th Gen Anti-Vehicle Autocannon Ammo
+  anti_armor_autocannon_ammo_9  [2075]  9th Gen Anti-Vehicle Autocannon Ammo
+  anti_infantry_autocannon_ammo_1  [1970]  1st Gen Anti-Infantry Autocannon Ammo
+  anti_infantry_autocannon_ammo_2  [1985]  2nd Gen Anti-Infantry Autocannon Ammo
+  anti_infantry_autocannon_ammo_3  [2005]  3rd Gen Anti-Infantry Autocannon Ammo
+  anti_infantry_autocannon_ammo_4  [2025]  4th Gen Anti-Infantry Autocannon Ammo
+  anti_infantry_autocannon_ammo_5  [2035]  5th Gen Anti-Infantry Autocannon Ammo
+  anti_infantry_autocannon_ammo_6  [2045]  6th Gen Anti-Infantry Autocannon Ammo
+  anti_infantry_autocannon_ammo_7  [2055]  7th Gen Anti-Infantry Autocannon Ammo
+  anti_infantry_autocannon_ammo_8  [2065]  8th Gen Anti-Infantry Autocannon Ammo
+  anti_infantry_autocannon_ammo_9  [2075]  9th Gen Anti-Infantry Autocannon Ammo
+
+autocannon_vehicle
+  small_autocannon  [1945]  Early Cold War Autocannon
+  small_autocannon_2  [1975]  Late Cold War Autocannon
+  small_autocannon_3  [2015]  Modern Autocannon
+  small_autocannon_4  [2035]  Cutting-Edge Autocannon
+  small_autocannon_5  [2055]  Hyper Advanced Autocannon
+  small_autocannon_6  [2075]  Ultra Advanced Autocannon
+  big_autocannon  [1965]  Early Cold War Heavy Autocannon
+  big_autocannon_2  [1985]  Late Cold War Heavy Autocannon
+  big_autocannon_3  [2015]  Modern Heavy Autocannon
+  big_autocannon_4  [2035]  Cutting-Edge Heavy Autocannon
+  big_autocannon_5  [2055]  Hyper Advanced Heavy Autocannon
+  big_autocannon_6  [2075]  Ultra Advanced Heavy Autocannon
+
+czech_diesel_engine_type
+  CZE_engine_7  [1995]  Tatra-815 V12 Turbo Engine
+  CZE_engine_8  [2010]  Tatra ISX15 Engine
+  CZE_engine_9  [2020]  High Voltage Tatra X12 Engine
+  CZE_engine_10  [2020]  Low Emission Tatra X12 Engine
+
+czech_electric_engine_type
+  CZE_el_engine  [2010]  Early Škoda Electric Engine
+  CZE_el_engine_2  [2020]  High Voltage Škoda Electric Engine
+
+czech_gasoline_engine_type
+  CZE_engine_1  [1985]  Škoda 1.8 R4 Engine
+  CZE_engine_2  [1995]  Škoda 2.8 V6 Engine
+  CZE_engine_3  [2005]  Škoda 2.0 TSI Engine
+  CZE_engine_4  [2005]  Škoda 2.0 TDI Engine
+  CZE_engine_5  [2015]  Škoda 2.5 R4 Engine
+  CZE_engine_6  [2015]  Škoda 2.5 TDI V6 Engine
+
+defensive_guns
+  defensive_light_machinegun  [1965]  Light Machinegun
+  defensive_heavy_machinegun  [1985]  Heavy Machinegun
+  defensive_minigun  [1985]  Minigun
+
+eh_walker_armament_category
+  event_horizon_walker_tank_module_amws_combat_system  [special project or start]  AMWS-21 Combat System
+  event_horizon_walker_tank_module_amws_24  [special project or start]  XAMWS-24 Advanced Multiple Weapon System
+  event_horizon_walker_tank_module_xciws2b  [special project or start]  XCIWS-2B Close In Weapon System
+  event_horizon_walker_tank_module_crb_halbart  [special project or start]  Type-77 Close Range Battle Halberd
+  event_horizon_walker_tank_module_type87_ass_cannon  [special project or start]  Type-87 Assault Cannon
+  event_horizon_walker_tank_module_ws16_ass_cannon  [special project or start]  WS-16 Assault Cannon
+  event_horizon_walker_tank_module_a97_ass_cannon  [special project or start]  A-97 Assault Cannon
+  event_horizon_walker_tank_module_support_type87_ass_cannon  [special project or start]  Type-87 Support Assault Cannon
+
+eh_walker_swords_category
+  event_horizon_walker_tank_module_bws3_great_sword  [special project or start]  BWS-3 Great Sword
+  event_horizon_walker_tank_module_type74_pb_blade  [special project or start]  Type-74 PB Blade
+  event_horizon_walker_tank_module_bws8  [special project or start]  BWS-8 Flugelberte
+
+gunship_layout
+  gunship_layout  [1965]  Gunship Layout
+
+gunship_transport_layout
+  gunship_transport_layout  [1965]  Assault Transport Layout
+
+heavy_transport_layout
+  heavy_unarmed_transport_layout  [special project or start]  Heavy Unarmed Transport Layout
+  heavy_armed_transport_layout  [special project or start]  Heavy Armed Transport Layout
+
+helicopter_active_defence_type
+  active_defence_system_gen3  [2035]  Helicopter APS Laser Hard-Kill
+  active_defence_system_gen4  [2055]  2nd Gen Helicopter APS Laser Hard-Kill
+  active_defence_system_gen5  [2075]  3rd Gen Helicopter APS Laser Hard-Kill
+
+helicopter_armor_type
+  helicopter_armor_gen1  [1965]  1st Generation Helicopter Armor
+  helicopter_armor_gen2  [1985]  2nd Generation Helicopter Armor
+  helicopter_armor_gen3  [2005]  3rd Generation Helicopter Armor
+
+helicopter_armor_type_light
+  light_helicopter_armor_gen1  [1965]  1st Generation Light Helicopter Armor
+  light_helicopter_armor_gen2  [1985]  2nd Generation Light Helicopter Armor
+  light_helicopter_armor_gen3  [2005]  3rd Generation Light Helicopter Armor
+
+helicopter_atgm_type
+  helicopter_atgm_gen1  [1965]  1st Generation ATGM
+  helicopter_atgm_gen2  [1985]  2nd Generation ATGM
+  helicopter_atgm_gen3  [2005]  3rd Generation ATGM
+  helicopter_atgm_gen4  [2015]  4th Generation ATGM
+  helicopter_atgm_gen5  [2035]  5th Generation ATGM
+
+helicopter_chassis_type
+  helicopter_light_chassis  [1965]  Light Helicopter Chassis
+  helicopter_medium_chassis  [1965]  Medium Helicopter Chassis
+  helicopter_heavy_chassis  [special project or start]  Heavy Helicopter Chassis
+
+helicopter_coaxial_engine_type
+  helicopter_coaxial_engine_gen1  [1965]  1st Gen Coaxial Engine
+  helicopter_coaxial_engine_gen2  [1985]  2nd Gen Coaxial Engine
+  helicopter_coaxial_engine_gen3  [2005]  3rd Gen Coaxial Engine
+  helicopter_coaxial_engine_gen4  [2015]  4th Gen Coaxial Engine
+  helicopter_coaxial_engine_gen5  [2035]  5th Gen Coaxial Engine
+  helicopter_coaxial_engine_gen6  [2055]  6th Gen Coaxial Engine
+  helicopter_coaxial_engine_gen7  [2075]  7th Gen Coaxial Engine
+
+helicopter_defence_type
+  flare_launchers  [1965]  IRCM Suite
+  active_defence_system_gen1  [2005]  MAWS
+  active_defence_system_gen2  [2015]  Advanced MAWS and DIRCM
+
+helicopter_drone_control_type_category
+  helicopter_module_drone_control_gen_1  [special project or start]  Drone Control Suite
+
+helicopter_em_lock_type
+  em_lock_detection_system_gen1  [1980]  Early RWR & Flares
+  em_lock_detection_system_gen2  [1995]  Integrated RWR & Dispensers
+  em_lock_detection_system_gen3  [2005]  Digital EWS Network
+  em_lock_detection_system_gen4  [2025]  Digital EWS Network
+  em_lock_detection_system_gen5  [2035]  Digital EWS Network
+
+helicopter_gun_pods_type
+  helicopter_gun_pod_gen1  [1965]  1st Generation Gun Pod
+  helicopter_gun_pod_gen2  [1985]  2nd Generation Gun Pod
+  helicopter_gun_pod_gen3  [2005]  3rd Generation Gun Pod
+  helicopter_gun_pod_gen4  [2015]  4th Generation Gun Pod
+  helicopter_gun_pod_gen5  [2035]  5th Generation Gun Pod
+  helicopter_gun_pod_gen6  [2055]  6th Generation Gun Pod
+  helicopter_gun_pod_gen7  [2075]  7th Generation Gun Pod
+
+helicopter_heavy_atgm_type
+  helicopter_heavy_atgm_gen1  [1965]  1st Generation Heavy ATGM
+  helicopter_heavy_atgm_gen2  [1985]  2nd Generation Heavy ATGM
+  helicopter_heavy_atgm_gen3  [2005]  3rd Generation Heavy ATGM
+  helicopter_heavy_atgm_gen4  [2015]  4th Generation Heavy ATGM
+  helicopter_heavy_atgm_gen5  [2035]  5th Generation Heavy ATGM
+  helicopter_heavy_atgm_gen6  [2055]  6th Generation Heavy ATGM
+  helicopter_heavy_atgm_gen7  [2075]  7th Generation Heavy ATGM
+
+helicopter_heavy_nose_gun
+  helicopter_heavy_nose_gun_gen1  [1965]  1st Generation 30mm Nose Gun
+  helicopter_heavy_nose_gun_gen2  [1985]  2nd Generation 30mm Nose Gun
+  helicopter_heavy_nose_gun_gen3  [2005]  3rd Generation 30mm Nose Gun
+  helicopter_railgun_nose_gun_gen1  [special project or start]  Railgun Nose Gun I
+  helicopter_railgun_nose_gun_gen2  [2035]  Railgun Nose Gun II
+  helicopter_railgun_nose_gun_gen3  [2055]  Railgun Nose Gun III
+  helicopter_railgun_nose_gun_gen4  [2075]  Railgun Nose Gun IV
+
+helicopter_hover_engine_type
+  helicopter_module_hover_engine_gen1  [special project or start]  Hover Engine I
+  helicopter_module_hover_engine_gen2  [2035]  Hover Engine II
+  helicopter_module_hover_engine_gen3  [2055]  Hover Engine III
+  helicopter_module_hover_engine_gen4  [2075]  Hover Engine IV
+
+helicopter_light_nose_gun
+  helicopter_light_nose_gun_gen1  [1965]  1st Generation 12.7mm Nose Gun
+  helicopter_light_nose_gun_gen2  [1985]  2nd Generation 12.7mm Nose Gun
+  helicopter_light_nose_gun_gen3  [2005]  3rd Generation 12.7mm Nose Gun
+
+helicopter_mast_mounted_camera
+  mast_mounted_camera  [1985]  Mast Mounted Camera
+
+helicopter_mast_mounted_radar
+  mast_mounted_radar  [2005]  Mast Mounted Radar
+
+helicopter_medium_nose_gun
+  helicopter_medium_nose_gun_gen1  [1965]  1st Generation 20mm Nose Gun
+  helicopter_medium_nose_gun_gen2  [1985]  2nd Generation 20mm Nose Gun
+  helicopter_medium_nose_gun_gen3  [2005]  3rd Generation 20mm Nose Gun
+
+helicopter_multiple_atgm_type
+  helicopter_multiple_atgm_gen1  [1965]  Quadruple 1st Generation ATGM
+  helicopter_multiple_atgm_gen2  [1985]  Quadruple 2nd Generation ATGM
+  helicopter_multiple_atgm_gen3  [2005]  Quadruple 3rd Generation ATGM
+  helicopter_multiple_atgm_gen4  [2015]  Quadruple 4th Generation ATGM
+  helicopter_multiple_atgm_gen5  [2035]  Quadruple 5th Generation ATGM
+  helicopter_multiple_atgm_gen6  [2055]  Quadruple 6th Generation ATGM
+  helicopter_multiple_atgm_gen7  [2075]  Quadruple 7th Generation ATGM
+
+helicopter_piston_engine_type
+  helicopter_piston_engine_gen1  [1965]  1st Generation Piston Engines
+  helicopter_piston_engine_gen2  [1985]  2nd Generation Piston Engines
+  helicopter_piston_engine_gen3  [2005]  3rd Generation Piston Engines
+  helicopter_piston_engine_gen4  [2015]  4th Generation Piston Engines
+  helicopter_piston_engine_gen5  [2035]  5th Generation Piston Engines
+  helicopter_piston_engine_gen6  [2055]  6th Generation Piston Engines
+  helicopter_piston_engine_gen7  [2075]  7th Generation Piston Engines
+
+helicopter_rockets_type
+  helicopter_rocket_pod_gen1  [1965]  1st Generation Rocket Pods
+  helicopter_rocket_pod_gen2  [1985]  2nd Generation Rocket Pods
+  helicopter_rocket_pod_gen3  [2005]  3rd Generation Rocket Pods
+  helicopter_rocket_pod_gen4  [2015]  4th Generation Rocket Pods
+  helicopter_rocket_pod_gen5  [2035]  5th Generation Rocket Pods
+  helicopter_rocket_pod_gen6  [2055]  6th Generation Rocket Pods
+  helicopter_rocket_pod_gen7  [2075]  7th Generation Rocket Pods
+
+helicopter_sensor_and_avionics_type
+  sensors_and_avionics_gen_1  [1955]  1st Generation Sensors and Avionics
+  sensors_and_avionics_gen_2  [1980]  2nd Generation Sensors and Avionics
+  sensors_and_avionics_gen_3  [1995]  3rd Generation Sensors and Avionics
+  sensors_and_avionics_gen_4  [2005]  4th Generation Sensors and Avionics
+  sensors_and_avionics_gen_5  [2025]  5th Generation Sensors and Avionics
+  sensors_and_avionics_gen_6  [2035]  6th Generation Sensors and Avionics
+
+helicopter_stealth_module
+  stealth_modification_gen1  [2005]  1st Generation Stealth Modification
+  stealth_modification_gen2  [2025]  2nd Generation Stealth Modification
+  stealth_modification_gen3  [2045]  3rd Generation Stealth Modification
+  stealth_modification_gen4  [2065]  4th Generation Stealth Modification
+  stealth_modification_gen5  [2085]  5th Generation Stealth Modification
+
+helicopter_turbine_engine_type
+  helicopter_turbine_engine_gen1  [1965]  1st Generation Turbine Engines
+  helicopter_turbine_engine_gen2  [1985]  2nd Generation Turbine Engines
+  helicopter_turbine_engine_gen3  [2005]  3rd Generation Turbine Engines
+  helicopter_turbine_engine_gen4  [2015]  4th Generation Turbine Engines
+  helicopter_turbine_engine_gen5  [2035]  5th Generation Turbine Engines
+  helicopter_turbine_engine_gen6  [2055]  6th Generation Turbine Engines
+  helicopter_turbine_engine_gen7  [2075]  7th Generation Turbine Engines
+
+helicopter_twin_engine_type
+  helicopter_twin_engine_gen1  [1965]  1st Gen Twin Engine
+  helicopter_twin_engine_gen2  [1985]  2nd Gen Twin Engine
+  helicopter_twin_engine_gen3  [2005]  3rd Gen Twin Engine
+  helicopter_twin_engine_gen4  [2015]  4th Gen Twin Engine
+  helicopter_twin_engine_gen5  [2035]  5th Gen Twin Engine
+  helicopter_twin_engine_gen6  [2055]  6th Gen Twin Engine
+  helicopter_twin_engine_gen7  [2075]  7th Gen Twin Engine
+
+helicopter_wing_armament
+  helicopter_aa_missile_gen1  [1965]  1st Generation Air to Air Missiles
+  helicopter_aa_missile_gen2  [1990]  2nd Generation Air to Air Missiles
+  helicopter_aa_missile_gen3  [2020]  3rd Generation Air to Air Missiles
+  helicopter_aa_missile_gen4  [2040]  4th Generation Air to Air Missiles
+  helicopter_aa_missile_gen5  [2060]  5th Generation Air to Air Missiles
+  helicopter_aa_missile_gen6  [2080]  6th Generation Air to Air Missiles
+  helicopter_drones_gen1  [2005]  1st Generation Helicopter Drones
+  helicopter_drones_gen2  [2015]  2nd Generation Helicopter Drones
+  helicopter_drones_gen3  [2035]  3rd Generation Helicopter Drones
+  helicopter_drones_gen4  [2055]  4th Generation Helicopter Drones
+  helicopter_drones_gen5  [2075]  5th Generation Helicopter Drones
+
+ifv_turret_type
+  ifv_no_turret  [special project or start]  ifv_no_turret
+  ifv_soviet_turret  [special project or start]  ifv_soviet_turret
+  ifv_oscillating_turret  [special project or start]  ifv_oscillating_turret
+  ifv_unmanned_turret  [special project or start]  ifv_unmanned_turret
+
+light_afv_apc_main_armament
+  afv_machine_gun  [1965]  Post-WW2 HMG
+  afv_machine_gun_2  [1975]  Cold War HMG
+  afv_machine_gun_3  [1995]  Modern HMG
+  afv_machine_gun_4  [2020]  Future HMG
+  bush_tank_mg  [1965]  Tank Machine Gun
+
+light_afv_armor_type
+  afv_alum_armor_gen1  [1965]  Aluminium Armor
+  afv_alum_armor_gen2  [1995]  Improved Aluminium Armour
+  afv_alum_armor_gen3  [2020]  Advanced Aluminium Armour
+
+light_afv_coax_gun
+  afv_coax_autocannon  [1945]  Early Cold War Coax Autocannon
+  afv_coax_autocannon_2  [1975]  Late Cold War Coax Autocannon
+  afv_coax_autocannon_3  [2015]  Modern Coax Autocannon
+  afv_coax_autocannon_4  [2035]  Cutting-Edge Coax Autocannon
+  afv_coax_autocannon_5  [2055]  Hyper Advanced Coax Autocannon
+  afv_coax_autocannon_6  [2075]  Ultra Advanced Coax Autocannon
+
+light_afv_coax_mg
+  afv_coax_machine_gun  [1965]  Early Cold War Coax MG
+  afv_coax_machine_gun_2  [1975]  Late Cold War Coax MG
+  afv_coax_machine_gun_3  [1995]  Modern Coax MG
+  afv_coax_machine_gun_4  [2020]  Future Coax MG
+
+light_afv_heavy_armor_type
+  afv_composite_armor_gen1  [1965]  Early Cold War Light Composite Armour
+  afv_composite_armor_gen2  [1985]  Cold War Light Composite Armour
+  afv_composite_armor_gen3  [2005]  Modern Light Composite Armour
+  afv_composite_armor_gen4  [2035]  Advanced Light Composite Armour
+  afv_composite_armor_gen5  [2055]  Hyper Advanced Light Composite Armour
+  afv_composite_armor_gen6  [2075]  Ultra Advanced Light Composite Armour
+
+light_gunship_layout
+  light_gunship_layout  [1965]  Light Gunship Layout
+
+machine_gun_ammo
+  machine_gun_ammo_1  [1970]  1st Gen Machine Gun Ammo
+  machine_gun_ammo_2  [1985]  2nd Gen Machine Gun Ammo
+  machine_gun_ammo_3  [2005]  3rd Gen Machine Gun Ammo
+  machine_gun_ammo_4  [2025]  4th Gen Machine Gun Ammo
+  machine_gun_ammo_5  [2035]  5th Gen Machine Gun Ammo
+  machine_gun_ammo_6  [2045]  6th Gen Machine Gun Ammo
+  machine_gun_ammo_7  [2055]  7th Gen Machine Gun Ammo
+  machine_gun_ammo_8  [2065]  8th Gen Machine Gun Ammo
+  machine_gun_ammo_9  [2075]  9th Gen Machine Gun Ammo
+
+main_gun_ammo
+  mixed_main_ammo_1  [1970]  1st Gen Mixed Cannon Ammo
+  mixed_main_ammo_2  [1985]  2nd Gen Mixed Cannon Ammo
+  mixed_main_ammo_3  [2005]  3rd Gen Mixed Cannon Ammo
+  mixed_main_ammo_4  [2025]  4th Gen Mixed Cannon Ammo
+  mixed_main_ammo_5  [2035]  5th Gen Mixed Cannon Ammo
+  mixed_main_ammo_6  [2045]  6th Gen Mixed Cannon Ammo
+  mixed_main_ammo_7  [2055]  7th Gen Mixed Cannon Ammo
+  mixed_main_ammo_8  [2065]  8th Gen Mixed Cannon Ammo
+  mixed_main_ammo_9  [2075]  9th Gen Mixed Cannon Ammo
+  anti_infantry_main_ammo_1  [1970]  1st Gen Anti-Infantry Cannon Ammo
+  anti_infantry_main_ammo_2  [1985]  2nd Gen Anti-Infantry Cannon Ammo
+  anti_infantry_main_ammo_3  [2005]  3rd Gen Anti-Infantry Cannon Ammo
+  anti_infantry_main_ammo_4  [2025]  4th Gen Anti-Infantry Cannon Ammo
+  anti_infantry_main_ammo_5  [2035]  5th Gen Anti-Infantry Cannon Ammo
+  anti_infantry_main_ammo_6  [2045]  6th Gen Anti-Infantry Cannon Ammo
+  anti_infantry_main_ammo_7  [2055]  7th Gen Anti-Infantry Cannon Ammo
+  anti_infantry_main_ammo_8  [2065]  8th Gen Anti-Infantry Cannon Ammo
+  anti_infantry_main_ammo_9  [2075]  9th Gen Anti-Infantry Cannon Ammo
+  anti_armor_main_ammo_1  [1970]  1st Gen Anti-Vehicle Cannon Ammo
+  anti_armor_main_ammo_2  [1985]  2nd Gen Anti-Vehicle Cannon Ammo
+  anti_armor_main_ammo_3  [2005]  3rd Gen Anti-Vehicle Cannon Ammo
+  anti_armor_main_ammo_4  [2025]  4th Gen Anti-Vehicle Cannon Ammo
+  anti_armor_main_ammo_5  [2035]  5th Gen Anti-Vehicle Cannon Ammo
+  anti_armor_main_ammo_6  [2045]  6th Gen Anti-Vehicle Cannon Ammo
+  anti_armor_main_ammo_7  [2055]  7th Gen Anti-Vehicle Cannon Ammo
+  anti_armor_main_ammo_8  [2065]  8th Gen Anti-Vehicle Cannon Ammo
+  anti_armor_main_ammo_9  [2075]  9th Gen Anti-Vehicle Cannon Ammo
+
+medium_gun_conversion_type
+  direct_fire_conversion_medium  [1965]  Direct Fire Module
+  gun_barrel_conversion  [1965]  Gun Barrel
+  mortar_barrel_conversion  [1965]  Heavy Mortar Barrel
+  twin_mortar_barrel_conversion  [special project or start]  Automatic Twin Mortar Barrel
+
+medium_gun_feature_module
+  burst_fire_gun_medium_gen1  [1985]  Early Burst Fire Mode
+  burst_fire_gun_medium_gen2  [2005]  Improved Burst Fire Mode
+  burst_fire_gun_medium_gen3  [2025]  Advanced Burst Fire Mode
+  burst_fire_gun_medium_gen4  [2045]  Hyper Advanced Burst Fire Mode
+  burst_fire_gun_medium_gen5  [2065]  Ultra Advanced Burst Fire Mode
+  multiple_rounds_medium_gen1  [2010]  Early Multiple Impact Mode
+  multiple_rounds_medium_gen2  [2030]  Improved Multiple Impact Mode
+  multiple_rounds_medium_gen3  [2045]  Advanced Multiple Impact Mode
+  multiple_rounds_medium_gen4  [2065]  Hyper Advanced Multiple Impact Mode
+
+medium_rocket_conversion_type
+  thermobaric_ammo_conversion  [1965]  Thermobaric Ammo
+  double_caliber_ammo_conversion  [1965]  Multi-Caliber Rockets
+
+missile_launcher_systems
+  missile_launcher_system  [1965]  SAM Launcher
+
+module_anti_ship_drone_torpedoes_category
+  module_anti_ship_drone_torpedoes_1  [special project or start]  Anti-Ship Drone Torpedoes I
+  module_anti_ship_drone_torpedoes_2  [2020]  Anti-Ship Drone Torpedoes II
+  module_anti_ship_drone_torpedoes_3  [2030]  Anti-Ship Drone Torpedoes III
+  module_naval_anti_ship_drone_torpedoes_4  [2040]  Networked Torpedo IV
+  module_naval_anti_ship_drone_torpedoes_5  [2055]  Networked Torpedo V
+  module_naval_anti_ship_drone_torpedoes_6  [2070]  Networked Torpedo VI
+
+module_anti_ship_nuclear_torpedoes_category
+  module_naval_anti_ship_nuclear_torpedo_1  [special project or start]  Nuclear Anti-Ship Torpedo I
+  module_naval_anti_ship_nuclear_torpedo_2  [2020]  Nuclear Anti-Ship Torpedo II
+  module_naval_anti_ship_nuclear_torpedo_3  [2035]  Nuclear Anti-Ship Torpedo III
+  module_naval_anti_ship_nuclear_torpedo_4  [2050]  Nuclear Anti-Ship Torpedo IV
+  module_naval_anti_ship_nuclear_torpedo_5  [2065]  Nuclear Anti-Ship Torpedo V
+
+module_anti_ship_torpedoes_category
+  module_anti_ship_torpedoes_1  [1975]  Dual-Purpose Torpedoes I
+  module_anti_ship_torpedoes_2  [1990]  Dual-Purpose Torpedoes II
+  module_anti_ship_torpedoes_3  [2010]  Dual-Purpose Torpedoes III
+  module_anti_ship_torpedoes_4  [2020]  Dual-Purpose Torpedoes IV
+  module_anti_ship_torpedoes_5  [2035]  Dual-Purpose Torpedoes V
+  module_anti_ship_torpedoes_6  [2045]  Dual-Purpose Torpedoes VI
+  module_anti_ship_torpedoes_7  [2060]  Dual-Purpose Torpedoes VII
+  module_anti_ship_torpedoes_8  [2075]  Dual-Purpose Torpedoes VIII
+
+module_anti_submarine_mortar_category
+  module_anti_submarine_mortar  [1965]  Anti-Submarine Mortar
+
+module_capital_fire_control_system_category
+  module_capital_analog_fire_control  [1965]  Analog Fire Control System
+  module_capital_digital_integrated_fire_control  [1990]  Digital Integrated Fire Control System
+  module_capital_advanced_integrated_missile_radar_control  [2015]  Advanced Integrated Missile Radar Control
+  module_capital_futuristic_integrated_missile_radar_control  [special project or start]  Futuristic Combat Information Systems
+  module_capital_futuristic_integrated_missile_radar_control2  [2055]  Hyper Advanced Combat Information Systems
+  module_capital_futuristic_integrated_missile_radar_control3  [2070]  Ultra Advanced Combat Information Systems
+
+module_corvette_drone_control_category
+  module_naval_corvette_drone_control  [special project or start]  Autonomous Corvette Control
+
+module_drone_radar_category
+  module_naval_recon_drone_1  [special project or start]  Naval Recon Drone I
+  module_naval_recon_drone_2  [2015]  Naval Recon Drone II
+  module_naval_recon_drone_3  [2025]  Naval Recon Drone III
+  module_naval_recon_drone_4  [2035]  Naval Recon Drone IV
+  module_naval_recon_drone_5  [2045]  Naval Recon Drone V
+  module_naval_recon_drone_6  [2055]  Naval Recon Drone VI
+  module_naval_recon_drone_7  [2065]  Naval Recon Drone VII
+  module_naval_recon_drone_8  [2075]  Naval Recon Drone VIII
+
+module_esm_category
+  module_esm_1  [1995]  ESM I
+  module_esm_2  [2020]  ESM II
+  module_esm_3  [2045]  ESM III
+  module_esm_4  [2060]  ESM IV
+  module_esm_5  [2075]  ESM V
+
+module_fire_control_system_category
+  module_analog_fire_control  [1965]  Analog Fire Control System
+  module_digital_integrated_fire_control  [1990]  Digital Integrated Fire Control System
+  module_advanced_integrated_missile_radar_control  [2015]  Advanced Integrated Missile Radar Control
+  module_futuristic_integrated_missile_radar_control1  [2040]  Futuristic Combat Information Systems
+  module_futuristic_integrated_missile_radar_control2  [2055]  Hyper Advanced Combat Information Systems
+  module_futuristic_integrated_missile_radar_control3  [2070]  Ultra Advanced Combat Information Systems
+
+module_flight_decks_category
+  module_flight_deck_1  [1945]  Light Aircraft Carrier Deck (10)
+  module_flight_deck_2  [1945]  Light Aircraft Carrier Deck II (20)
+  module_flight_deck_3  [1945]  Medium Aircraft Carrier Deck (30)
+  module_flight_deck_4  [1945]  Medium Aircraft Carrier Deck II (40)
+  module_flight_deck_5  [1945]  Large Aircraft Carrier Deck (50)
+  module_flight_deck_6  [1945]  Large Aircraft Carrier Deck II (60)
+  module_flight_deck_7  [2053]  Super Aircraft Carrier Deck (70)
+  module_flight_deck_8  [2053]  Super Aircraft Carrier Deck II (80)
+  module_flight_deck_9  [2053]  Advanced Aircraft Super Carrier Deck (90)
+  module_flight_deck_10  [2053]  Advanced Aircraft Super Carrier Deck II (100)
+  module_flight_deck_future_1  [special project or start]  Hyper Aircraft Carrier Deck (110)
+  module_flight_deck_future_2  [special project or start]  Hyper Aircraft Carrier Deck II (120)
+  module_flight_deck_future_3  [special project or start]  Ultra Aircraft Carrier Deck (130)
+  module_flight_deck_future_4  [special project or start]  Ultra Aircraft Carrier Deck II (140)
+  module_flight_deck_future_5  [special project or start]  Behemoth Aircraft Carrier Deck (150)
+
+module_fuel_tanks_category
+  module_fuel_tank  [1945]  Fuel Tanks
+
+module_gun_battery_category
+  module_76mm_battery  [1945]  76mm Battery
+  module_100mm_battery  [1945]  100mm Battery
+  module_127mm_battery  [1945]  127mm Battery
+  module_152mm_battery  [1945]  152mm Battery
+
+module_heavy_frigate_upgrade_category
+  module_heavy_frigate_upgrade_package  [special project or start]  Heavy Frigate Upgrade Package
+
+module_heavy_guns_category
+  module_heavy_guns_1  [1945]  Heavy Guns I
+  module_heavy_guns_2  [1975]  Heavy Guns II
+  module_heavy_guns_3  [2000]  Heavy Guns III
+
+module_helipads_category
+  module_helipads_1  [1965]  Helipads I
+  module_helipads_2  [1985]  Helipads II
+  module_helipads_3  [2005]  Helipads III
+  module_helipads_4  [2053]  Helipads IV
+
+module_light_flight_decks_category
+  module_light_flight_deck_1  [1945]  Amphibious Transport Dock
+  module_light_flight_deck_2  [1945]  Multipurpose Helicopter Assault
+  module_light_flight_deck_3  [1945]  Landing Helicopter Assault
+  module_light_flight_deck_future_1  [special project or start]  Advanced Helicopter Assault
+  module_light_flight_deck_future_2  [special project or start]  Hyper Advanced Helicopter Assault
+
+module_light_guns_category
+  module_76mm_gun_1  [1975]  76mm Early Rapid Fire
+  module_76mm_gun_2  [2000]  76mm Rapid Fire
+  module_76mm_gun_3  [2025]  76mm Rapid Fire - Guided Ammo
+  module_76mm_gun_4  [2045]  76mm Ultra Rapid Fire - Guided Ammo
+  module_76mm_gun_5  [2060]  76mm Ultra Rapid Fire - Advanced Guided Ammo
+  module_76mm_gun_6  [2075]  76mm Ultra Rapid Fire - Cutting-edge Guided Ammo
+  module_127mm_guns_1  [1975]  127mm I
+  module_127mm_guns_2  [2000]  127mm II
+  module_127mm_guns_3  [2025]  127mm III
+  module_127mm_guns_4  [2045]  127mm IV
+  module_127mm_guns_5  [2060]  127mm V
+  module_127mm_guns_6  [2075]  127mm VI
+
+module_light_helipad_category
+  module_light_helipad_1  [1965]  Light Helipad I
+  module_light_helipad_2  [2005]  Light Helipad II
+  module_light_helipad_3  [2053]  Light Helipad III
+
+module_light_surface_power_source_category
+  module_light_surface_diesel_power_1  [1965]  Light Diesel Powered Engine I
+  module_light_surface_diesel_power_2  [1990]  Light Diesel Powered Engine II
+  module_light_surface_diesel_power_3  [2015]  Light Diesel Powered Engine III
+  module_light_surface_diesel_power_4  [2040]  Light Diesel Powered Engine IV
+  module_light_surface_diesel_power_5  [2060]  Light Diesel Powered Engine V
+  module_light_surface_jet_turbine_power  [1965]  Light Jet Turbine Engine
+  module_light_surface_jet_turbine_power2  [1990]  Advanced Light Jet Turbine Engine
+  module_light_surface_jet_turbine_power3  [2015]  Futuristic Light Jet Turbine Engine
+  module_light_surface_jet_turbine_power4  [2040]  Light Jet Turbine Engine IV
+  module_light_surface_jet_turbine_power5  [2060]  Light Jet Turbine Engine V
+  module_light_surface_jet_turbine_power6  [2080]  Light Jet Turbine Engine VI
+  module_light_surface_early_reactor_power  [2015]  Early Light Reactor
+  module_light_surface_mod_reactor_power  [2040]  Modern Light Reactor
+  module_light_surface_fut_reactor_power  [2060]  Cutting-Edge Light Reactor
+  module_light_surface_fut_reactor_power2  [2080]  Hyper Advanced Light Reactor
+
+module_mineclearing_category
+  module_mineclearing  [1965]  Mineclearer
+  module_naval_mineclearing_drone  [special project or start]  Mineclearing Drone
+
+module_minelaying_category
+  module_minelaying  [1965]  Minelayer
+
+module_missile_ammo_air_defense_category
+  module_naval_ammo_air_defense_1  [1975]  Air-Defense Missile Load I
+  module_naval_ammo_air_defense_2  [1985]  Air-Defense Missile Load II
+  module_naval_ammo_air_defense_3  [2000]  Air-Defense Missile Load III
+  module_naval_ammo_air_defense_4  [2015]  Air-Defense Missile Load IV
+  module_naval_ammo_air_defense_5  [2030]  Air-Defense Missile Load V
+  module_naval_ammo_air_defense_6  [2045]  Air-Defense Missile Load VI
+  module_naval_ammo_air_defense_7  [2060]  Air-Defense Missile Load VII
+  module_naval_ammo_air_defense_8  [2075]  Air-Defense Missile Load VIII
+
+module_missile_ammo_anti_ship_air_defense_category
+  module_naval_ammo_anti_ship_air_defense_1  [1975]  Anti-Ship / Air-Defense Missile Load I
+
+module_missile_ammo_anti_ship_category
+  module_naval_ammo_anti_ship_1  [1975]  Anti-Ship Missile Load I
+  module_naval_ammo_anti_ship_2  [1985]  Anti-Ship Missile Load II
+  module_naval_ammo_anti_ship_3  [2000]  Anti-Ship Missile Load III
+  module_naval_ammo_anti_ship_4  [2015]  Anti-Ship Missile Load IV
+  module_naval_ammo_anti_ship_5  [2030]  Anti-Ship Missile Load V
+  module_naval_ammo_anti_ship_6  [2045]  Anti-Ship Missile Load VI
+  module_naval_ammo_anti_ship_7  [2060]  Anti-Ship Missile Load VII
+  module_naval_ammo_anti_ship_8  [2075]  Anti-Ship Missile Load VIII
+
+module_missile_ammo_asw_category
+  module_naval_ammo_asw_1  [1975]  ASW Missile Load I
+  module_naval_ammo_asw_2  [1985]  ASW Missile Load II
+  module_naval_ammo_asw_3  [2000]  ASW Missile Load III
+  module_naval_ammo_asw_4  [2015]  ASW Missile Load IV
+  module_naval_ammo_asw_5  [2030]  ASW Missile Load V
+  module_naval_ammo_asw_6  [2045]  ASW Missile Load VI
+  module_naval_ammo_asw_7  [2060]  ASW Missile Load VII
+  module_naval_ammo_asw_8  [2075]  ASW Missile Load VIII
+
+module_missile_ammo_balanced_category
+  module_naval_ammo_balanced_1  [1975]  Balanced Missile Load I
+  module_naval_ammo_balanced_2  [1985]  Balanced Missile Load II
+  module_naval_ammo_balanced_3  [2000]  Balanced Missile Load III
+  module_naval_ammo_balanced_4  [2015]  Balanced Missile Load IV
+  module_naval_ammo_balanced_5  [2030]  Balanced Missile Load V
+  module_naval_ammo_balanced_6  [2045]  Balanced Missile Load VI
+  module_naval_ammo_balanced_7  [2060]  Balanced Missile Load VII
+  module_naval_ammo_balanced_8  [2075]  Balanced Missile Load VIII
+
+module_missile_ammo_drone_swarm_category
+  module_naval_ammo_drone_swarm_1  [special project or start]  Drone Swarm Load I
+  module_naval_ammo_drone_swarm_2  [2015]  Drone Swarm Load II
+  module_naval_ammo_drone_swarm_3  [2035]  Drone Swarm Load III
+  module_naval_ammo_drone_swarm_4  [2055]  Drone Swarm Load IV
+  module_naval_ammo_drone_swarm_5  [2075]  Drone Swarm Load V
+
+module_missile_ammo_land_attack_category
+  module_naval_ammo_land_attack_1  [1975]  Land-Attack Missile Load I
+  module_naval_ammo_land_attack_2  [2000]  Land-Attack Missile Load II
+  module_naval_ammo_land_attack_3  [2015]  Land-Attack Missile Load III
+  module_naval_ammo_land_attack_4  [2030]  Land-Attack Missile Load IV
+  module_naval_ammo_land_attack_5  [2045]  Land-Attack Missile Load V
+  module_naval_ammo_land_attack_6  [2060]  Land-Attack Missile Load VI
+  module_naval_ammo_land_attack_7  [2075]  Land-Attack Missile Load VII
+  module_naval_ammo_land_attack_8  [2075]  Land-Attack Missile Load VIII
+
+module_naval_adl_category
+  module_naval_adl_1  [special project or start]  Point Defense Laser I
+  module_naval_adl_2  [2030]  Point Defense Laser II
+  module_naval_adl_3  [2045]  Point Defense Laser III
+  module_naval_adl_4  [2060]  Point Defense Laser IV
+  module_naval_adl_5  [2075]  Point Defense Laser V
+
+module_nuclear_torpedoes_category
+  module_naval_asw_nuclear_torpedoes_1  [special project or start]  Nuclear ASW Torpedoes I
+  module_naval_asw_nuclear_torpedoes_2  [2020]  Nuclear ASW Torpedoes II
+  module_naval_asw_nuclear_torpedoes_3  [2035]  Nuclear ASW Torpedoes III
+  module_naval_asw_nuclear_torpedoes_4  [2050]  Nuclear ASW Torpedoes IV
+  module_naval_asw_nuclear_torpedoes_5  [2065]  Nuclear ASW Torpedoes V
+
+module_patrol_boat_drone_control_category
+  module_naval_patrol_boat_drone_control  [special project or start]  Autonomous Patrol Craft Control
+
+module_point_defense_system_category
+  module_chain_gun  [1970]  Chain Guns I
+  module_ciws_1  [1975]  CIWS I
+  module_ciws_2  [1990]  CIWS II
+  module_ciws_3  [2005]  CIWS III
+  module_ciws_4  [2020]  CIWS IV
+  module_ciws_5  [2035]  CIWS V
+  module_ciws_6  [2045]  CIWS VI
+  module_ciws_7  [2060]  CIWS VII
+  module_ciws_8  [2075]  CIWS VIII
+  module_ram_1  [1975]  RAM I
+  module_ram_2  [1985]  RAM II
+  module_ram_3  [2000]  RAM III
+  module_ram_4  [2015]  RAM IV
+  module_ram_5  [2030]  RAM V
+  module_ram_6  [2045]  RAM VI
+  module_ram_7  [2060]  RAM VII
+  module_ram_8  [2075]  RAM VIII
+
+module_radar_category
+  module_radar_1  [1965]  Radar I
+  module_radar_2  [1980]  Radar II
+  module_radar_3  [1995]  Radar III
+  module_radar_4  [2005]  Radar IV
+  module_radar_5  [2020]  Radar V
+  module_radar_6  [2035]  Radar VI
+  module_radar_7  [2045]  Radar VII
+  module_radar_8  [2060]  Radar VIII
+  module_radar_9  [2075]  Radar IX
+
+module_radar_jammer_category
+  module_naval_radar_jammer_1  [special project or start]  Naval Radar Jammer I
+  module_naval_radar_jammer_2  [2005]  Naval Radar Jammer II
+  module_naval_radar_jammer_3  [2020]  Naval Radar Jammer III
+  module_naval_radar_jammer_4  [2035]  Naval Radar Jammer IV
+  module_naval_radar_jammer_5  [2050]  Naval Radar Jammer V
+  module_naval_radar_jammer_6  [2065]  Naval Radar Jammer VI
+
+module_railgun_battery_category
+  module_naval_railgun_battery_1  [special project or start]  Railgun Battery I
+  module_naval_railgun_battery_2  [2030]  Railgun Battery II
+  module_naval_railgun_battery_3  [2045]  Railgun Battery III
+  module_naval_railgun_battery_4  [2065]  Railgun Battery IV
+
+module_railguns_category
+  module_railgun_1  [2015]  Railguns I
+  module_railgun_2  [2025]  Railguns II
+  module_railgun_3  [2035]  Railguns III
+  module_railgun_4  [2045]  Railguns IV
+  module_railgun_5  [2060]  Railguns V
+  module_railgun_6  [2075]  Railguns VI
+
+module_screen_fire_control_system_category
+  module_screen_analog_fire_control  [1965]  Analog Fire Control System
+  module_screen_digital_integrated_fire_control  [1990]  Digital Integrated Fire Control System
+  module_screen_advanced_integrated_missile_radar_control  [2015]  Advanced Integrated Missile Radar Control
+  module_screen_futuristic_integrated_missile_radar_control1  [2040]  Futuristic Combat Information Systems
+  module_screen_futuristic_integrated_missile_radar_control2  [2055]  Hyper Advanced Combat Information Systems
+  module_screen_futuristic_integrated_missile_radar_control3  [2070]  Ultra Advanced Combat Information Systems
+
+module_sonar_category
+  module_sonar_1  [1965]  Sonar I
+  module_sonar_2  [1980]  Sonar II
+  module_sonar_3  [1995]  Sonar III
+  module_sonar_4  [2005]  Sonar IV
+  module_sonar_5  [2020]  Sonar V
+  module_sonar_6  [2035]  Sonar VI
+  module_sonar_7  [2045]  Sonar VII
+  module_sonar_8  [2060]  Sonar VIII
+  module_sonar_9  [2075]  Sonar IX
+
+module_sub_esm_category
+  module_sub_esm_1  [1995]  ESM I
+  module_sub_esm_2  [2020]  ESM II
+  module_sub_esm_3  [2045]  ESM III
+  module_sub_esm_4  [2060]  ESM IV
+  module_sub_esm_5  [2075]  ESM V
+
+module_sub_missile_ammo_anti_ship_category
+  module_naval_sub_ammo_anti_ship_1  [1975]  Submarine Anti-Ship Missile Load I
+  module_naval_sub_ammo_anti_ship_2  [1985]  Submarine Anti-Ship Missile Load II
+  module_naval_sub_ammo_anti_ship_3  [2000]  Submarine Anti-Ship Missile Load III
+  module_naval_sub_ammo_anti_ship_4  [2015]  Submarine Anti-Ship Missile Load IV
+  module_naval_sub_ammo_anti_ship_5  [2030]  Submarine Anti-Ship Missile Load V
+  module_naval_sub_ammo_anti_ship_6  [2045]  Submarine Anti-Ship Missile Load VI
+  module_naval_sub_ammo_anti_ship_7  [2060]  Submarine Anti-Ship Missile Load VII
+  module_naval_sub_ammo_anti_ship_8  [2075]  Submarine Anti-Ship Missile Load VIII
+
+module_sub_missile_ammo_land_attack_category
+  module_naval_sub_ammo_land_attack_1  [1975]  Submarine Land-Attack Missile Load I
+  module_naval_sub_ammo_land_attack_2  [2000]  Submarine Land-Attack Missile Load II
+  module_naval_sub_ammo_land_attack_3  [2015]  Submarine Land-Attack Missile Load III
+  module_naval_sub_ammo_land_attack_4  [2030]  Submarine Land-Attack Missile Load IV
+  module_naval_sub_ammo_land_attack_5  [2045]  Submarine Land-Attack Missile Load V
+  module_naval_sub_ammo_land_attack_6  [2060]  Submarine Land-Attack Missile Load VI
+  module_naval_sub_ammo_land_attack_7  [2075]  Submarine Land-Attack Missile Load VII
+  module_naval_sub_ammo_land_attack_8  [2075]  Submarine Land-Attack Missile Load VIII
+
+module_sub_power_source_category
+  module_sub_diesel_electric_power  [1945]  Diesel Electric Power 1
+  module_sub_diesel_electric_power2  [1965]  Diesel Electric Power 2
+  module_sub_diesel_electric_power3  [1990]  Diesel Electric Power 3
+  module_sub_diesel_electric_power4  [2015]  Diesel Electric Power 4
+  module_sub_diesel_electric_power5  [2040]  Diesel Electric Power 5
+  module_sub_diesel_electric_power6  [2055]  Diesel Electric Power 6
+  module_sub_diesel_electric_power7  [2070]  Diesel Electric Power 7
+  module_sub_early_reactor_power  [1965]  Early Reactor Power
+  module_sub_adv_reactor_power  [1990]  Advanced Reactor Power
+  module_sub_mod_reactor_power  [2015]  Modern Reactor Power
+  module_sub_fut_reactor_power  [2040]  Cutting-edge Reactor Power
+  module_sub_fut_reactor_power2  [2060]  Hyper Advanced Reactor Power
+  module_sub_fut_reactor_power3  [2080]  Ultra Advanced Reactor Power
+
+module_submarine_drone_control_category
+  module_naval_submarine_drone_control  [special project or start]  Autonomous Submarine Control
+
+module_surface_drone_control_category
+  module_naval_surface_drone_control  [special project or start]  Autonomous Surface Combatant Control
+
+module_surface_power_source_category
+  module_surface_oil_power  [1945]  Oil Powered Engine
+  module_surface_diesel_power_1  [1965]  Diesel Powered Engine I
+  module_surface_diesel_power_2  [1990]  Diesel Powered Engine II
+  module_surface_diesel_power_3  [2015]  Diesel Powered Engine III
+  module_surface_diesel_power_4  [2040]  Diesel Powered Engine IV
+  module_surface_diesel_power_5  [2060]  Diesel Powered Engine V
+  module_surface_jet_turbine_power  [1965]  Jet Turbine Engine
+  module_surface_jet_turbine_power2  [1990]  Advanced Jet Turbine Engine
+  module_surface_jet_turbine_power3  [2015]  Futuristic Jet Turbine Engine
+  module_surface_jet_turbine_power4  [2040]  Jet Turbine Engine IV
+  module_surface_jet_turbine_power5  [2060]  Jet Turbine Engine V
+  module_surface_jet_turbine_power6  [2080]  Jet Turbine Engine VI
+  module_surface_early_reactor_power  [1965]  Early Reactor
+  module_surface_adv_reactor_power  [1990]  Advanced Reactor
+  module_surface_mod_reactor_power  [2015]  Modern Reactor
+  module_surface_fut_reactor_power  [2040]  Cutting-Edge Reactor
+  module_surface_fut_reactor_power2  [2060]  Hyper Advanced Reactor
+  module_surface_fut_reactor_power3  [2080]  Ultra Advanced Reactor
+  module_naval_surface_fusion_engine_1  [special project or start]  Surface Fusion Engine I
+  module_naval_surface_fusion_engine_2  [2025]  Surface Fusion Engine II
+  module_naval_surface_fusion_engine_3  [2045]  Surface Fusion Engine III
+  module_naval_surface_fusion_engine_4  [2065]  Surface Fusion Engine IV
+
+module_torpedoes_category
+  module_torpedoes_1  [1975]  ASW Torpedoes I
+  module_torpedoes_2  [1990]  ASW Torpedoes II
+  module_torpedoes_3  [2010]  ASW Torpedoes III
+  module_torpedoes_4  [2020]  ASW Torpedoes IV
+  module_torpedoes_5  [2035]  ASW Torpedoes V
+  module_torpedoes_6  [2045]  ASW Torpedoes VI
+  module_torpedoes_7  [2060]  ASW Torpedoes VII
+  module_torpedoes_8  [2075]  ASW Torpedoes VIII
+
+module_turret_missile_category
+  module_naval_missile_mount_single  [1975]  Single Missile Mount
+  module_naval_missile_mount_twin  [1975]  Twin Missile Mount
+  module_naval_missile_mount_quad  [1975]  Quad Missile Mount
+  module_naval_anti_torpedo_1  [special project or start]  Anti-Torpedo Defense System I
+  module_naval_anti_torpedo_2  [2015]  Anti-Torpedo Defense System II
+  module_naval_anti_torpedo_3  [2030]  Anti-Torpedo Defense System III
+  module_naval_anti_torpedo_4  [2045]  Anti-Torpedo Defense System IV
+  module_naval_anti_torpedo_5  [2060]  Anti-Torpedo Defense System V
+  module_naval_anti_torpedo_6  [2075]  Anti-Torpedo Defense System VI
+
+module_vls_capital_category
+  module_naval_vls_cells_128  [2060]  VLS Bank (128 Cells)
+  module_naval_silo_cells_128  [2000]  Missile Silo Bank (128 Cells)
+
+module_vls_large_category
+  module_naval_vls_cells_64  [2000]  VLS Bank (64 Cells)
+  module_naval_silo_cells_64  [2000]  Missile Silo Bank (64 Cells)
+
+module_vls_small_category
+  module_naval_vls_cells_4  [1975]  VLS Bank (4 Cells)
+  module_naval_vls_cells_8  [1975]  VLS Bank (8 Cells)
+  module_naval_vls_cells_16  [1975]  VLS Bank (16 Cells)
+  module_naval_vls_cells_32  [2000]  VLS Bank (32 Cells)
+  module_naval_silo_cells_4  [2000]  Missile Silo Bank (4 Cells)
+  module_naval_silo_cells_8  [2000]  Missile Silo Bank (8 Cells)
+  module_naval_silo_cells_16  [2000]  Missile Silo Bank (16 Cells)
+  module_naval_silo_cells_32  [2000]  Missile Silo Bank (32 Cells)
+
+module_vls_sub_category
+  module_naval_sub_vls_cells_4  [1975]  Submarine VLS (4 Cells)
+  module_naval_sub_vls_cells_8  [1975]  Submarine VLS (8 Cells)
+  module_naval_sub_vls_cells_16  [1975]  Submarine VLS (16 Cells)
+  module_naval_sub_vls_cells_32  [2000]  Submarine VLS (32 Cells)
+  module_naval_sub_vls_cells_64  [2000]  Submarine VLS (64 Cells)
+  module_naval_sub_silo_cells_4  [2000]  Missile Silo (4 Tubes)
+  module_naval_sub_silo_cells_8  [2000]  Missile Silo (8 Tubes)
+  module_naval_sub_silo_cells_16  [2000]  Missile Silo (16 Tubes)
+  module_naval_sub_silo_cells_32  [2000]  Missile Silo (32 Tubes)
+  module_naval_sub_silo_cells_64  [2000]  Missile Silo (64 Tubes)
+
+plane_asw_systems
+  spec_mad_1  [1970]  Sonobuoys
+  spec_mad_2  [1995]  Magnetic Anomaly Detector
+  spec_mad_3  [2025]  Advanced Sonar Systems
+  spec_mad_4  [2045]  Cutting-Edge Sonar Systems
+  spec_mad_5  [2065]  Hyper Advanced Sonar Systems
+  spec_mad_6  [2085]  Ultra Advanced Sonar Systems
+
+plane_avionics
+  avionics_manned_1  [1955]  1st Generation Avionics
+  avionics_manned_2  [1980]  2nd Generation Avionics
+  avionics_manned_3  [2000]  3rd Generation Avionics
+  avionics_manned_4  [2020]  4th Generation Avionics
+  avionics_manned_5  [2040]  5th Generation Avionics
+  avionics_manned_6  [2060]  6th Generation Avionics
+
+plane_awacs_module
+  weap_buff_awacs_1  [1985]  Cold War AWACS System
+  weap_buff_awacs_2  [2005]  Modern AWACS System
+  weap_buff_awacs_3  [2025]  Cutting-Edge AWACS System
+  weap_buff_awacs_4  [2045]  Hyper Advanced AWACS System
+  weap_buff_awacs_5  [2065]  Ultra Advanced AWACS System
+
+plane_bomb_bay
+  weap_ag_strat_1  [1965]  1st Generation Bomb Bay
+  weap_ag_strat_2  [1990]  2nd Generation Bomb Bay
+  weap_ag_strat_3  [2020]  3rd Generation Bomb Bay
+  weap_ag_strat_4  [2040]  4th Generation Bomb Bay
+  weap_ag_strat_5  [2060]  5th Generation Bomb Bay
+  weap_ag_strat_6  [2080]  6th Generation Bomb Bay
+  sc_bay_alcm_open  [2000]  Stand-Off Cruise Missile Bay (Open Bay)
+  sc_bay_mop_open  [2000]  Massive Ordnance Penetrator Bay (Open Bay)
+  sc_bay_hyper_open  [2000]  Hypersonic Strike Missile Bay (Open Bay)
+  sc_bay_moab_open  [2000]  Massive Air-Blast Bomb Bay (Open Bay)
+
+plane_bomb_bay_stealth
+  weap_int_ag_strat_2  [2000]  Internal Bomb Bay
+  sc_bay_alcm  [2000]  Stand-Off Cruise Missile Bay
+  sc_bay_mop  [2000]  Massive Ordnance Penetrator Bay
+  sc_bay_hyper  [2000]  Hypersonic Strike Missile Bay
+  sc_bay_moab  [2000]  Massive Air-Blast Bomb Bay
+
+plane_cas_weapons
+  weap_ag_cas_hardpoint_1  [1965]  1st Generation CAS Hardpoint
+  weap_ag_cas_hardpoint_2  [1990]  2nd Generation CAS Hardpoint
+  weap_ag_cas_hardpoint_3  [2020]  3rd Generation CAS Hardpoint
+  weap_ag_cas_hardpoint_4  [2040]  4th Generation CAS Hardpoint
+  weap_ag_cas_hardpoint_5  [2060]  5th Generation CAS Hardpoint
+  weap_ag_cas_hardpoint_6  [2080]  6th Generation CAS Hardpoint
+  air_module_anti_ship_drone_missile_1  [special project or start]  Anti-Ship Drone Missile I
+  air_module_anti_ship_drone_missile_2  [2015]  Anti-Ship Drone Missile II
+  air_module_anti_ship_drone_missile_3  [2030]  Anti-Ship Drone Missile III
+  air_module_anti_ship_drone_missile_4  [2050]  Anti-Ship Drone Missile IV
+  air_module_anti_ship_drone_missile_5  [special project or start]  Anti-Ship Drone Missile V
+
+plane_countermeasures
+  spec_countermeasures_1  [1965]  Countermeasures and early RWR
+  spec_countermeasures_2  [1990]  Countermeasures and modern RWR
+  spec_countermeasures_3  [2020]  Electronic Warfare Suite
+  spec_countermeasures_4  [2040]  Laser Hard-Kill System
+  spec_countermeasures_5  [2060]  Hyper Advanced Laser Hard-Kill System
+  spec_countermeasures_6  [2080]  Ultra Advanced Laser Hard-Kill System
+  air_module_pdl_1  [special project or start]  Point Defense Laser I
+  air_module_pdl_2  [2020]  Point Defense Laser II
+  air_module_pdl_3  [2035]  Point Defense Laser III
+  air_module_pdl_4  [2050]  Point Defense Laser IV
+  air_module_pdl_5  [2065]  Point Defense Laser V
+  air_module_pdl_6  [special project or start]  air_module_pdl_6
+
+plane_dairy
+  spec_aerial_ice_cream_pod  [special project or start]  spec_aerial_ice_cream_pod
+
+plane_drone_hand_grenade
+  weap_drone_hand_grenade  [2010]  Drone Hand Grenade
+
+plane_drone_systems
+  avionics_drone_quadcopter  [2010]  Quadcopter Drone Systems
+  avionics_drone_1  [1985]  1st Generation Drone Systems
+  avionics_drone_2  [2005]  2nd Generation Drone Systems
+  avionics_drone_3  [2025]  3rd Generation Drone Systems
+  avionics_drone_4  [2045]  4th Generation Drone Systems
+  avionics_drone_5  [2065]  5th Generation Drone Systems
+  avionics_drone_6  [2080]  6th Generation Drone Systems
+
+plane_drone_wingforms
+  wing_quadcopter  [2010]  Quadcopter Structure
+
+plane_droneswarm_support
+  weap_missile_bay_1  [special project or start]  Ordnance Bays
+
+plane_droneswarm_weapon
+  weap_droneswarm_fighter_1  [special project or start]  Fighter Droneswarm
+  weap_droneswarm_bomber_1  [special project or start]  Bomber Droneswarm
+  weap_droneswarm_anti_ship_1  [special project or start]  Anti-Ship Droneswarm
+
+plane_fighter_weapons
+  weap_mp_light_hardpoint_1  [1965]  1st Generation Light Hardpoint
+  weap_mp_light_hardpoint_2  [1990]  2nd Generation Light Hardpoint
+  weap_mp_light_hardpoint_3  [2020]  3rd Generation Light Hardpoint
+  weap_mp_light_hardpoint_4  [2040]  4th Generation Light Hardpoint
+  weap_mp_light_hardpoint_5  [2060]  5th Generation Light Hardpoint
+  weap_mp_light_hardpoint_6  [2080]  6th Generation Light Hardpoint
+
+plane_guided_bombs
+  weap_mp_med_hardpoint_1  [1965]  1st Generation Medium Hardpoint
+  weap_mp_med_hardpoint_2  [1990]  2nd Generation Medium Hardpoint
+  weap_mp_med_hardpoint_3  [2020]  3rd Generation Medium Hardpoint
+  weap_mp_med_hardpoint_4  [2040]  4th Generation Medium Hardpoint
+  weap_mp_med_hardpoint_5  [2060]  5th Generation Medium Hardpoint
+  weap_mp_med_hardpoint_6  [2080]  6th Generation Medium Hardpoint
+
+plane_gunship_modules
+  weap_ag_gunship_1  [1970]  25mm - 40mm Cannons
+  weap_ag_gunship_2  [1995]  105mm Cannon
+  air_module_railgun_gunship_1  [special project or start]  Railgun Gunship Package I
+  air_module_railgun_gunship_2  [2035]  Railgun Gunship Package II
+  air_module_railgun_gunship_3  [2045]  Railgun Gunship Package III
+  air_module_railgun_gunship_4  [2055]  Railgun Gunship Package IV
+  air_module_railgun_gunship_5  [2065]  Railgun Gunship Package V
+  air_module_railgun_gunship_6  [2075]  Railgun Gunship Package VI
+  air_module_railgun_gunship_7  [2085]  Railgun Gunship Package VII
+
+plane_heavy_modules
+  weap_buff_transport  [1960]  Air Drop Capability
+
+plane_heavy_nav_weapons
+  weap_as_hardpoint_1  [1965]  1st Generation Naval Hardpoint
+  weap_as_hardpoint_2  [1990]  2nd Generation Naval Hardpoint
+  weap_as_hardpoint_3  [2020]  3rd Generation Naval Hardpoint
+  weap_as_hardpoint_4  [2040]  4th Generation Naval Hardpoint
+  weap_as_hardpoint_5  [2060]  5th Generation Naval Hardpoint
+  weap_as_hardpoint_6  [2080]  6th Generation Naval Hardpoint
+
+plane_heavy_special_design
+  fully_autonomous_computer_system_heavy  [special project or start]  Fully Autonomous Bombers
+
+plane_heavy_special_design_arsenal
+  fully_autonomous_computer_system_arsenal  [special project or start]  Arsenal Bird Autonomous System
+
+plane_heavy_strike_modules
+  weap_ag_rapid_dragon  [2025]  Palletized ALCMs
+
+plane_intercept_weapons
+  weap_a2a_hardpoint_1  [1965]  1st Generation A2A Hardpoint
+  weap_a2a_hardpoint_2  [1990]  2nd Generation A2A Hardpoint
+  weap_a2a_hardpoint_3  [2020]  3rd Generation A2A Hardpoint
+  weap_a2a_hardpoint_4  [2040]  4th Generation A2A Hardpoint
+  weap_a2a_hardpoint_5  [2060]  5th Generation A2A Hardpoint
+  weap_a2a_hardpoint_6  [2080]  6th Generation A2A Hardpoint
+
+plane_jet_double
+  engine_jet_double_1  [1955]  Early Twin Jet Engine
+  engine_jet_double_2  [1975]  Cold War Twin Jet Engine
+  engine_jet_double_3  [2010]  Near-Modern Twin Jet Engine
+  engine_jet_double_4  [2030]  Modern Twin Jet Engine
+  engine_jet_double_5  [2055]  Cutting-Edge Twin Jet Engine
+  engine_jet_double_6  [2075]  Hyper Advanced Twin Jet Engine
+
+plane_jet_eight
+  engine_jet_eight_1  [1955]  Early Eight Engine
+  engine_jet_eight_2  [1975]  Cold War Eight Engine
+  engine_jet_eight_3  [2010]  Near-Modern Eight Engine
+  engine_jet_eight_4  [2030]  Modern Eight Engine
+  engine_jet_eight_5  [2055]  Cutting-Edge Eight Engine
+  engine_jet_eight_6  [2075]  Hyper Advanced Eight Engine
+
+plane_jet_quad
+  engine_jet_quad_1  [1955]  Early Quad Engine
+  engine_jet_quad_2  [1975]  Cold War Quad Engine
+  engine_jet_quad_3  [2010]  Near-Modern Quad Engine
+  engine_jet_quad_4  [2030]  Modern Quad Engine
+  engine_jet_quad_5  [2055]  Cutting-Edge Quad Engine
+  engine_jet_quad_6  [2075]  Hyper Advanced Quad Engine
+
+plane_jet_single
+  engine_jet_single_1  [1955]  Early Jet Engine
+  engine_jet_single_2  [1975]  Cold War Jet Engine
+  engine_jet_single_3  [2010]  Near-Modern Jet Engine
+  engine_jet_single_4  [2030]  Modern Jet Engine
+  engine_jet_single_5  [2055]  Cutting-Edge Jet Engine
+  engine_jet_single_6  [2075]  Hyper Advanced Jet Engine
+  engine_scramjet  [special project or start]  Scramjet Engine
+  engine_ramjet  [special project or start]  Turboramjet Engine
+  air_module_hypersonic_engine_jet_1  [special project or start]  Hypersonic Engine I
+  air_module_hypersonic_engine_jet_2  [2015]  Hypersonic Engine II
+
+plane_jet_six
+  engine_jet_six_1  [1955]  Early Six Engine
+  engine_jet_six_2  [1975]  Cold War Six Engine
+  engine_jet_six_3  [2010]  Near-Modern Six Engine
+  engine_jet_six_4  [2030]  Modern Six Engine
+  engine_jet_six_5  [2055]  Cutting-Edge Six Engine
+  engine_jet_six_6  [2075]  Hyper Advanced Six Engine
+
+plane_light_double
+  engine_light_double_1  [1955]  Early Twin Light Engine
+  engine_light_double_2  [1975]  Cold War Twin Light Engine
+  engine_light_double_3  [2010]  Near-Modern Twin Light Engine
+  engine_light_double_4  [2030]  Modern Twin Light Engine
+  engine_light_double_5  [2055]  Cutting-Edge Twin Light Engine
+  engine_light_double_6  [2075]  Hyper Advanced Twin Light Engine
+
+plane_light_quadcopter
+  engine_light_quadcopter  [2010]  Quadcopter Engine Setup
+
+plane_light_single
+  engine_light_single_1  [1955]  Early Light Engine
+  engine_light_single_2  [1975]  Cold War Light Engine
+  engine_light_single_3  [2010]  Near-Modern Light Engine
+  engine_light_single_4  [2030]  Modern Light Engine
+  engine_light_single_5  [2055]  Cutting-Edge Light Engine
+  engine_light_single_6  [2075]  Hyper Advanced Light Engine
+  air_module_hypersonic_engine_1  [special project or start]  Hypersonic Engine I
+  air_module_hypersonic_engine_2  [2015]  Hypersonic Engine II
+
+plane_multipurpose_gun
+  weap_multi_gun_1  [1955]  10mm Cannon
+  weap_multi_gun_2  [1965]  20mm Cannon
+  weap_multi_gun_3  [1990]  30mm Cannon
+  weap_multi_at_1  [1955]  Early AT Gun
+  weap_multi_at_2  [1965]  Cold War AT Gun
+  air_module_railgun_cannon_1  [special project or start]  Railgun Cannon I
+  air_module_railgun_cannon_2  [2035]  Railgun Cannon II
+  air_module_railgun_cannon_3  [2055]  Railgun Cannon III
+
+plane_nav_weapons
+  weap_mp_heavy_hardpoint_1  [1965]  1st Generation Heavy Hardpoint
+  weap_mp_heavy_hardpoint_2  [1990]  2nd Generation Heavy Hardpoint
+  weap_mp_heavy_hardpoint_3  [2020]  3rd Generation Heavy Hardpoint
+  weap_mp_heavy_hardpoint_4  [2040]  4th Generation Heavy Hardpoint
+  weap_mp_heavy_hardpoint_5  [2060]  5th Generation Heavy Hardpoint
+  weap_mp_heavy_hardpoint_6  [2080]  6th Generation Heavy Hardpoint
+
+plane_nuclear_consent
+  spec_nuclear_consent  [special project or start]  Nuclear Consent System
+
+plane_nuclear_eight
+  engine_nuclear_eight_1  [1985]  Nuclear Engine
+
+plane_prop_double
+  engine_prop_double_1  [1955]  Early Twin Prop Engine
+  engine_prop_double_2  [2010]  Cold War Twin Prop Engine
+
+plane_prop_eight
+  engine_prop_eight_1  [1955]  Early Prop Engine
+  engine_prop_eight_2  [2010]  Cold War Eight Prop Engine
+
+plane_prop_quad
+  engine_prop_quad_1  [1955]  Early Quad Prop Engine
+  engine_prop_quad_2  [2010]  Cold War Quad Prop Engine
+
+plane_prop_single
+  engine_prop_single_1  [1955]  Early Prop Engine
+  engine_prop_single_2  [2010]  Cold War Prop Engine
+
+plane_prop_six
+  engine_prop_six_1  [1955]  Early Six Prop Engine
+  engine_prop_six_2  [2010]  Cold War Six Prop Engine
+
+plane_protective_materials
+  spec_protection_1  [1955]  Aircraft Armor
+  spec_protection_2  [1985]  Early Self-Healing Materials
+  spec_protection_3  [2000]  Advanced Seal-Healing Material
+  spec_protection_4  [2050]  Cutting-Edge Aircraft Armor
+  spec_protection_5  [2070]  Hyper Advanced Aircraft Armor
+
+plane_recon_tgp_systems
+  spec_recon_1  [1970]  Cold War Recon Camera
+  spec_recon_2  [1995]  Advanced Recon Camera
+  spec_recon_3  [2025]  Modern Recon Camera
+  spec_recon_4  [2045]  Cutting-Edge Recon Camera
+  spec_recon_5  [2065]  Hyper Advanced Recon Camera
+  spec_recon_6  [2085]  Ultra Advanced Recon Camera
+  spec_tgp_1  [1970]  Cold War Targeting Pod
+  spec_tgp_2  [1995]  Advanced Targeting Pod
+  spec_tgp_3  [2025]  Modern Targeting Pod
+  spec_tgp_4  [2045]  Cutting-Edge Targeting Pod
+  spec_tgp_5  [2065]  Hyper Advanced Targeting Pod
+  spec_tgp_6  [2085]  Ultra Advanced Targeting Pod
+
+plane_redundant_systems
+  spec_redundant_1  [1955]  Redundant Hydraulic Systems
+  spec_redundant_2  [1985]  Redundant Electric Systems
+  spec_redundant_3  [2000]  Backup Flight Controls
+  spec_redundant_4  [special project or start]  Cutting-edge Backup Flight Controls
+  spec_redundant_5  [2050]  Hyper Advanced Backup Flight Controls
+  spec_redundant_6  [2070]  Ultra Advanced Backup Flight Controls
+
+plane_refueling_systems
+  spec_refuel_1  [1955]  Drop Tanks
+  spec_refuel_2  [1980]  Conformal Fuel Tanks
+
+plane_solar_double
+  engine_solar_double_1  [2040]  Twin Solar Engines
+  engine_solar_triple_1  [2060]  Triple Solar Engines
+  engine_solar_quad_1  [2080]  Quadruple Solar Engines
+
+plane_solar_single
+  engine_solar_single_1  [2020]  Solar Engine
+
+plane_special_design
+  fully_autonomous_computer_system_light  [special project or start]  Fully Autonomous Fighters
+
+plane_stealth_cas_weapons
+  weap_int_ag_cas_hardpoint_2  [2000]  1st Gen Internal CAS Hardpoint
+  weap_int_ag_cas_hardpoint_3  [2025]  2nd Gen Internal CAS Hardpoint
+  weap_int_ag_cas_hardpoint_4  [2045]  3rd Gen Internal CAS Hardpoint
+  weap_int_ag_cas_hardpoint_5  [2065]  4th Gen Internal CAS Hardpoint
+  weap_int_ag_cas_hardpoint_6  [2085]  5th Gen Internal CAS Hardpoint
+
+plane_stealth_materials
+  spec_stealthmats_1  [2005]  Radar Absorbing Materials
+  spec_stealthmats_2  [2025]  Advanced RAM
+  spec_stealthmats_3  [2045]  Cutting-Edge RAM
+  spec_stealthmats_4  [2065]  Hyper Advanced RAM
+  spec_stealthmats_5  [2085]  Ultra Advanced RAM
+
+plane_stealth_mr_weapons
+  weap_int_mp_light_hardpoint_2  [2000]  1st Gen Internal Light Hardpoint
+  weap_int_mp_light_hardpoint_3  [2025]  2nd Gen Internal Light Hardpoint
+  weap_int_mp_light_hardpoint_4  [2045]  3rd Gen Internal Light Hardpoint
+  weap_int_mp_light_hardpoint_5  [2065]  4th Gen Internal Light Hardpoint
+  weap_int_mp_light_hardpoint_6  [2085]  5th Gen Internal Light Hardpoint
+  weap_int_mp_med_hardpoint_2  [2000]  1st Gen Internal Med Hardpoint
+  weap_int_mp_med_hardpoint_3  [2025]  2nd Gen Internal Med Hardpoint
+  weap_int_mp_med_hardpoint_4  [2045]  3rd Gen Internal Medium Hardpoint
+  weap_int_mp_med_hardpoint_5  [2065]  4th Gen Internal Medium Hardpoint
+  weap_int_mp_med_hardpoint_6  [2085]  5th Gen Internal Medium Hardpoint
+
+plane_stealth_shape
+  spec_stealthshape_1  [2005]  Early Stealth Shaping
+  spec_stealthshape_2  [2025]  Advanced Stealth Shaping
+  spec_stealthshape_3  [2045]  Cutting-Edge Stealth Shaping
+  spec_stealthshape_4  [2065]  Hyper Advanced Stealth Shaping
+  spec_stealthshape_5  [2085]  Ultra Advanced Stealth Shaping
+
+plane_stealth_weapons
+  weap_int_a2a_hardpoint_1  [2000]  1st Generation Internal A2A Hardpoint
+  weap_int_a2a_hardpoint_2  [2025]  2nd Generation Internal A2A Hardpoint
+  weap_int_a2a_hardpoint_3  [2045]  3rd Generation Internal A2A Hardpoint
+  weap_int_a2a_hardpoint_4  [2065]  4th Generation Internal A2A Hardpoint
+  weap_int_a2a_hardpoint_5  [2085]  5th Generation Internal A2A Hardpoint
+
+plane_thrust_vectoring
+  spec_thrust_vector_1  [1975]  STO/VL Engines
+  spec_thrust_vector_2  [2010]  Single Axis Thrust Vectoring
+  spec_thrust_vector_3  [2030]  Dual Axis Thrust Vectoring
+
+plane_wingforms
+  wing_straight  [1955]  Straight Wing
+  wing_swept  [1955]  Swept Wing
+  wing_variable  [1990]  Variable Wing
+  wing_diamond  [2010]  Diamond Wing
+  wing_delta  [1970]  Delta Wing
+  wing_delta_canard  [2010]  Delta-Canard Wingform
+  wing_fwdswept  [1990]  Forward Swept Wing
+  wing_flyingwing  [1970]  Flying Wing
+  wing_blended  [2030]  Blended Wingform
+  wing_future_1  [2050]  Hyper Advanced Wingform
+  wing_future_2  [2070]  Ultra Advanced Wingform
+
+plane_winglets
+  spec_canard  [special project or start]  spec_canard
+
+sc_bm_guidance
+  sc_bm_gd_ins  [2000]  Inertial Guidance
+  sc_bm_gd_gps  [2000]  Inertial and Satellite Navigation
+  sc_bm_gd_radar  [2000]  Terminal Radar Correlation
+  sc_bm_gd_seek  [2000]  Manoeuvring Terminal Seeker
+  sc_bm_gd_ir  [2000]  Infrared Terminal Seeker
+  sc_bm_gd_link  [2000]  Mid-Course Datalink
+  sc_bm_gd_stellar  [2000]  Compact Stellar Fix
+  sc_bm_gd_vision  [2000]  Scene-Matching Terminal Guidance
+  sc_bm_gd_quantum  [2000]  Quantum Inertial Navigation
+
+sc_bm_motor
+  sc_bm_mo_single  [2000]  Single-Stage Solid Motor
+  sc_bm_mo_liquid  [2000]  Storable Liquid Engine
+  sc_bm_mo_two  [2000]  Two-Stage Solid Motor
+  sc_bm_mo_hgv  [2000]  Boost-Glide Stage
+  sc_bm_mo_air  [2000]  Air-Launched Booster
+  sc_bm_mo_three  [2000]  Three-Stage Medium-Range Motor
+  sc_bm_mo_mobile  [2000]  Road-Mobile Two-Stage Motor
+  sc_bm_mo_pulse  [2000]  Dual-Pulse Solid Motor
+  sc_bm_mo_gel  [2000]  Throttleable Gel-Propellant Motor
+
+sc_bm_reentry
+  sc_bm_re_std  [2000]  Ablative Re-entry Body
+  sc_bm_re_marv  [2000]  Manoeuvring Re-entry Vehicle
+  sc_bm_re_lo  [2000]  Low-Signature Re-entry Body
+  sc_bm_re_lift  [2000]  Lifting-Body Re-entry Vehicle
+  sc_bm_re_quasi  [2000]  Quasi-Ballistic Flat Trajectory
+  sc_bm_re_hgv  [2000]  Hypersonic Glide Re-entry Body
+  sc_bm_re_adapt  [2000]  Adaptive Plasma-Shielded Body
+
+sc_bm_warhead
+  sc_bm_wh_he  [2000]  Unitary High-Explosive Warhead
+  sc_bm_wh_cluster  [2000]  Cluster Submunition Warhead
+  sc_bm_wh_fae  [2000]  Fuel-Air Explosive Warhead
+  sc_bm_wh_pen  [2000]  Earth Penetrator
+  sc_bm_wh_asbm  [2000]  Anti-Ship Ballistic Warhead
+  sc_bm_wh_moab  [2000]  Massive Ordnance Air-Blast Warhead
+  sc_bm_wh_emp  [2000]  Non-Nuclear EMP Warhead
+  sc_bm_wh_rod  [2000]  Kinetic Tungsten Penetrator
+  sc_bm_wh_airburst  [2000]  Precision Air-Burst Fragmentation
+  sc_bm_wh_smart  [2000]  Guided Submunition Carrier
+  sc_bm_wh_kinetic  [2000]  Hypervelocity Kinetic Penetrator
+
+sc_cm_airframe
+  sc_cm_af_std  [2000]  Conventional Airframe
+  sc_cm_af_skim  [2000]  Sea-Skimming Profile
+  sc_cm_af_super  [2000]  Supersonic Airframe
+  sc_cm_af_lo  [2000]  Low-Observable Airframe
+  sc_cm_af_swarm  [2000]  Swarm-Capable Small Airframe
+  sc_cm_af_compact  [2000]  Compact Air-Launch Body
+  sc_cm_af_modular  [2000]  Modular Payload Bay
+  sc_cm_af_wing  [2000]  Flying-Wing Stealth Body
+  sc_cm_af_meta  [2000]  Metamaterial-Skinned Body
+  sc_cm_af_morph  [2000]  Morphing Adaptive Airframe
+
+sc_cm_guidance
+  sc_cm_gd_ins  [2000]  INS/GPS Navigation
+  sc_cm_gd_tercom  [2000]  Terrain and Scene Matching
+  sc_cm_gd_radar  [2000]  Active Radar Seeker
+  sc_cm_gd_iir  [2000]  Imaging Infrared Seeker
+  sc_cm_gd_link  [2000]  Two-Way Datalink
+  sc_cm_gd_multi  [2000]  Multi-Mode Autonomous Seeker
+  sc_cm_gd_arh  [2000]  Anti-Radiation Homing
+  sc_cm_gd_laser  [2000]  Semi-Active Laser Seeker
+  sc_cm_gd_mmw  [2000]  Millimetre-Wave Radar Seeker
+  sc_cm_gd_quantum  [2000]  Quantum Inertial Navigation
+  sc_cm_gd_neural  [2000]  Neural Target Recognition
+  sc_cm_gd_swarm  [2000]  Collaborative Swarm Autonomy
+
+sc_cm_propulsion
+  sc_cm_pr_turbojet  [2000]  Small Turbojet
+  sc_cm_pr_turbofan  [2000]  Turbofan Sustainer
+  sc_cm_pr_rocket  [2000]  Solid Rocket Motor
+  sc_cm_pr_ramjet  [2000]  Integral Rocket-Ramjet
+  sc_cm_pr_scramjet  [2000]  Scramjet
+  sc_cm_pr_dash  [2000]  Afterburning Dash Turbojet
+  sc_cm_pr_hybrid  [2000]  Hybrid-Electric Loiter Motor
+  sc_cm_pr_vcycle  [2000]  Variable-Cycle Turbofan
+  sc_cm_pr_rde  [2000]  Rotating Detonation Engine
+  sc_cm_pr_scram2  [2000]  Hydrocarbon Scramjet with Dash Boost
+
+sc_cm_warhead
+  sc_cm_wh_blast  [2000]  Blast-Fragmentation Warhead
+  sc_cm_wh_pen  [2000]  Penetrator Warhead
+  sc_cm_wh_sap  [2000]  Semi-Armour-Piercing Anti-Ship Warhead
+  sc_cm_wh_cluster  [2000]  Submunition Dispenser
+  sc_cm_wh_tbx  [2000]  Thermobaric Warhead
+  sc_cm_wh_tandem  [2000]  Tandem Penetrator Warhead
+  sc_cm_wh_moab  [2000]  Massive Air-Blast Warhead (MOAB-type)
+  sc_cm_wh_hpm  [2000]  High-Power Microwave Warhead
+  sc_cm_wh_runway  [2000]  Runway-Cratering Submunitions
+  sc_cm_wh_asw  [2000]  Anti-Submarine Torpedo Payload
+  sc_cm_wh_incend  [2000]  Incendiary Warhead
+  sc_cm_wh_graphite  [2000]  Carbon-Fibre Blackout Payload
+  sc_cm_wh_ew  [2000]  Electronic Attack Payload
+  sc_cm_wh_efp  [2000]  Multi-EFP Smart Warhead
+  sc_cm_wh_nano  [2000]  Nano-Thermite Reactive Warhead
+
+sc_cockpit
+  sc_cockpit_single  [2000]  Single-Seat Cockpit
+  sc_cockpit_tandem  [2000]  Tandem Two-Seat Cockpit
+  sc_cockpit_side  [2000]  Side-by-Side Cockpit
+  sc_cockpit_flightdeck  [2000]  Multi-Crew Flight Deck
+
+sc_hm_airframe
+  sc_hm_af_wave  [2000]  Waverider Body
+  sc_hm_af_thermal  [2000]  Ceramic Thermal Protection
+  sc_hm_af_cool  [2000]  Transpiration-Cooled Body
+  sc_hm_af_morph  [2000]  Morphing Waverider
+
+sc_hm_guidance
+  sc_hm_gd_plasma  [2000]  Plasma-Tolerant Seeker
+  sc_hm_gd_link  [2000]  Hypersonic Mid-Course Datalink
+  sc_hm_gd_ai  [2000]  Autonomous Hypersonic Strike AI
+
+sc_hm_propulsion
+  sc_hm_pr_scram  [2000]  Dual-Mode Scramjet
+  sc_hm_pr_glide  [2000]  Boost-Glide Booster
+  sc_hm_pr_rde  [2000]  Hypersonic Detonation Engine
+  sc_hm_pr_skip  [2000]  Skip-Glide Space Stage
+
+sc_hm_warhead
+  sc_hm_wh_kinetic  [2000]  Kinetic-Energy Strike Warhead
+  sc_hm_wh_ship  [2000]  Hypersonic Anti-Ship Warhead
+  sc_hm_wh_frag  [2000]  Hypersonic Fragmentation Warhead
+  sc_hm_wh_tandem  [2000]  Hypersonic Tandem Penetrator
+
+sc_missile_countermeasures
+  sc_mis_cm_chaff  [2000]  Chaff and Flare Dispenser
+  sc_mis_cm_decoy  [2000]  Penetration Decoys
+  sc_mis_cm_ecm  [2000]  Onboard Jammer
+  sc_mis_cm_jink  [2000]  Terminal Evasive Manoeuvres
+  sc_mis_cm_plasma  [2000]  Plasma Stealth Sheath
+  sc_mis_cm_towed  [2000]  Towed Radar Decoy
+  sc_mis_cm_ir  [2000]  Infrared Signature Suppression
+  sc_mis_cm_cyber  [2000]  Cyber Intrusion Package
+  sc_mis_cm_meta  [2000]  Active Metamaterial Cloak
+  sc_mis_cm_drone  [2000]  Escort Decoy Drones
+  sc_mis_cm_laser  [2000]  Anti-Interceptor Laser Turret
+  sc_mis_cm_quant  [2000]  Quantum-Encrypted Datalink
+
+sc_missile_special
+  sc_mis_sp_fuel  [2000]  Extended Fuel Section
+  sc_mis_sp_harden  [2000]  Hardened Electronics
+  sc_mis_sp_cheap  [2000]  Mass-Production Design
+  sc_mis_sp_loiter  [2000]  Loiter and Retarget Mode
+  sc_mis_sp_cold  [2000]  Cold-Launch Canister
+  sc_mis_sp_ai  [2000]  Swarm Coordination Computer
+  sc_mis_sp_abort  [2000]  Flight Termination System
+  sc_mis_sp_shelf  [2000]  Long Shelf-Life Sealing
+  sc_mis_sp_fuze  [2000]  Selectable Multi-Mode Fuze
+  sc_mis_sp_dual  [2000]  Dual-Role Payload Switch
+  sc_mis_sp_power  [2000]  Solid-State Power Cell
+  sc_mis_sp_print  [2000]  Additive-Manufactured Structure
+  sc_mis_sp_heal  [2000]  Self-Healing Composite Skin
+  sc_mis_sp_mind  [2000]  Battle-Management Swarm Mind
+
+sc_nm_booster
+  sc_nm_bo_liquid  [2000]  Liquid-Fuel Three-Stage Booster
+  sc_nm_bo_solid  [2000]  Solid-Fuel Three-Stage Booster
+  sc_nm_bo_slbm  [2000]  Submarine-Launched Booster
+  sc_nm_bo_frac  [2000]  Fractional-Orbital Booster
+  sc_nm_bo_road  [2000]  Road-Mobile Solid Booster
+  sc_nm_bo_heavy  [2000]  Silo-Based Heavy Booster
+  sc_nm_bo_rail  [2000]  Rail-Mobile Solid Booster
+  sc_nm_bo_light  [2000]  Lightweight Composite Booster
+  sc_nm_bo_orbital  [2000]  Orbital Bombardment Stage
+
+sc_nm_guidance
+  sc_nm_gd_ins  [2000]  Inertial Platform
+  sc_nm_gd_stellar  [2000]  Stellar-Inertial Guidance
+  sc_nm_gd_gps  [2000]  Satellite-Aided Guidance
+  sc_nm_gd_bus  [2000]  Post-Boost Retargeting Bus
+  sc_nm_gd_terminal  [2000]  Terminal Radar-Correlation RV
+  sc_nm_gd_astro  [2000]  Autonomous Astro-Inertial Guidance
+  sc_nm_gd_ai  [2000]  Self-Retargeting AI Bus
+
+sc_nm_reentry
+  sc_nm_re_std  [2000]  Heat-Shielded Re-entry Vehicles
+  sc_nm_re_marv  [2000]  Manoeuvring Re-entry Vehicles
+  sc_nm_re_hgv  [2000]  Hypersonic Glide Vehicle
+  sc_nm_re_penaid  [2000]  Re-entry Vehicles with Penetration Aids
+  sc_nm_re_hgv2  [2000]  Multiple Glide-Vehicle Bus
+  sc_nm_re_stealth  [2000]  Stealth Re-entry Vehicles
+
+sc_nm_warhead
+  sc_nm_wh_single  [2000]  Single Thermonuclear Warhead
+  sc_nm_wh_mrv  [2000]  Multiple Re-entry Vehicles
+  sc_nm_wh_low  [2000]  Low-Yield Warhead
+  sc_nm_wh_mirv3  [2000]  MIRV Bus, Three Warheads
+  sc_nm_wh_mirv8  [2000]  MIRV Bus, Eight Warheads
+  sc_nm_wh_neutron  [2000]  Enhanced-Radiation Warhead
+  sc_nm_wh_epw  [2000]  Earth-Penetrating Nuclear Warhead
+  sc_nm_wh_hemp  [2000]  High-Altitude EMP Burst
+  sc_nm_wh_dial  [2000]  Variable-Yield Warhead
+  sc_nm_wh_mirv12  [2000]  Compact MIRV Bus, Twelve Warheads
+  sc_nm_wh_fusion  [2000]  Pure-Fusion Warhead
+
+sc_sam_airframe
+  sc_sam_af_tail  [2000]  Tail-Controlled Airframe
+  sc_sam_af_canard  [2000]  Canard-Controlled Airframe
+  sc_sam_af_tvc  [2000]  Thrust-Vector Control
+  sc_sam_af_strake  [2000]  Long-Chord Strake Airframe
+  sc_sam_af_dacs  [2000]  Divert and Attitude Thrusters
+  sc_sam_af_lift  [2000]  Lifting-Body Interceptor
+  sc_sam_af_agile  [2000]  Thrust-Vectored Agile Body
+  sc_sam_af_dacs2  [2000]  Liquid-DACS Kill Vehicle Body
+
+sc_sam_guidance
+  sc_sam_gd_cmd  [2000]  Command Guidance
+  sc_sam_gd_sarh  [2000]  Semi-Active Radar Homing
+  sc_sam_gd_arh  [2000]  Active Radar Seeker
+  sc_sam_gd_iir  [2000]  Imaging Infrared Seeker
+  sc_sam_gd_dual  [2000]  Dual-Mode Radar and Infrared Seeker
+  sc_sam_gd_ir  [2000]  Infrared Homing
+  sc_sam_gd_tvm  [2000]  Track-via-Missile Guidance
+  sc_sam_gd_hoj  [2000]  Home-on-Jam Mode
+  sc_sam_gd_aesa  [2000]  Miniature AESA Seeker
+  sc_sam_gd_fusion  [2000]  Sensor-Fusion Network Seeker
+
+sc_sam_motor
+  sc_sam_mo_single  [2000]  Single-Pulse Solid Motor
+  sc_sam_mo_dual  [2000]  Dual-Pulse Solid Motor
+  sc_sam_mo_ramjet  [2000]  Ramjet Sustainer
+  sc_sam_mo_boost  [2000]  Two-Stage Long-Range Booster
+  sc_sam_mo_bsus  [2000]  Boost-Sustain Solid Motor
+  sc_sam_mo_exo  [2000]  Exo-Atmospheric Kill Stage
+  sc_sam_mo_duct  [2000]  Throttleable Ducted Rocket
+  sc_sam_mo_exo2  [2000]  Multi-Pulse Exo Kill Stage
+
+sc_sam_warhead
+  sc_sam_wh_frag  [2000]  Blast-Fragmentation Proximity Warhead
+  sc_sam_wh_rod  [2000]  Continuous-Rod Warhead
+  sc_sam_wh_htk  [2000]  Hit-to-Kill Interceptor
+  sc_sam_wh_dir  [2000]  Directional Focused-Fragment Warhead
+  sc_sam_wh_laser  [2000]  Laser-Fuzed Fragmentation Warhead
+  sc_sam_wh_kkv  [2000]  Anti-Missile Kill Vehicle
+  sc_sam_wh_hpm  [2000]  High-Power Microwave Warhead
+  sc_sam_wh_swarm  [2000]  Mini-Interceptor Swarm Bus
+
+sc_sd_airframe
+  sc_sd_af_delta  [2000]  Delta Wing
+  sc_sd_af_tube  [2000]  Tube-Launched Airframe
+  sc_sd_af_multi  [2000]  Multirotor Frame
+  sc_sd_af_xwing  [2000]  Cruciform Wing
+  sc_sd_af_tandem  [2000]  Tandem Wing
+  sc_sd_af_foam  [2000]  Low-Cost Foam Airframe
+  sc_sd_af_lo  [2000]  Stealth Airframe
+  sc_sd_af_vtol  [2000]  VTOL Airframe
+  sc_sd_af_jet  [2000]  Swept-Wing Jet Airframe
+  sc_sd_af_canard  [2000]  Canard Airframe
+  sc_sd_af_morph  [2000]  Morphing Wing
+  sc_sd_af_meta  [2000]  Metamaterial Stealth Skin
+
+sc_sd_guidance
+  sc_sd_gd_gps  [2000]  GPS/INS Navigation
+  sc_sd_gd_eo  [2000]  Operator-Guided Camera
+  sc_sd_gd_fpv  [2000]  FPV Video Link
+  sc_sd_gd_crpa  [2000]  Anti-Jam GPS (CRPA)
+  sc_sd_gd_arm  [2000]  Anti-Radiation Seeker
+  sc_sd_gd_ir  [2000]  Thermal Imaging Seeker
+  sc_sd_gd_fiber  [2000]  Fibre-Optic Control
+  sc_sd_gd_sat  [2000]  Satellite Datalink
+  sc_sd_gd_vnav  [2000]  Visual Navigation
+  sc_sd_gd_ai  [2000]  AI Target Recognition
+  sc_sd_gd_mesh  [2000]  Mesh Datalink
+  sc_sd_gd_swarm  [2000]  Swarm Coordination
+  sc_sd_gd_quantum  [2000]  Quantum Navigation
+
+sc_sd_propulsion
+  sc_sd_pr_twostroke  [2000]  Two-Stroke Piston Engine
+  sc_sd_pr_electric  [2000]  Electric Motor
+  sc_sd_pr_quad  [2000]  Quadrotor
+  sc_sd_pr_wankel  [2000]  Wankel Rotary Engine
+  sc_sd_pr_microjet  [2000]  Micro Turbojet
+  sc_sd_pr_hybrid  [2000]  Hybrid-Electric Engine
+  sc_sd_pr_turbofan  [2000]  Micro Turbofan
+  sc_sd_pr_ducted  [2000]  Electric Ducted Fan
+  sc_sd_pr_fuelcell  [2000]  Hydrogen Fuel Cell
+  sc_sd_pr_dash  [2000]  Turbojet + Rocket Booster
+  sc_sd_pr_pulse  [2000]  Pulsejet
+  sc_sd_pr_solar  [2000]  Solar-Electric Motor
+  sc_sd_pr_rde  [2000]  Rotating Detonation Engine
+
+sc_sd_special
+  sc_sd_sp_rack  [2000]  Truck-Mounted Launcher
+  sc_sd_sp_cat  [2000]  Pneumatic Catapult
+  sc_sd_sp_nv  [2000]  Night-Vision Camera
+  sc_sd_sp_decoy  [2000]  Decoy Drones
+  sc_sd_sp_loiter  [2000]  Extended Battery
+  sc_sd_sp_dive  [2000]  Terminal Dive Mode
+  sc_sd_sp_air  [2000]  Air-Launch Adapter
+  sc_sd_sp_recon  [2000]  Recon Mode
+  sc_sd_sp_evade  [2000]  AI Evasion
+
+sc_sd_warhead
+  sc_sd_wh_frag  [2000]  HE-Frag Warhead
+  sc_sd_wh_heat  [2000]  Shaped-Charge (HEAT) Warhead
+  sc_sd_wh_rpg  [2000]  Light Grenade Warhead
+  sc_sd_wh_tbx  [2000]  Thermobaric Warhead
+  sc_sd_wh_tandem  [2000]  Tandem HEAT Warhead
+  sc_sd_wh_ship  [2000]  Anti-Ship Warhead
+  sc_sd_wh_efp  [2000]  Top-Attack EFP Warhead
+  sc_sd_wh_cluster  [2000]  Cluster Submunition Warhead
+  sc_sd_wh_pen  [2000]  Bunker-Buster Warhead
+  sc_sd_wh_heavy  [2000]  Heavy Warhead (250 kg)
+  sc_sd_wh_hpm  [2000]  High-Power Microwave Warhead
+  sc_sd_wh_smart  [2000]  Multi-Mode Smart Warhead
+  sc_sd_wh_nano  [2000]  Nanothermite Warhead
+
+spaa_autocannon_systems
+  spaa_autocannon_1  [1965]  Post WW2 Autocannon
+  spaa_autocannon_2  [1985]  Cold War Autocannon
+  spaa_autocannon_3  [2005]  Modern Autocannon
+  spaa_autocannon_4  [2025]  Advanced Autocannon
+  spaa_autocannon_5  [2035]  Cutting-Edge Autocannon
+  spaa_autocannon_6  [2045]  Hyper Advanced Autocannon
+  spaa_autocannon_7  [2055]  1st Gen Ultra Advanced Autocannon
+  spaa_autocannon_8  [2065]  2nd Gen Ultra Advanced Autocannon
+  spaa_autocannon_9  [2075]  3rd Gen Ultra Advanced Autocannon
+  spaa_naval_cannon_1  [1945]  Post WW2 Naval Cannon
+  spaa_naval_cannon_2  [1975]  Cold War Naval Cannon
+  spaa_naval_cannon_3  [2000]  Modern Naval Cannon
+  spaa_naval_cannon_4  [2025]  Advanced Naval Cannon
+  spaa_naval_cannon_5  [2045]  Cutting-Edge Naval Cannon
+  spaa_naval_cannon_6  [2060]  Hyper Advanced Naval Cannon
+  spaa_naval_cannon_7  [2075]  Ultra Advanced Naval Cannon
+
+spaa_light_autocannon_systems
+  spaa_light_autocannon1  [1965]  Post WW2 Support Autocannon
+  spaa_light_autocannon2  [1985]  Cold War Support Autocannon
+  spaa_light_autocannon3  [2005]  Modern Support Autocannon
+  spaa_light_autocannon4  [2025]  Advanced Support Autocannon
+  spaa_light_autocannon5  [2035]  Cutting-Edge Support Autocannon
+  spaa_light_autocannon6  [2045]  Hyper Advanced Support Autocannon
+  spaa_light_autocannon7  [2055]  1st Gen Ultra Advanced Support Autocannon
+  spaa_light_autocannon8  [2065]  2nd Gen Ultra Advanced Support Autocannon
+  spaa_light_autocannon9  [2075]  3rd Gen Ultra Advanced Support Autocannon
+
+spaa_long_range_missile_systems
+  spaa_long_range_missiles_1  [1965]  Post WW2 Long-Range Missiles
+  spaa_long_range_missiles_2  [1985]  Cold War Long-Range Missiles
+  spaa_long_range_missiles_3  [2005]  Modern Long-Range Missiles
+  spaa_long_range_missiles_4  [2025]  Advanced Long-Range Missiles
+  spaa_long_range_missiles_5  [2035]  Cutting-Edge Long-Range Missiles
+  spaa_long_range_missiles_6  [2045]  Hyper Advanced Long-Range Missiles
+  spaa_long_range_missiles_7  [2055]  1st Gen Ultra Advanced Long-Range Missiles
+  spaa_long_range_missiles_8  [2065]  2nd Gen Ultra Advanced Long-Range Missiles
+  spaa_long_range_missiles_9  [2075]  3rd Gen Ultra Advanced Long-Range Missiles
+
+spaa_medium_range_missile_systems
+  spaa_medium_range_missiles_1  [1965]  Post WW2 Med-Range Missiles
+  spaa_medium_range_missiles_2  [1985]  Cold War Med-Range Missiles
+  spaa_medium_range_missiles_3  [2005]  Modern Med-Range Missiles
+  spaa_medium_range_missiles_4  [2025]  Advanced Med-Range Missiles
+  spaa_medium_range_missiles_5  [2035]  Cutting-Edge Med-Range Missiles
+  spaa_medium_range_missiles_6  [2045]  Hyper Advanced Med-Range Missiles
+  spaa_medium_range_missiles_7  [2055]  1st Gen Ultra Advanced Med-Range Missiles
+  spaa_medium_range_missiles_8  [2065]  2nd Gen Ultra Advanced Med-Range Missiles
+  spaa_medium_range_missiles_9  [2075]  3rd Gen Ultra Advanced Med-Range Missiles
+
+spaa_missile_systems
+  spaa_missiles_1  [1965]  Post WW2 Dual-Purpose Missiles
+  spaa_missiles_2  [1985]  Cold War Dual-Purpose Missiles
+  spaa_missiles_3  [2005]  Modern Dual-Purpose Missiles
+  spaa_missiles_4  [2025]  Advanced Dual-Purpose Missiles
+  spaa_missiles_5  [2035]  Cutting-Edge Dual-Purpose Missiles
+  spaa_missiles_6  [2045]  Hyper Advanced Dual-Purpose Missiles
+  spaa_missiles_7  [2055]  1st Gen Ultra Advanced Dual-Purpose Missiles
+  spaa_missiles_8  [2065]  2nd Gen Ultra Advanced Dual-Purpose Missiles
+  spaa_missiles_9  [2075]  3rd Gen Ultra Advanced Dual-Purpose Missiles
+
+spaa_off_vehicle_radar_systems
+  spaa_off_vehicle_radar_gen1  [1965]  Post WW2 Radar Support Vehicle
+  spaa_off_vehicle_radar_gen2  [1985]  Cold War Radar Support Vehicle
+  spaa_off_vehicle_radar_gen3  [2005]  Modern Radar Support Vehicle
+  spaa_off_vehicle_radar_gen4  [2025]  Advanced Radar Support Vehicle
+  spaa_off_vehicle_radar_gen5  [2035]  Quantum-Assisted Radar Support Vehicle
+  spaa_off_vehicle_radar_gen6  [2045]  Cutting-Edge Radar Support Vehicle
+  spaa_off_vehicle_radar_gen7  [2055]  Very Advanced Radar Support Vehicle
+  spaa_off_vehicle_radar_gen8  [2065]  Hyper Advanced Radar Support Vehicle
+  spaa_off_vehicle_radar_gen9  [2075]  Ultra Advanced Radar Support Vehicle
+
+spaa_optical_guidance_systems
+  spaa_optical_guidance_gen1  [1965]  Post WW2 Optical Guidance
+  spaa_optical_guidance_gen2  [1975]  Cold War Optical Guidance
+  spaa_optical_guidance_gen3  [1995]  Modern Optical Guidance
+  spaa_optical_guidance_gen4  [2015]  Advanced Optical Guidance
+  spaa_optical_guidance_gen5  [2035]  Cutting-Edge Optical Guidance
+  spaa_optical_guidance_gen6  [2055]  Hyper Advanced Optical Guidance
+  spaa_optical_guidance_gen7  [2075]  Ultra Advanced Optical Guidance
+
+spaa_radar_systems
+  spaa_radar_gen1  [1965]  Post WW2 Radar Systems
+  spaa_radar_gen2  [1985]  Cold War Radar Systems
+  spaa_radar_gen3  [2005]  Modern Radar Systems
+  spaa_radar_gen4  [2025]  Advanced Radar Systems
+  spaa_radar_gen5  [2035]  Quantum-Assisted Radar Systems
+  spaa_radar_gen6  [2045]  Cutting-Edge Radar Systems
+  spaa_radar_gen7  [2055]  Very Advanced Radar Systems
+  spaa_radar_gen8  [2065]  Hyper Advanced Radar Systems
+  spaa_radar_gen9  [2075]  Ultra Advanced Radar Systems
+
+spaa_short_range_missile_systems
+  spaa_short_range_missiles_1  [1965]  Post WW2 Short-Range Missiles
+  spaa_short_range_missiles_2  [1985]  Cold War Short-Range Missiles
+  spaa_short_range_missiles_3  [2005]  Modern Short-Range Missiles
+  spaa_short_range_missiles_4  [2025]  Advanced Short-Range Missiles
+  spaa_short_range_missiles_5  [2035]  Cutting-Edge Short-Range Missiles
+  spaa_short_range_missiles_6  [2045]  Hyper Advanced Short-Range Missiles
+  spaa_short_range_missiles_7  [2055]  1st Gen Ultra Advanced Short-Range Missiles
+  spaa_short_range_missiles_8  [2065]  2nd Gen Ultra Advanced Short-Range Missiles
+  spaa_short_range_missiles_9  [2075]  3rd Gen Ultra Advanced Short-Range Missiles
+
+special_ammo
+  battery_ammo  [special project or start]  Battery Ammo
+
+tank_aa_module
+  aa_launchers  [special project or start]  Tank Mounted SAM
+
+tank_additional_armor_era
+  reactive_armor_gen1  [1975]  1st Generation ERA
+  reactive_armor_gen2  [1985]  2nd Generation ERA
+  reactive_armor_gen3  [2005]  3rd Generation ERA
+  reactive_armor_gen4  [2025]  4th Generation ERA
+  reactive_armor_gen5  [2045]  5th Generation ERA
+  reactive_armor_gen6  [2065]  6th Generation ERA
+
+tank_additional_armor_spaced
+  spaced_armor_gen1  [1965]  Early Spaced Armour
+  spaced_armor_gen2  [1985]  Improved Spaced Armour
+  spaced_armor_gen3  [2005]  Modern Spaced Armour
+
+tank_armor_type
+  tank_steel_armor_gen1  [1965]  Early Steel Armour
+  tank_steel_armor_gen2  [1995]  Improved Steel Armour
+  tank_steel_armor_gen3  [2020]  Advanced Steel Armour
+
+tank_atgm_module
+  smoothbore_atgm_gen1  [1965]  Early Cold War Smoothbore ATGM
+  smoothbore_atgm_gen2  [1985]  Late Cold War Smoothbore ATGM
+  smoothbore_atgm_gen3  [2005]  Modern Smoothbore ATGM
+  smoothbore_atgm_gen4  [2025]  Advanced Smoothbore ATGM
+  smoothbore_atgm_gen5  [2035]  Future Smoothbore ATGM
+
+tank_auxiliary_electric_engine_module
+  tank_aux_engine  [1975]  Auxiliary Electric Engine
+  tank_aux_engine_2  [1995]  Improved Auxiliary Electric Engine
+
+tank_battlestation_module
+  tank_battlestation_1  [1965]  Early Cold War Battlestation
+  tank_battlestation_2  [1975]  Cold War Battlestation
+  tank_battlestation_2_thermal  [1975]  Cold War Thermal Battlestation
+  tank_battlestation_3  [1995]  Modern Battlestation
+  tank_battlestation_4  [2015]  Advanced Battlestation
+  tank_battlestation_5  [2035]  Cutting-Edge Battlestation
+  tank_battlestation_6  [2055]  Hyper Advanced Battlestation
+  tank_battlestation_7  [2075]  Ultra Advanced Battlestation
+
+tank_diesel_engine_type
+  tank_diesel_engine_gen1  [1965]  Naturally Aspirated V12
+  tank_diesel_engine_gen2  [1975]  Turbocharged V12
+  tank_diesel_engine_gen3  [1985]  Twin-Turbocharged V12
+  tank_diesel_engine_gen4  [1995]  Supercharged V12
+  tank_diesel_engine_gen5  [2005]  Direct Injected Supercharged V12
+  tank_diesel_engine_gen6  [2015]  Turbocharged X12
+  tank_diesel_engine_gen7  [2035]  Supercharged X12
+  tank_diesel_engine_gen8  [2055]  Hypercharged X12
+  tank_diesel_engine_gen9  [2075]  Ultracharged X12
+
+tank_electric_engine_type
+  tank_electric_engine_gen1  [2025]  Early Electric Engine
+  tank_electric_engine_gen2  [2035]  Improved Electric Engine
+  tank_electric_engine_gen3  [2055]  Advanced Electric Engine
+  tank_electric_engine_gen4  [2075]  Cutting-Edge Electric Engine
+
+tank_exoskeletal_engine_type
+  module_tank_exoskeletal_engine_gen1  [special project or start]  Exoskeletal Engine
+  module_tank_exoskeletal_engine_gen2  [2035]  Improved Exoskeletal Engine
+  module_tank_exoskeletal_engine_gen3  [2055]  Advanced Exoskeletal Engine
+  module_tank_exoskeletal_engine_gen4  [2075]  Cutting-Edge Exoskeletal Engine
+
+tank_heavy_armor_type
+  tank_composite_armor_gen1  [1965]  Early Cold War Composite Armor
+  tank_composite_armor_gen2  [1985]  Cold War Composite Armor
+  tank_composite_armor_gen3  [2005]  Modern Composite Armor
+  tank_composite_armor_gen4  [2035]  Advanced Composite Armor
+  tank_composite_armor_gen5  [2055]  Hyper Advanced Composite Armor
+  tank_composite_armor_gen6  [2075]  Ultra Advanced Composite Armor
+
+tank_large_main_armament
+  tank_large_cannon  [1995]  Early Heavy Tank Gun
+  tank_large_cannon_2  [2015]  Improved Heavy Tank Gun
+  tank_large_cannon_3  [2035]  Advanced Heavy Tank Gun
+  tank_large_cannon_4  [2055]  Hyper Advanced Heavy Tank Gun
+  tank_large_cannon_5  [2075]  Ultra Advanced Heavy Tank Gun
+
+tank_large_special_main_armament
+  tank_railgun_cannon_1  [special project or start]  Railgun Tank Cannon
+  tank_railgun_cannon_2  [special project or start]  Plasma Railgun Tank Cannon
+  tank_double_barrel_tank_cannons  [special project or start]  Double Barrel Tank Cannons
+  tank_focused_laser_beam_cannon  [special project or start]  Focused Laser Beam Cannon
+
+tank_longer_gun_category
+  tank_longer_gun  [1965]  Barrel Extension
+  additional_mg  [1965]  Additional MGs
+  crows_mg  [1995]  Remote Weapons Station
+
+tank_nera_armor_type
+  nera_armor_gen1  [1985]  1st Gen Heavy NERA
+  nera_armor_gen2  [2005]  2nd Gen Heavy NERA
+  nera_armor_gen3  [2035]  3rd Gen Heavy NERA
+  nera_armor_gen4  [2055]  4th Gen Heavy NERA
+  nera_armor_gen5  [2075]  5th Gen Heavy NERA
+
+tank_nuclear_engine_type
+  module_tank_nuclear_engine_gen1  [special project or start]  Nuclear Engine I
+  module_tank_nuclear_engine_gen2  [2025]  Nuclear Engine II
+  module_tank_nuclear_engine_gen3  [2045]  Nuclear Engine III
+  module_tank_nuclear_engine_gen4  [2065]  Nuclear Engine IV
+  module_tank_nuclear_engine_gen5  [2080]  Nuclear Engine V
+
+tank_reload_external_module
+  two_missile_pack  [1965]  2 Missile Pack
+  four_missile_pack  [1965]  4 Missile Pack
+  eight_missile_pack  [1965]  8 Missile Pack
+  sixteen_missile_pack  [1965]  16 Missile Pack
+  thirty_two_missile_pack  [1965]  32 Missile Pack
+
+tank_reload_module
+  manual_loading  [1965]  Manual Loading
+  automatic_loading  [1965]  Autoloading System
+  revolver_magazine  [1965]  Revolver Autoloader
+
+tank_small_main_armament
+  tank_small_cannon  [1945]  Early Cold War Light Tank Gun
+  tank_small_cannon_2  [1985]  Late Cold War Light Tank Gun
+  tank_small_cannon_3  [2005]  Modern Light Tank Gun
+  tank_small_cannon_4  [2025]  Cutting-Edge Light Tank Gun
+  tank_small_cannon_5  [2045]  Hyper Advanced Light Tank Gun
+  tank_small_cannon_6  [2065]  Ultra Advanced Light Tank Gun
+
+tank_small_medium_main_armament
+  tank_small_medium_cannon  [1945]  Early Cold War Light Tank Gun
+  tank_small_medium_cannon_2  [1985]  Late Cold War Light Tank Gun
+  tank_small_medium_cannon_3  [2005]  Modern Light Tank Gun
+  tank_small_medium_cannon_4  [2025]  Cutting-Edge Light Tank Gun
+  tank_small_medium_cannon_5  [2045]  Hyper Advanced Light Tank Gun
+  tank_small_medium_cannon_6  [2065]  Ultra Advanced Light Tank Gun
+  tank_medium_cannon  [1965]  Early Cold War Medium Tank Gun
+  tank_medium_cannon_2  [1985]  Late Cold War Medium Tank Gun
+  tank_medium_cannon_3  [2015]  Modern Medium Tank Gun
+  tank_medium_cannon_4  [2035]  Cutting-Edge Medium Tank Gun
+  tank_medium_cannon_5  [2055]  Hyper Advanced Medium Tank Gun
+  tank_medium_cannon_6  [2075]  Ultra Advanced Medium Tank Gun
+
+tank_smoke_module
+  smoke_launchers  [1970]  Early Smoke Launchers
+  smoke_launchers_2  [1980]  Improved Smoke Launchers
+  smoke_launchers_3  [1995]  Modern Smoke and Laser Warning System
+  hardkill_system  [1980]  Early Hard-Kill System
+  hardkill_system_gen1  [2015]  Modern Hard-Kill System
+  hardkill_system_gen2  [2035]  Enhanced Hard-Kill System
+  hardkill_system_gen3  [2055]  Advanced Hard-Kill System
+  hardkill_system_gen4  [2075]  Hyper Advanced Hard-Kill System
+  tank_laser_point_defense  [special project or start]  Laser Point Defense System
+  defensive_jammers  [2015]  Defensive Jammers
+
+tank_special_module
+  wet_ammo_storage  [1980]  Blow-Out Panels
+  afv_gun_ports  [1965]  Gun Ports
+  afv_mine_protection  [1965]  Mine Protection
+  afv_reverse_doors  [1965]  Ergonomic Troop Doors
+  afv_troop_capacity  [1965]  APC/IFV Module Troop Carrying Space
+  front_mounted_engine  [1975]  Front Mounted Engine
+  tank_dozer_blades  [1965]  Tank Dozer Blades
+
+tank_stealth_armor
+  tank_stealth_armor_gen1  [special project or start]  Stealth Armor
+  tank_stealth_armor_gen2  [special project or start]  tank_stealth_armor_gen2
+  tank_stealth_armor_thermal  [special project or start]  Thermal Armor
+  tank_stealth_armor_camelon  [special project or start]  Chameleon Armor
+
+tank_support_drone_module
+  tank_drones  [special project or start]  Support Drone
+  tank_drones_2  [special project or start]  Improved Support Drone
+
+tank_suspension_type_heavy
+  tank_torsion_bar_suspension_heavy  [1965]  Heavy Torsion Bar Suspension
+  tank_pneumatic_suspension_heavy  [1965]  Heavy Pneumatic Suspension
+
+tank_suspension_type_light
+  tank_torsion_bar_suspension_light  [1965]  Light Torsion Bar Suspension
+  tank_pneumatic_suspension_light  [1965]  Light Pneumatic Suspension
+
+tank_suspension_type_med
+  tank_torsion_bar_suspension_medium  [1965]  Medium Torsion Bar Suspension
+  tank_pneumatic_suspension_medium  [1965]  Medium Pneumatic Suspension
+
+tank_suspension_type_wheeled
+  tank_wheeled_suspension_light  [1965]  Light Wheeled Suspension
+  tank_wheeled_suspension_medium  [1965]  Medium Wheeled Suspension
+
+tank_turbine_engine_type
+  tank_gas_turbine_engine_gen1  [1975]  Cold War Gas Turbine
+  tank_gas_turbine_engine_gen2  [1985]  Late Cold War Gas Turbine
+  tank_gas_turbine_engine_gen3  [1995]  Post Cold War Gas Turbine
+  tank_gas_turbine_engine_gen4  [2005]  Semi-Modern Gas Turbine
+  tank_gas_turbine_engine_gen5  [2015]  Modern Gas Turbine
+  tank_gas_turbine_engine_gen6  [special project or start]  Low Friction Gas Turbine
+
+tank_turret_type
+  tank_base_tank_turret  [1965]  Welded Turret
+  tank_soviet_turret  [1965]  Cast Turret
+  tank_no_turret  [1965]  No Turret
+  tank_oscillating_turret  [1965]  Oscillating Turret
+  tank_unmanned_turret  [1995]  Unmanned Turret
+  tank_heavy_tank_turrets  [special project or start]  Super-Heavy Tank Turrets
+
+transport_layout
+  unarmed_transport_layout  [1965]  Unarmed Transport Layout
+  armed_transport_layout  [1965]  Armed Transport Layout
+
+walker_armament_category
+  walker_tank_module_railgun  [special project or start]  Walker Railgun
+  walker_tank_module_tank_barrel  [special project or start]  Standard Tank Cannon
+  walker_tank_module_vls  [special project or start]  Walker VLS
+
+walker_engine_category
+  walker_tank_module_nuclear_engine_gen1  [special project or start]  Nuclear Engine I
+  walker_tank_module_diesel_engine_gen1  [special project or start]  Diesel Engine I
+  walker_tank_module_fusion_engine_gen1  [special project or start]  Fusion Engine I
+  walker_tank_module_solar_engine_gen1  [special project or start]  Solar Engine I
+
+walker_light_armament_category
+  walker_tank_module_flamethrower  [special project or start]  Walker Flamethrower
+  walker_tank_module_heavy_machinegun  [special project or start]  Heavy Machine Gun
+  walker_tank_module_rocket_launcher  [special project or start]  Walker Rocket Launcher
+
+walker_tank_battlestation_category
+  walker_tank_module_battlestation_1  [special project or start]  Battle Station Suite I
+
+walker_tank_chassis_type_category
+  walker_tank_light_chassis  [special project or start]  Light Walker Body
+  walker_tank_medium_chassis  [special project or start]  Medium Walker Body
+  walker_tank_heavy_chassis  [special project or start]  Heavy Walker Chassis
+
+walker_tank_defensive_category
+  walker_tank_module_countermeasures_1  [special project or start]  Active Protection System I
+  walker_tank_module_anti_rocket_laser_1  [special project or start]  Point Defense Laser I
+
+walker_tank_drone_category
+  walker_tank_module_recon_drone_1  [special project or start]  Recon Drone Package I
+  walker_tank_module_suicide_drone_1  [special project or start]  Loitering Munition Cells I
+
+walker_tank_legs_four_category
+  walker_tank_module_four_legs  [special project or start]  Quadrupedal Heavy Frame
+
+walker_tank_legs_two_category
+  walker_tank_module_two_legs  [special project or start]  Bipedal Walker Frame

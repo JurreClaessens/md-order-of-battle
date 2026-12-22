@@ -1,0 +1,3459 @@
+Archive.addNation({
+ "id": "ukraine",
+ "tag": "UKR",
+ "name": "Ukraine",
+ "summary": "A Soviet inheritance cut down to brigades, then rebuilt in combat from 2014 with Western equipment added after 2022.",
+ "divisions": [
+  {
+   "id": "30th-mechanised-division-2000",
+   "type": "Mechanised infantry",
+   "era": 2000,
+   "name": "30th Mechanised Division",
+   "designation": "8th Army Corps, Novohrad-Volynskyi",
+   "role": "Mechanised defence",
+   "status": "In service",
+   "targetWidth": 68,
+   "columns": [
+    {
+     "label": "Mechanised Regiment 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp", "SP_arty_battery"]
+    },
+    {
+     "label": "Mechanised Regiment 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp", "SP_arty_battery"]
+    },
+    {
+     "label": "Tank Regiment",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp", "SP_arty_battery"]
+    },
+    {
+     "label": "Artillery Regiment",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air Defence Regiment",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Soviet-pattern division before its conversion to a brigade in 2004. Regiment numbers are left out because sources for 2000 disagree."
+  },
+  {
+   "id": "1st-airmobile-division-2000",
+   "type": "Airmobile",
+   "era": 2000,
+   "name": "1st Airmobile Division",
+   "designation": "Airmobile Forces, Bolhrad and Zhytomyr",
+   "role": "Air assault",
+   "status": "In service",
+   "targetWidth": 32,
+   "columns": [
+    {
+     "label": "Airmobile Brigade 1",
+     "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"],
+     "regimental": ["Combat_engineer_company"]
+    },
+    {
+     "label": "Airmobile Brigade 2",
+     "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"],
+     "regimental": ["Combat_engineer_company"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company"],
+   "note": "Short-lived divisional headquarters over the airmobile brigades, dissolved in the early 2000s."
+  },
+  {
+   "id": "17th-tank-division-2000",
+   "type": "Armoured",
+   "era": 2000,
+   "name": "17th Tank Division",
+   "designation": "Tank division at Kryvyi Rih",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 73,
+   "columns": [
+    {
+     "label": "Tank Regiment 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Tank Regiment 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Regiment",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
+   "note": "Soviet-pattern division, reduced to a brigade in the early 2000s."
+  },
+  {
+   "id": "128th-mountain-brigade-2000",
+   "type": "Mountain",
+   "era": 2000,
+   "name": "128th Mountain Brigade",
+   "designation": "Transcarpathian mountain unit",
+   "role": "Mountain and defensive combat",
+   "status": "In service",
+   "targetWidth": 34,
+   "columns": [
+    {
+     "label": "Mountain Infantry Battalions",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
+     "regimental": ["Mech_Recce_Comp", "SP_AA_Battery"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "A mechanised formation until it became a mountain brigade in the 2000s and 2010s. It carried the name assault from 2015."
+  },
+  {
+   "id": "25th-airborne-brigade-2000",
+   "type": "Airborne",
+   "era": 2000,
+   "name": "25th Airborne Brigade",
+   "designation": "Parachute brigade at Hvardiiske",
+   "role": "Rapid reaction",
+   "status": "In service",
+   "targetWidth": 24,
+   "columns": [
+    {
+     "label": "Airborne Battalions",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Ukraine’s main parachute formation, using BMD vehicles."
+  },
+  {
+   "id": "1st-naval-infantry-battalion-group-2000",
+   "type": "Naval infantry",
+   "era": 2000,
+   "name": "1st Naval Infantry Battalion Group",
+   "designation": "Marines based in Crimea",
+   "role": "Coastal defence",
+   "status": "In service",
+   "targetWidth": 10,
+   "columns": [
+    {
+     "label": "Naval Infantry",
+     "battalions": ["Mech_Marine_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["smol_SP_Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "Special_naval_assault_team_Comp"],
+   "note": "The naval infantry was only one or two battalions after 1998."
+  },
+  {
+   "id": "36th-coastal-defence-brigade-2000",
+   "type": "Coastal defence",
+   "era": 2000,
+   "name": "36th Coastal Defence Brigade",
+   "designation": "Mechanised brigade in Crimea",
+   "role": "Coastal defence",
+   "status": "In service",
+   "targetWidth": 36,
+   "columns": [
+    {
+     "label": "Mechanised Battalions",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "The unit joined the navy in the 2000s. The 2000 entry shows its army forerunner."
+  },
+  {
+   "id": "interior-troops-brigade-2000",
+   "type": "Interior troops",
+   "era": 2000,
+   "name": "Interior Troops Brigade",
+   "designation": "Ministry of Internal Affairs",
+   "role": "Internal security",
+   "status": "In service",
+   "targetWidth": 16,
+   "columns": [
+    {
+     "label": "Rifle Battalions",
+     "battalions": ["Mot_Militia_Bat", "Mot_Militia_Bat", "Mot_Militia_Bat"]
+    }
+   ],
+   "support": ["communications_company", "military_police_attachment", "logistics_company"],
+   "note": "Light forces disbanded in 2014 when the National Guard was formed."
+  },
+  {
+   "id": "3rd-special-purpose-unit-2000",
+   "type": "Special operations",
+   "era": 2000,
+   "name": "3rd Special Purpose Unit",
+   "designation": "Kropyvnytskyi",
+   "role": "Special reconnaissance",
+   "status": "In service",
+   "targetWidth": 15,
+   "columns": [
+    {
+     "label": "Special Purpose Battalions",
+     "battalions": ["Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Called a brigade or a regiment at different times."
+  },
+  {
+   "id": "44th-artillery-brigade-2000",
+   "type": "Artillery",
+   "era": 2000,
+   "name": "44th Artillery Brigade",
+   "designation": "Operational artillery brigade",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 19,
+   "columns": [
+    {
+     "label": "Howitzers",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Anti-Tank Battalion",
+     "battalions": ["AT_Inf_Bat"]
+    }
+   ],
+   "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
+   "note": "Formed in 2014. Earlier years show comparable corps artillery brigades."
+  },
+  {
+   "id": "30th-separate-mechanised-brigade-2010",
+   "type": "Mechanised infantry",
+   "era": 2010,
+   "name": "30th Separate Mechanised Brigade",
+   "designation": "8th Army Corps",
+   "role": "Mechanised defence",
+   "status": "In service",
+   "targetWidth": 36,
+   "columns": [
+    {
+     "label": "Mechanised Battalions",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Artillery Group",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Peacetime brigade with three mechanised battalions and one tank battalion. Actual manning was well below establishment."
+  },
+  {
+   "id": "95th-separate-airmobile-brigade-2010",
+   "type": "Airmobile",
+   "era": 2010,
+   "name": "95th Separate Airmobile Brigade",
+   "designation": "Zhytomyr",
+   "role": "Rapid reaction",
+   "status": "In service",
+   "targetWidth": 16,
+   "columns": [
+    {
+     "label": "Airmobile Battalions",
+     "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "pathfinder_company"],
+   "note": "Two manoeuvre battalions on BTR-80 with towed howitzers."
+  },
+  {
+   "id": "1st-separate-tank-brigade-2010",
+   "type": "Armoured",
+   "era": 2010,
+   "name": "1st Separate Tank Brigade",
+   "designation": "Tank brigade at Honcharivske",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 36,
+   "columns": [
+    {
+     "label": "Tank Battalions",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Three tank battalions and a mechanised battalion."
+  },
+  {
+   "id": "128th-mountain-brigade-2010",
+   "type": "Mountain",
+   "era": 2010,
+   "name": "128th Mountain Brigade",
+   "designation": "Transcarpathian mountain unit",
+   "role": "Mountain and defensive combat",
+   "status": "In service",
+   "targetWidth": 34,
+   "columns": [
+    {
+     "label": "Mountain Infantry Battalions",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
+     "regimental": ["Mech_Recce_Comp", "SP_AA_Battery"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "A mechanised formation until it became a mountain brigade in the 2000s and 2010s. It carried the name assault from 2015."
+  },
+  {
+   "id": "25th-airborne-brigade-2010",
+   "type": "Airborne",
+   "era": 2010,
+   "name": "25th Airborne Brigade",
+   "designation": "Parachute brigade at Hvardiiske",
+   "role": "Rapid reaction",
+   "status": "In service",
+   "targetWidth": 24,
+   "columns": [
+    {
+     "label": "Airborne Battalions",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Ukraine’s main parachute formation, using BMD vehicles."
+  },
+  {
+   "id": "1st-naval-infantry-battalion-group-2010",
+   "type": "Naval infantry",
+   "era": 2010,
+   "name": "1st Naval Infantry Battalion Group",
+   "designation": "Marines based in Crimea",
+   "role": "Coastal defence",
+   "status": "In service",
+   "targetWidth": 10,
+   "columns": [
+    {
+     "label": "Naval Infantry",
+     "battalions": ["Mech_Marine_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["smol_SP_Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "Special_naval_assault_team_Comp"],
+   "note": "The naval infantry was only one or two battalions after 1998."
+  },
+  {
+   "id": "36th-coastal-defence-brigade-2010",
+   "type": "Coastal defence",
+   "era": 2010,
+   "name": "36th Coastal Defence Brigade",
+   "designation": "Mechanised brigade in Crimea",
+   "role": "Coastal defence",
+   "status": "In service",
+   "targetWidth": 36,
+   "columns": [
+    {
+     "label": "Mechanised Battalions",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "The unit joined the navy in the 2000s. The 2000 entry shows its army forerunner."
+  },
+  {
+   "id": "interior-troops-brigade-2010",
+   "type": "Interior troops",
+   "era": 2010,
+   "name": "Interior Troops Brigade",
+   "designation": "Ministry of Internal Affairs",
+   "role": "Internal security",
+   "status": "In service",
+   "targetWidth": 16,
+   "columns": [
+    {
+     "label": "Rifle Battalions",
+     "battalions": ["Mot_Militia_Bat", "Mot_Militia_Bat", "Mot_Militia_Bat"]
+    }
+   ],
+   "support": ["communications_company", "military_police_attachment", "logistics_company"],
+   "note": "Light forces disbanded in 2014 when the National Guard was formed."
+  },
+  {
+   "id": "3rd-special-purpose-unit-2010",
+   "type": "Special operations",
+   "era": 2010,
+   "name": "3rd Special Purpose Unit",
+   "designation": "Kropyvnytskyi",
+   "role": "Special reconnaissance",
+   "status": "In service",
+   "targetWidth": 15,
+   "columns": [
+    {
+     "label": "Special Purpose Battalions",
+     "battalions": ["Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Called a brigade or a regiment at different times."
+  },
+  {
+   "id": "44th-artillery-brigade-2010",
+   "type": "Artillery",
+   "era": 2010,
+   "name": "44th Artillery Brigade",
+   "designation": "Operational artillery brigade",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 19,
+   "columns": [
+    {
+     "label": "Howitzers",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Anti-Tank Battalion",
+     "battalions": ["AT_Inf_Bat"]
+    }
+   ],
+   "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
+   "note": "Formed in 2014. Earlier years show comparable corps artillery brigades."
+  },
+  {
+   "id": "93rd-mechanised-brigade-kholodnyi-yar-2020",
+   "type": "Mechanised infantry",
+   "era": 2020,
+   "name": "93rd Mechanised Brigade Kholodnyi Yar",
+   "designation": "Operational Command East",
+   "role": "Mechanised defence",
+   "status": "In service",
+   "targetWidth": 43,
+   "columns": [
+    {
+     "label": "Mechanised Battalions",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp", "Mot_AT_company"]
+    },
+    {
+     "label": "Motorised Infantry Battalion",
+     "battalions": ["Mot_Inf_Bat"]
+    },
+    {
+     "label": "Brigade Artillery Group",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Sniper_company", "medical_company"],
+   "note": "Post-2014 standard: three mechanised battalions, one tank battalion, a motorised battalion formed from volunteers and a strong artillery group."
+  },
+  {
+   "id": "95th-air-assault-brigade-2020",
+   "type": "Air assault",
+   "era": 2020,
+   "name": "95th Air Assault Brigade",
+   "designation": "Air Assault Forces",
+   "role": "Elite counter-attack",
+   "status": "In service",
+   "targetWidth": 29,
+   "columns": [
+    {
+     "label": "Air Assault Battalions",
+     "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Tank Company",
+     "battalions": ["smol_armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Sniper_company", "medical_company"],
+   "note": "Expanded after 2014 with a third battalion, a tank company and self-propelled guns."
+  },
+  {
+   "id": "1st-separate-tank-brigade-2020",
+   "type": "Armoured",
+   "era": 2020,
+   "name": "1st Separate Tank Brigade",
+   "designation": "Tank brigade at Honcharivske",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 36,
+   "columns": [
+    {
+     "label": "Tank Battalions",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Three tank battalions and a mechanised battalion."
+  },
+  {
+   "id": "128th-mountain-brigade-2020",
+   "type": "Mountain",
+   "era": 2020,
+   "name": "128th Mountain Brigade",
+   "designation": "Transcarpathian mountain unit",
+   "role": "Mountain and defensive combat",
+   "status": "In service",
+   "targetWidth": 34,
+   "columns": [
+    {
+     "label": "Mountain Infantry Battalions",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
+     "regimental": ["Mech_Recce_Comp", "SP_AA_Battery"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "A mechanised formation until it became a mountain brigade in the 2000s and 2010s. It carried the name assault from 2015."
+  },
+  {
+   "id": "56th-motorised-brigade-2020",
+   "type": "Motorised infantry",
+   "era": 2020,
+   "name": "56th Motorised Brigade",
+   "designation": "Formed from volunteer battalions",
+   "role": "Line holding",
+   "status": "In service",
+   "targetWidth": 26,
+   "columns": [
+    {
+     "label": "Motorised Infantry Battalions",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Tank Company",
+     "battalions": ["smol_armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "Lighter brigades raised after 2014."
+  },
+  {
+   "id": "25th-airborne-brigade-2020",
+   "type": "Airborne",
+   "era": 2020,
+   "name": "25th Airborne Brigade",
+   "designation": "Parachute brigade at Hvardiiske",
+   "role": "Rapid reaction",
+   "status": "In service",
+   "targetWidth": 24,
+   "columns": [
+    {
+     "label": "Airborne Battalions",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Ukraine’s main parachute formation, using BMD vehicles."
+  },
+  {
+   "id": "36th-marine-brigade-2020",
+   "type": "Naval infantry",
+   "era": 2020,
+   "name": "36th Marine Brigade",
+   "designation": "Marine Corps brigade",
+   "role": "Coastal defence and assault",
+   "status": "In service",
+   "targetWidth": 35,
+   "columns": [
+    {
+     "label": "Marine Battalions",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["Arm_Recce_Comp"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "Re-formed after the loss of Crimea. It lost heavily at Mariupol in 2022."
+  },
+  {
+   "id": "68th-j-ger-brigade-2020",
+   "type": "Jäger",
+   "era": 2020,
+   "name": "68th Jäger Brigade",
+   "designation": "Forest and light terrain infantry",
+   "role": "Woodland defence",
+   "status": "In service",
+   "targetWidth": 20,
+   "columns": [
+    {
+     "label": "Jäger Battalions",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Tank Company",
+     "battalions": ["smol_armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "Drone_Recce_Comp"],
+   "note": "The 61st was the first jäger brigade. The 68th followed in 2022, so 2020 shows the same type of unit."
+  },
+  {
+   "id": "territorial-defence-brigade-2020",
+   "type": "Territorial defence",
+   "era": 2020,
+   "name": "Territorial Defence Brigade",
+   "designation": "One or more per region",
+   "role": "Local defence",
+   "status": "In service",
+   "targetWidth": 19,
+   "columns": [
+    {
+     "label": "Territorial Battalions",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat"],
+     "regimental": ["Arty_Battery"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "logistics_company", "communications_company"],
+   "note": "A reserve cadre in 2020 and a separate branch since January 2022."
+  },
+  {
+   "id": "4th-rapid-reaction-brigade-2020",
+   "type": "National Guard",
+   "era": 2020,
+   "name": "4th Rapid Reaction Brigade",
+   "designation": "National Guard operational brigade",
+   "role": "Rapid reaction",
+   "status": "In service",
+   "targetWidth": 21,
+   "columns": [
+    {
+     "label": "Operational Battalions",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "Created in 2016 to NATO standards."
+  },
+  {
+   "id": "3rd-special-purpose-unit-2020",
+   "type": "Special operations",
+   "era": 2020,
+   "name": "3rd Special Purpose Unit",
+   "designation": "Kropyvnytskyi",
+   "role": "Special reconnaissance",
+   "status": "In service",
+   "targetWidth": 15,
+   "columns": [
+    {
+     "label": "Special Purpose Battalions",
+     "battalions": ["Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Called a brigade or a regiment at different times."
+  },
+  {
+   "id": "44th-artillery-brigade-2020",
+   "type": "Artillery",
+   "era": 2020,
+   "name": "44th Artillery Brigade",
+   "designation": "Operational artillery brigade",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 19,
+   "columns": [
+    {
+     "label": "Howitzers",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Anti-Tank Battalion",
+     "battalions": ["AT_Inf_Bat"]
+    }
+   ],
+   "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
+   "note": "Formed in 2014. Earlier years show comparable corps artillery brigades."
+  },
+  {
+   "id": "47th-mechanised-brigade-magura-2030",
+   "type": "Mechanised infantry",
+   "era": 2030,
+   "name": "47th Mechanised Brigade Magura",
+   "designation": "Western-equipped mechanised brigade",
+   "role": "Mechanised counter-attack",
+   "status": "Projected",
+   "targetWidth": 44,
+   "columns": [
+    {
+     "label": "Mechanised Battalions",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp", "drone_tactical_company"]
+    },
+    {
+     "label": "Assault Infantry",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Sniper_company", "medical_company"],
+   "note": "Projects the wartime structure of a brigade built around M2A2 Bradleys and M109 howitzers. Post-war force structure is undecided."
+  },
+  {
+   "id": "80th-air-assault-brigade-2030",
+   "type": "Air assault",
+   "era": 2030,
+   "name": "80th Air Assault Brigade",
+   "designation": "Air Assault Forces",
+   "role": "Elite counter-attack",
+   "status": "Projected",
+   "targetWidth": 29,
+   "columns": [
+    {
+     "label": "Air Assault Battalions",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["drone_tactical_company"]
+    },
+    {
+     "label": "Tank Company",
+     "battalions": ["smol_armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Sniper_company"],
+   "note": "Fights mostly as wheeled assault infantry."
+  },
+  {
+   "id": "3rd-assault-brigade-2030",
+   "type": "Assault",
+   "era": 2030,
+   "name": "3rd Assault Brigade",
+   "designation": "3rd Army Corps",
+   "role": "Assault infantry",
+   "status": "Projected",
+   "targetWidth": 42,
+   "columns": [
+    {
+     "label": "Assault Battalions",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Sniper_company", "medical_company"],
+   "note": "Became the core of a corps in the 2025 reform. Drone reconnaissance is mapped to the drone support company."
+  },
+  {
+   "id": "1st-heavy-mechanised-brigade-2030",
+   "type": "Heavy mechanised",
+   "era": 2030,
+   "name": "1st Heavy Mechanised Brigade",
+   "designation": "Tank brigade reorganised from 2025",
+   "role": "Heavy counter-attack",
+   "status": "Projected",
+   "targetWidth": 43,
+   "columns": [
+    {
+     "label": "Tank Battalions",
+     "battalions": ["armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Battalions",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["drone_tactical_company"]
+    },
+    {
+     "label": "Rifle Battalions",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["drone_tactical_company"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "Two tank, two mechanised and two rifle battalions."
+  },
+  {
+   "id": "128th-mountain-brigade-2030",
+   "type": "Mountain",
+   "era": 2030,
+   "name": "128th Mountain Brigade",
+   "designation": "Transcarpathian mountain unit",
+   "role": "Mountain and defensive combat",
+   "status": "Projected",
+   "targetWidth": 34,
+   "columns": [
+    {
+     "label": "Mountain Infantry Battalions",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
+     "regimental": ["Mech_Recce_Comp", "SP_AA_Battery"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "A mechanised formation until it became a mountain brigade in the 2000s and 2010s. It carried the name assault from 2015."
+  },
+  {
+   "id": "infantry-brigade-2030",
+   "type": "Infantry",
+   "era": 2030,
+   "name": "Infantry Brigade",
+   "designation": "Defensive infantry brigade",
+   "role": "Line holding",
+   "status": "Projected",
+   "targetWidth": 23,
+   "columns": [
+    {
+     "label": "Infantry Battalions",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company", "Arty_Battery"]
+    },
+    {
+     "label": "Tank Company",
+     "battalions": ["smol_armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "Drone_Recce_Comp"],
+   "note": "Generic layout for brigades raised since 2022."
+  },
+  {
+   "id": "25th-airborne-brigade-2030",
+   "type": "Airborne",
+   "era": 2030,
+   "name": "25th Airborne Brigade",
+   "designation": "Parachute brigade at Hvardiiske",
+   "role": "Rapid reaction",
+   "status": "Projected",
+   "targetWidth": 24,
+   "columns": [
+    {
+     "label": "Airborne Battalions",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Ukraine’s main parachute formation, using BMD vehicles."
+  },
+  {
+   "id": "36th-marine-brigade-2030",
+   "type": "Naval infantry",
+   "era": 2030,
+   "name": "36th Marine Brigade",
+   "designation": "Marine Corps brigade",
+   "role": "Coastal defence and assault",
+   "status": "Projected",
+   "targetWidth": 35,
+   "columns": [
+    {
+     "label": "Marine Battalions",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["Arm_Recce_Comp"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "Re-formed after the loss of Crimea. It lost heavily at Mariupol in 2022."
+  },
+  {
+   "id": "68th-j-ger-brigade-2030",
+   "type": "Jäger",
+   "era": 2030,
+   "name": "68th Jäger Brigade",
+   "designation": "Forest and light terrain infantry",
+   "role": "Woodland defence",
+   "status": "Projected",
+   "targetWidth": 20,
+   "columns": [
+    {
+     "label": "Jäger Battalions",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Tank Company",
+     "battalions": ["smol_armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "Drone_Recce_Comp"],
+   "note": "The 61st was the first jäger brigade. The 68th followed in 2022, so 2020 shows the same type of unit."
+  },
+  {
+   "id": "territorial-defence-brigade-2030",
+   "type": "Territorial defence",
+   "era": 2030,
+   "name": "Territorial Defence Brigade",
+   "designation": "One or more per region",
+   "role": "Local defence",
+   "status": "Projected",
+   "targetWidth": 19,
+   "columns": [
+    {
+     "label": "Territorial Battalions",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat"],
+     "regimental": ["Arty_Battery"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "logistics_company", "communications_company"],
+   "note": "A reserve cadre in 2020 and a separate branch since January 2022."
+  },
+  {
+   "id": "13th-khartiia-brigade-2030",
+   "type": "National Guard",
+   "era": 2030,
+   "name": "13th Khartiia Brigade",
+   "designation": "National Guard operational brigade",
+   "role": "Assault and defence",
+   "status": "Projected",
+   "targetWidth": 28,
+   "columns": [
+    {
+     "label": "Operational Battalions",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Tank Company",
+     "battalions": ["smol_armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "Drone_Recce_Comp", "Armored_Engi_Comp"],
+   "note": "Now the core of a National Guard corps."
+  },
+  {
+   "id": "3rd-special-purpose-unit-2030",
+   "type": "Special operations",
+   "era": 2030,
+   "name": "3rd Special Purpose Unit",
+   "designation": "Kropyvnytskyi",
+   "role": "Special reconnaissance",
+   "status": "Projected",
+   "targetWidth": 15,
+   "columns": [
+    {
+     "label": "Special Purpose Battalions",
+     "battalions": ["Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Called a brigade or a regiment at different times."
+  },
+  {
+   "id": "44th-artillery-brigade-2030",
+   "type": "Artillery",
+   "era": 2030,
+   "name": "44th Artillery Brigade",
+   "designation": "Operational artillery brigade",
+   "role": "Heavy fire support",
+   "status": "Projected",
+   "targetWidth": 19,
+   "columns": [
+    {
+     "label": "Howitzers",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Anti-Tank Battalion",
+     "battalions": ["AT_Inf_Bat"]
+    }
+   ],
+   "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
+   "note": "Formed in 2014. Earlier years show comparable corps artillery brigades."
+  },
+  {
+   "id": "414th-unmanned-strike-brigade-birds-of-magyar-2030",
+   "type": "Unmanned systems",
+   "era": 2030,
+   "name": "414th Unmanned Strike Brigade Birds of Magyar",
+   "designation": "Unmanned Systems Forces",
+   "role": "Drone strike",
+   "status": "Projected",
+   "targetWidth": 13,
+   "columns": [
+    {
+     "label": "Strike Battalions",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["drone_tactical_company"]
+    }
+   ],
+   "support": ["logistics_company", "communications_company", "Drone_Recce_Comp", "Sniper_company"],
+   "note": "Drone units are mapped to motorised battalions with FPV and reconnaissance companies."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "tanks",
+   "name": "Main battle tanks",
+   "class": "Main battle tank",
+   "variants": [
+    {
+     "name": "T-55AM",
+     "eras": [2000, 2010],
+     "design": "medium_tank_chassis_0",
+     "basis": "mod",
+     "status": "Reserve",
+     "service": "Stored and reserve tank in 2000 and 2010",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen1",
+      "special_type_slot_4": "tank_battlestation_2",
+      "special_type_slot_6": "spaced_armor_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "T-64BV",
+     "eras": [2000, 2010],
+     "design": "medium_tank_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service 1985",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen2",
+      "special_type_slot_4": "tank_battlestation_1",
+      "special_type_slot_6": "reactive_armor_gen1",
+      "ammunition_load_slot": "mixed_main_ammo_2"
+     },
+     "note": "Kharkiv-built autoloading tank and the backbone of the fleet."
+    },
+    {
+     "name": "T-64BM Bulat",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Fielded from 2005",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen3",
+      "special_type_slot_4": "tank_battlestation_2",
+      "special_type_slot_6": "reactive_armor_gen2",
+      "ammunition_load_slot": "mixed_main_ammo_2"
+     },
+     "note": "Nizh reactive armour and improved fire control. Only a small number were converted."
+    },
+    {
+     "name": "T-64BV (model 2017)",
+     "eras": [2020, 2030],
+     "design": "medium_tank_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Fielded from 2017",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_3",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen3",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "reactive_armor_gen2",
+      "ammunition_load_slot": "mixed_main_ammo_3"
+     },
+     "note": "Thermal gunner’s sight, satellite navigation, digital radio and Nizh armour."
+    },
+    {
+     "name": "T-72AV",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_chassis_1",
+     "basis": "mod",
+     "status": "Reserve",
+     "service": "In storage until recalled from 2014",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_2",
+      "special_type_slot_6": "reactive_armor_gen1"
+     },
+     "note": "Mostly held in reserve before 2014."
+    },
+    {
+     "name": "T-72AMT",
+     "eras": [2020, 2030],
+     "design": "medium_tank_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from 2019",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen2",
+      "special_type_slot_6": "reactive_armor_gen3",
+      "special_type_slot_4": "tank_battlestation_2_thermal"
+     },
+     "note": ""
+    },
+    {
+     "name": "T-80BV",
+     "eras": [2020, 2030],
+     "design": "medium_tank_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Returned to service from 2014–2015",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen2",
+      "engine_type_slot": "tank_gas_turbine_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "reactive_armor_gen3"
+     },
+     "note": ""
+    },
+    {
+     "name": "T-84U Oplot",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_chassis_2",
+     "basis": "mod",
+     "status": "Limited service",
+     "service": "Ten delivered in 2001",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "reactive_armor_gen3"
+     },
+     "note": "A very small fleet."
+    },
+    {
+     "name": "PT-91 Twardy",
+     "eras": [2030],
+     "design": "medium_tank_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from 2023",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "reactive_armor_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Leopard 1A5",
+     "eras": [2030],
+     "design": "medium_tank_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from 2023",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "anti_armor_main_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_3": "smoke_launchers_2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "spaced_armor_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Leopard 2A4",
+     "eras": [2030],
+     "design": "medium_tank_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from February 2023",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "anti_armor_main_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_4": "tank_battlestation_2_thermal"
+     },
+     "note": ""
+    },
+    {
+     "name": "Leopard 2A6",
+     "eras": [2030],
+     "design": "medium_tank_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Donated by Germany and Portugal in 2023",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_3": "tank_longer_gun",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_6": "spaced_armor_gen2",
+      "ammunition_load_slot": "anti_armor_main_ammo_3"
+     },
+     "note": "Fielded in small numbers, with Ukrainian reactive armour and anti-drone cages often added."
+    },
+    {
+     "name": "Challenger 2",
+     "eras": [2030],
+     "design": "medium_tank_chassis_2",
+     "basis": "mod",
+     "status": "Limited service",
+     "service": "Delivered March 2023",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_5": "tank_aux_engine_2",
+      "special_type_slot_6": "spaced_armor_gen2"
+     },
+     "note": "Fourteen supplied."
+    },
+    {
+     "name": "M1A1 Abrams",
+     "eras": [2030],
+     "design": "medium_tank_chassis_1",
+     "basis": "adapted:M1A1AIM",
+     "status": "In service",
+     "service": "Delivered from September 2023",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "ammunition_load_slot": "anti_armor_main_ammo_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_gas_turbine_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_2": "smoke_launchers_2",
+      "special_type_slot_3": "wet_ammo_storage",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "tank_aux_engine_2"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "cavalry",
+   "name": "Light armour and reconnaissance",
+   "class": "Reconnaissance vehicle",
+   "variants": [
+    {
+     "name": "BRDM-2",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_destroyer_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "afv_gasoline_engine_gen1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BRM-1K",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_destroyer_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "afv_assault_gun",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "AMX-10 RC",
+     "eras": [2030],
+     "design": "medium_tank_destroyer_chassis_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from March 2023",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_3": "smoke_launchers_2",
+      "special_type_slot_4": "tank_battlestation_2_thermal"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "ifv",
+   "name": "Infantry and airborne fighting vehicles",
+   "class": "Infantry fighting vehicle",
+   "variants": [
+    {
+     "name": "BMP-1",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_flame_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "afv_assault_gun",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "afv_atgm_gen2",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BMP-1AK / BMP-1U",
+     "eras": [2020, 2030],
+     "design": "medium_tank_flame_chassis_0",
+     "basis": "adapted:BMP-1U Shkval",
+     "status": "In service",
+     "service": "BMP-1U used from 2014, BMP-1AK from 2020",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "reload_type_slot": "automatic_loading",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "afv_atgm_gen2",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_3": "afv_gun_ports",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "mixed_autocannon_ammo_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "special_type_slot_5": "afv_troop_capacity"
+     },
+     "note": ""
+    },
+    {
+     "name": "BMP-2",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_flame_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Inherited from the USSR",
+     "modules": {
+      "main_armament_slot": "small_autocannon",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_atgm_gen2",
+      "special_type_slot_4": "tank_battlestation_1",
+      "ammunition_load_slot": "mixed_autocannon_ammo_2"
+     },
+     "note": "30 mm autocannon and Konkurs missile."
+    },
+    {
+     "name": "BMD-1",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_tank_flame_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "afv_assault_gun",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_2": "afv_atgm_gen2",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BMD-2",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_flame_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "small_autocannon",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_autocannon_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_2": "afv_atgm_gen2",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BTR-4E Bucephalus",
+     "eras": [2020, 2030],
+     "design": "medium_tank_flame_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Fielded from 2012",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_3",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_atgm_gen3",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "mixed_autocannon_ammo_2"
+     },
+     "note": "8×8 with remote 30 mm module and Barrier missiles."
+    },
+    {
+     "name": "BTR-3DA",
+     "eras": [2020, 2030],
+     "design": "medium_tank_amphibious_chassis_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from 2017",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "secondary_armament_slot": "crows_mg",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_autocannon_ammo_2",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_1": "afv_atgm_gen3",
+      "special_type_slot_2": "smoke_launchers_2",
+      "special_type_slot_3": "tank_aux_engine",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "afv_troop_capacity"
+     },
+     "note": ""
+    },
+    {
+     "name": "M2A2 Bradley ODS-SA",
+     "eras": [2030],
+     "design": "medium_tank_flame_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Donated from 2023",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_atgm_gen3",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "reactive_armor_gen3",
+      "ammunition_load_slot": "mixed_autocannon_ammo_3"
+     },
+     "note": "TOW missiles and Bradley reactive tiles. Heavily used by the 47th Brigade."
+    },
+    {
+     "name": "Marder 1A3",
+     "eras": [2030],
+     "design": "medium_tank_flame_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from March 2023",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "afv_troop_capacity",
+      "special_type_slot_2": "afv_atgm_gen2",
+      "special_type_slot_3": "smoke_launchers_2",
+      "special_type_slot_4": "tank_battlestation_2_thermal"
+     },
+     "note": ""
+    },
+    {
+     "name": "CV9040C",
+     "eras": [2030],
+     "design": "medium_tank_flame_chassis_2",
+     "basis": "adapted:Strf 9040B",
+     "status": "In service",
+     "service": "Delivered from 2023",
+     "modules": {
+      "main_armament_slot": "big_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_autocannon_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_reverse_doors",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_6": "spaced_armor_gen2"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "apc",
+   "name": "Troop carriers",
+   "class": "Armoured personnel carrier",
+   "variants": [
+    {
+     "name": "BTR-60PB",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "afv_gasoline_engine_gen1",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_1": "afv_gun_ports",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BTR-70",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "afv_gasoline_engine_gen2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_1": "afv_gun_ports",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BTR-80",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "afv_gun_ports",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BTR-D",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "afv_troop_capacity",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "MT-LB",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_1": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "M113",
+     "eras": [2030],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from 2022",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "special_type_slot_1": "afv_gun_ports",
+      "special_type_slot_2": "smoke_launchers_2",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "M1126 Stryker",
+     "eras": [2030],
+     "design": "medium_tank_amphibious_chassis_2",
+     "basis": "adapted:M1126 Stryker Combat Vehicle",
+     "status": "In service",
+     "service": "Delivered from early 2023",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "tank_aux_engine_2",
+      "special_type_slot_4": "tank_battlestation_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "VAB",
+     "eras": [2030],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from 2022",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "spg",
+   "name": "Self-propelled artillery",
+   "class": "Self-propelled howitzer",
+   "variants": [
+    {
+     "name": "2S1 Gvozdika",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_artillery_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen1",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_light_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "2S3 Akatsiya",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen1",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_1": "heat_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "2S5 Giatsint-S",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_1": "heat_ammo_1",
+      "special_type_slot_2": "cluster_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "2S7 Pion",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Returned from storage after 2014",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "artillery_heavy_ammo_2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_1": "cluster_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "2S9 Nona-S",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_light_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_1": "heat_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1",
+      "special_type_slot_5": "mortar_barrel_conversion"
+     },
+     "note": ""
+    },
+    {
+     "name": "2S19 Msta-S",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Inherited from the USSR",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "cluster_ammo_1",
+      "special_type_slot_2": "laser_guided_ammo_1",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "artillery_medium_ammo_2"
+     },
+     "note": "The most modern howitzer inherited in 1991, held in small numbers."
+    },
+    {
+     "name": "2S22 Bohdana",
+     "eras": [2030],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "First used in combat 2022",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "artillery_medium_ammo_3"
+     },
+     "note": "Ukrainian 155 mm L/52 wheeled howitzer in volume production."
+    },
+    {
+     "name": "M109A3/A5/A6",
+     "eras": [2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "adapted:M109A5",
+     "status": "In service",
+     "service": "Delivered from 2022",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_2": "cluster_ammo_1",
+      "special_type_slot_3": "laser_guided_ammo_1",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "AHS Krab",
+     "eras": [2030],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from May 2022",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "artillery_medium_ammo_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "PzH 2000",
+     "eras": [2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from June 2022",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "reload_type_slot": "manual_loading",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "ammunition_load_slot": "artillery_heavy_ammo_2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "suspension_type_slot": "tank_torsion_bar_suspension_heavy",
+      "armor_type_slot": "afv_composite_armor_gen3"
+     },
+     "note": ""
+    },
+    {
+     "name": "CAESAR",
+     "eras": [2030],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from April 2022",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_3",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "afv_gasoline_engine_gen3",
+      "special_type_slot_1": "cluster_ammo_2",
+      "special_type_slot_2": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "multiple_rounds_medium_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Archer",
+     "eras": [2030],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from 2023",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_3": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "AS-90",
+     "eras": [2030],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from 2023",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_3": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Zuzana 2",
+     "eras": [2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from August 2022",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_4": "tank_battlestation_2",
+      "special_type_slot_5": "multiple_rounds_medium_gen1"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "towed",
+   "name": "Towed artillery",
+   "class": "Towed howitzer",
+   "variants": [
+    {
+     "name": "D-30",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "artillery_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "D-20",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "artillery_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "2A65 Msta-B",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "artillery_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "2A36 Giatsint-B",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "artillery_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "M777",
+     "eras": [2030],
+     "design": "artillery_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from April 2022",
+     "modules": {},
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "rockets",
+   "name": "Rocket artillery",
+   "class": "Multiple rocket launcher",
+   "variants": [
+    {
+     "name": "BM-21 Grad",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_rocket_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen1",
+      "turret_type_slot": "tank_no_turret",
+      "reload_type_slot": "thirty_two_missile_pack",
+      "ammunition_load_slot": "artillery_light_ammo_1",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "afv_gasoline_engine_gen2",
+      "special_type_slot_1": "fire_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BM-27 Uragan",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_rocket_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen2",
+      "turret_type_slot": "tank_no_turret",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "artillery_medium_ammo_2",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "afv_gasoline_engine_gen2",
+      "special_type_slot_1": "mine_ammo_1",
+      "special_type_slot_2": "cluster_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BM-30 Smerch",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_rocket_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen2",
+      "turret_type_slot": "tank_no_turret",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "artillery_heavy_ammo_2",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "mine_ammo_1",
+      "special_type_slot_2": "cluster_ammo_1",
+      "special_type_slot_3": "fire_ammo_1",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Vilkha",
+     "eras": [2020, 2030],
+     "design": "medium_tank_rocket_chassis_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Fielded from 2018–2019",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen3",
+      "turret_type_slot": "tank_no_turret",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "artillery_heavy_ammo_3",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "mine_ammo_1",
+      "special_type_slot_2": "cluster_ammo_1",
+      "special_type_slot_3": "heat_ammo_1",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "laser_guided_ammo_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "RM-70",
+     "eras": [2030],
+     "design": "medium_tank_rocket_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from 2022",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen1",
+      "turret_type_slot": "tank_no_turret",
+      "reload_type_slot": "thirty_two_missile_pack",
+      "ammunition_load_slot": "artillery_light_ammo_1",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "afv_gasoline_engine_gen2",
+      "special_type_slot_1": "fire_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "M142 HIMARS",
+     "eras": [2030],
+     "design": "medium_tank_rocket_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from June 2022",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen3",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "artillery_medium_ammo_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "M270 MLRS",
+     "eras": [2030],
+     "design": "medium_tank_rocket_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from July 2022",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "artillery_heavy_ammo_3",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_1": "cluster_ammo_2",
+      "special_type_slot_2": "mine_ammo_2",
+      "special_type_slot_4": "tank_battlestation_2_thermal"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "airdefence",
+   "name": "Ground-based air defence",
+   "class": "Air defence vehicle",
+   "variants": [
+    {
+     "name": "ZSU-23-4 Shilka",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_2",
+      "reload_type_slot": "automatic_loading",
+      "turret_type_slot": "tank_base_tank_turret",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_1",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_radar_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "2K22 Tunguska",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:2K22M Tunguska-M",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "secondary_armament_slot": "spaa_light_autocannon2",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "spaa_short_range_missiles_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_radar_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "9K33 Osa-AKM",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:9K33M3 Osa-AKM",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "eight_missile_pack",
+      "turret_type_slot": "tank_base_tank_turret",
+      "ammunition_load_slot": "spaa_short_range_missiles_2",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_4": "spaa_radar_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "9K35 Strela-10M",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:9K35M Strela-10M",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_short_range_missiles_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_optical_guidance_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "9K330 Tor",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "mod",
+     "status": "Limited service",
+     "service": "Small numbers returned to use after 2014",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "spaa_short_range_missiles_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_radar_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "9K37 Buk-M1",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:9K37M Buk-M1",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_medium_range_missiles_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_radar_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "S-300V",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_long_range_missiles_2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Flakpanzer Gepard",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_0",
+     "basis": "adapted:FlakPz Gepard 1A2",
+     "status": "In service",
+     "service": "Delivered from July 2022",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_1",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "spaa_radar_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "AN/TWQ-1 Avenger",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from 2023",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "spaa_short_range_missiles_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "special_type_slot_4": "spaa_optical_guidance_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "NASAMS",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:NASAM 1",
+     "status": "In service",
+     "service": "Delivered from November 2022",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_medium_range_missiles_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "special_type_slot_2": "tank_aux_engine",
+      "special_type_slot_3": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3"
+     },
+     "note": ""
+    },
+    {
+     "name": "MIM-104 Patriot",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:MIM-104 Patriot PAC-3",
+     "status": "In service",
+     "service": "Delivered from April 2023",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_2": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "attackhelo",
+   "name": "Attack helicopters",
+   "class": "Attack helicopter",
+   "variants": [
+    {
+     "name": "Mi-24V/P",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_chassis_0",
+     "basis": "adapted:Mi-24P",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_layout",
+      "nose_gun_type_slot": "helicopter_heavy_nose_gun_gen1",
+      "armor_type_slot": "helicopter_armor_gen2",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_1",
+      "helicopter_body_mount_1": "helicopter_rocket_pod_gen2",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen2",
+      "helicopter_wing_mount_1": "helicopter_atgm_gen2",
+      "helicopter_wing_mount_2": "helicopter_atgm_gen2",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Mi-24PU1",
+     "eras": [2020, 2030],
+     "design": "heavy_tank_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Accepted 2012",
+     "modules": {
+      "armor_type_slot": "helicopter_armor_gen1",
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen2",
+      "engine_type_slot": "helicopter_turbine_engine_gen4",
+      "helicopter_body_layout": "gunship_layout",
+      "helicopter_body_mount_1": "helicopter_rocket_pod_gen2",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen2",
+      "helicopter_wing_mount_1": "helicopter_atgm_gen3",
+      "helicopter_wing_mount_2": "helicopter_aa_missile_gen1",
+      "nose_gun_type_slot": "helicopter_heavy_nose_gun_gen1",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "transporthelo",
+   "name": "Transport helicopters",
+   "class": "Transport helicopter",
+   "variants": [
+    {
+     "name": "Mi-8MT",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_0",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen1",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_1",
+      "defence_type_slot": "flare_launchers"
+     },
+     "note": ""
+    },
+    {
+     "name": "Mi-26",
+     "eras": [2000],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "chassis_type_slot": "helicopter_heavy_chassis",
+      "helicopter_body_layout": "heavy_unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "fighters",
+   "name": "Fighters and ground-attack aircraft",
+   "class": "Fighter",
+   "variants": [
+    {
+     "name": "MiG-29",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_light_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "MiG-29MU1",
+     "eras": [2020, 2030],
+     "design": "small_plane_airframe_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Modernised from 2009–2010",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Su-27S",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_plane_fighter_airframe_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Inherited from the USSR",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_refuel_1",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Main air-superiority fighter with R-27 missiles."
+    },
+    {
+     "name": "Su-27S1M",
+     "eras": [2020, 2030],
+     "design": "medium_plane_fighter_airframe_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Upgraded from the mid-2010s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_1",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Improved radar range, satellite navigation and digital recording."
+    },
+    {
+     "name": "Su-24M",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_plane_cas_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_1",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_variable",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_refuel_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Su-24MR",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_plane_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_heavy_hardpoint_1",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_variable",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_tgp_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Su-25",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "small_plane_cas_airframe_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_1",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_protection_1",
+      "special_slot_type_3": "spec_redundant_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Su-25M1",
+     "eras": [2010, 2020, 2030],
+     "design": "small_plane_cas_airframe_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from 2010",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_protection_1",
+      "special_slot_type_3": "spec_redundant_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "F-16A MLU",
+     "eras": [2030],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:F-16C Blk 40/42",
+     "status": "In service",
+     "service": "Delivered from August 2024",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_1"
+     },
+     "note": "Aircraft from the Netherlands, Denmark, Norway and Belgium."
+    },
+    {
+     "name": "Mirage 2000-5F",
+     "eras": [2030],
+     "design": "small_plane_airframe_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from February 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "JAS 39E Gripen",
+     "eras": [2030],
+     "design": "small_plane_strike_airframe_3",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "16 ordered 30 June 2026, delivery 2029–30",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_3",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_3",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_refuel_1",
+      "special_slot_type_3": "spec_tgp_2",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "First new-build Western fighter ordered by Ukraine."
+    }
+   ]
+  },
+  {
+   "id": "support",
+   "name": "Transport aircraft",
+   "class": "Support aircraft",
+   "variants": [
+    {
+     "name": "Il-76MD",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "large_plane_air_transport_airframe_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_jet_quad_3",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_2",
+      "special_slot_type_3": "spec_refuel_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "An-26",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "large_plane_air_transport_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_prop_double_1",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "An-30B",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "large_plane_air_transport_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_prop_double_1",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_1",
+      "special_slot_type_3": "spec_recon_1"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "bombers",
+   "name": "Bombers",
+   "class": "Strategic bomber",
+   "variants": [
+    {
+     "name": "Tu-22M3",
+     "eras": [2000],
+     "design": "large_plane_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Scrapped by 2006",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_strat_1",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_variable",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_1",
+      "special_slot_type_3": "spec_nuclear_consent",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_strat_1",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_heavy_hardpoint_1"
+     },
+     "note": "Being dismantled under an agreement with the United States."
+    }
+   ]
+  },
+  {
+   "id": "drones",
+   "name": "Drones",
+   "class": "Unmanned aircraft",
+   "variants": [
+    {
+     "name": "Bayraktar TB2",
+     "eras": [2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "adapted:RQ-1 Predator",
+     "status": "In service",
+     "service": "Delivered from March 2019",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "fixed_gun_slot": "spec_recon_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "ships",
+   "name": "Warships and submarines",
+   "class": "Warship",
+   "variants": [
+    {
+     "name": "Hetman Sahaidachny (Project 11351)",
+     "eras": [2000, 2010, 2020],
+     "design": "frigate_hull_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Commissioned 1993, scuttled March 2022",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_1",
+      "front_1_custom_slot": "module_torpedoes_1",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_battery_slot": "module_100mm_battery",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_twin",
+      "fixed_ship_auxillary_slot_1": "module_ciws_1",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1"
+     },
+     "note": "Fleet flagship. Scuttled in Mykolaiv to prevent capture."
+    },
+    {
+     "name": "Grisha class",
+     "eras": [2000, 2010, 2020],
+     "design": "corvette_hull_1",
+     "basis": "adapted:Pr. 1124M 'Albatros'",
+     "status": "In service",
+     "service": "From the Soviet era",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_sonar_1",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_single",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "front_1_custom_slot": "module_ciws_2",
+      "rear_1_custom_slot": "module_anti_ship_torpedoes_2",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_1"
+     },
+     "note": "Most ships were lost with Crimea in 2014. Vinnytsia remained until 2022."
+    },
+    {
+     "name": "Tarantul class",
+     "eras": [2000, 2010],
+     "design": "corvette_hull_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From the Soviet era",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "front_1_custom_slot": "module_ciws_2",
+      "rear_1_custom_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Foxtrot class (Zaporizhzhia)",
+     "eras": [2000, 2010],
+     "design": "attack_submarine_hull_1",
+     "basis": "mod",
+     "status": "Limited service",
+     "service": "In refit for most of its Ukrainian service, lost 2014",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power",
+      "fixed_ship_radar_slot": "module_sonar_1",
+      "fixed_ship_auxillary_slot_2": "module_torpedoes_1",
+      "fixed_ship_auxillary_slot_1": "module_fuel_tank",
+      "fixed_ship_auxillary_slot": "module_torpedoes_1",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Hetman Ivan Mazepa (Ada class)",
+     "eras": [2030],
+     "design": "corvette_hull_4",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Launched 2022, trials from 2024",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_16",
+      "fixed_ship_radar_slot": "module_radar_4",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_2",
+      "front_1_custom_slot": "module_naval_missile_mount_quad",
+      "rear_1_custom_slot": "module_light_helipad_1"
+     },
+     "note": "Turkish-built corvette. No report of it entering service was found, so it is listed as contracted."
+    }
+   ]
+  },
+  {
+   "id": "missiles",
+   "name": "Infantry missiles",
+   "class": "Portable missile",
+   "variants": [
+    {
+     "name": "9K111 Fagot",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Anti_tank_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Stugna-P",
+     "eras": [2020, 2030],
+     "design": "Anti_tank_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Adopted 2011",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "FGM-148 Javelin",
+     "eras": [2020, 2030],
+     "design": "Anti_tank_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from April 2018",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "9K38 Igla",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Anti_Air_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "FIM-92 Stinger",
+     "eras": [2030],
+     "design": "Anti_Air_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from early 2022",
+     "modules": {},
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "prototypes": [
+  {
+   "id": "proto-land",
+   "name": "Land vehicles",
+   "class": "Cancelled or prototype",
+   "variants": [
+    {
+     "name": "T-84-120 Yatagan",
+     "eras": [2000, 2010],
+     "design": "medium_tank_chassis_2",
+     "basis": "adapted:T-84-120 Yatahan",
+     "status": "Cancelled",
+     "service": "Shown 2000 for a Turkish tender it did not win",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "revolver_magazine",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "reactive_armor_gen3"
+     },
+     "note": "T-84 with a 120 mm gun and bustle autoloader."
+    },
+    {
+     "name": "T-84BM Oplot",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_chassis_2",
+     "basis": "mod",
+     "status": "Export only",
+     "service": "Accepted 2009, built mainly for Thailand",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_5": "tank_aux_engine",
+      "special_type_slot_6": "reactive_armor_gen4"
+     },
+     "note": "Ukraine itself never bought a full batch."
+    },
+    {
+     "name": "Object 477A1 Nota",
+     "eras": [2000, 2010],
+     "design": "medium_tank_chassis_3",
+     "basis": "adapted:Obj. 477A1 Nota",
+     "status": "Cancelled",
+     "service": "Development ended in the early 2000s",
+     "modules": {
+      "main_armament_slot": "tank_large_cannon",
+      "secondary_armament_slot": "crows_mg",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_heavy",
+      "armor_type_slot": "nera_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen6",
+      "reload_type_slot": "revolver_magazine",
+      "special_type_slot_3": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_2",
+      "special_type_slot_6": "reactive_armor_gen2"
+     },
+     "note": "Successor to the Soviet Molot tank with a 152 mm gun."
+    },
+    {
+     "name": "BMPT-64",
+     "eras": [2010, 2020],
+     "design": "medium_tank_flame_chassis_1",
+     "basis": "mod",
+     "status": "Prototype",
+     "service": "Shown 2005",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "turret_type_slot": "tank_unmanned_turret",
+      "reload_type_slot": "automatic_loading",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "special_type_slot_1": "front_mounted_engine",
+      "special_type_slot_2": "smoke_launchers_2",
+      "special_type_slot_3": "afv_atgm_gen3",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "mixed_autocannon_ammo_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "special_type_slot_5": "afv_troop_capacity",
+      "special_type_slot_6": "reactive_armor_gen4"
+     },
+     "note": "Heavy infantry fighting vehicle conversion of the T-64."
+    },
+    {
+     "name": "BMPT Strazh",
+     "eras": [2020, 2030],
+     "design": "medium_tank_destroyer_chassis_1",
+     "basis": "mod",
+     "status": "Prototype",
+     "service": "Shown 2017",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "secondary_armament_slot": "afv_coax_autocannon_3",
+      "ammunition_load_slot": "mixed_autocannon_ammo_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "afv_atgm_gen3",
+      "special_type_slot_2": "crows_mg",
+      "special_type_slot_3": "smoke_launchers_2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "reactive_armor_gen3"
+     },
+     "note": "Tank support vehicle on a T-64 hull."
+    }
+   ]
+  },
+  {
+   "id": "proto-air",
+   "name": "Aircraft",
+   "class": "Cancelled or prototype",
+   "variants": [
+    {
+     "name": "An-70",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "large_plane_air_transport_airframe_2",
+     "basis": "mod",
+     "status": "Prototype",
+     "service": "First flight December 1994, never in series production",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_prop_quad_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_2": "spec_redundant_3",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": "Propfan transport able to use short unpaved runways."
+    }
+   ]
+  },
+  {
+   "id": "proto-sea",
+   "name": "Warships",
+   "class": "Cancelled or prototype",
+   "variants": [
+    {
+     "name": "Volodymyr Velykyi class (Project 58250)",
+     "eras": [2010, 2020],
+     "design": "corvette_hull_4",
+     "basis": "mod",
+     "status": "Cancelled",
+     "service": "Laid down May 2011, stopped by 2014",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_2",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_radar_slot": "module_radar_4",
+      "fixed_ship_auxillary_slot": "module_torpedoes_3",
+      "fixed_ship_battery_slot": "module_76mm_gun_3",
+      "front_1_custom_slot": "module_naval_missile_mount_twin",
+      "rear_1_custom_slot": "module_light_helipad_2",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_4"
+     },
+     "note": "Ukrainian-designed corvette. The lead ship was never finished."
+    },
+    {
+     "name": "Ukraina (Slava class cruiser)",
+     "eras": [2000, 2010],
+     "design": "cruiser_hull_2",
+     "basis": "adapted:Project 1164U Class",
+     "status": "Cancelled",
+     "service": "Launched August 1990, never commissioned",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_jet_turbine_power2",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_radar_slot": "module_radar_4",
+      "fixed_ship_battery_slot_4": "module_torpedoes_2",
+      "fixed_ship_battery_slot_3": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot_2": "module_esm_2",
+      "fixed_ship_battery_slot": "module_127mm_guns_2",
+      "front_1_custom_slot": "module_naval_missile_mount_quad",
+      "front_2_custom_slot": "module_ciws_2",
+      "mid_1_custom_slot": "module_anti_submarine_mortar",
+      "mid_2_custom_slot": "module_ciws_2",
+      "rear_1_custom_slot": "module_naval_missile_mount_quad",
+      "rear_2_custom_slot": "module_light_helipad_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_4"
+     },
+     "note": "About 95 percent complete and left in Mykolaiv for lack of money."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Saab: Contract for Gripen E for Ukraine",
+   "url": "https://www.saab.com/newsroom/press-releases/2026/saab-signs-contract-for-gripen-e-for-ukraine"
+  }
+ ]
+});

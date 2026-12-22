@@ -1,0 +1,14 @@
+Archive.setNations([
+  "usa",
+  "russia",
+  "china",
+  "ukraine",
+  "poland",
+  "germany",
+  "france",
+  "india",
+  "israel",
+  "turkey",
+  "iran",
+  "taiwan"
+]);

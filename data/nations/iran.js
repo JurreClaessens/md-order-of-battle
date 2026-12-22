@@ -1,0 +1,2937 @@
+Archive.addNation({
+ "id": "iran",
+ "tag": "PER",
+ "name": "Iran",
+ "summary": "Parallel regular army and Revolutionary Guard forces using a mix of pre-1979 Western, Soviet-pattern and domestic equipment.",
+ "divisions": [
+  {
+   "id": "92nd-armoured-division-2000",
+   "type": "Armoured",
+   "era": 2000,
+   "name": "92nd Armoured Division",
+   "designation": "Islamic Republic of Iran Army, Ahvaz",
+   "role": "Armoured defence",
+   "status": "In service",
+   "targetWidth": 66,
+   "columns": [
+    {
+     "label": "Armoured Brigade 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Armoured Brigade 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Brigade",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery Group",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Khuzestan armoured division. Battalion totals are estimates from open sources."
+  },
+  {
+   "id": "55th-airborne-brigade-2000",
+   "type": "Airborne",
+   "era": 2000,
+   "name": "55th Airborne Brigade",
+   "designation": "Shiraz",
+   "role": "Rapid reaction",
+   "status": "In service",
+   "targetWidth": 17,
+   "columns": [
+    {
+     "label": "Airborne Battalions",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company", "Arty_Battery"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company"],
+   "note": "Regular army airborne brigade."
+  },
+  {
+   "id": "65th-airborne-special-forces-brigade-2000",
+   "type": "Special operations",
+   "era": 2000,
+   "name": "65th Airborne Special Forces Brigade",
+   "designation": "NOHED brigade",
+   "role": "Special operations",
+   "status": "In service",
+   "targetWidth": 25,
+   "columns": [
+    {
+     "label": "Special Forces Battalions",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "The Army’s main special forces unit."
+  },
+  {
+   "id": "84th-khorramabad-division-2000",
+   "type": "Mechanised infantry",
+   "era": 2000,
+   "name": "84th Khorramabad Division",
+   "designation": "Army mechanised division",
+   "role": "Western border defence",
+   "status": "In service",
+   "targetWidth": 53,
+   "columns": [
+    {
+     "label": "1st Brigade",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "2nd Brigade",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Divisions were partly split into independent brigades after 2011."
+  },
+  {
+   "id": "21st-hamzeh-division-2000",
+   "type": "Infantry",
+   "era": 2000,
+   "name": "21st Hamzeh Division",
+   "designation": "Army infantry division at Tabriz",
+   "role": "Border defence",
+   "status": "In service",
+   "targetWidth": 47,
+   "columns": [
+    {
+     "label": "1st Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "2nd Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "3rd Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "Foot infantry with towed guns. Battalion totals are an estimate."
+  },
+  {
+   "id": "23rd-takavar-division-2000",
+   "type": "Commando",
+   "era": 2000,
+   "name": "23rd Takavar Division",
+   "designation": "Army commando division",
+   "role": "Mobile assault infantry",
+   "status": "In service",
+   "targetWidth": 38,
+   "columns": [
+    {
+     "label": "Commando Brigade 1",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando Brigade 2",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando Brigade 3",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "Takavar light commandos."
+  },
+  {
+   "id": "navy-marine-brigade-2000",
+   "type": "Marine",
+   "era": 2000,
+   "name": "Navy Marine Brigade",
+   "designation": "Artesh naval infantry",
+   "role": "Coastal defence",
+   "status": "In service",
+   "targetWidth": 14,
+   "columns": [
+    {
+     "label": "Marine Battalions",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
+     "regimental": ["Arty_Battery"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
+   "note": "One of several marine brigades on the Gulf coast."
+  },
+  {
+   "id": "revolutionary-guard-armoured-brigade-2000",
+   "type": "Revolutionary Guard armoured",
+   "era": 2000,
+   "name": "Revolutionary Guard Armoured Brigade",
+   "designation": "Guard ground forces armour",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 26,
+   "columns": [
+    {
+     "label": "Tank Battalions",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Generic layout based on the reported number of Guard armoured units."
+  },
+  {
+   "id": "saberin-special-forces-unit-2000",
+   "type": "Revolutionary Guard special forces",
+   "era": 2000,
+   "name": "Saberin Special Forces Unit",
+   "designation": "Guard special unit formed around 2000",
+   "role": "Raids and counter-insurgency",
+   "status": "In service",
+   "targetWidth": 15,
+   "columns": [
+    {
+     "label": "Special Battalions",
+     "battalions": ["Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Later supported by similar provincial units such as Fatehin."
+  },
+  {
+   "id": "imam-hossein-battalions-2000",
+   "type": "Basij",
+   "era": 2000,
+   "name": "Imam Hossein Battalions",
+   "designation": "Basij combat battalions",
+   "role": "Local defence",
+   "status": "In service",
+   "targetWidth": 19,
+   "columns": [
+    {
+     "label": "Basij Battalions",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    }
+   ],
+   "support": ["logistics_company", "communications_company", "medical_company"],
+   "note": "Volunteer militia under Guard provincial commands. The name dates from the 2000s and earlier years show Ashura battalions."
+  },
+  {
+   "id": "army-artillery-group-2000",
+   "type": "Artillery",
+   "era": 2000,
+   "name": "Army Artillery Group",
+   "designation": "Independent artillery group",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 21,
+   "columns": [
+    {
+     "label": "Towed Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Self-Propelled Artillery",
+     "battalions": ["SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery",
+     "battalions": ["SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
+   "note": "Groups such as the 11th, 22nd and 55th. Layout is generic."
+  },
+  {
+   "id": "16th-armoured-division-2010",
+   "type": "Armoured",
+   "era": 2010,
+   "name": "16th Armoured Division",
+   "designation": "Qazvin",
+   "role": "Armoured reserve",
+   "status": "In service",
+   "targetWidth": 66,
+   "columns": [
+    {
+     "label": "Armoured Brigade 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Armoured Brigade 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Brigade",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery Group",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Shown before the army broke its divisions into independent brigades in the early 2010s."
+  },
+  {
+   "id": "55th-airborne-brigade-2010",
+   "type": "Airborne",
+   "era": 2010,
+   "name": "55th Airborne Brigade",
+   "designation": "Parachute brigade at Shiraz",
+   "role": "Rapid reaction",
+   "status": "In service",
+   "targetWidth": 16,
+   "columns": [
+    {
+     "label": "Airborne Battalions",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company", "Arty_Battery"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company"],
+   "note": "The Army’s parachute brigade."
+  },
+  {
+   "id": "27th-mohammad-rasulullah-division-2010",
+   "type": "Revolutionary Guard infantry",
+   "era": 2010,
+   "name": "27th Mohammad Rasulullah Division",
+   "designation": "Revolutionary Guard Ground Forces, Tehran",
+   "role": "Territorial defence",
+   "status": "In service",
+   "targetWidth": 47,
+   "columns": [
+    {
+     "label": "Guard Infantry Brigade 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_Recce_Comp"]
+    },
+    {
+     "label": "Guard Infantry Brigade 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_Recce_Comp"]
+    },
+    {
+     "label": "Basij Battalions",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company"],
+   "note": "Merged with the Tehran provincial Basij in the 2008 restructuring. Basij units map to militia battalions."
+  },
+  {
+   "id": "65th-airborne-special-forces-brigade-2010",
+   "type": "Special operations",
+   "era": 2010,
+   "name": "65th Airborne Special Forces Brigade",
+   "designation": "NOHED brigade",
+   "role": "Special operations",
+   "status": "In service",
+   "targetWidth": 25,
+   "columns": [
+    {
+     "label": "Special Forces Battalions",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "The Army’s main special forces unit."
+  },
+  {
+   "id": "84th-khorramabad-division-2010",
+   "type": "Mechanised infantry",
+   "era": 2010,
+   "name": "84th Khorramabad Division",
+   "designation": "Army mechanised division",
+   "role": "Western border defence",
+   "status": "In service",
+   "targetWidth": 53,
+   "columns": [
+    {
+     "label": "1st Brigade",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "2nd Brigade",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Divisions were partly split into independent brigades after 2011."
+  },
+  {
+   "id": "21st-hamzeh-division-2010",
+   "type": "Infantry",
+   "era": 2010,
+   "name": "21st Hamzeh Division",
+   "designation": "Army infantry division at Tabriz",
+   "role": "Border defence",
+   "status": "In service",
+   "targetWidth": 47,
+   "columns": [
+    {
+     "label": "1st Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "2nd Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "3rd Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "Foot infantry with towed guns. Battalion totals are an estimate."
+  },
+  {
+   "id": "23rd-takavar-division-2010",
+   "type": "Commando",
+   "era": 2010,
+   "name": "23rd Takavar Division",
+   "designation": "Army commando division",
+   "role": "Mobile assault infantry",
+   "status": "In service",
+   "targetWidth": 38,
+   "columns": [
+    {
+     "label": "Commando Brigade 1",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando Brigade 2",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando Brigade 3",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "Takavar light commandos."
+  },
+  {
+   "id": "navy-marine-brigade-2010",
+   "type": "Marine",
+   "era": 2010,
+   "name": "Navy Marine Brigade",
+   "designation": "Artesh naval infantry",
+   "role": "Coastal defence",
+   "status": "In service",
+   "targetWidth": 14,
+   "columns": [
+    {
+     "label": "Marine Battalions",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
+     "regimental": ["Arty_Battery"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
+   "note": "One of several marine brigades on the Gulf coast."
+  },
+  {
+   "id": "revolutionary-guard-armoured-brigade-2010",
+   "type": "Revolutionary Guard armoured",
+   "era": 2010,
+   "name": "Revolutionary Guard Armoured Brigade",
+   "designation": "Guard ground forces armour",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 26,
+   "columns": [
+    {
+     "label": "Tank Battalions",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Generic layout based on the reported number of Guard armoured units."
+  },
+  {
+   "id": "saberin-special-forces-unit-2010",
+   "type": "Revolutionary Guard special forces",
+   "era": 2010,
+   "name": "Saberin Special Forces Unit",
+   "designation": "Guard special unit formed around 2000",
+   "role": "Raids and counter-insurgency",
+   "status": "In service",
+   "targetWidth": 15,
+   "columns": [
+    {
+     "label": "Special Battalions",
+     "battalions": ["Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Later supported by similar provincial units such as Fatehin."
+  },
+  {
+   "id": "imam-hossein-battalions-2010",
+   "type": "Basij",
+   "era": 2010,
+   "name": "Imam Hossein Battalions",
+   "designation": "Basij combat battalions",
+   "role": "Local defence",
+   "status": "In service",
+   "targetWidth": 19,
+   "columns": [
+    {
+     "label": "Basij Battalions",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    }
+   ],
+   "support": ["logistics_company", "communications_company", "medical_company"],
+   "note": "Volunteer militia under Guard provincial commands. The name dates from the 2000s and earlier years show Ashura battalions."
+  },
+  {
+   "id": "army-artillery-group-2010",
+   "type": "Artillery",
+   "era": 2010,
+   "name": "Army Artillery Group",
+   "designation": "Independent artillery group",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 21,
+   "columns": [
+    {
+     "label": "Towed Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Self-Propelled Artillery",
+     "battalions": ["SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery",
+     "battalions": ["SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
+   "note": "Groups such as the 11th, 22nd and 55th. Layout is generic."
+  },
+  {
+   "id": "81st-armoured-division-2020",
+   "type": "Armoured",
+   "era": 2020,
+   "name": "81st Armoured Division",
+   "designation": "Kermanshah",
+   "role": "Border armoured defence",
+   "status": "In service",
+   "targetWidth": 48,
+   "columns": [
+    {
+     "label": "Armoured Brigade",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Brigade",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery Group",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "Division headquarters now controls largely independent brigades. Totals are estimates."
+  },
+  {
+   "id": "55th-airborne-brigade-2020",
+   "type": "Airborne",
+   "era": 2020,
+   "name": "55th Airborne Brigade",
+   "designation": "Parachute brigade at Shiraz",
+   "role": "Rapid reaction",
+   "status": "In service",
+   "targetWidth": 16,
+   "columns": [
+    {
+     "label": "Airborne Battalions",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company", "Arty_Battery"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company"],
+   "note": "The Army’s parachute brigade."
+  },
+  {
+   "id": "31st-ashura-division-2020",
+   "type": "Revolutionary Guard infantry",
+   "era": 2020,
+   "name": "31st Ashura Division",
+   "designation": "Guard division at Tabriz",
+   "role": "Territorial defence",
+   "status": "In service",
+   "targetWidth": 45,
+   "columns": [
+    {
+     "label": "Infantry Brigade 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Brigade 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Mechanised Brigade",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "Turned into a provincial headquarters around 2008 but still able to form combat units."
+  },
+  {
+   "id": "65th-airborne-special-forces-brigade-2020",
+   "type": "Special operations",
+   "era": 2020,
+   "name": "65th Airborne Special Forces Brigade",
+   "designation": "NOHED, Tehran",
+   "role": "Special operations",
+   "status": "In service",
+   "targetWidth": 24,
+   "columns": [
+    {
+     "label": "Special Forces Battalions",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"],
+     "regimental": ["L_Recce_Comp"]
+    },
+    {
+     "label": "Airborne Battalion",
+     "battalions": ["L_Air_Inf_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "Sniper_company"],
+   "note": "The army’s main special forces brigade. Personnel were reported in Syria in 2016."
+  },
+  {
+   "id": "84th-khorramabad-division-2020",
+   "type": "Mechanised infantry",
+   "era": 2020,
+   "name": "84th Khorramabad Division",
+   "designation": "Army mechanised division",
+   "role": "Western border defence",
+   "status": "In service",
+   "targetWidth": 53,
+   "columns": [
+    {
+     "label": "1st Brigade",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "2nd Brigade",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Divisions were partly split into independent brigades after 2011."
+  },
+  {
+   "id": "21st-hamzeh-division-2020",
+   "type": "Infantry",
+   "era": 2020,
+   "name": "21st Hamzeh Division",
+   "designation": "Army infantry division at Tabriz",
+   "role": "Border defence",
+   "status": "In service",
+   "targetWidth": 47,
+   "columns": [
+    {
+     "label": "1st Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "2nd Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "3rd Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "Foot infantry with towed guns. Battalion totals are an estimate."
+  },
+  {
+   "id": "23rd-takavar-division-2020",
+   "type": "Commando",
+   "era": 2020,
+   "name": "23rd Takavar Division",
+   "designation": "Army commando division",
+   "role": "Mobile assault infantry",
+   "status": "In service",
+   "targetWidth": 38,
+   "columns": [
+    {
+     "label": "Commando Brigade 1",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando Brigade 2",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando Brigade 3",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "Takavar light commandos."
+  },
+  {
+   "id": "29th-airmobile-brigade-2020",
+   "type": "Air assault",
+   "era": 2020,
+   "name": "29th Airmobile Brigade",
+   "designation": "Army brigade at Kermanshah",
+   "role": "Air assault",
+   "status": "In service",
+   "targetWidth": 13,
+   "columns": [
+    {
+     "label": "Air Assault Battalions",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
+     "regimental": ["air_assault_arty_battery"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "helicopter_combat_service_support", "communications_company"],
+   "note": "An older infantry unit turned into an airmobile brigade."
+  },
+  {
+   "id": "navy-marine-brigade-2020",
+   "type": "Marine",
+   "era": 2020,
+   "name": "Navy Marine Brigade",
+   "designation": "Artesh naval infantry",
+   "role": "Coastal defence",
+   "status": "In service",
+   "targetWidth": 14,
+   "columns": [
+    {
+     "label": "Marine Battalions",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
+     "regimental": ["Arty_Battery"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
+   "note": "One of several marine brigades on the Gulf coast."
+  },
+  {
+   "id": "revolutionary-guard-armoured-brigade-2020",
+   "type": "Revolutionary Guard armoured",
+   "era": 2020,
+   "name": "Revolutionary Guard Armoured Brigade",
+   "designation": "Guard ground forces armour",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 26,
+   "columns": [
+    {
+     "label": "Tank Battalions",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Generic layout based on the reported number of Guard armoured units."
+  },
+  {
+   "id": "saberin-special-forces-unit-2020",
+   "type": "Revolutionary Guard special forces",
+   "era": 2020,
+   "name": "Saberin Special Forces Unit",
+   "designation": "Guard special unit formed around 2000",
+   "role": "Raids and counter-insurgency",
+   "status": "In service",
+   "targetWidth": 15,
+   "columns": [
+    {
+     "label": "Special Battalions",
+     "battalions": ["Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Later supported by similar provincial units such as Fatehin."
+  },
+  {
+   "id": "imam-hossein-battalions-2020",
+   "type": "Basij",
+   "era": 2020,
+   "name": "Imam Hossein Battalions",
+   "designation": "Basij combat battalions",
+   "role": "Local defence",
+   "status": "In service",
+   "targetWidth": 19,
+   "columns": [
+    {
+     "label": "Basij Battalions",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    }
+   ],
+   "support": ["logistics_company", "communications_company", "medical_company"],
+   "note": "Volunteer militia under Guard provincial commands. The name dates from the 2000s and earlier years show Ashura battalions."
+  },
+  {
+   "id": "army-artillery-group-2020",
+   "type": "Artillery",
+   "era": 2020,
+   "name": "Army Artillery Group",
+   "designation": "Independent artillery group",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 21,
+   "columns": [
+    {
+     "label": "Towed Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Self-Propelled Artillery",
+     "battalions": ["SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery",
+     "battalions": ["SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
+   "note": "Groups such as the 11th, 22nd and 55th. Layout is generic."
+  },
+  {
+   "id": "92nd-armoured-division-2030",
+   "type": "Armoured",
+   "era": 2030,
+   "name": "92nd Armoured Division",
+   "designation": "Ahvaz",
+   "role": "Armoured defence",
+   "status": "Projected",
+   "targetWidth": 49,
+   "columns": [
+    {
+     "label": "Armoured Brigade 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Brigade",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery Group",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "Losses and rebuilding after the 2026 war are not clear in open sources, so this keeps the pre-war outline."
+  },
+  {
+   "id": "55th-airborne-brigade-2030",
+   "type": "Airborne",
+   "era": 2030,
+   "name": "55th Airborne Brigade",
+   "designation": "Parachute brigade at Shiraz",
+   "role": "Rapid reaction",
+   "status": "Projected",
+   "targetWidth": 16,
+   "columns": [
+    {
+     "label": "Airborne Battalions",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company", "Arty_Battery"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company"],
+   "note": "The Army’s parachute brigade."
+  },
+  {
+   "id": "14th-imam-hossein-division-2030",
+   "type": "Revolutionary Guard infantry",
+   "era": 2030,
+   "name": "14th Imam Hossein Division",
+   "designation": "Revolutionary Guard Ground Forces, Isfahan",
+   "role": "Territorial defence",
+   "status": "Projected",
+   "targetWidth": 50,
+   "columns": [
+    {
+     "label": "Guard Infantry Brigade 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_Recce_Comp"]
+    },
+    {
+     "label": "Guard Infantry Brigade 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_Recce_Comp"]
+    },
+    {
+     "label": "Basij Battalions",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Rocket and Missile Group",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "Drone_Recce_Comp"],
+   "note": "Guard division with Basij reserves and rocket artillery. Its post-war condition is unknown."
+  },
+  {
+   "id": "65th-airborne-special-forces-brigade-2030",
+   "type": "Special operations",
+   "era": 2030,
+   "name": "65th Airborne Special Forces Brigade",
+   "designation": "NOHED brigade",
+   "role": "Special operations",
+   "status": "Projected",
+   "targetWidth": 25,
+   "columns": [
+    {
+     "label": "Special Forces Battalions",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "The Army’s main special forces unit."
+  },
+  {
+   "id": "84th-khorramabad-division-2030",
+   "type": "Mechanised infantry",
+   "era": 2030,
+   "name": "84th Khorramabad Division",
+   "designation": "Army mechanised division",
+   "role": "Western border defence",
+   "status": "Projected",
+   "targetWidth": 53,
+   "columns": [
+    {
+     "label": "1st Brigade",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "2nd Brigade",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Divisions were partly split into independent brigades after 2011."
+  },
+  {
+   "id": "21st-hamzeh-division-2030",
+   "type": "Infantry",
+   "era": 2030,
+   "name": "21st Hamzeh Division",
+   "designation": "Army infantry division at Tabriz",
+   "role": "Border defence",
+   "status": "Projected",
+   "targetWidth": 47,
+   "columns": [
+    {
+     "label": "1st Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "2nd Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "3rd Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "Foot infantry with towed guns. Battalion totals are an estimate."
+  },
+  {
+   "id": "23rd-takavar-division-2030",
+   "type": "Commando",
+   "era": 2030,
+   "name": "23rd Takavar Division",
+   "designation": "Army commando division",
+   "role": "Mobile assault infantry",
+   "status": "Projected",
+   "targetWidth": 38,
+   "columns": [
+    {
+     "label": "Commando Brigade 1",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando Brigade 2",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando Brigade 3",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "Takavar light commandos."
+  },
+  {
+   "id": "29th-airmobile-brigade-2030",
+   "type": "Air assault",
+   "era": 2030,
+   "name": "29th Airmobile Brigade",
+   "designation": "Army brigade at Kermanshah",
+   "role": "Air assault",
+   "status": "Projected",
+   "targetWidth": 13,
+   "columns": [
+    {
+     "label": "Air Assault Battalions",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
+     "regimental": ["air_assault_arty_battery"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "helicopter_combat_service_support", "communications_company"],
+   "note": "An older infantry unit turned into an airmobile brigade."
+  },
+  {
+   "id": "navy-marine-brigade-2030",
+   "type": "Marine",
+   "era": 2030,
+   "name": "Navy Marine Brigade",
+   "designation": "Artesh naval infantry",
+   "role": "Coastal defence",
+   "status": "Projected",
+   "targetWidth": 14,
+   "columns": [
+    {
+     "label": "Marine Battalions",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
+     "regimental": ["Arty_Battery"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
+   "note": "One of several marine brigades on the Gulf coast."
+  },
+  {
+   "id": "revolutionary-guard-armoured-brigade-2030",
+   "type": "Revolutionary Guard armoured",
+   "era": 2030,
+   "name": "Revolutionary Guard Armoured Brigade",
+   "designation": "Guard ground forces armour",
+   "role": "Armoured counter-attack",
+   "status": "Projected",
+   "targetWidth": 26,
+   "columns": [
+    {
+     "label": "Tank Battalions",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Generic layout based on the reported number of Guard armoured units."
+  },
+  {
+   "id": "saberin-special-forces-unit-2030",
+   "type": "Revolutionary Guard special forces",
+   "era": 2030,
+   "name": "Saberin Special Forces Unit",
+   "designation": "Guard special unit formed around 2000",
+   "role": "Raids and counter-insurgency",
+   "status": "Projected",
+   "targetWidth": 15,
+   "columns": [
+    {
+     "label": "Special Battalions",
+     "battalions": ["Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Later supported by similar provincial units such as Fatehin."
+  },
+  {
+   "id": "imam-hossein-battalions-2030",
+   "type": "Basij",
+   "era": 2030,
+   "name": "Imam Hossein Battalions",
+   "designation": "Basij combat battalions",
+   "role": "Local defence",
+   "status": "Projected",
+   "targetWidth": 19,
+   "columns": [
+    {
+     "label": "Basij Battalions",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    }
+   ],
+   "support": ["logistics_company", "communications_company", "medical_company"],
+   "note": "Volunteer militia under Guard provincial commands. The name dates from the 2000s and earlier years show Ashura battalions."
+  },
+  {
+   "id": "army-artillery-group-2030",
+   "type": "Artillery",
+   "era": 2030,
+   "name": "Army Artillery Group",
+   "designation": "Independent artillery group",
+   "role": "Heavy fire support",
+   "status": "Projected",
+   "targetWidth": 21,
+   "columns": [
+    {
+     "label": "Towed Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Self-Propelled Artillery",
+     "battalions": ["SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery",
+     "battalions": ["SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
+   "note": "Groups such as the 11th, 22nd and 55th. Layout is generic."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "tanks",
+   "name": "Main battle tanks",
+   "class": "Main battle tank",
+   "variants": [
+    {
+     "name": "T-55 / Safir-74",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Upgraded from the 1990s",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen1",
+      "special_type_slot_4": "tank_battlestation_2",
+      "special_type_slot_6": "reactive_armor_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Type 59 / Type 69",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_tank_chassis_0",
+     "basis": "adapted:Type-69-I",
+     "status": "In service",
+     "service": "Delivered in the 1980s",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon",
+      "secondary_armament_slot": "afv_coax_machine_gun",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "T-62",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_tank_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Chieftain Mk 5",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from the 1970s",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "M47 / M48 / M60A1",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered before 1979",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon",
+      "ammunition_load_slot": "anti_armor_main_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "T-72S",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Assembled in Iran from the mid-1990s",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen2",
+      "special_type_slot_4": "tank_battlestation_1",
+      "special_type_slot_6": "reactive_armor_gen1",
+      "ammunition_load_slot": "mixed_main_ammo_2"
+     },
+     "note": "The most capable tank in regular service."
+    },
+    {
+     "name": "Zulfiqar 1",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_tank_chassis_1",
+     "basis": "mod",
+     "status": "Limited service",
+     "service": "Built in small numbers from the mid-1990s",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_2",
+      "special_type_slot_6": "reactive_armor_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Karrar",
+     "eras": [2030],
+     "design": "medium_tank_chassis_2",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Unveiled March 2017",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "crows_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen3",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_6": "reactive_armor_gen3",
+      "ammunition_load_slot": "mixed_main_ammo_3"
+     },
+     "note": "T-72-based design with welded turret and remote weapon station. The number delivered is not known."
+    }
+   ]
+  },
+  {
+   "id": "cavalry",
+   "name": "Light tanks and reconnaissance",
+   "class": "Reconnaissance vehicle",
+   "variants": [
+    {
+     "name": "FV101 Scorpion / Tosan",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_destroyer_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered in the 1970s, Tosan from the late 1990s",
+     "modules": {
+      "main_armament_slot": "afv_assault_gun",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "EE-9 Cascavel",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_tank_destroyer_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Captured from Iraq in the 1980s",
+     "modules": {
+      "main_armament_slot": "tank_small_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_3": "tank_longer_gun",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "ifv",
+   "name": "Infantry fighting vehicles",
+   "class": "Infantry fighting vehicle",
+   "variants": [
+    {
+     "name": "BMP-1",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_flame_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "main_armament_slot": "afv_assault_gun",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BMP-2",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_flame_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Assembled in Iran from the 1990s",
+     "modules": {
+      "main_armament_slot": "small_autocannon",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_atgm_gen2",
+      "special_type_slot_4": "tank_battlestation_1",
+      "ammunition_load_slot": "mixed_autocannon_ammo_2"
+     },
+     "note": "No successor has been fielded in confirmed numbers."
+    },
+    {
+     "name": "Makran",
+     "eras": [2020, 2030],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "adapted:BTR-80A",
+     "status": "Limited service",
+     "service": "Shown around 2020",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_gun_ports",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "mixed_autocannon_ammo_2"
+     },
+     "note": "BTR-50 rebuild with an unmanned 30 mm turret."
+    }
+   ]
+  },
+  {
+   "id": "apc",
+   "name": "Troop carriers",
+   "class": "Armoured personnel carrier",
+   "variants": [
+    {
+     "name": "M113",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered before 1979",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "special_type_slot_1": "afv_gun_ports",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_reverse_doors",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BTR-50",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the 1960s",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_1": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BTR-60",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the 1960s",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "afv_gasoline_engine_gen1",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_1": "afv_gun_ports",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Boragh",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Built from around 1997",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_1": "afv_gun_ports",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Rakhsh",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_0",
+     "basis": "adapted:Heidar-7",
+     "status": "In service",
+     "service": "Shown in the 2000s",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "afv_gasoline_engine_gen2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_1": "afv_gun_ports",
+      "special_type_slot_4": "tank_battlestation_1",
+      "special_type_slot_6": "reactive_armor_gen1"
+     },
+     "note": "Light wheeled carrier."
+    }
+   ]
+  },
+  {
+   "id": "spg",
+   "name": "Self-propelled howitzers",
+   "class": "Self-propelled howitzer",
+   "variants": [
+    {
+     "name": "M109A1",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "adapted:M109A3",
+     "status": "In service",
+     "service": "Delivered in the 1970s",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_2": "cluster_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "M107 / M110",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_artillery_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered in the 1970s",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen1",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "artillery_heavy_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "2S1 Gvozdika / Raad-1",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_artillery_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Raad-1 from the late 1990s",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen1",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_light_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Raad-2",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "mod",
+     "status": "Limited service",
+     "service": "Shown in the late 1990s",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen1",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_2": "cluster_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "M-1978 Koksan",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered in the 1980s",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen1",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": "North Korean 170 mm gun."
+    }
+   ]
+  },
+  {
+   "id": "towed",
+   "name": "Towed artillery",
+   "class": "Towed howitzer",
+   "variants": [
+    {
+     "name": "M-46",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "artillery_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {},
+     "note": "130 mm gun."
+    },
+    {
+     "name": "D-30 / HM-40",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "artillery_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "GHN-45",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "artillery_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered in the 1980s",
+     "modules": {},
+     "note": "155 mm gun-howitzer."
+    }
+   ]
+  },
+  {
+   "id": "rockets",
+   "name": "Rocket artillery",
+   "class": "Multiple rocket launcher",
+   "variants": [
+    {
+     "name": "BM-21 / HM20",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_rocket_chassis_0",
+     "basis": "adapted:BM-21 Grad",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen1",
+      "turret_type_slot": "tank_no_turret",
+      "reload_type_slot": "thirty_two_missile_pack",
+      "ammunition_load_slot": "artillery_light_ammo_1",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "afv_gasoline_engine_gen2",
+      "special_type_slot_1": "fire_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Fajr-3",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_rocket_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen1",
+      "turret_type_slot": "tank_no_turret",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "artillery_medium_ammo_1",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "afv_gasoline_engine_gen2",
+      "special_type_slot_1": "mine_ammo_1",
+      "special_type_slot_2": "cluster_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Fajr-5",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_rocket_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_4": "tank_battlestation_1",
+      "ammunition_load_slot": "artillery_heavy_ammo_2"
+     },
+     "note": "333 mm rocket with a range of about 75 km."
+    },
+    {
+     "name": "Fajr-5C",
+     "eras": [2020, 2030],
+     "design": "medium_tank_rocket_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown publicly in the late 2010s",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen3",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_1": "laser_guided_ammo_1",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "artillery_heavy_ammo_3"
+     },
+     "note": "Satellite-guided development of the Fajr-5."
+    },
+    {
+     "name": "Fath-360",
+     "eras": [2030],
+     "design": "medium_tank_rocket_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Seen in army service from 2022",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen3",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_1": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "artillery_heavy_ammo_4"
+     },
+     "note": "Guided short-range ballistic missile with a range of about 120 km."
+    }
+   ]
+  },
+  {
+   "id": "airdefence",
+   "name": "Ground-based air defence",
+   "class": "Air defence vehicle",
+   "variants": [
+    {
+     "name": "ZSU-23-4 Shilka",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_2",
+      "reload_type_slot": "automatic_loading",
+      "turret_type_slot": "tank_base_tank_turret",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_1",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_radar_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "2K12 Kub",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "turret_type_slot": "tank_no_turret",
+      "ammunition_load_slot": "spaa_medium_range_missiles_2",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "9K331 Tor-M1",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered by January 2007",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "spaa_short_range_missiles_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_radar_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "S-300PMU2",
+     "eras": [2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:S-300V",
+     "status": "In service",
+     "service": "Delivered 2016",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_long_range_missiles_2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Raad / 3rd Khordad",
+     "eras": [2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:9K37M Buk-M1-2",
+     "status": "In service",
+     "service": "Shown 2012–2014",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_medium_range_missiles_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_radar_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Bavar-373",
+     "eras": [2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:S-300V",
+     "status": "In service",
+     "service": "Shown August 2019",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen2",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "attackhelo",
+   "name": "Attack helicopters",
+   "class": "Attack helicopter",
+   "variants": [
+    {
+     "name": "AH-1J SeaCobra",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_chassis_0",
+     "basis": "adapted:AH-1 Cobra",
+     "status": "In service",
+     "service": "Delivered in the 1970s",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_layout",
+      "helicopter_body_mount_1": "helicopter_gun_pod_gen1",
+      "nose_gun_type_slot": "helicopter_medium_nose_gun_gen1",
+      "armor_type_slot": "helicopter_armor_gen1",
+      "engine_type_slot": "helicopter_turbine_engine_gen1",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_1",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Toufan",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_tank_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Shown around 2010",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_layout",
+      "helicopter_body_mount_1": "helicopter_gun_pod_gen1",
+      "nose_gun_type_slot": "helicopter_medium_nose_gun_gen1",
+      "armor_type_slot": "helicopter_armor_gen1",
+      "engine_type_slot": "helicopter_turbine_engine_gen1",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_1",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Mi-28NE",
+     "eras": [2030],
+     "design": "heavy_tank_chassis_1",
+     "basis": "mod",
+     "status": "Limited service",
+     "service": "First seen in Iran January 2026",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_layout",
+      "nose_gun_type_slot": "helicopter_medium_nose_gun_gen2",
+      "armor_type_slot": "helicopter_armor_gen2",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "helicopter_body_mount_1": "helicopter_rocket_pod_gen2",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen2",
+      "helicopter_wing_mount_1": "helicopter_multiple_atgm_gen2",
+      "helicopter_wing_mount_2": "helicopter_multiple_atgm_gen2",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Delivery numbers are not confirmed."
+    }
+   ]
+  },
+  {
+   "id": "transporthelo",
+   "name": "Transport helicopters",
+   "class": "Transport helicopter",
+   "variants": [
+    {
+     "name": "CH-47C Chinook",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered in the 1970s",
+     "modules": {
+      "chassis_type_slot": "helicopter_heavy_chassis",
+      "helicopter_body_layout": "heavy_unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Bell 214A",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_0",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered in the 1970s",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_turbine_engine_gen1",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_1",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_light_machinegun",
+      "helicopter_body_mount_2": "defensive_light_machinegun"
+     },
+     "note": ""
+    },
+    {
+     "name": "Mi-17 / Mi-171",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_0",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from around 2000",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen1",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_1",
+      "defence_type_slot": "flare_launchers"
+     },
+     "note": ""
+    },
+    {
+     "name": "RH-53D Sea Stallion",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered in the 1970s",
+     "modules": {
+      "chassis_type_slot": "helicopter_heavy_chassis",
+      "helicopter_body_layout": "heavy_armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_light_machinegun",
+      "helicopter_body_mount_2": "defensive_light_machinegun",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "fighters",
+   "name": "Fighters and strike aircraft",
+   "class": "Fighter",
+   "variants": [
+    {
+     "name": "F-14A Tomcat",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_plane_fighter_airframe_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service 1976",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_1",
+      "engine_type_slot": "engine_jet_double_1",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_variable",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "sc_cockpit_slot": "sc_cockpit_tandem"
+     },
+     "note": "The only foreign operator, relying on local spares."
+    },
+    {
+     "name": "F-14AM Tomcat",
+     "eras": [2020, 2030],
+     "design": "medium_plane_fighter_airframe_1",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Upgraded from the 2010s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_1",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_variable",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "sc_cockpit_slot": "sc_cockpit_tandem"
+     },
+     "note": "At least two or three were destroyed at Isfahan in March 2026. How many can still fly is not known."
+    },
+    {
+     "name": "F-4E Phantom II",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_plane_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered before 1979",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_jet_double_1",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_refuel_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "F-5E Tiger II",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "small_plane_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered in the 1970s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "F-7N",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "small_plane_strike_airframe_1",
+     "basis": "adapted:F-7 Airguard",
+     "status": "In service",
+     "service": "Delivered from the late 1980s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_light_hardpoint_1",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "MiG-29",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "small_plane_airframe_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from 1990",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Mirage F1EQ",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "small_plane_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Flown from Iraq in 1991",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_1",
+      "engine_type_slot": "engine_light_single_1",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_tgp_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "HESA Azarakhsh / Saeqeh",
+     "eras": [2010, 2020, 2030],
+     "design": "small_plane_airframe_1",
+     "basis": "mod",
+     "status": "Limited service",
+     "service": "Shown between the late 1990s and 2007",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": "Small fleet based on the F-5."
+    },
+    {
+     "name": "Su-24MK",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_plane_cas_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from around 1990",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_1",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_variable",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_refuel_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Su-25K",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "small_plane_cas_airframe_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Flown from Iraq in 1991",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_1",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_protection_1",
+      "special_slot_type_3": "spec_redundant_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Yak-130",
+     "eras": [2030],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered September 2023",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_1"
+     },
+     "note": "One was shot down over Tehran in March 2026."
+    },
+    {
+     "name": "Su-35SE",
+     "eras": [2030],
+     "design": "medium_plane_airframe_2",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Contract confirmed October 2026, delivery delayed",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_3",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_refuel_1",
+      "special_slot_type_3": "spec_thrust_vector_2",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Iran says deliveries will follow the war. One August 2026 report claimed first aircraft had already arrived, so treat this as unsettled."
+    }
+   ]
+  },
+  {
+   "id": "support",
+   "name": "Patrol and transport aircraft",
+   "class": "Support aircraft",
+   "variants": [
+    {
+     "name": "P-3F Orion",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "large_plane_maritime_patrol_airframe_1",
+     "basis": "adapted:P-3 Orion",
+     "status": "In service",
+     "service": "Delivered in the 1970s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_as_hardpoint_2",
+      "engine_type_slot": "engine_prop_quad_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_mad_2",
+      "special_slot_type_3": "spec_refuel_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_as_hardpoint_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "C-130E/H Hercules",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "large_plane_air_transport_airframe_1",
+     "basis": "adapted:C-130 Hercules",
+     "status": "In service",
+     "service": "Delivered before 1979",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_prop_quad_1",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Il-76",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "large_plane_air_transport_airframe_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Flown from Iraq in 1991",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_jet_quad_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "An-74",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "large_plane_air_transport_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from the late 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_2": "spec_redundant_3"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "drones",
+   "name": "Drones",
+   "class": "Unmanned aircraft",
+   "variants": [
+    {
+     "name": "Mohajer-6",
+     "eras": [2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "adapted:IAI Hunter",
+     "status": "In service",
+     "service": "Shown 2017",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "engine_type_slot": "engine_prop_single_1",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight"
+     },
+     "note": ""
+    },
+    {
+     "name": "Shahed-129",
+     "eras": [2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "adapted:RQ-1 Predator",
+     "status": "In service",
+     "service": "Shown September 2012",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_2": "spec_recon_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Shahed-136",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_1",
+     "basis": "adapted:Grypas",
+     "status": "In service",
+     "service": "Shown around 2021",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_2": "spec_recon_2"
+     },
+     "note": "One-way attack drone."
+    }
+   ]
+  },
+  {
+   "id": "ships",
+   "name": "Frigates and corvettes",
+   "class": "Frigate",
+   "variants": [
+    {
+     "name": "Alvand class",
+     "eras": [2000, 2010, 2020],
+     "design": "frigate_hull_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "British-built, commissioned from 1971",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_1",
+      "front_1_custom_slot": "module_torpedoes_1",
+      "rear_1_custom_slot": "module_anti_submarine_mortar",
+      "fixed_ship_battery_slot": "module_76mm_battery",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_1": "module_chain_gun",
+      "fixed_ship_auxillary_slot_2": "module_chain_gun",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1"
+     },
+     "note": "The remaining ships were sunk or destroyed in 2026."
+    },
+    {
+     "name": "Bayandor class",
+     "eras": [2000, 2010, 2020],
+     "design": "corvette_hull_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1964",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "front_1_custom_slot": "module_torpedoes_1",
+      "rear_1_custom_slot": "module_chain_gun",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_1"
+     },
+     "note": "Both ships were lost in 2026."
+    },
+    {
+     "name": "Jamaran (Mowj class)",
+     "eras": [2010, 2020],
+     "design": "frigate_hull_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Commissioned February 2010, sunk March 2026",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2",
+      "front_1_custom_slot": "module_torpedoes_1",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_1": "module_ciws_1",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1"
+     },
+     "note": "Sunk in port at Chabahar around 1 March 2026."
+    },
+    {
+     "name": "Sahand (Mowj class)",
+     "eras": [2020],
+     "design": "frigate_hull_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Commissioned December 2018",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2",
+      "front_1_custom_slot": "module_torpedoes_2",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_1": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_2": "module_ciws_2",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_2"
+     },
+     "note": "Listed among the ships lost in 2026."
+    }
+   ]
+  },
+  {
+   "id": "boats",
+   "name": "Missile boats and amphibious ships",
+   "class": "Missile boat",
+   "variants": [
+    {
+     "name": "Kaman class",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "corvette_hull_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1977",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot": "module_chain_gun",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "front_1_custom_slot": "module_minelaying",
+      "rear_1_custom_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Sina class",
+     "eras": [2010, 2020, 2030],
+     "design": "corvette_hull_3",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 2003–2006",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_radar_slot": "module_radar_3",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "front_1_custom_slot": "module_naval_missile_mount_quad",
+      "rear_1_custom_slot": "module_chain_gun",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Thondar class (Houdong)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "corvette_hull_1",
+     "basis": "adapted:Type 037 Class",
+     "status": "In service",
+     "service": "From 1994",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "front_1_custom_slot": "module_torpedoes_1",
+      "rear_1_custom_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Hengam class",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "helicopter_operator_hull_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1974",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot": "module_anti_submarine_mortar",
+      "fixed_ship_battery_slot": "module_light_flight_deck_1",
+      "front_1_custom_slot": "module_helipads_1"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "subs",
+   "name": "Submarines",
+   "class": "Submarine",
+   "variants": [
+    {
+     "name": "Tareq class (Kilo)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "attack_submarine_hull_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1992",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power",
+      "fixed_ship_radar_slot": "module_sonar_1",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_1": "module_minelaying",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_2",
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_anti_ship_1"
+     },
+     "note": "Three boats. IRIS Taregh was confirmed sunk in March 2026."
+    },
+    {
+     "name": "Ghadir class",
+     "eras": [2010, 2020, 2030],
+     "design": "attack_submarine_hull_1",
+     "basis": "adapted:Sang-O Class",
+     "status": "In service",
+     "service": "From around 2007",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power",
+      "fixed_ship_radar_slot": "module_sonar_1",
+      "fixed_ship_auxillary_slot_1": "module_minelaying",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_1"
+     },
+     "note": "Midget submarine. The United States claimed eleven midget submarines destroyed in 2026."
+    },
+    {
+     "name": "Fateh class",
+     "eras": [2020],
+     "design": "attack_submarine_hull_1",
+     "basis": "adapted:Type 206 Class",
+     "status": "In service",
+     "service": "From February 2019",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power",
+      "fixed_ship_radar_slot": "module_sonar_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_1": "module_minelaying",
+      "fixed_ship_auxillary_slot": "module_torpedoes_1",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_2"
+     },
+     "note": "The only boat was sunk on 3 March 2026."
+    }
+   ]
+  },
+  {
+   "id": "missiles",
+   "name": "Infantry missiles",
+   "class": "Portable missile",
+   "variants": [
+    {
+     "name": "Toophan",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Heavy_Anti_tank_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Built from the late 1980s",
+     "modules": {},
+     "note": "Copy of the TOW."
+    },
+    {
+     "name": "9M113 Konkurs / Tosan",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Anti_tank_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Dehlavieh",
+     "eras": [2020, 2030],
+     "design": "Anti_tank_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Shown 2012",
+     "modules": {},
+     "note": "Copy of the Kornet."
+    },
+    {
+     "name": "Misagh-1 / Misagh-2",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Anti_Air_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1990s and 2000s",
+     "modules": {},
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "prototypes": [
+  {
+   "id": "proto-land",
+   "name": "Land vehicles",
+   "class": "Cancelled or prototype",
+   "variants": [
+    {
+     "name": "Zulfiqar 3",
+     "eras": [2010, 2020],
+     "design": "medium_tank_chassis_2",
+     "basis": "adapted:Zulfiqar-1",
+     "status": "Prototype",
+     "service": "Shown around 2011, small numbers at most",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen3",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_6": "reactive_armor_gen1",
+      "ammunition_load_slot": "mixed_main_ammo_2"
+     },
+     "note": "Improved Zulfiqar with a new turret."
+    },
+    {
+     "name": "Aqareb",
+     "eras": [2020, 2030],
+     "design": "medium_tank_destroyer_chassis_2",
+     "basis": "adapted:Type 16",
+     "status": "Prototype",
+     "service": "Shown 2014",
+     "modules": {
+      "main_armament_slot": "tank_small_cannon_3",
+      "ammunition_load_slot": "anti_armor_main_ammo_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_3": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_3"
+     },
+     "note": "Eight-wheeled vehicle with a 90 mm gun."
+    }
+   ]
+  },
+  {
+   "id": "proto-air",
+   "name": "Aircraft",
+   "class": "Cancelled or prototype",
+   "variants": [
+    {
+     "name": "HESA Shafaq",
+     "eras": [2010],
+     "design": "small_plane_airframe_1",
+     "basis": "adapted:HESA Azarakhsh",
+     "status": "Cancelled",
+     "service": "Mock-ups in the 2000s, not completed",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": "Light attack aircraft project."
+    },
+    {
+     "name": "Qaher-313",
+     "eras": [2020, 2030],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:F-16A Blk 20",
+     "status": "Prototype",
+     "service": "Mock-up shown February 2013, no confirmed flight",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_1",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_diamond",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_1"
+     },
+     "note": "Claimed stealth fighter widely judged unable to fly as shown."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Army Recognition: Su-35s to arrive after the war",
+   "url": "https://www.armyrecognition.com/news/aerospace-news/2026/iran-confirms-russian-su-35-fighter-jets-will-arrive-only-after-war-with-us-and-israel-as-deliveries-remain-delayed"
+  },
+  {
+   "title": "ESuT: Report of first Su-35s in Iran",
+   "url": "https://esut.de/2026/08/meldungen/73449/iran-russische-su-35-bunkern/"
+  },
+  {
+   "title": "Wikipedia: ships attacked during the 2026 Iran war",
+   "url": "https://en.wikipedia.org/wiki/List_of_ships_attacked_during_the_2026_Iran_war"
+  },
+  {
+   "title": "Wikipedia: current ships of the Iranian Navy",
+   "url": "https://en.wikipedia.org/wiki/List_of_current_ships_of_the_Iranian_Navy"
+  },
+  {
+   "title": "19FortyFive: how many Iranian F-14s still fly",
+   "url": "https://www.19fortyfive.com/2026/08/iran-spent-2000000000-for-80-f-14-tomcat-fighter-planes-made-in-the-usa-and-no-one-know-how-many-are-still-flying-today/"
+  },
+  {
+   "title": "Maritime Executive: strike on the Caspian fleet",
+   "url": "https://maritime-executive.com/article/israel-protects-azerbaijan-with-strike-on-iran-s-caspian-fleet"
+  }
+ ]
+});

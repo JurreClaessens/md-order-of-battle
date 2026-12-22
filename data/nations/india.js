@@ -1,0 +1,3450 @@
+Archive.addNation({
+ "id": "india",
+ "tag": "RAJ",
+ "name": "India",
+ "summary": "Large strike corps for the western plains alongside mountain divisions, now adding all-arms brigades.",
+ "divisions": [
+  {
+   "id": "1st-armoured-division-2000",
+   "type": "Armoured",
+   "era": 2000,
+   "name": "1st Armoured Division",
+   "designation": "II Corps, Patiala",
+   "role": "Strike corps breakthrough",
+   "status": "In service",
+   "targetWidth": 68,
+   "columns": [
+    {
+     "label": "Armoured Brigade 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Armoured Brigade 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Armoured Brigade 3",
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery Brigade",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Air Defence Regiment",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "An Indian regiment is one battalion slot. Brigade numbers are omitted because the detailed 2000 order of battle is not confirmed."
+  },
+  {
+   "id": "8th-mountain-division-2000",
+   "type": "Mountain",
+   "era": 2000,
+   "name": "8th Mountain Division",
+   "designation": "XV Corps, Dras and Kargil",
+   "role": "Mountain defence",
+   "status": "In service",
+   "targetWidth": 45,
+   "columns": [
+    {
+     "label": "56th Mountain Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "121st Infantry Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "192nd Mountain Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Artillery Brigade",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "Sniper_company"],
+   "note": "Moved to the Kargil sector after the 1999 war. The mod has no separate mountain battalion, so light infantry is used."
+  },
+  {
+   "id": "24th-infantry-division-rapid-2000",
+   "type": "RAPID",
+   "era": 2000,
+   "name": "24th Infantry Division (RAPID)",
+   "designation": "Reorganised Army Plains Infantry Division",
+   "role": "Combined strike and holding",
+   "status": "In service",
+   "targetWidth": 51,
+   "columns": [
+    {
+     "label": "Infantry Brigade 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Brigade 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Mechanised Brigade",
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery Brigade",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Infantry division with one mechanised brigade."
+  },
+  {
+   "id": "15th-infantry-division-2000",
+   "type": "Infantry",
+   "era": 2000,
+   "name": "15th Infantry Division",
+   "designation": "Holding corps in Punjab",
+   "role": "Border defence",
+   "status": "In service",
+   "targetWidth": 49,
+   "columns": [
+    {
+     "label": "1st Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "2nd Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "3rd Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Armoured Regiment",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Artillery Brigade",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Sniper_company"],
+   "note": "Standard division with three infantry brigades and one tank regiment."
+  },
+  {
+   "id": "40th-artillery-division-2000",
+   "type": "Artillery",
+   "era": 2000,
+   "name": "40th Artillery Division",
+   "designation": "Strike corps artillery",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 30,
+   "columns": [
+    {
+     "label": "Medium Regiments",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Medium Regiments (reserve)",
+     "battalions": ["Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Rocket Regiments",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
+  },
+  {
+   "id": "independent-armoured-brigade-2000",
+   "type": "Armoured brigade",
+   "era": 2000,
+   "name": "Independent Armoured Brigade",
+   "designation": "Holding corps reserve",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 27,
+   "columns": [
+    {
+     "label": "Armoured Regiments",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["smol_SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Three tank regiments and a mechanised battalion."
+  },
+  {
+   "id": "independent-infantry-brigade-2000",
+   "type": "Infantry brigade",
+   "era": 2000,
+   "name": "Independent Infantry Brigade",
+   "designation": "Border sector brigade",
+   "role": "Sector defence",
+   "status": "In service",
+   "targetWidth": 20,
+   "columns": [
+    {
+     "label": "Infantry Battalions",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company", "Arty_Battery"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "Larger than an ordinary divisional brigade."
+  },
+  {
+   "id": "50th-parachute-brigade-2000",
+   "type": "Airborne",
+   "era": 2000,
+   "name": "50th Parachute Brigade",
+   "designation": "The only parachute brigade",
+   "role": "Airborne assault",
+   "status": "In service",
+   "targetWidth": 17,
+   "columns": [
+    {
+     "label": "Parachute Battalions",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Field Regiment",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "medical_company"],
+   "note": "Two or three parachute battalions at a time, with a parachute field regiment."
+  },
+  {
+   "id": "parachute-special-forces-battalions-2000",
+   "type": "Special operations",
+   "era": 2000,
+   "name": "Parachute (Special Forces) Battalions",
+   "designation": "Army special forces",
+   "role": "Raids and special reconnaissance",
+   "status": "In service",
+   "targetWidth": 20,
+   "columns": [
+    {
+     "label": "Special Forces Battalions",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Battalions work alone under regional commands. This groups three of them."
+  },
+  {
+   "id": "rashtriya-rifles-force-hq-2000",
+   "type": "Counter-insurgency",
+   "era": 2000,
+   "name": "Rashtriya Rifles Force HQ",
+   "designation": "Counter-insurgency division in Kashmir",
+   "role": "Counter-insurgency",
+   "status": "In service",
+   "targetWidth": 33,
+   "columns": [
+    {
+     "label": "Sector 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    },
+    {
+     "label": "Sector 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    },
+    {
+     "label": "Sector 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "military_police_attachment", "communications_company", "medical_company", "Sniper_company"],
+   "note": "Force headquarters such as Victor and Kilo, each with several sectors of three battalions."
+  },
+  {
+   "id": "31st-armoured-division-white-tiger-2010",
+   "type": "Armoured",
+   "era": 2010,
+   "name": "31st Armoured Division White Tiger",
+   "designation": "XXI Corps, Jhansi",
+   "role": "Strike corps breakthrough",
+   "status": "In service",
+   "targetWidth": 71,
+   "columns": [
+    {
+     "label": "Armoured Brigade 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Armoured Brigade 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Armoured Brigade 3",
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery Brigade",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Air Defence Regiment",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of three Indian armoured divisions, equipped with T-72 tanks."
+  },
+  {
+   "id": "17th-mountain-division-2010",
+   "type": "Mountain",
+   "era": 2010,
+   "name": "17th Mountain Division",
+   "designation": "Eastern Himalaya",
+   "role": "High-altitude defence",
+   "status": "In service",
+   "targetWidth": 42,
+   "columns": [
+    {
+     "label": "Mountain Brigade 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Mountain Brigade 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Mountain Brigade 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Artillery Brigade",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "air_recon_Comp"],
+   "note": "Faces China in Sikkim."
+  },
+  {
+   "id": "36th-infantry-division-rapid-2010",
+   "type": "RAPID",
+   "era": 2010,
+   "name": "36th Infantry Division (RAPID)",
+   "designation": "XXI Corps, Sagar",
+   "role": "Combined strike and holding",
+   "status": "In service",
+   "targetWidth": 59,
+   "columns": [
+    {
+     "label": "Mechanised Brigade",
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Infantry Brigade 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_Recce_Comp"]
+    },
+    {
+     "label": "Infantry Brigade 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_Recce_Comp"]
+    },
+    {
+     "label": "Artillery Brigade",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "Reorganised Army Plains Infantry Division: one mechanised brigade and two infantry brigades."
+  },
+  {
+   "id": "15th-infantry-division-2010",
+   "type": "Infantry",
+   "era": 2010,
+   "name": "15th Infantry Division",
+   "designation": "Holding corps in Punjab",
+   "role": "Border defence",
+   "status": "In service",
+   "targetWidth": 49,
+   "columns": [
+    {
+     "label": "1st Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "2nd Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "3rd Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Armoured Regiment",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Artillery Brigade",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Sniper_company"],
+   "note": "Standard division with three infantry brigades and one tank regiment."
+  },
+  {
+   "id": "40th-artillery-division-2010",
+   "type": "Artillery",
+   "era": 2010,
+   "name": "40th Artillery Division",
+   "designation": "Strike corps artillery",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 30,
+   "columns": [
+    {
+     "label": "Medium Regiments",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Medium Regiments (reserve)",
+     "battalions": ["Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Rocket Regiments",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
+  },
+  {
+   "id": "independent-armoured-brigade-2010",
+   "type": "Armoured brigade",
+   "era": 2010,
+   "name": "Independent Armoured Brigade",
+   "designation": "Holding corps reserve",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 27,
+   "columns": [
+    {
+     "label": "Armoured Regiments",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["smol_SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Three tank regiments and a mechanised battalion."
+  },
+  {
+   "id": "independent-infantry-brigade-2010",
+   "type": "Infantry brigade",
+   "era": 2010,
+   "name": "Independent Infantry Brigade",
+   "designation": "Border sector brigade",
+   "role": "Sector defence",
+   "status": "In service",
+   "targetWidth": 20,
+   "columns": [
+    {
+     "label": "Infantry Battalions",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company", "Arty_Battery"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "Larger than an ordinary divisional brigade."
+  },
+  {
+   "id": "50th-parachute-brigade-2010",
+   "type": "Airborne",
+   "era": 2010,
+   "name": "50th Parachute Brigade",
+   "designation": "The only parachute brigade",
+   "role": "Airborne assault",
+   "status": "In service",
+   "targetWidth": 17,
+   "columns": [
+    {
+     "label": "Parachute Battalions",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Field Regiment",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "medical_company"],
+   "note": "Two or three parachute battalions at a time, with a parachute field regiment."
+  },
+  {
+   "id": "parachute-special-forces-battalions-2010",
+   "type": "Special operations",
+   "era": 2010,
+   "name": "Parachute (Special Forces) Battalions",
+   "designation": "Army special forces",
+   "role": "Raids and special reconnaissance",
+   "status": "In service",
+   "targetWidth": 20,
+   "columns": [
+    {
+     "label": "Special Forces Battalions",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Battalions work alone under regional commands. This groups three of them."
+  },
+  {
+   "id": "rashtriya-rifles-force-hq-2010",
+   "type": "Counter-insurgency",
+   "era": 2010,
+   "name": "Rashtriya Rifles Force HQ",
+   "designation": "Counter-insurgency division in Kashmir",
+   "role": "Counter-insurgency",
+   "status": "In service",
+   "targetWidth": 33,
+   "columns": [
+    {
+     "label": "Sector 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    },
+    {
+     "label": "Sector 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    },
+    {
+     "label": "Sector 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "military_police_attachment", "communications_company", "medical_company", "Sniper_company"],
+   "note": "Force headquarters such as Victor and Kilo, each with several sectors of three battalions."
+  },
+  {
+   "id": "91st-infantry-brigade-2010",
+   "type": "Amphibious",
+   "era": 2010,
+   "name": "91st Infantry Brigade",
+   "designation": "Amphibious brigade at Thiruvananthapuram",
+   "role": "Amphibious landing",
+   "status": "In service",
+   "targetWidth": 14,
+   "columns": [
+    {
+     "label": "Infantry Battalions",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
+     "regimental": ["Arty_Battery"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
+   "note": "Trained for landings from navy ships."
+  },
+  {
+   "id": "1st-armoured-division-2020",
+   "type": "Armoured",
+   "era": 2020,
+   "name": "1st Armoured Division",
+   "designation": "II Corps, Patiala",
+   "role": "Strike corps breakthrough",
+   "status": "In service",
+   "targetWidth": 73,
+   "columns": [
+    {
+     "label": "Armoured Brigade 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Armoured Brigade 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Armoured Brigade 3",
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery Brigade",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Air Defence Regiment",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp"],
+   "note": "T-90S armour with K9 Vajra artillery beginning to replace older guns."
+  },
+  {
+   "id": "59th-mountain-division-2020",
+   "type": "Mountain",
+   "era": 2020,
+   "name": "59th Mountain Division",
+   "designation": "XVII Mountain Strike Corps, Panagarh",
+   "role": "Mountain offensive",
+   "status": "In service",
+   "targetWidth": 45,
+   "columns": [
+    {
+     "label": "Mountain Brigade 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Mountain Brigade 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Mountain Brigade 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Artillery Brigade",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "Sniper_company"],
+   "note": "Raised for offensive action on the Chinese border with airlift support."
+  },
+  {
+   "id": "18th-infantry-division-rapid-2020",
+   "type": "RAPID",
+   "era": 2020,
+   "name": "18th Infantry Division (RAPID)",
+   "designation": "Reorganised Army Plains Infantry Division",
+   "role": "Combined strike and holding",
+   "status": "In service",
+   "targetWidth": 55,
+   "columns": [
+    {
+     "label": "Infantry Brigade 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Infantry Brigade 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Mechanised Brigade",
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery Brigade",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "One of four divisions of this kind."
+  },
+  {
+   "id": "15th-infantry-division-2020",
+   "type": "Infantry",
+   "era": 2020,
+   "name": "15th Infantry Division",
+   "designation": "Holding corps in Punjab",
+   "role": "Border defence",
+   "status": "In service",
+   "targetWidth": 49,
+   "columns": [
+    {
+     "label": "1st Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "2nd Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "3rd Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Armoured Regiment",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Artillery Brigade",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Sniper_company"],
+   "note": "Standard division with three infantry brigades and one tank regiment."
+  },
+  {
+   "id": "40th-artillery-division-2020",
+   "type": "Artillery",
+   "era": 2020,
+   "name": "40th Artillery Division",
+   "designation": "Strike corps artillery",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 30,
+   "columns": [
+    {
+     "label": "Medium Regiments",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Medium Regiments (reserve)",
+     "battalions": ["Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Rocket Regiments",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
+  },
+  {
+   "id": "independent-armoured-brigade-2020",
+   "type": "Armoured brigade",
+   "era": 2020,
+   "name": "Independent Armoured Brigade",
+   "designation": "Holding corps reserve",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 27,
+   "columns": [
+    {
+     "label": "Armoured Regiments",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["smol_SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Three tank regiments and a mechanised battalion."
+  },
+  {
+   "id": "independent-infantry-brigade-2020",
+   "type": "Infantry brigade",
+   "era": 2020,
+   "name": "Independent Infantry Brigade",
+   "designation": "Border sector brigade",
+   "role": "Sector defence",
+   "status": "In service",
+   "targetWidth": 20,
+   "columns": [
+    {
+     "label": "Infantry Battalions",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company", "Arty_Battery"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "Larger than an ordinary divisional brigade."
+  },
+  {
+   "id": "50th-parachute-brigade-2020",
+   "type": "Airborne",
+   "era": 2020,
+   "name": "50th Parachute Brigade",
+   "designation": "The only parachute brigade",
+   "role": "Airborne assault",
+   "status": "In service",
+   "targetWidth": 17,
+   "columns": [
+    {
+     "label": "Parachute Battalions",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Field Regiment",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "medical_company"],
+   "note": "Two or three parachute battalions at a time, with a parachute field regiment."
+  },
+  {
+   "id": "parachute-special-forces-battalions-2020",
+   "type": "Special operations",
+   "era": 2020,
+   "name": "Parachute (Special Forces) Battalions",
+   "designation": "Army special forces",
+   "role": "Raids and special reconnaissance",
+   "status": "In service",
+   "targetWidth": 20,
+   "columns": [
+    {
+     "label": "Special Forces Battalions",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Battalions work alone under regional commands. This groups three of them."
+  },
+  {
+   "id": "rashtriya-rifles-force-hq-2020",
+   "type": "Counter-insurgency",
+   "era": 2020,
+   "name": "Rashtriya Rifles Force HQ",
+   "designation": "Counter-insurgency division in Kashmir",
+   "role": "Counter-insurgency",
+   "status": "In service",
+   "targetWidth": 33,
+   "columns": [
+    {
+     "label": "Sector 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    },
+    {
+     "label": "Sector 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    },
+    {
+     "label": "Sector 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "military_police_attachment", "communications_company", "medical_company", "Sniper_company"],
+   "note": "Force headquarters such as Victor and Kilo, each with several sectors of three battalions."
+  },
+  {
+   "id": "91st-infantry-brigade-2020",
+   "type": "Amphibious",
+   "era": 2020,
+   "name": "91st Infantry Brigade",
+   "designation": "Amphibious brigade at Thiruvananthapuram",
+   "role": "Amphibious landing",
+   "status": "In service",
+   "targetWidth": 14,
+   "columns": [
+    {
+     "label": "Infantry Battalions",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
+     "regimental": ["Arty_Battery"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
+   "note": "Trained for landings from navy ships."
+  },
+  {
+   "id": "31st-armoured-division-white-tiger-2030",
+   "type": "Armoured",
+   "era": 2030,
+   "name": "31st Armoured Division White Tiger",
+   "designation": "XXI Corps, Jhansi",
+   "role": "Strike corps breakthrough",
+   "status": "Projected",
+   "targetWidth": 75,
+   "columns": [
+    {
+     "label": "Armoured Brigade 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp", "drone_tactical_company"]
+    },
+    {
+     "label": "Armoured Brigade 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp", "drone_tactical_company"]
+    },
+    {
+     "label": "Armoured Brigade 3",
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp", "drone_tactical_company"]
+    },
+    {
+     "label": "Artillery Brigade",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air Defence Regiment",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp"],
+   "note": "Assumes the division survives the shift toward smaller all-arms brigades."
+  },
+  {
+   "id": "17th-mountain-division-2030",
+   "type": "Mountain",
+   "era": 2030,
+   "name": "17th Mountain Division",
+   "designation": "Eastern Himalaya",
+   "role": "High-altitude defence",
+   "status": "Projected",
+   "targetWidth": 42,
+   "columns": [
+    {
+     "label": "Mountain Brigade 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Mountain Brigade 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Mountain Brigade 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Artillery Brigade",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "air_recon_Comp"],
+   "note": "Faces China in Sikkim."
+  },
+  {
+   "id": "18th-infantry-division-rapid-2030",
+   "type": "RAPID",
+   "era": 2030,
+   "name": "18th Infantry Division (RAPID)",
+   "designation": "Reorganised Army Plains Infantry Division",
+   "role": "Combined strike and holding",
+   "status": "Projected",
+   "targetWidth": 55,
+   "columns": [
+    {
+     "label": "Infantry Brigade 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Infantry Brigade 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Mechanised Brigade",
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery Brigade",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "One of four divisions of this kind."
+  },
+  {
+   "id": "rudra-brigade-2030",
+   "type": "Integrated battle group",
+   "era": 2030,
+   "name": "Rudra Brigade",
+   "designation": "All-arms brigade, announced July 2025",
+   "role": "Integrated rapid strike",
+   "status": "Projected",
+   "targetWidth": 26,
+   "columns": [
+    {
+     "label": "Armoured Element",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Mechanised Infantry",
+     "battalions": ["Arm_Inf_Bat"]
+    },
+    {
+     "label": "Infantry and Special Forces",
+     "battalions": ["Mot_Inf_Bat"]
+    },
+    {
+     "label": "Artillery and Air Defence",
+     "battalions": ["SP_Arty_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "logistics_company", "communications_company", "Drone_Recce_Comp", "Sniper_company", "medical_company"],
+   "note": "The Army Chief described infantry, mechanised infantry, armour, artillery, special forces and drones under one brigade. The exact battalion mix is not public, so one of each is shown."
+  },
+  {
+   "id": "strike-corps-battle-group-2030",
+   "type": "Integrated battle group",
+   "era": 2030,
+   "name": "Strike Corps Battle Group",
+   "designation": "XVII Corps, re-formed 2026",
+   "role": "Mountain offensive",
+   "status": "Projected",
+   "targetWidth": 22,
+   "columns": [
+    {
+     "label": "Infantry Battalions",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
+     "regimental": ["air_assault_arty_battery"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat"]
+    },
+    {
+     "label": "Light Tanks",
+     "battalions": ["L_arm_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Drone_Recce_Comp", "air_recon_Comp"],
+   "note": "XVII Corps changed to four battle groups and a fire support group in July 2026. The internal mix shown is an estimate."
+  },
+  {
+   "id": "15th-infantry-division-2030",
+   "type": "Infantry",
+   "era": 2030,
+   "name": "15th Infantry Division",
+   "designation": "Holding corps in Punjab",
+   "role": "Border defence",
+   "status": "Projected",
+   "targetWidth": 49,
+   "columns": [
+    {
+     "label": "1st Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "2nd Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "3rd Brigade",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Armoured Regiment",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Artillery Brigade",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Sniper_company"],
+   "note": "Standard division with three infantry brigades and one tank regiment."
+  },
+  {
+   "id": "40th-artillery-division-2030",
+   "type": "Artillery",
+   "era": 2030,
+   "name": "40th Artillery Division",
+   "designation": "Strike corps artillery",
+   "role": "Heavy fire support",
+   "status": "Projected",
+   "targetWidth": 30,
+   "columns": [
+    {
+     "label": "Medium Regiments",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Medium Regiments (reserve)",
+     "battalions": ["Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Rocket Regiments",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
+  },
+  {
+   "id": "independent-armoured-brigade-2030",
+   "type": "Armoured brigade",
+   "era": 2030,
+   "name": "Independent Armoured Brigade",
+   "designation": "Holding corps reserve",
+   "role": "Armoured counter-attack",
+   "status": "Projected",
+   "targetWidth": 27,
+   "columns": [
+    {
+     "label": "Armoured Regiments",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["smol_SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Three tank regiments and a mechanised battalion."
+  },
+  {
+   "id": "independent-infantry-brigade-2030",
+   "type": "Infantry brigade",
+   "era": 2030,
+   "name": "Independent Infantry Brigade",
+   "designation": "Border sector brigade",
+   "role": "Sector defence",
+   "status": "Projected",
+   "targetWidth": 20,
+   "columns": [
+    {
+     "label": "Infantry Battalions",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company", "Arty_Battery"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "Larger than an ordinary divisional brigade."
+  },
+  {
+   "id": "50th-parachute-brigade-2030",
+   "type": "Airborne",
+   "era": 2030,
+   "name": "50th Parachute Brigade",
+   "designation": "The only parachute brigade",
+   "role": "Airborne assault",
+   "status": "Projected",
+   "targetWidth": 17,
+   "columns": [
+    {
+     "label": "Parachute Battalions",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Field Regiment",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "medical_company"],
+   "note": "Two or three parachute battalions at a time, with a parachute field regiment."
+  },
+  {
+   "id": "parachute-special-forces-battalions-2030",
+   "type": "Special operations",
+   "era": 2030,
+   "name": "Parachute (Special Forces) Battalions",
+   "designation": "Army special forces",
+   "role": "Raids and special reconnaissance",
+   "status": "Projected",
+   "targetWidth": 20,
+   "columns": [
+    {
+     "label": "Special Forces Battalions",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Battalions work alone under regional commands. This groups three of them."
+  },
+  {
+   "id": "rashtriya-rifles-force-hq-2030",
+   "type": "Counter-insurgency",
+   "era": 2030,
+   "name": "Rashtriya Rifles Force HQ",
+   "designation": "Counter-insurgency division in Kashmir",
+   "role": "Counter-insurgency",
+   "status": "Projected",
+   "targetWidth": 33,
+   "columns": [
+    {
+     "label": "Sector 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    },
+    {
+     "label": "Sector 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    },
+    {
+     "label": "Sector 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "military_police_attachment", "communications_company", "medical_company", "Sniper_company"],
+   "note": "Force headquarters such as Victor and Kilo, each with several sectors of three battalions."
+  },
+  {
+   "id": "91st-infantry-brigade-2030",
+   "type": "Amphibious",
+   "era": 2030,
+   "name": "91st Infantry Brigade",
+   "designation": "Amphibious brigade at Thiruvananthapuram",
+   "role": "Amphibious landing",
+   "status": "Projected",
+   "targetWidth": 14,
+   "columns": [
+    {
+     "label": "Infantry Battalions",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
+     "regimental": ["Arty_Battery"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
+   "note": "Trained for landings from navy ships."
+  },
+  {
+   "id": "bhairav-light-commando-battalions-2030",
+   "type": "Bhairav",
+   "era": 2030,
+   "name": "Bhairav Light Commando Battalions",
+   "designation": "Raised from 2025",
+   "role": "Border raids",
+   "status": "Projected",
+   "targetWidth": 13,
+   "columns": [
+    {
+     "label": "Bhairav Battalions",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp"],
+   "note": "Small battalions of about 250 soldiers. Three are grouped here."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "tanks",
+   "name": "Main battle tanks",
+   "class": "Main battle tank",
+   "variants": [
+    {
+     "name": "T-55",
+     "eras": [2000, 2010],
+     "design": "medium_tank_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the 1960s, retired by 2011",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Vijayanta",
+     "eras": [2000],
+     "design": "medium_tank_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from 1965, retired by 2008",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon",
+      "secondary_armament_slot": "afv_coax_machine_gun",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "T-72M1 Ajeya",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Licence-built at Avadi",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "reactive_armor_gen1",
+      "special_type_slot_4": "tank_battlestation_1",
+      "ammunition_load_slot": "mixed_main_ammo_2"
+     },
+     "note": "Mainstay of the Indian armoured corps."
+    },
+    {
+     "name": "T-90S Bhishma",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Inducted from 2001",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen3",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "reactive_armor_gen2",
+      "ammunition_load_slot": "mixed_main_ammo_2"
+     },
+     "note": "Licence-built with Catherine thermal sights and Refleks missiles."
+    },
+    {
+     "name": "Arjun Mk 1",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_chassis_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from 2004",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "nera_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "reactive_armor_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Arjun Mk 1A",
+     "eras": [2030],
+     "design": "medium_tank_chassis_2",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "118 ordered September 2021",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "crows_mg",
+      "special_type_slot_3": "wet_ammo_storage",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_6": "reactive_armor_gen3",
+      "ammunition_load_slot": "anti_armor_main_ammo_3"
+     },
+     "note": "Indigenous 120 mm tank with more than 70 changes over the Mk 1."
+    }
+   ]
+  },
+  {
+   "id": "cavalry",
+   "name": "Reconnaissance vehicles",
+   "class": "Reconnaissance vehicle",
+   "variants": [
+    {
+     "name": "BRDM-2",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_tank_destroyer_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Soviet era",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "afv_gasoline_engine_gen1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "ifv",
+   "name": "Infantry fighting vehicles",
+   "class": "Infantry fighting vehicle",
+   "variants": [
+    {
+     "name": "BMP-1",
+     "eras": [2000],
+     "design": "medium_tank_flame_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "main_armament_slot": "afv_assault_gun",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BMP-2 Sarath",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_flame_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Licence-built from 1987",
+     "modules": {
+      "main_armament_slot": "small_autocannon",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_atgm_gen2",
+      "special_type_slot_4": "tank_battlestation_1",
+      "ammunition_load_slot": "mixed_autocannon_ammo_2"
+     },
+     "note": "Still the standard mechanised infantry vehicle. No contracted replacement was found."
+    }
+   ]
+  },
+  {
+   "id": "spg",
+   "name": "Self-propelled howitzers",
+   "class": "Self-propelled howitzer",
+   "variants": [
+    {
+     "name": "M-46 Catapult",
+     "eras": [2000, 2010],
+     "design": "medium_tank_artillery_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen1",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "2S1 Gvozdika",
+     "eras": [2000, 2010],
+     "design": "medium_tank_artillery_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen1",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_light_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "K9 Vajra-T",
+     "eras": [2020, 2030],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "adapted:K9 Thunder",
+     "status": "In service",
+     "service": "Inducted November 2018",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_3": "laser_guided_ammo_1",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "multiple_rounds_medium_gen1"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "towed",
+   "name": "Towed artillery",
+   "class": "Towed howitzer",
+   "variants": [
+    {
+     "name": "FH-77B Bofors",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "artillery_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from 1987",
+     "modules": {},
+     "note": "155 mm howitzer."
+    },
+    {
+     "name": "M-46 / Metamorphosis",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "artillery_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the late 1960s",
+     "modules": {},
+     "note": "130 mm gun, some rebuilt to 155 mm."
+    },
+    {
+     "name": "Indian Field Gun 105 mm",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "artillery_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "M777",
+     "eras": [2020, 2030],
+     "design": "artillery_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Inducted November 2018",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Dhanush",
+     "eras": [2020, 2030],
+     "design": "artillery_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "First handed over April 2019",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "ATAGS",
+     "eras": [2030],
+     "design": "artillery_4",
+     "basis": "fixed",
+     "status": "Contracted",
+     "service": "Ordered March 2025",
+     "modules": {},
+     "note": "155 mm 52-calibre gun."
+    }
+   ]
+  },
+  {
+   "id": "rockets",
+   "name": "Rocket artillery",
+   "class": "Multiple rocket launcher",
+   "variants": [
+    {
+     "name": "BM-21 Grad",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_rocket_chassis_0",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "thirty_two_missile_pack",
+      "special_type_slot_4": "tank_battlestation_1",
+      "ammunition_load_slot": "artillery_light_ammo_1"
+     },
+     "note": "122 mm 40-tube launcher."
+    },
+    {
+     "name": "BM-30 Smerch",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_rocket_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Inducted around 2007",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen2",
+      "turret_type_slot": "tank_no_turret",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "artillery_heavy_ammo_2",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "mine_ammo_1",
+      "special_type_slot_2": "cluster_ammo_1",
+      "special_type_slot_3": "fire_ammo_1",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Pinaka Mk I",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_rocket_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "First regiment raised 2000",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "cluster_ammo_1",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "artillery_medium_ammo_2"
+     },
+     "note": "214 mm 12-tube Indian launcher."
+    },
+    {
+     "name": "Enhanced Pinaka",
+     "eras": [2030],
+     "design": "medium_tank_rocket_chassis_2",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Rocket contracts signed February 2025",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen3",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "cluster_ammo_2",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "artillery_medium_ammo_3"
+     },
+     "note": "Longer-range rockets from upgraded launchers. Guided rockets have been tested, but a production contract for them was not confirmed."
+    }
+   ]
+  },
+  {
+   "id": "airdefence",
+   "name": "Ground-based air defence",
+   "class": "Air defence vehicle",
+   "variants": [
+    {
+     "name": "ZSU-23-4 Shilka",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_2",
+      "reload_type_slot": "automatic_loading",
+      "turret_type_slot": "tank_base_tank_turret",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_1",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_radar_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "2K12 Kvadrat",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_tank_aa_chassis_0",
+     "basis": "adapted:2K12 Kub",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "turret_type_slot": "tank_no_turret",
+      "ammunition_load_slot": "spaa_medium_range_missiles_2",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "9K33 Osa-AK",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:9K33M2 Osa-AK",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "eight_missile_pack",
+      "turret_type_slot": "tank_base_tank_turret",
+      "ammunition_load_slot": "spaa_short_range_missiles_1",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_4": "spaa_radar_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "9K35 Strela-10M",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:9K35M Strela-10M",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_short_range_missiles_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_optical_guidance_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "2K22M Tunguska",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "secondary_armament_slot": "spaa_light_autocannon2",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "spaa_short_range_missiles_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_radar_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "S-125 Pechora",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_0",
+     "basis": "adapted:S-125 Neva",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "two_missile_pack",
+      "turret_type_slot": "tank_no_turret",
+      "ammunition_load_slot": "spaa_medium_range_missiles_1",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Akash",
+     "eras": [2020, 2030],
+     "design": "medium_tank_aa_chassis_0",
+     "basis": "adapted:2K12 Kub",
+     "status": "In service",
+     "service": "Inducted by the army May 2015",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen1",
+      "ammunition_load_slot": "spaa_medium_range_missiles_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "MRSAM (Barak 8)",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:NASAM 1",
+     "status": "In service",
+     "service": "Inducted September 2021",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_medium_range_missiles_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "special_type_slot_2": "tank_aux_engine",
+      "special_type_slot_3": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3"
+     },
+     "note": ""
+    },
+    {
+     "name": "S-400 Triumf",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from December 2021",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen2",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "attackhelo",
+   "name": "Attack helicopters",
+   "class": "Attack helicopter",
+   "variants": [
+    {
+     "name": "Mi-25 / Mi-35",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_layout",
+      "nose_gun_type_slot": "helicopter_light_nose_gun_gen1",
+      "armor_type_slot": "helicopter_armor_gen2",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_1",
+      "helicopter_body_mount_1": "helicopter_rocket_pod_gen2",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen2",
+      "helicopter_wing_mount_1": "helicopter_atgm_gen2",
+      "helicopter_wing_mount_2": "helicopter_atgm_gen2",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "AH-64E Apache",
+     "eras": [2020, 2030],
+     "design": "heavy_tank_chassis_3",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Inducted September 2019",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_mount_1": "helicopter_multiple_atgm_gen4",
+      "helicopter_body_layout": "gunship_layout",
+      "nose_gun_type_slot": "helicopter_heavy_nose_gun_gen3",
+      "armor_type_slot": "helicopter_armor_gen3",
+      "engine_type_slot": "helicopter_turbine_engine_gen4",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_4",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen4",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "HAL Rudra",
+     "eras": [2020, 2030],
+     "design": "heavy_tank_chassis_2",
+     "basis": "adapted:OH-58D Kiowa Warrior",
+     "status": "In service",
+     "service": "Delivered from 2013",
+     "modules": {
+      "nose_gun_type_slot": "helicopter_medium_nose_gun_gen1",
+      "helicopter_body_layout": "light_gunship_layout",
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "engine_type_slot": "helicopter_turbine_engine_gen1",
+      "armor_type_slot": "helicopter_armor_gen1",
+      "helicopter_body_mount_1": "helicopter_rocket_pod_gen2",
+      "helicopter_body_mount_2": "helicopter_multiple_atgm_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Armed version of the Dhruv."
+    },
+    {
+     "name": "HAL Prachand",
+     "eras": [2030],
+     "design": "heavy_tank_chassis_1",
+     "basis": "adapted:A-129 Mangusta",
+     "status": "In service",
+     "service": "Inducted October 2022",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_layout",
+      "helicopter_body_mount_1": "helicopter_multiple_atgm_gen2",
+      "nose_gun_type_slot": "helicopter_medium_nose_gun_gen1",
+      "armor_type_slot": "helicopter_armor_gen1",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen2",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Light combat helicopter for high altitude."
+    }
+   ]
+  },
+  {
+   "id": "transporthelo",
+   "name": "Transport helicopters",
+   "class": "Transport helicopter",
+   "variants": [
+    {
+     "name": "Mi-8",
+     "eras": [2000, 2010],
+     "design": "heavy_tank_amphibious_chassis_0",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen1",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_1",
+      "defence_type_slot": "flare_launchers"
+     },
+     "note": ""
+    },
+    {
+     "name": "Mi-17 / Mi-17V-5",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Mi-17V-5 delivered from 2011",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Mi-26",
+     "eras": [2000, 2010],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the mid-1980s",
+     "modules": {
+      "chassis_type_slot": "helicopter_heavy_chassis",
+      "helicopter_body_layout": "heavy_unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "HAL Dhruv",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 2002",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_light_machinegun",
+      "helicopter_body_mount_2": "defensive_light_machinegun",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "CH-47F(I) Chinook",
+     "eras": [2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Inducted March 2019",
+     "modules": {
+      "chassis_type_slot": "helicopter_heavy_chassis",
+      "helicopter_body_layout": "heavy_unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "fighters",
+   "name": "Fighters",
+   "class": "Fighter",
+   "variants": [
+    {
+     "name": "MiG-21bis",
+     "eras": [2000, 2010],
+     "design": "small_plane_strike_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the late 1970s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_light_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "MiG-21 Bison",
+     "eras": [2010, 2020],
+     "design": "small_plane_strike_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Upgraded from the early 2000s, retired September 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_light_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "MiG-29",
+     "eras": [2000, 2010, 2020],
+     "design": "small_plane_airframe_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from 1987",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "MiG-29UPG",
+     "eras": [2020, 2030],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:MiG-29M Fulcrum",
+     "status": "In service",
+     "service": "Upgraded from 2012",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_light_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_double_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Mirage 2000H",
+     "eras": [2000, 2010, 2020],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service 1985",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_refuel_1",
+      "special_slot_type_3": "spec_tgp_1",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Delivered laser-guided bombs during the 1999 Kargil war."
+    },
+    {
+     "name": "Mirage 2000I/TI",
+     "eras": [2020, 2030],
+     "design": "small_plane_airframe_2",
+     "basis": "adapted:Mirage 2000-5F",
+     "status": "In service",
+     "service": "Upgraded from 2015",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Su-30K",
+     "eras": [2000],
+     "design": "medium_plane_airframe_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from 1997",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_refuel_1"
+     },
+     "note": "Eighteen early aircraft, later returned to Russia."
+    },
+    {
+     "name": "Su-30MKI",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_plane_airframe_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Inducted from 2002",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_1",
+      "special_slot_type_3": "spec_thrust_vector_2",
+      "sc_cockpit_slot": "sc_cockpit_tandem"
+     },
+     "note": "Thrust-vectoring two-seater built by HAL and later armed with BrahMos."
+    },
+    {
+     "name": "Tejas Mk 1",
+     "eras": [2020, 2030],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:JAS 39 Gripen A/B",
+     "status": "In service",
+     "service": "First squadron July 2016",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_1",
+      "special_slot_type_3": "spec_tgp_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Tejas Mk 1A",
+     "eras": [2030],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "180 on order, first squadron due by March 2027",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_3",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_1",
+      "special_slot_type_3": "spec_tgp_2",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Active-array radar and improved electronic warfare suite."
+    },
+    {
+     "name": "Rafale EH/DH",
+     "eras": [2020, 2030],
+     "design": "medium_plane_airframe_2",
+     "basis": "adapted:Rafale F3-R",
+     "status": "In service",
+     "service": "First five arrived July 2020",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_3",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_redundant_2",
+      "special_slot_type_3": "spec_tgp_2",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "strike",
+   "name": "Ground-attack aircraft",
+   "class": "Ground-attack aircraft",
+   "variants": [
+    {
+     "name": "MiG-23BN",
+     "eras": [2000],
+     "design": "medium_plane_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the early 1980s, retired March 2009",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_jet_single_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_variable",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "MiG-27ML",
+     "eras": [2000, 2010],
+     "design": "medium_plane_cas_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the mid-1980s, retired December 2019",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_at_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_med_hardpoint_1",
+      "engine_type_slot": "engine_jet_single_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_variable",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_tgp_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "SEPECAT Jaguar IS",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "small_plane_cas_airframe_1",
+     "basis": "adapted:Jaguar GR",
+     "status": "In service",
+     "service": "In service from 1979",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_1",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_tgp_1"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "naval",
+   "name": "Carrier aircraft",
+   "class": "Carrier fighter",
+   "variants": [
+    {
+     "name": "Sea Harrier FRS.51",
+     "eras": [2000, 2010],
+     "design": "cv_small_plane_strike_airframe_2",
+     "basis": "adapted:Sea Harrier F(A).2",
+     "status": "In service",
+     "service": "In service from 1983, retired May 2016",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_thrust_vector_1",
+      "special_slot_type_3": "spec_tgp_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "MiG-29K",
+     "eras": [2010, 2020, 2030],
+     "design": "cv_small_plane_strike_airframe_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Inducted February 2010",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_light_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_double_3",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Rafale M",
+     "eras": [2030],
+     "design": "cv_medium_plane_airframe_2",
+     "basis": "mod",
+     "status": "Contracted",
+     "service": "26 ordered April 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_3": "spec_redundant_2",
+      "special_slot_type_4": "spec_tgp_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "support",
+   "name": "Patrol, early warning and transport aircraft",
+   "class": "Support aircraft",
+   "variants": [
+    {
+     "name": "Il-38 / Il-38SD",
+     "eras": [2000, 2010, 2020],
+     "design": "large_plane_maritime_patrol_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from 1977",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_as_hardpoint_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_1",
+      "engine_type_slot": "engine_prop_quad_1",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_mad_1",
+      "special_slot_type_3": "spec_refuel_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Tu-142M",
+     "eras": [2000, 2010],
+     "design": "large_plane_maritime_patrol_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from 1988, retired March 2017",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_as_hardpoint_2",
+      "engine_type_slot": "engine_prop_quad_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_mad_2",
+      "special_slot_type_3": "spec_refuel_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_1",
+      "fixed_auxiliary_weapon_slot_2": "weap_ag_strat_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "P-8I Neptune",
+     "eras": [2020, 2030],
+     "design": "large_plane_maritime_patrol_airframe_1",
+     "basis": "adapted:P-1",
+     "status": "In service",
+     "service": "Delivered from May 2013",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_as_hardpoint_2",
+      "engine_type_slot": "engine_prop_quad_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_mad_2",
+      "special_slot_type_3": "spec_refuel_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_as_hardpoint_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "A-50EI Phalcon",
+     "eras": [2010, 2020, 2030],
+     "design": "large_plane_awacs_airframe_2",
+     "basis": "adapted:Beriev A-50",
+     "status": "In service",
+     "service": "Delivered from May 2009",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_awacs_1",
+      "engine_type_slot": "engine_jet_quad_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Netra AEW&C",
+     "eras": [2020, 2030],
+     "design": "large_plane_awacs_airframe_2",
+     "basis": "adapted:EMB 145 AEWC",
+     "status": "In service",
+     "service": "Handed over February 2017",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_awacs_1",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Il-76MD",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "large_plane_air_transport_airframe_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from 1985",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_jet_quad_3",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_2",
+      "special_slot_type_3": "spec_refuel_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "An-32",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "large_plane_air_transport_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from 1984",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_prop_double_1",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "C-130J-30 Super Hercules",
+     "eras": [2020, 2030],
+     "design": "large_plane_air_transport_airframe_1",
+     "basis": "adapted:C-130J Super Hercules",
+     "status": "In service",
+     "service": "Inducted February 2011",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_prop_quad_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_3": "spec_refuel_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "C-17A Globemaster III",
+     "eras": [2020, 2030],
+     "design": "large_plane_air_transport_airframe_2",
+     "basis": "adapted:C-17 Globemaster III",
+     "status": "In service",
+     "service": "Inducted September 2013",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_jet_quad_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_3": "spec_redundant_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "C-295MW",
+     "eras": [2030],
+     "design": "large_plane_air_transport_airframe_2",
+     "basis": "adapted:Airbus C-295",
+     "status": "In service",
+     "service": "First delivered September 2023",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_prop_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "drones",
+   "name": "Drones",
+   "class": "Unmanned aircraft",
+   "variants": [
+    {
+     "name": "Heron",
+     "eras": [2010, 2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "adapted:RQ-1 Predator",
+     "status": "In service",
+     "service": "In service from the 2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_2": "spec_recon_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "MQ-9B SkyGuardian / SeaGuardian",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "adapted:RQ-1 Predator",
+     "status": "Contracted",
+     "service": "31 ordered October 2024",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "fixed_gun_slot": "spec_recon_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_straight"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "carriers",
+   "name": "Carriers and amphibious ships",
+   "class": "Aircraft carrier",
+   "variants": [
+    {
+     "name": "INS Viraat",
+     "eras": [2000, 2010],
+     "design": "carrier_hull_1",
+     "basis": "adapted:Centaur Class",
+     "status": "In service",
+     "service": "From 1987, retired March 2017",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_oil_power",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot_2": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_1": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot": "module_esm_1",
+      "fixed_ship_flight_deck": "module_flight_deck_2",
+      "front_1_custom_slot": "module_chain_gun",
+      "front_2_custom_slot": "module_chain_gun",
+      "mid_1_custom_slot": "module_helipads_1",
+      "mid_2_custom_slot": "module_helipads_1",
+      "mid_3_custom_slot": "module_chain_gun",
+      "rear_1_custom_slot": "module_chain_gun",
+      "rear_2_custom_slot": "module_chain_gun",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "INS Vikramaditya",
+     "eras": [2020, 2030],
+     "design": "carrier_hull_1",
+     "basis": "adapted:Kiev Class",
+     "status": "In service",
+     "service": "From November 2013",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_oil_power",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot_1": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_flight_deck": "module_flight_deck_2",
+      "front_1_custom_slot": "module_ciws_2",
+      "front_2_custom_slot": "module_naval_missile_mount_quad",
+      "mid_1_custom_slot": "module_helipads_1",
+      "mid_2_custom_slot": "module_naval_missile_mount_quad",
+      "mid_3_custom_slot": "module_helipads_1",
+      "rear_2_custom_slot": "module_ciws_2",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "INS Vikrant",
+     "eras": [2030],
+     "design": "carrier_hull_2",
+     "basis": "adapted:Kuznetsov Class",
+     "status": "In service",
+     "service": "From September 2022",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2",
+      "front_1_custom_slot": "module_helipads_2",
+      "front_2_custom_slot": "module_helipads_2",
+      "mid_1_custom_slot": "module_ram_2",
+      "mid_2_custom_slot": "module_naval_vls_cells_64",
+      "mid_3_custom_slot": "module_ciws_2",
+      "rear_1_custom_slot": "module_ciws_2",
+      "rear_2_custom_slot": "module_ram_2",
+      "fixed_ship_flight_deck": "module_flight_deck_3",
+      "fixed_ship_auxillary_slot": "module_esm_1",
+      "fixed_ship_auxillary_slot_1": "module_naval_vls_cells_64",
+      "fixed_ship_radar_slot": "module_radar_3",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_engine_slot": "module_surface_oil_power"
+     },
+     "note": ""
+    },
+    {
+     "name": "INS Jalashwa",
+     "eras": [2010, 2020, 2030],
+     "design": "helicopter_operator_hull_1",
+     "basis": "adapted:Austin Class",
+     "status": "In service",
+     "service": "From June 2007",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_ciws_1",
+      "fixed_ship_auxillary_slot": "module_ciws_1",
+      "fixed_ship_battery_slot": "module_light_flight_deck_1",
+      "front_1_custom_slot": "module_helipads_1",
+      "mid_1_custom_slot": "module_fuel_tank",
+      "rear_1_custom_slot": "module_helipads_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Magar and Shardul classes",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "helicopter_operator_hull_1",
+     "basis": "adapted:Ropucha I Class",
+     "status": "In service",
+     "service": "From 1987",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot_3": "module_esm_1",
+      "fixed_ship_auxillary_slot_2": "module_naval_missile_mount_twin",
+      "fixed_ship_auxillary_slot": "module_76mm_gun_1",
+      "fixed_ship_battery_slot": "module_light_flight_deck_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_1"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "destroyers",
+   "name": "Destroyers",
+   "class": "Destroyer",
+   "variants": [
+    {
+     "name": "Rajput class",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "destroyer_hull_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1980",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_jet_turbine_power",
+      "fixed_ship_fire_control_system_slot": "module_capital_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot_3": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_2": "module_ciws_2",
+      "fixed_ship_auxillary_slot": "module_ciws_2",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "front_1_custom_slot": "module_naval_missile_mount_quad",
+      "mid_1_custom_slot": "module_naval_missile_mount_quad",
+      "mid_2_custom_slot": "module_naval_missile_mount_quad",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Delhi class (Project 15)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "destroyer_hull_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "From November 1997",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2",
+      "front_1_custom_slot": "module_torpedoes_2",
+      "mid_1_custom_slot": "module_naval_missile_mount_quad",
+      "mid_2_custom_slot": "module_naval_missile_mount_quad",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_battery_slot": "module_100mm_battery",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_2": "module_ciws_1",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_fire_control_system_slot": "module_capital_digital_integrated_fire_control",
+      "fixed_ship_engine_slot": "module_surface_jet_turbine_power"
+     },
+     "note": "16 Uran missiles and Shtil air defence."
+    },
+    {
+     "name": "Kolkata class (Project 15A)",
+     "eras": [2020, 2030],
+     "design": "destroyer_hull_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "From August 2014",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_3",
+      "front_1_custom_slot": "module_torpedoes_2",
+      "mid_1_custom_slot": "module_naval_vls_cells_32",
+      "mid_2_custom_slot": "module_naval_vls_cells_16",
+      "rear_1_custom_slot": "module_light_helipad_2",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "fixed_ship_auxillary_slot": "module_ciws_2",
+      "fixed_ship_radar_slot": "module_radar_4",
+      "fixed_ship_fire_control_system_slot": "module_capital_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_surface_jet_turbine_power"
+     },
+     "note": "MF-STAR radar, Barak 8 and BrahMos in vertical launchers."
+    },
+    {
+     "name": "Visakhapatnam class (Project 15B)",
+     "eras": [2030],
+     "design": "destroyer_hull_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "From November 2021",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_4",
+      "front_1_custom_slot": "module_torpedoes_3",
+      "mid_1_custom_slot": "module_naval_vls_cells_32",
+      "mid_2_custom_slot": "module_naval_vls_cells_16",
+      "rear_1_custom_slot": "module_light_helipad_2",
+      "fixed_ship_battery_slot": "module_76mm_gun_3",
+      "fixed_ship_auxillary_slot": "module_ciws_3",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_capital_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_surface_jet_turbine_power2"
+     },
+     "note": "Refined Kolkata with a stealthier layout. The fourth ship, INS Surat, was commissioned in January 2025."
+    }
+   ]
+  },
+  {
+   "id": "frigates",
+   "name": "Frigates",
+   "class": "Frigate",
+   "variants": [
+    {
+     "name": "Nilgiri class (1972)",
+     "eras": [2000, 2010],
+     "design": "frigate_hull_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1972, last ship retired by 2013",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot_2": "module_chain_gun",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_1",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "front_1_custom_slot": "module_chain_gun",
+      "rear_1_custom_slot": "module_fuel_tank",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Godavari class",
+     "eras": [2000, 2010],
+     "design": "frigate_hull_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1983",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_jet_turbine_power",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot_2": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_1",
+      "fixed_ship_auxillary_slot": "module_chain_gun",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "front_1_custom_slot": "module_naval_missile_mount_quad",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Brahmaputra class",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "frigate_hull_3",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From April 2000",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_jet_turbine_power",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_radar_slot": "module_radar_3",
+      "fixed_ship_auxillary_slot_2": "module_naval_vls_cells_16",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot": "module_chain_gun",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "front_1_custom_slot": "module_naval_missile_mount_quad",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Talwar class",
+     "eras": [2010, 2020, 2030],
+     "design": "frigate_hull_3",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From June 2003",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_jet_turbine_power",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_radar_slot": "module_radar_3",
+      "fixed_ship_auxillary_slot_2": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_1": "module_naval_vls_cells_16",
+      "fixed_ship_auxillary_slot": "module_ciws_2",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "front_1_custom_slot": "module_torpedoes_2",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Shivalik class (Project 17)",
+     "eras": [2010, 2020, 2030],
+     "design": "frigate_hull_3",
+     "basis": "adapted:Talwar Class - Batch III",
+     "status": "In service",
+     "service": "From April 2010",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_jet_turbine_power",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_radar_slot": "module_radar_3",
+      "fixed_ship_auxillary_slot_2": "module_naval_vls_cells_16",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_3",
+      "fixed_ship_auxillary_slot": "module_ciws_3",
+      "fixed_ship_battery_slot": "module_127mm_guns_3",
+      "front_1_custom_slot": "module_naval_missile_mount_quad",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Nilgiri class (Project 17A)",
+     "eras": [2030],
+     "design": "frigate_hull_4",
+     "basis": "adapted:Admiral Gorshkov class (Project 22350)",
+     "status": "In service",
+     "service": "From January 2025",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_4",
+      "front_1_custom_slot": "module_torpedoes_3",
+      "rear_1_custom_slot": "module_light_helipad_2",
+      "fixed_ship_battery_slot": "module_127mm_guns_2",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_32",
+      "fixed_ship_auxillary_slot_1": "module_naval_vls_cells_16",
+      "fixed_ship_auxillary_slot_2": "module_ciws_3",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_light_surface_jet_turbine_power3"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "corvettes",
+   "name": "Corvettes and missile boats",
+   "class": "Corvette",
+   "variants": [
+    {
+     "name": "Khukri class",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "corvette_hull_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1989",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "front_1_custom_slot": "module_naval_missile_mount_quad",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Kora class",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "corvette_hull_2",
+     "basis": "adapted:Khukri Class",
+     "status": "In service",
+     "service": "From 1998",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "front_1_custom_slot": "module_naval_missile_mount_quad",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Kamorta class",
+     "eras": [2020, 2030],
+     "design": "corvette_hull_3",
+     "basis": "adapted:Braunschweig Class",
+     "status": "In service",
+     "service": "From August 2014",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_jet_turbine_power2",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_radar_slot": "module_sonar_4",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_3",
+      "front_1_custom_slot": "module_ram_3",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Veer class",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "corvette_hull_2",
+     "basis": "adapted:Tarantul Class",
+     "status": "In service",
+     "service": "From 1987",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "front_1_custom_slot": "module_ciws_2",
+      "rear_1_custom_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Abhay class",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "corvette_hull_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1989",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot": "module_torpedoes_1",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "front_1_custom_slot": "module_naval_missile_mount_quad",
+      "rear_1_custom_slot": "module_ciws_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Arnala class (2025)",
+     "eras": [2030],
+     "design": "corvette_hull_3",
+     "basis": "adapted:Abhay Class",
+     "status": "In service",
+     "service": "From June 2025",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_1",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "fixed_ship_auxillary_slot": "module_torpedoes_1",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "front_1_custom_slot": "module_naval_missile_mount_quad",
+      "rear_1_custom_slot": "module_ciws_1"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "subs",
+   "name": "Submarines",
+   "class": "Submarine",
+   "variants": [
+    {
+     "name": "Foxtrot class (Vela)",
+     "eras": [2000, 2010],
+     "design": "attack_submarine_hull_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From the 1970s, last boat retired December 2010",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power",
+      "fixed_ship_radar_slot": "module_sonar_1",
+      "fixed_ship_auxillary_slot_2": "module_torpedoes_1",
+      "fixed_ship_auxillary_slot_1": "module_fuel_tank",
+      "fixed_ship_auxillary_slot": "module_torpedoes_1",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Sindhughosh class (Kilo)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "attack_submarine_hull_2",
+     "basis": "adapted:Sindhughosh Class - Torpedo Variant",
+     "status": "In service",
+     "service": "From 1986",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power",
+      "fixed_ship_radar_slot": "module_sonar_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_1",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_2",
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_anti_ship_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Shishumar class (Type 209)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "attack_submarine_hull_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1986",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power",
+      "fixed_ship_radar_slot": "module_sonar_2",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_2",
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_anti_ship_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Kalvari class (Scorpène)",
+     "eras": [2020, 2030],
+     "design": "attack_submarine_hull_3",
+     "basis": "adapted:Type 212 Class",
+     "status": "In service",
+     "service": "From December 2017",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power2",
+      "fixed_ship_radar_slot": "module_sonar_4",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_1",
+      "fixed_ship_auxillary_slot_1": "module_minelaying",
+      "fixed_ship_auxillary_slot": "module_torpedoes_2",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Arihant class",
+     "eras": [2020, 2030],
+     "design": "missile_submarine_hull_2",
+     "basis": "adapted:Redoutable Class",
+     "status": "In service",
+     "service": "From August 2016",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_early_reactor_power",
+      "fixed_ship_radar_slot": "module_sonar_1",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_1",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_1",
+      "fixed_ship_auxillary_slot_1": "module_naval_sub_vls_cells_8",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_land_attack_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "INS Chakra (Akula)",
+     "eras": [2020],
+     "design": "attack_submarine_hull_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Leased 2012–2021",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_early_reactor_power",
+      "fixed_ship_radar_slot": "module_sonar_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_1",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_2",
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_land_attack_2"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles",
+   "name": "Infantry missiles",
+   "class": "Portable missile",
+   "variants": [
+    {
+     "name": "MILAN 2T",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Anti_tank_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "9M113 Konkurs",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Anti_tank_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Spike-LR",
+     "eras": [2020, 2030],
+     "design": "Anti_tank_3",
+     "basis": "fixed",
+     "status": "Limited service",
+     "service": "Bought in small numbers 2019",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "9K38 Igla",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Anti_Air_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {},
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "prototypes": [
+  {
+   "id": "proto-land",
+   "name": "Land vehicles",
+   "class": "Cancelled or prototype",
+   "variants": [
+    {
+     "name": "Tank EX",
+     "eras": [2010],
+     "design": "medium_tank_chassis_1",
+     "basis": "adapted:T-72M1 Ajeya",
+     "status": "Prototype",
+     "service": "Prototype around 2002, rejected",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen3",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_6": "reactive_armor_gen1",
+      "ammunition_load_slot": "mixed_main_ammo_2"
+     },
+     "note": "Arjun turret on a T-72 hull."
+    },
+    {
+     "name": "Arjun Mk 2",
+     "eras": [2020],
+     "design": "medium_tank_chassis_2",
+     "basis": "adapted:Arjun Mk 1A",
+     "status": "Prototype",
+     "service": "Trials from 2012, not ordered",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "crows_mg",
+      "special_type_slot_3": "wet_ammo_storage",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_6": "reactive_armor_gen3",
+      "ammunition_load_slot": "anti_armor_main_ammo_3"
+     },
+     "note": "Heavier version with many upgrades. Its lessons went into the Mk 1A."
+    },
+    {
+     "name": "Zorawar light tank",
+     "eras": [2030],
+     "design": "medium_tank_destroyer_chassis_0",
+     "basis": "adapted:Type-63A",
+     "status": "Prototype",
+     "service": "Shown July 2024, in trials",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "anti_armor_main_ammo_3"
+     },
+     "note": "25-tonne mountain tank by DRDO and L&T."
+    },
+    {
+     "name": "Abhay IFV",
+     "eras": [2010],
+     "design": "medium_tank_flame_chassis_2",
+     "basis": "adapted:BMP-2 Sarath",
+     "status": "Prototype",
+     "service": "Technology demonstrator from the 2000s",
+     "modules": {
+      "main_armament_slot": "big_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "afv_atgm_gen2",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "mixed_autocannon_ammo_2"
+     },
+     "note": "Test vehicle with a 40 mm gun."
+    }
+   ]
+  },
+  {
+   "id": "proto-air",
+   "name": "Aircraft",
+   "class": "Cancelled or prototype",
+   "variants": [
+    {
+     "name": "Naval Tejas (LCA Navy)",
+     "eras": [2020, 2030],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:JAS 39 Gripen A/B",
+     "status": "Prototype",
+     "service": "First flight April 2012, deck landing January 2020",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_1",
+      "special_slot_type_3": "spec_tgp_2"
+     },
+     "note": "Carrier demonstrator, not chosen for production."
+    },
+    {
+     "name": "HAL HJT-36 Sitara",
+     "eras": [2010, 2020, 2030],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:Hongdu JL-8",
+     "status": "Prototype",
+     "service": "First flight March 2003, not in service",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_1"
+     },
+     "note": "Jet trainer delayed by spin problems."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Shephard: India commissions Nilgiri, Surat and Vagsheer",
+   "url": "https://www.shephardmedia.com/news/naval-warfare/india-commissions-three-new-crucial-vessels-nilgiri-surat-and-vagsheer/"
+  },
+  {
+   "title": "ThePrint: First Tejas Mk1A squadron",
+   "url": "https://theprint.in/defence/first-tejas-mk1a-squadron-to-be-formed-by-end-of-march-2027-says-iaf-chief-dixit/3099856/"
+  }
+ ]
+});

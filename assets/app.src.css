@@ -1,0 +1,40 @@
+@import "tailwindcss" source(none);
+@source "../index.html";
+@source "./js/*.js";
+
+@theme {
+  --font-sign: Bahnschrift, "DIN Alternate", "Roboto Condensed", "Arial Narrow", sans-serif;
+  --font-body: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --color-hull: #212a29;
+  --color-deck: #2a3533;
+  --color-plate: #34413e;
+  --color-well: #18201f;
+  --color-seam: #465552;
+  --color-paper: #e9e6d6;
+  --color-dust: #afb9b0;
+  --color-brass: #d9b25a;
+  --color-line: #8fc4da;
+  --color-support: #a9c69a;
+  --color-regimental: #d8c08a;
+  --color-alert: #f0a07c;
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--color-brass);
+    outline-offset: 2px;
+  }
+  .font-sign {
+    font-stretch: 85%;
+    font-weight: 600;
+  }
+}
+
+@layer components {
+  .counter {
+    display: block;
+    width: 100%;
+    height: auto;
+    color: var(--color-well);
+  }
+}

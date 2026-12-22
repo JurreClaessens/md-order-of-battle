@@ -1,0 +1,2931 @@
+Archive.addNation({
+ "id": "turkey",
+ "tag": "TUR",
+ "name": "Turkey",
+ "summary": "NATO’s second-largest army, brigade-based since the 1990s and increasingly equipped by domestic industry.",
+ "divisions": [
+  {
+   "id": "20th-armoured-brigade-2000",
+   "type": "Armoured",
+   "era": 2000,
+   "name": "20th Armoured Brigade",
+   "designation": "Şanlıurfa",
+   "role": "Armoured manoeuvre",
+   "status": "In service",
+   "targetWidth": 26,
+   "columns": [
+    {
+     "label": "Tank Battalions",
+     "battalions": ["armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Infantry Battalions",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery Battalion",
+     "battalions": ["SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Standard Turkish armoured brigade: two tank, two mechanised infantry and one self-propelled artillery battalion."
+  },
+  {
+   "id": "28th-infantry-division-2000",
+   "type": "Infantry division",
+   "era": 2000,
+   "name": "28th Infantry Division",
+   "designation": "Cyprus Turkish Peace Force",
+   "role": "Forward defence",
+   "status": "In service",
+   "targetWidth": 45,
+   "columns": [
+    {
+     "label": "Infantry Regiment 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Infantry Regiment 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Artillery Regiment",
+     "battalions": ["SP_Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of two divisions stationed in Northern Cyprus. The regiment-level breakdown is an estimate."
+  },
+  {
+   "id": "hakk-ri-mountain-and-commando-brigade-2000",
+   "type": "Mountain commando",
+   "era": 2000,
+   "name": "Hakkâri Mountain and Commando Brigade",
+   "designation": "South-eastern border",
+   "role": "Counter-insurgency",
+   "status": "In service",
+   "targetWidth": 19,
+   "columns": [
+    {
+     "label": "Commando Battalions",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "L_Ranger_Recce_Comp", "air_recon_Comp"],
+   "note": "Works in high terrain with helicopter support."
+  },
+  {
+   "id": "2nd-commando-brigade-2000",
+   "type": "Commando",
+   "era": 2000,
+   "name": "2nd Commando Brigade",
+   "designation": "Commando brigade at Bolu",
+   "role": "Counter-insurgency and raids",
+   "status": "In service",
+   "targetWidth": 18,
+   "columns": [
+    {
+     "label": "Commando Battalions",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"],
+     "regimental": ["Weapons_company"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "L_Ranger_Recce_Comp"],
+   "note": "Light commando battalions."
+  },
+  {
+   "id": "amphibious-marine-brigade-2000",
+   "type": "Marine",
+   "era": 2000,
+   "name": "Amphibious Marine Brigade",
+   "designation": "Navy marines at Foça",
+   "role": "Amphibious assault",
+   "status": "In service",
+   "targetWidth": 25,
+   "columns": [
+    {
+     "label": "Marine Battalions",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["Arm_Recce_Comp"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["smol_armor_Bat", "smol_armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
+   "note": "Three marine battalions with M113, M48 and later ZAHA vehicles."
+  },
+  {
+   "id": "4th-mechanised-infantry-brigade-2000",
+   "type": "Mechanised infantry",
+   "era": 2000,
+   "name": "4th Mechanised Infantry Brigade",
+   "designation": "Mechanised brigade in Thrace",
+   "role": "Mechanised manoeuvre",
+   "status": "In service",
+   "targetWidth": 26,
+   "columns": [
+    {
+     "label": "Tank Battalions",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Mechanised Infantry Battalions",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One tank and up to three mechanised infantry battalions."
+  },
+  {
+   "id": "9th-motorised-infantry-brigade-2000",
+   "type": "Motorised infantry",
+   "era": 2000,
+   "name": "9th Motorised Infantry Brigade",
+   "designation": "Motorised brigade in the east",
+   "role": "Eastern border defence",
+   "status": "In service",
+   "targetWidth": 27,
+   "columns": [
+    {
+     "label": "Infantry Battalions",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company", "SP_AA_Battery"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "Truck and wheeled infantry. Several brigades of this type became mechanised or commando brigades."
+  },
+  {
+   "id": "internal-security-brigade-2000",
+   "type": "Internal security",
+   "era": 2000,
+   "name": "Internal Security Brigade",
+   "designation": "South-eastern Turkey",
+   "role": "Counter-insurgency",
+   "status": "In service",
+   "targetWidth": 17,
+   "columns": [
+    {
+     "label": "Security Battalions",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "military_police_attachment", "communications_company", "Sniper_company"],
+   "note": "Light infantry for security duty, later changed into commando or border units."
+  },
+  {
+   "id": "special-forces-command-2000",
+   "type": "Special operations",
+   "era": 2000,
+   "name": "Special Forces Command",
+   "designation": "General Staff special forces",
+   "role": "Special operations",
+   "status": "In service",
+   "targetWidth": 20,
+   "columns": [
+    {
+     "label": "Special Forces Brigades",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Known as the Maroon Berets."
+  },
+  {
+   "id": "army-aviation-regiment-2000",
+   "type": "Army aviation",
+   "era": 2000,
+   "name": "Army Aviation Regiment",
+   "designation": "Helicopter regiment",
+   "role": "Helicopter support",
+   "status": "In service",
+   "targetWidth": 9,
+   "columns": [
+    {
+     "label": "Attack Helicopters",
+     "battalions": ["attack_helo_bat"]
+    },
+    {
+     "label": "Transport Helicopters",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+    }
+   ],
+   "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "air_recon_Comp"],
+   "note": "Cobra and later ATAK helicopters with utility battalions."
+  },
+  {
+   "id": "58th-artillery-brigade-2000",
+   "type": "Artillery",
+   "era": 2000,
+   "name": "58th Artillery Brigade",
+   "designation": "Artillery brigade at Polatlı",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 16,
+   "columns": [
+    {
+     "label": "Howitzers",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery",
+     "battalions": ["SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
+   "note": "Battalion totals are an estimate."
+  },
+  {
+   "id": "5th-armoured-brigade-2010",
+   "type": "Armoured",
+   "era": 2010,
+   "name": "5th Armoured Brigade",
+   "designation": "Gaziantep",
+   "role": "Armoured manoeuvre",
+   "status": "In service",
+   "targetWidth": 26,
+   "columns": [
+    {
+     "label": "Tank Battalions",
+     "battalions": ["armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Infantry Battalions",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery Battalion",
+     "battalions": ["SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Syrian border brigade using the standard armoured brigade pattern."
+  },
+  {
+   "id": "28th-mechanised-infantry-division-2010",
+   "type": "Infantry division",
+   "era": 2010,
+   "name": "28th Mechanised Infantry Division",
+   "designation": "Turkish Peace Force in Cyprus",
+   "role": "Forward defence",
+   "status": "In service",
+   "targetWidth": 48,
+   "columns": [
+    {
+     "label": "Mechanised Regiment 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Regiment 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Two divisions, the 28th and 39th, are based in Cyprus."
+  },
+  {
+   "id": "hakk-ri-mountain-and-commando-brigade-2010",
+   "type": "Mountain commando",
+   "era": 2010,
+   "name": "Hakkâri Mountain and Commando Brigade",
+   "designation": "Hakkâri",
+   "role": "Counter-insurgency",
+   "status": "In service",
+   "targetWidth": 19,
+   "columns": [
+    {
+     "label": "Commando Battalions",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "Artillery Battery",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "Sniper_company", "L_Ranger_Recce_Comp"],
+   "note": "Permanent mountain commando brigade on the Iraqi border."
+  },
+  {
+   "id": "2nd-commando-brigade-2010",
+   "type": "Commando",
+   "era": 2010,
+   "name": "2nd Commando Brigade",
+   "designation": "Commando brigade at Bolu",
+   "role": "Counter-insurgency and raids",
+   "status": "In service",
+   "targetWidth": 18,
+   "columns": [
+    {
+     "label": "Commando Battalions",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"],
+     "regimental": ["Weapons_company"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "L_Ranger_Recce_Comp"],
+   "note": "Light commando battalions."
+  },
+  {
+   "id": "amphibious-marine-brigade-2010",
+   "type": "Marine",
+   "era": 2010,
+   "name": "Amphibious Marine Brigade",
+   "designation": "Navy marines at Foça",
+   "role": "Amphibious assault",
+   "status": "In service",
+   "targetWidth": 25,
+   "columns": [
+    {
+     "label": "Marine Battalions",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["Arm_Recce_Comp"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["smol_armor_Bat", "smol_armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
+   "note": "Three marine battalions with M113, M48 and later ZAHA vehicles."
+  },
+  {
+   "id": "4th-mechanised-infantry-brigade-2010",
+   "type": "Mechanised infantry",
+   "era": 2010,
+   "name": "4th Mechanised Infantry Brigade",
+   "designation": "Mechanised brigade in Thrace",
+   "role": "Mechanised manoeuvre",
+   "status": "In service",
+   "targetWidth": 26,
+   "columns": [
+    {
+     "label": "Tank Battalions",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Mechanised Infantry Battalions",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One tank and up to three mechanised infantry battalions."
+  },
+  {
+   "id": "9th-motorised-infantry-brigade-2010",
+   "type": "Motorised infantry",
+   "era": 2010,
+   "name": "9th Motorised Infantry Brigade",
+   "designation": "Motorised brigade in the east",
+   "role": "Eastern border defence",
+   "status": "In service",
+   "targetWidth": 27,
+   "columns": [
+    {
+     "label": "Infantry Battalions",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company", "SP_AA_Battery"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "Truck and wheeled infantry. Several brigades of this type became mechanised or commando brigades."
+  },
+  {
+   "id": "52nd-tactical-armoured-division-2010",
+   "type": "Armoured division",
+   "era": 2010,
+   "name": "52nd Tactical Armoured Division",
+   "designation": "Istanbul area",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 71,
+   "columns": [
+    {
+     "label": "1st Armoured Brigade",
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "2nd Armoured Brigade",
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "3rd Mechanised Brigade",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
+   "note": "Headquarters that controlled several brigades. The brigade mix shown is an estimate."
+  },
+  {
+   "id": "internal-security-brigade-2010",
+   "type": "Internal security",
+   "era": 2010,
+   "name": "Internal Security Brigade",
+   "designation": "South-eastern Turkey",
+   "role": "Counter-insurgency",
+   "status": "In service",
+   "targetWidth": 17,
+   "columns": [
+    {
+     "label": "Security Battalions",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "military_police_attachment", "communications_company", "Sniper_company"],
+   "note": "Light infantry for security duty, later changed into commando or border units."
+  },
+  {
+   "id": "special-forces-command-2010",
+   "type": "Special operations",
+   "era": 2010,
+   "name": "Special Forces Command",
+   "designation": "General Staff special forces",
+   "role": "Special operations",
+   "status": "In service",
+   "targetWidth": 20,
+   "columns": [
+    {
+     "label": "Special Forces Brigades",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Known as the Maroon Berets."
+  },
+  {
+   "id": "army-aviation-regiment-2010",
+   "type": "Army aviation",
+   "era": 2010,
+   "name": "Army Aviation Regiment",
+   "designation": "Helicopter regiment",
+   "role": "Helicopter support",
+   "status": "In service",
+   "targetWidth": 9,
+   "columns": [
+    {
+     "label": "Attack Helicopters",
+     "battalions": ["attack_helo_bat"]
+    },
+    {
+     "label": "Transport Helicopters",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+    }
+   ],
+   "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "air_recon_Comp"],
+   "note": "Cobra and later ATAK helicopters with utility battalions."
+  },
+  {
+   "id": "58th-artillery-brigade-2010",
+   "type": "Artillery",
+   "era": 2010,
+   "name": "58th Artillery Brigade",
+   "designation": "Artillery brigade at Polatlı",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 16,
+   "columns": [
+    {
+     "label": "Howitzers",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery",
+     "battalions": ["SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
+   "note": "Battalion totals are an estimate."
+  },
+  {
+   "id": "20th-armoured-brigade-2020",
+   "type": "Armoured",
+   "era": 2020,
+   "name": "20th Armoured Brigade",
+   "designation": "Şanlıurfa",
+   "role": "Armoured manoeuvre",
+   "status": "In service",
+   "targetWidth": 28,
+   "columns": [
+    {
+     "label": "Tank Battalions",
+     "battalions": ["armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Infantry Battalions",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery Battalion",
+     "battalions": ["SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "medical_company"],
+   "note": "Pattern used for cross-border operations in Syria, with drone reconnaissance attached."
+  },
+  {
+   "id": "28th-mechanised-infantry-division-2020",
+   "type": "Infantry division",
+   "era": 2020,
+   "name": "28th Mechanised Infantry Division",
+   "designation": "Turkish Peace Force in Cyprus",
+   "role": "Forward defence",
+   "status": "In service",
+   "targetWidth": 48,
+   "columns": [
+    {
+     "label": "Mechanised Regiment 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Regiment 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Two divisions, the 28th and 39th, are based in Cyprus."
+  },
+  {
+   "id": "hakk-ri-mountain-and-commando-brigade-2020",
+   "type": "Mountain commando",
+   "era": 2020,
+   "name": "Hakkâri Mountain and Commando Brigade",
+   "designation": "South-eastern border",
+   "role": "Counter-insurgency",
+   "status": "In service",
+   "targetWidth": 19,
+   "columns": [
+    {
+     "label": "Commando Battalions",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "L_Ranger_Recce_Comp", "air_recon_Comp"],
+   "note": "Works in high terrain with helicopter support."
+  },
+  {
+   "id": "1st-commando-brigade-2020",
+   "type": "Commando",
+   "era": 2020,
+   "name": "1st Commando Brigade",
+   "designation": "Kayseri",
+   "role": "Airborne and mountain assault",
+   "status": "In service",
+   "targetWidth": 19,
+   "columns": [
+    {
+     "label": "Commando Battalions",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "Sniper_company", "pathfinder_company", "air_recon_Comp"],
+   "note": "Parachute-trained commando brigade used in Afrin and northern Iraq."
+  },
+  {
+   "id": "amphibious-marine-brigade-2020",
+   "type": "Marine",
+   "era": 2020,
+   "name": "Amphibious Marine Brigade",
+   "designation": "Navy marines at Foça",
+   "role": "Amphibious assault",
+   "status": "In service",
+   "targetWidth": 25,
+   "columns": [
+    {
+     "label": "Marine Battalions",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["Arm_Recce_Comp"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["smol_armor_Bat", "smol_armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
+   "note": "Three marine battalions with M113, M48 and later ZAHA vehicles."
+  },
+  {
+   "id": "4th-mechanised-infantry-brigade-2020",
+   "type": "Mechanised infantry",
+   "era": 2020,
+   "name": "4th Mechanised Infantry Brigade",
+   "designation": "Mechanised brigade in Thrace",
+   "role": "Mechanised manoeuvre",
+   "status": "In service",
+   "targetWidth": 26,
+   "columns": [
+    {
+     "label": "Tank Battalions",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Mechanised Infantry Battalions",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One tank and up to three mechanised infantry battalions."
+  },
+  {
+   "id": "9th-motorised-infantry-brigade-2020",
+   "type": "Motorised infantry",
+   "era": 2020,
+   "name": "9th Motorised Infantry Brigade",
+   "designation": "Motorised brigade in the east",
+   "role": "Eastern border defence",
+   "status": "In service",
+   "targetWidth": 27,
+   "columns": [
+    {
+     "label": "Infantry Battalions",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company", "SP_AA_Battery"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "Truck and wheeled infantry. Several brigades of this type became mechanised or commando brigades."
+  },
+  {
+   "id": "3rd-border-brigade-2020",
+   "type": "Border",
+   "era": 2020,
+   "name": "3rd Border Brigade",
+   "designation": "Syria and Iraq border",
+   "role": "Border security",
+   "status": "In service",
+   "targetWidth": 17,
+   "columns": [
+    {
+     "label": "Border Battalions",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "Drone_Recce_Comp", "military_police_attachment"],
+   "note": "Guards physical barriers and outposts."
+  },
+  {
+   "id": "special-forces-command-2020",
+   "type": "Special operations",
+   "era": 2020,
+   "name": "Special Forces Command",
+   "designation": "General Staff special forces",
+   "role": "Special operations",
+   "status": "In service",
+   "targetWidth": 20,
+   "columns": [
+    {
+     "label": "Special Forces Brigades",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Known as the Maroon Berets."
+  },
+  {
+   "id": "army-aviation-regiment-2020",
+   "type": "Army aviation",
+   "era": 2020,
+   "name": "Army Aviation Regiment",
+   "designation": "Helicopter regiment",
+   "role": "Helicopter support",
+   "status": "In service",
+   "targetWidth": 9,
+   "columns": [
+    {
+     "label": "Attack Helicopters",
+     "battalions": ["attack_helo_bat"]
+    },
+    {
+     "label": "Transport Helicopters",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+    }
+   ],
+   "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "air_recon_Comp"],
+   "note": "Cobra and later ATAK helicopters with utility battalions."
+  },
+  {
+   "id": "58th-artillery-brigade-2020",
+   "type": "Artillery",
+   "era": 2020,
+   "name": "58th Artillery Brigade",
+   "designation": "Artillery brigade at Polatlı",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 16,
+   "columns": [
+    {
+     "label": "Howitzers",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery",
+     "battalions": ["SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
+   "note": "Battalion totals are an estimate."
+  },
+  {
+   "id": "armoured-brigade-with-altay-2030",
+   "type": "Armoured",
+   "era": 2030,
+   "name": "Armoured Brigade with Altay",
+   "designation": "Receiving brigade not confirmed",
+   "role": "Armoured breakthrough",
+   "status": "Projected",
+   "targetWidth": 31,
+   "columns": [
+    {
+     "label": "Tank Battalions",
+     "battalions": ["armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Infantry Battalions",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery and Air Defence",
+     "battalions": ["SP_Arty_Bat", "smol_SP_AA_Bat", "smol_SP_AA_Bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "medical_company"],
+   "note": "Shows the standard brigade pattern re-equipped with Altay T1. 85 T1 tanks are scheduled by 2028, enough for about two battalions."
+  },
+  {
+   "id": "28th-mechanised-infantry-division-2030",
+   "type": "Infantry division",
+   "era": 2030,
+   "name": "28th Mechanised Infantry Division",
+   "designation": "Turkish Peace Force in Cyprus",
+   "role": "Forward defence",
+   "status": "Projected",
+   "targetWidth": 48,
+   "columns": [
+    {
+     "label": "Mechanised Regiment 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Regiment 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Two divisions, the 28th and 39th, are based in Cyprus."
+  },
+  {
+   "id": "hakk-ri-mountain-and-commando-brigade-2030",
+   "type": "Mountain commando",
+   "era": 2030,
+   "name": "Hakkâri Mountain and Commando Brigade",
+   "designation": "South-eastern border",
+   "role": "Counter-insurgency",
+   "status": "Projected",
+   "targetWidth": 19,
+   "columns": [
+    {
+     "label": "Commando Battalions",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "L_Ranger_Recce_Comp", "air_recon_Comp"],
+   "note": "Works in high terrain with helicopter support."
+  },
+  {
+   "id": "1st-commando-brigade-2030",
+   "type": "Commando",
+   "era": 2030,
+   "name": "1st Commando Brigade",
+   "designation": "Airborne-trained commando brigade",
+   "role": "Airborne and mountain assault",
+   "status": "Projected",
+   "targetWidth": 20,
+   "columns": [
+    {
+     "label": "Commando Battalions",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Parachute Battalions",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "The number of commando brigades has risen sharply since 2016."
+  },
+  {
+   "id": "amphibious-marine-brigade-2030",
+   "type": "Marine",
+   "era": 2030,
+   "name": "Amphibious Marine Brigade",
+   "designation": "Foça, Turkish Naval Forces",
+   "role": "Amphibious assault",
+   "status": "Projected",
+   "targetWidth": 24,
+   "columns": [
+    {
+     "label": "Marine Battalions",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["amphibious_landing_detachment"]
+    },
+    {
+     "label": "Tank and Artillery",
+     "battalions": ["SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "medical_company"],
+   "note": "Three amphibious infantry battalions with ZAHA assault vehicles, operating from TCG Anadolu."
+  },
+  {
+   "id": "4th-mechanised-infantry-brigade-2030",
+   "type": "Mechanised infantry",
+   "era": 2030,
+   "name": "4th Mechanised Infantry Brigade",
+   "designation": "Mechanised brigade in Thrace",
+   "role": "Mechanised manoeuvre",
+   "status": "Projected",
+   "targetWidth": 26,
+   "columns": [
+    {
+     "label": "Tank Battalions",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Mechanised Infantry Battalions",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One tank and up to three mechanised infantry battalions."
+  },
+  {
+   "id": "9th-motorised-infantry-brigade-2030",
+   "type": "Motorised infantry",
+   "era": 2030,
+   "name": "9th Motorised Infantry Brigade",
+   "designation": "Motorised brigade in the east",
+   "role": "Eastern border defence",
+   "status": "Projected",
+   "targetWidth": 27,
+   "columns": [
+    {
+     "label": "Infantry Battalions",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company", "SP_AA_Battery"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "Truck and wheeled infantry. Several brigades of this type became mechanised or commando brigades."
+  },
+  {
+   "id": "3rd-border-brigade-2030",
+   "type": "Border",
+   "era": 2030,
+   "name": "3rd Border Brigade",
+   "designation": "Syria and Iraq border",
+   "role": "Border security",
+   "status": "Projected",
+   "targetWidth": 17,
+   "columns": [
+    {
+     "label": "Border Battalions",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "Drone_Recce_Comp", "military_police_attachment"],
+   "note": "Guards physical barriers and outposts."
+  },
+  {
+   "id": "special-forces-command-2030",
+   "type": "Special operations",
+   "era": 2030,
+   "name": "Special Forces Command",
+   "designation": "General Staff special forces",
+   "role": "Special operations",
+   "status": "Projected",
+   "targetWidth": 20,
+   "columns": [
+    {
+     "label": "Special Forces Brigades",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Known as the Maroon Berets."
+  },
+  {
+   "id": "army-aviation-regiment-2030",
+   "type": "Army aviation",
+   "era": 2030,
+   "name": "Army Aviation Regiment",
+   "designation": "Helicopter regiment",
+   "role": "Helicopter support",
+   "status": "Projected",
+   "targetWidth": 9,
+   "columns": [
+    {
+     "label": "Attack Helicopters",
+     "battalions": ["attack_helo_bat"]
+    },
+    {
+     "label": "Transport Helicopters",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+    }
+   ],
+   "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "air_recon_Comp"],
+   "note": "Cobra and later ATAK helicopters with utility battalions."
+  },
+  {
+   "id": "58th-artillery-brigade-2030",
+   "type": "Artillery",
+   "era": 2030,
+   "name": "58th Artillery Brigade",
+   "designation": "Artillery brigade at Polatlı",
+   "role": "Heavy fire support",
+   "status": "Projected",
+   "targetWidth": 16,
+   "columns": [
+    {
+     "label": "Howitzers",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery",
+     "battalions": ["SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
+   "note": "Battalion totals are an estimate."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "tanks",
+   "name": "Main battle tanks",
+   "class": "Main battle tank",
+   "variants": [
+    {
+     "name": "M48A5T2",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_chassis_0",
+     "basis": "adapted:M48A5K",
+     "status": "In service",
+     "service": "Upgraded from the 1980s",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "M60A1",
+     "eras": [2000, 2010],
+     "design": "medium_tank_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered in the 1990s",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon",
+      "ammunition_load_slot": "anti_armor_main_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "M60A3 TTS",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Ex-US stocks from the early 1990s",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "anti_armor_main_ammo_2"
+     },
+     "note": "105 mm gun with thermal sight."
+    },
+    {
+     "name": "M60T Sabra",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered 2007–2009",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "reactive_armor_gen2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "ammunition_load_slot": "anti_armor_main_ammo_2"
+     },
+     "note": "Israeli upgrade with 120 mm gun and new armour."
+    },
+    {
+     "name": "Leopard 1A3T1 / 1T Volkan",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from the 1980s, Volkan upgrade from the 2000s",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "anti_armor_main_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_4": "tank_battlestation_2_thermal"
+     },
+     "note": ""
+    },
+    {
+     "name": "Leopard 2A4",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Received from 2006",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "ammunition_load_slot": "anti_armor_main_ammo_2"
+     },
+     "note": "Used in Syria in 2016, after which protection upgrades were launched."
+    },
+    {
+     "name": "Altay T1",
+     "eras": [2030],
+     "design": "medium_tank_chassis_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "First deliveries October 2025",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_4",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "hardkill_system_gen1",
+      "special_type_slot_2": "crows_mg",
+      "special_type_slot_3": "tank_longer_gun",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_5": "wet_ammo_storage",
+      "special_type_slot_6": "reactive_armor_gen4",
+      "ammunition_load_slot": "anti_armor_main_ammo_4"
+     },
+     "note": "South Korean powerpack and Akkor active protection. A Turkish powerpack follows with the T2."
+    }
+   ]
+  },
+  {
+   "id": "cavalry",
+   "name": "Reconnaissance vehicles",
+   "class": "Reconnaissance vehicle",
+   "variants": [
+    {
+     "name": "Otokar Cobra",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_destroyer_chassis_1",
+     "basis": "adapted:RBY-1",
+     "status": "In service",
+     "service": "In service from 1997",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_3": "afv_atgm_gen1",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "FNSS Kaplan 10 STA",
+     "eras": [2030],
+     "design": "medium_tank_destroyer_chassis_2",
+     "basis": "adapted:Fennek",
+     "status": "In service",
+     "service": "Delivered from around 2021",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_3"
+     },
+     "note": "Anti-tank missile carrier."
+    }
+   ]
+  },
+  {
+   "id": "ifv",
+   "name": "Infantry fighting vehicles",
+   "class": "Infantry fighting vehicle",
+   "variants": [
+    {
+     "name": "ACV-15 AIFV",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_flame_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Produced from 1990",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "spaced_armor_gen1",
+      "special_type_slot_4": "tank_battlestation_1",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1"
+     },
+     "note": "Turkish-built infantry fighting vehicle with 25 mm gun."
+    },
+    {
+     "name": "ACV-15 modernised (ZMA)",
+     "eras": [2030],
+     "design": "medium_tank_flame_chassis_2",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Upgrade contract signed 2019",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "spaced_armor_gen3",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "mixed_autocannon_ammo_3"
+     },
+     "note": "New Turkish turret, sights and added armour."
+    }
+   ]
+  },
+  {
+   "id": "apc",
+   "name": "Troop carriers",
+   "class": "Armoured personnel carrier",
+   "variants": [
+    {
+     "name": "M113",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the 1960s",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "special_type_slot_1": "afv_gun_ports",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "ACV-15 AAPC",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from the early 1990s",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "special_type_slot_1": "afv_gun_ports",
+      "special_type_slot_2": "smoke_launchers_2",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1",
+      "special_type_slot_5": "afv_reverse_doors",
+      "special_type_slot_6": "spaced_armor_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BTR-80",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Bought from Russia in the 1990s for the Gendarmerie",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "afv_gun_ports",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BMC Kirpi",
+     "eras": [2020, 2030],
+     "design": "medium_tank_amphibious_chassis_2",
+     "basis": "adapted:M1126 Stryker Combat Vehicle",
+     "status": "In service",
+     "service": "Delivered from around 2010–2013",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "tank_aux_engine_2",
+      "special_type_slot_4": "tank_battlestation_3"
+     },
+     "note": "Mine-resistant vehicle."
+    },
+    {
+     "name": "FNSS ZAHA",
+     "eras": [2030],
+     "design": "medium_tank_amphibious_chassis_2",
+     "basis": "adapted:M1126 Stryker Combat Vehicle",
+     "status": "In service",
+     "service": "Delivered from March 2023",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "tank_aux_engine_2",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "machine_gun_ammo_1"
+     },
+     "note": "Marine assault vehicle."
+    }
+   ]
+  },
+  {
+   "id": "spg",
+   "name": "Self-propelled howitzers",
+   "class": "Self-propelled howitzer",
+   "variants": [
+    {
+     "name": "M110A2",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_tank_artillery_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Cold War",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "artillery_heavy_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_3": "cluster_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "M107",
+     "eras": [2000, 2010],
+     "design": "medium_tank_artillery_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the Cold War",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen1",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "artillery_heavy_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "M44T",
+     "eras": [2000, 2010],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Upgraded in the late 1980s",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen1",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "artillery_light_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "M52T",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Converted in the late 1990s",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "cluster_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1",
+      "ammunition_load_slot": "artillery_medium_ammo_2"
+     },
+     "note": "M52 hulls rebuilt with a 155 mm L/39 gun."
+    },
+    {
+     "name": "T-155 Fırtına",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Fielded from the early 2000s",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "cluster_ammo_2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "ammunition_load_slot": "artillery_medium_ammo_3"
+     },
+     "note": "K9 derivative with 155 mm L/52 gun."
+    },
+    {
+     "name": "Yeni Nesil Fırtına",
+     "eras": [2030],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "First deliveries January 2023",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "artillery_medium_ammo_3"
+     },
+     "note": "Automatic loading, remote weapon station and climate control."
+    }
+   ]
+  },
+  {
+   "id": "towed",
+   "name": "Towed artillery",
+   "class": "Towed howitzer",
+   "variants": [
+    {
+     "name": "M114",
+     "eras": [2000, 2010],
+     "design": "artillery_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the Cold War",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "T-155 Panter",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "artillery_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from around 2000–2002",
+     "modules": {},
+     "note": "155 mm 52-calibre howitzer."
+    },
+    {
+     "name": "MKE Boran",
+     "eras": [2030],
+     "design": "artillery_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from the early 2020s",
+     "modules": {},
+     "note": "Airmobile 105 mm howitzer."
+    }
+   ]
+  },
+  {
+   "id": "rockets",
+   "name": "Rocket artillery",
+   "class": "Multiple rocket launcher",
+   "variants": [
+    {
+     "name": "M270 MLRS",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_rocket_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the late 1980s",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "artillery_heavy_ammo_3",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_1": "cluster_ammo_2",
+      "special_type_slot_2": "mine_ammo_2",
+      "special_type_slot_4": "tank_battlestation_2_thermal"
+     },
+     "note": ""
+    },
+    {
+     "name": "T-122 Sakarya",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_rocket_chassis_0",
+     "basis": "adapted:BM-21 Grad",
+     "status": "In service",
+     "service": "In service from the late 1990s",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen3",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "afv_gasoline_engine_gen2",
+      "reload_type_slot": "thirty_two_missile_pack",
+      "special_type_slot_1": "fire_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1",
+      "ammunition_load_slot": "artillery_light_ammo_1"
+     },
+     "note": "122 mm truck-mounted launcher."
+    },
+    {
+     "name": "T-300 Kasırga",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_rocket_chassis_1",
+     "basis": "adapted:BM-30 Smerch",
+     "status": "In service",
+     "service": "In service from around 2000",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen2",
+      "turret_type_slot": "tank_no_turret",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "artillery_heavy_ammo_2",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "mine_ammo_1",
+      "special_type_slot_2": "cluster_ammo_1",
+      "special_type_slot_3": "fire_ammo_1",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "airdefence",
+   "name": "Ground-based air defence",
+   "class": "Air defence vehicle",
+   "variants": [
+    {
+     "name": "KMS Zıpkın",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:AN/TWQ-1 Avenger",
+     "status": "In service",
+     "service": "Delivered from the mid-2000s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "spaa_short_range_missiles_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "special_type_slot_4": "spaa_optical_guidance_gen2"
+     },
+     "note": "Four Stinger missiles on a light vehicle."
+    },
+    {
+     "name": "ACV-30 Korkut",
+     "eras": [2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:FlakPz Gepard 1A2",
+     "status": "In service",
+     "service": "Delivered from around 2019",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "spaa_radar_gen2",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "HİSAR-A+",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:NASAM 1",
+     "status": "In service",
+     "service": "Delivered July 2021",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_2": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_short_range_missiles_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "HİSAR-O+",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:NASAM 1",
+     "status": "In service",
+     "service": "In service from the early 2020s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_medium_range_missiles_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "special_type_slot_2": "tank_aux_engine",
+      "special_type_slot_3": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3"
+     },
+     "note": ""
+    },
+    {
+     "name": "S-400 Triumf",
+     "eras": [2020],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Delivered from July 2019, kept in storage",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen2",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Siper Block 1",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:MIM-104 Patriot PAC-3",
+     "status": "In service",
+     "service": "Delivered from late 2023 or 2024",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_2": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "attackhelo",
+   "name": "Attack helicopters",
+   "class": "Attack helicopter",
+   "variants": [
+    {
+     "name": "AH-1P Cobra",
+     "eras": [2000, 2010],
+     "design": "heavy_tank_chassis_0",
+     "basis": "adapted:AH-1S Cobra",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_layout",
+      "nose_gun_type_slot": "helicopter_medium_nose_gun_gen2",
+      "armor_type_slot": "helicopter_armor_gen1",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "helicopter_body_mount_1": "helicopter_multiple_atgm_gen1",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "AH-1W SuperCobra",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from around 1990",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_layout",
+      "helicopter_body_mount_1": "helicopter_rocket_pod_gen2",
+      "nose_gun_type_slot": "helicopter_medium_nose_gun_gen2",
+      "armor_type_slot": "helicopter_armor_gen2",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "helicopter_body_mount_2": "helicopter_multiple_atgm_gen2",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "T129 ATAK",
+     "eras": [2020, 2030],
+     "design": "heavy_tank_chassis_1",
+     "basis": "adapted:A-129 Mangusta",
+     "status": "In service",
+     "service": "Delivered from 2014",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_layout",
+      "helicopter_body_mount_1": "helicopter_multiple_atgm_gen2",
+      "nose_gun_type_slot": "helicopter_medium_nose_gun_gen1",
+      "armor_type_slot": "helicopter_armor_gen1",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen2",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "T929 ATAK II",
+     "eras": [2030],
+     "design": "heavy_tank_chassis_3",
+     "basis": "adapted:AH-64E",
+     "status": "Planned",
+     "service": "First flight April 2023, in development",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_mount_1": "helicopter_multiple_atgm_gen4",
+      "helicopter_body_layout": "gunship_layout",
+      "nose_gun_type_slot": "helicopter_heavy_nose_gun_gen3",
+      "armor_type_slot": "helicopter_armor_gen3",
+      "engine_type_slot": "helicopter_turbine_engine_gen4",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_4",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen4",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "transporthelo",
+   "name": "Transport helicopters",
+   "class": "Transport helicopter",
+   "variants": [
+    {
+     "name": "UH-1H",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_0",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_turbine_engine_gen1",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_1",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_light_machinegun",
+      "helicopter_body_mount_2": "defensive_light_machinegun"
+     },
+     "note": ""
+    },
+    {
+     "name": "AS532 Cougar",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from the mid-1990s",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "S-70A Black Hawk",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from around 1990",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_minigun",
+      "helicopter_body_mount_2": "defensive_minigun",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "CH-47F Chinook",
+     "eras": [2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from 2016",
+     "modules": {
+      "chassis_type_slot": "helicopter_heavy_chassis",
+      "helicopter_body_layout": "heavy_unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "T-70",
+     "eras": [2030],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from the early 2020s",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_minigun",
+      "helicopter_body_mount_2": "defensive_minigun",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "fighters",
+   "name": "Fighters",
+   "class": "Fighter",
+   "variants": [
+    {
+     "name": "F-4E Terminator 2020",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_plane_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Modernised aircraft delivered from January 2000",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_light_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_jet_double_1",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_1",
+      "special_slot_type_3": "spec_redundant_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "F-5A/B 2000",
+     "eras": [2000, 2010],
+     "design": "small_plane_airframe_1",
+     "basis": "adapted:F-5 Freedom Fighter",
+     "status": "In service",
+     "service": "Upgraded around 2000, used by the Turkish Stars",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_light_double_1",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "F-16C Block 30/40",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:F-16C Blk 40/42",
+     "status": "In service",
+     "service": "In service from 1987",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "F-16C Block 50",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered 1996–1999",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_1",
+      "special_slot_type_3": "spec_tgp_1",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Built by TAI under Peace Onyx II."
+    },
+    {
+     "name": "F-16C Block 50+",
+     "eras": [2020, 2030],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered 2011–2012",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_2",
+      "special_slot_type_3": "spec_tgp_2",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Block 50+ aircraft from Peace Onyx IV. The rest of the fleet received the CCIP upgrade in the same period."
+    },
+    {
+     "name": "Eurofighter Typhoon Tranche 4",
+     "eras": [2030],
+     "design": "medium_plane_airframe_2",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "20 ordered October 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_3",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_3",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_redundant_2",
+      "special_slot_type_3": "spec_tgp_2",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Bridges the gap until KAAN. New-build aircraft were in production in 2026."
+    },
+    {
+     "name": "KAAN",
+     "eras": [2030],
+     "design": "medium_plane_fighter_airframe_3",
+     "basis": "adapted:F-22A Raptor",
+     "status": "Planned",
+     "service": "First flight February 2024, first deliveries planned from 2028",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_a2a_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_a2a_hardpoint_1",
+      "fixed_auxiliary_weapon_slot_2": "weap_int_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_diamond",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_stealthmats_1",
+      "special_slot_type_3": "spec_stealthshape_1"
+     },
+     "note": "Twin-engine stealth fighter."
+    },
+    {
+     "name": "Hürjet",
+     "eras": [2030],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:F-16A Blk 20",
+     "status": "Contracted",
+     "service": "First flight April 2023, on order",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_1",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_1"
+     },
+     "note": "Supersonic trainer and light attack aircraft."
+    }
+   ]
+  },
+  {
+   "id": "support",
+   "name": "Patrol, early warning and transport aircraft",
+   "class": "Support aircraft",
+   "variants": [
+    {
+     "name": "CN-235",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "large_plane_air_transport_airframe_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from the early 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_prop_quad_1",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_2": "spec_redundant_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "P-72 (ATR 72)",
+     "eras": [2020, 2030],
+     "design": "large_plane_maritime_patrol_airframe_2",
+     "basis": "adapted:EMB 145 MP",
+     "status": "In service",
+     "service": "Delivered from 2020–2021",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_as_hardpoint_1",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "E-7T Peace Eagle",
+     "eras": [2020, 2030],
+     "design": "large_plane_awacs_airframe_2",
+     "basis": "adapted:E-3 Sentry",
+     "status": "In service",
+     "service": "Delivered from February 2014",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_awacs_2",
+      "engine_type_slot": "engine_jet_quad_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Transall C-160",
+     "eras": [2000, 2010, 2020],
+     "design": "large_plane_air_transport_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_prop_double_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "C-130B/E Hercules",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "large_plane_air_transport_airframe_1",
+     "basis": "adapted:C-130 Hercules",
+     "status": "In service",
+     "service": "In service from the 1960s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_prop_quad_1",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "A400M",
+     "eras": [2020, 2030],
+     "design": "large_plane_air_transport_airframe_2",
+     "basis": "adapted:C-17 Globemaster III",
+     "status": "In service",
+     "service": "Delivered from April 2014",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_jet_quad_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_3": "spec_redundant_2"
+     },
+     "note": "Four-engine turboprop, shown with the nearest heavy transport loadout."
+    }
+   ]
+  },
+  {
+   "id": "drones",
+   "name": "Drones",
+   "class": "Unmanned aircraft",
+   "variants": [
+    {
+     "name": "Bayraktar TB2",
+     "eras": [2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "adapted:RQ-1 Predator",
+     "status": "In service",
+     "service": "In service from 2014",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "fixed_gun_slot": "spec_recon_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight"
+     },
+     "note": ""
+    },
+    {
+     "name": "TAI Anka-S",
+     "eras": [2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "adapted:RQ-1 Predator",
+     "status": "In service",
+     "service": "Delivered from around 2017–2018",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "fixed_gun_slot": "spec_recon_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight"
+     },
+     "note": ""
+    },
+    {
+     "name": "Bayraktar Akıncı",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "adapted:Heron TP Eitan",
+     "status": "In service",
+     "service": "Delivered August 2021",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "fixed_gun_slot": "spec_recon_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight"
+     },
+     "note": ""
+    },
+    {
+     "name": "Bayraktar Kızılelma",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_1",
+     "basis": "adapted:Eurodrone",
+     "status": "Contracted",
+     "service": "First flight December 2022, in serial production",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "engine_type_slot": "engine_prop_single_1",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_2": "spec_recon_1"
+     },
+     "note": "Jet-powered combat drone."
+    }
+   ]
+  },
+  {
+   "id": "carriers",
+   "name": "Amphibious ships",
+   "class": "Amphibious assault ship",
+   "variants": [
+    {
+     "name": "TCG Anadolu",
+     "eras": [2030],
+     "design": "helicopter_operator_hull_2",
+     "basis": "adapted:Wasp Class",
+     "status": "In service",
+     "service": "From April 2023",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_jet_turbine_power",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_radar_slot": "module_radar_3",
+      "fixed_ship_auxillary_slot_3": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_auxillary_slot": "module_ciws_3",
+      "fixed_ship_battery_slot": "module_light_flight_deck_2",
+      "front_1_custom_slot": "module_ciws_3",
+      "mid_1_custom_slot": "module_helipads_2",
+      "rear_1_custom_slot": "module_helipads_2",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_3"
+     },
+     "note": "Modelled on the Spanish Juan Carlos I."
+    },
+    {
+     "name": "Osmangazi class",
+     "eras": [2000, 2010, 2020],
+     "design": "helicopter_operator_hull_1",
+     "basis": "adapted:Ropucha I Class",
+     "status": "In service",
+     "service": "From 1994",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot_3": "module_esm_1",
+      "fixed_ship_auxillary_slot_2": "module_naval_missile_mount_twin",
+      "fixed_ship_auxillary_slot": "module_76mm_gun_1",
+      "fixed_ship_battery_slot": "module_light_flight_deck_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Bayraktar class LST",
+     "eras": [2020, 2030],
+     "design": "helicopter_operator_hull_1",
+     "basis": "adapted:Ropucha II Class",
+     "status": "In service",
+     "service": "From April 2017",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot_3": "module_esm_1",
+      "fixed_ship_auxillary_slot_2": "module_naval_missile_mount_twin",
+      "fixed_ship_auxillary_slot": "module_76mm_gun_3",
+      "fixed_ship_battery_slot": "module_light_flight_deck_1",
+      "rear_1_custom_slot": "module_ciws_2",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_1"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "frigates",
+   "name": "Destroyers and frigates",
+   "class": "Frigate",
+   "variants": [
+    {
+     "name": "Gearing class",
+     "eras": [2000],
+     "design": "destroyer_hull_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Second-hand American ships, last retired early 2000s",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_jet_turbine_power",
+      "fixed_ship_fire_control_system_slot": "module_screen_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot_3": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_2": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot": "module_ciws_2",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "front_1_custom_slot": "module_naval_missile_mount_quad",
+      "mid_1_custom_slot": "module_torpedoes_1",
+      "rear_1_custom_slot": "module_ciws_2",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Tepe class (Knox)",
+     "eras": [2000, 2010],
+     "design": "frigate_hull_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1993, retired by around 2012",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_sonar_1",
+      "fixed_ship_auxillary_slot_2": "module_anti_submarine_mortar",
+      "fixed_ship_auxillary_slot_1": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot": "module_fuel_tank",
+      "fixed_ship_battery_slot": "module_76mm_battery",
+      "front_1_custom_slot": "module_torpedoes_1",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Yavuz class (MEKO 200)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "frigate_hull_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1987",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot_2": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot": "module_ciws_2",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "front_1_custom_slot": "module_naval_missile_mount_quad",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Barbaros class (MEKO 200 Track II)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "frigate_hull_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "From 1995",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2",
+      "front_1_custom_slot": "module_torpedoes_2",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_battery_slot": "module_127mm_guns_1",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_16",
+      "fixed_ship_auxillary_slot_1": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_2": "module_ciws_2",
+      "fixed_ship_radar_slot": "module_radar_3",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_engine_slot": "module_light_surface_jet_turbine_power2"
+     },
+     "note": "Four frigates with Harpoon and vertical-launch Sea Sparrow."
+    },
+    {
+     "name": "Gabya class (Perry)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "frigate_hull_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1998",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_sonar_2",
+      "fixed_ship_auxillary_slot_2": "module_anti_submarine_mortar",
+      "fixed_ship_auxillary_slot_1": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot": "module_fuel_tank",
+      "fixed_ship_battery_slot": "module_127mm_battery",
+      "front_1_custom_slot": "module_ciws_2",
+      "rear_1_custom_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "İstif class (TCG İstanbul)",
+     "eras": [2030],
+     "design": "frigate_hull_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Lead ship commissioned January 2024",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_4",
+      "front_1_custom_slot": "module_torpedoes_3",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_battery_slot": "module_76mm_gun_3",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_16",
+      "fixed_ship_auxillary_slot_1": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_2": "module_ciws_3",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_light_surface_jet_turbine_power3"
+     },
+     "note": "MİDLAS launcher and Atmaca missiles. The second ship began sea trials in August 2026."
+    }
+   ]
+  },
+  {
+   "id": "corvettes",
+   "name": "Corvettes and missile boats",
+   "class": "Corvette",
+   "variants": [
+    {
+     "name": "Burak class (D’Estienne d’Orves)",
+     "eras": [2010, 2020, 2030],
+     "design": "corvette_hull_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 2001",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot": "module_torpedoes_1",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "front_1_custom_slot": "module_naval_missile_mount_quad",
+      "rear_1_custom_slot": "module_anti_submarine_mortar",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Ada class (MİLGEM)",
+     "eras": [2020, 2030],
+     "design": "corvette_hull_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "From September 2011",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_3",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_radar_slot": "module_radar_4",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_engine_slot": "module_light_surface_jet_turbine_power3",
+      "front_1_custom_slot": "module_ram_3",
+      "rear_1_custom_slot": "module_light_helipad_1"
+     },
+     "note": "First modern Turkish-designed warship."
+    },
+    {
+     "name": "Doğan class",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "corvette_hull_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1977",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "front_1_custom_slot": "module_ciws_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Rüzgar class",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "corvette_hull_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From the 1980s",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "front_1_custom_slot": "module_ciws_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Yıldız class",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "corvette_hull_3",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1995",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "front_1_custom_slot": "module_ciws_2",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Kılıç class",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "corvette_hull_3",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1998",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_radar_slot": "module_radar_3",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "front_1_custom_slot": "module_ciws_2",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_2"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "subs",
+   "name": "Submarines",
+   "class": "Submarine",
+   "variants": [
+    {
+     "name": "Ay class (Type 209/1200)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "attack_submarine_hull_2",
+     "basis": "adapted:Type 209 Class - Ay Variant",
+     "status": "In service",
+     "service": "From the 1970s",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power",
+      "fixed_ship_radar_slot": "module_sonar_2",
+      "fixed_ship_auxillary_slot_3": "module_sub_esm_1",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot": "module_torpedoes_2",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Preveze class (Type 209/1400)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "attack_submarine_hull_2",
+     "basis": "adapted:Type 209 Class - Preveze Variant",
+     "status": "In service",
+     "service": "From 1994",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power",
+      "fixed_ship_radar_slot": "module_sonar_3",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_2",
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_anti_ship_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Reis class (Type 214)",
+     "eras": [2030],
+     "design": "attack_submarine_hull_4",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From August 2024",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power3",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_2",
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_anti_ship_3"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "missiles",
+   "name": "Infantry missiles",
+   "class": "Portable missile",
+   "variants": [
+    {
+     "name": "MILAN",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Anti_tank_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the Cold War",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "TOW 2",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Heavy_Anti_tank_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the Cold War",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "OMTAS",
+     "eras": [2020, 2030],
+     "design": "Anti_tank_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from around 2017–2018",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "FIM-92 Stinger",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Anti_Air_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from around 1990",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Sungur",
+     "eras": [2030],
+     "design": "Anti_Air_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Delivered from around 2021–2022",
+     "modules": {},
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "prototypes": [
+  {
+   "id": "proto-land",
+   "name": "Land vehicles",
+   "class": "Cancelled or prototype",
+   "variants": [
+    {
+     "name": "FNSS / Pindad Kaplan MT",
+     "eras": [2020, 2030],
+     "design": "medium_tank_destroyer_chassis_2",
+     "basis": "adapted:B1 Centauro",
+     "status": "Export only",
+     "service": "Shown May 2017, bought by Indonesia as Harimau",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "mixed_main_ammo_2"
+     },
+     "note": "Medium tank with a 105 mm gun, not used by Turkey."
+    },
+    {
+     "name": "Tulpar",
+     "eras": [2020, 2030],
+     "design": "medium_tank_flame_chassis_3",
+     "basis": "adapted:Puma",
+     "status": "Prototype",
+     "service": "Shown May 2013, not ordered by the army",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "secondary_armament_slot": "afv_atgm_gen2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_mine_protection",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1"
+     },
+     "note": "Otokar infantry fighting vehicle."
+    },
+    {
+     "name": "FNSS ACV-19",
+     "eras": [2010],
+     "design": "medium_tank_flame_chassis_2",
+     "basis": "adapted:ACV-15 AIFV",
+     "status": "Export only",
+     "service": "Shown in the 2000s, bought by Malaysia and others",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_gun_ports",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1",
+      "special_type_slot_5": "afv_reverse_doors",
+      "special_type_slot_6": "spaced_armor_gen1",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1"
+     },
+     "note": "Stretched ACV with more room and armour."
+    }
+   ]
+  },
+  {
+   "id": "proto-air",
+   "name": "Aircraft",
+   "class": "Cancelled or prototype",
+   "variants": [
+    {
+     "name": "F-35A Lightning II",
+     "eras": [2020],
+     "design": "small_plane_strike_airframe_3",
+     "basis": "mod",
+     "status": "Cancelled",
+     "service": "Programme membership ended July 2019",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_diamond",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthmats_1",
+      "special_slot_type_3": "spec_stealthshape_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_a2a_hardpoint_1"
+     },
+     "note": "About 100 were planned. Turkey was removed after buying the S-400."
+    }
+   ]
+  },
+  {
+   "id": "proto-sea",
+   "name": "Warships",
+   "class": "Cancelled or prototype",
+   "variants": [
+    {
+     "name": "TF-2000 class",
+     "eras": [2030],
+     "design": "destroyer_hull_3",
+     "basis": "adapted:Kolkata class (Project 15A)",
+     "status": "Prototype",
+     "service": "First steel cut January 2025, not yet in service",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_3",
+      "front_1_custom_slot": "module_torpedoes_2",
+      "mid_1_custom_slot": "module_naval_vls_cells_32",
+      "mid_2_custom_slot": "module_naval_vls_cells_16",
+      "rear_1_custom_slot": "module_light_helipad_2",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "fixed_ship_auxillary_slot": "module_ciws_2",
+      "fixed_ship_radar_slot": "module_radar_4",
+      "fixed_ship_fire_control_system_slot": "module_capital_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_surface_jet_turbine_power"
+     },
+     "note": "Planned air-defence destroyer."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Naval News: Second I-class frigate begins sea trials",
+   "url": "https://www.navalnews.com/naval-news/2026/08/turkiye-second-iclass-frigate-tcg-izmir-sea-trials-vls/"
+  },
+  {
+   "title": "Janes: Türkiye receives first Altay MBT",
+   "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/turkiye-receives-first-altay-mbt"
+  }
+ ]
+});

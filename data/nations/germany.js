@@ -1,0 +1,2648 @@
+Archive.addNation({
+ "id": "germany",
+ "tag": "GER",
+ "name": "Germany",
+ "summary": "Cold War armour cut for expeditionary missions, then rebuilt for alliance defence after 2022.",
+ "divisions": [
+  {
+   "id": "1st-panzer-division-2000",
+   "type": "Armoured",
+   "era": 2000,
+   "name": "1st Panzer Division",
+   "designation": "Hannover",
+   "role": "Armoured manoeuvre",
+   "status": "In service",
+   "targetWidth": 76,
+   "columns": [
+    {
+     "label": "Panzerlehrbrigade 9",
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Panzerbrigade 21",
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Third Mechanised Brigade",
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air Defence Regiment",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "Mixed brigades of Leopard 2 and Marder battalions shortly before the reductions of the early 2000s."
+  },
+  {
+   "id": "airborne-brigade-31-2000",
+   "type": "Airborne",
+   "era": 2000,
+   "name": "Airborne Brigade 31",
+   "designation": "Oldenburg",
+   "role": "Airborne reaction",
+   "status": "In service",
+   "targetWidth": 14,
+   "columns": [
+    {
+     "label": "Parachute Battalions",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "pathfinder_company"],
+   "note": "Core of the light rapid-reaction forces, with Wiesel weapon carriers represented by weapons companies."
+  },
+  {
+   "id": "airmobile-brigade-1-forming-2000",
+   "type": "Airmobile",
+   "era": 2000,
+   "name": "Airmobile Brigade 1 (forming)",
+   "designation": "Air manoeuvre brigade",
+   "role": "Air manoeuvre",
+   "status": "In service",
+   "targetWidth": 10,
+   "columns": [
+    {
+     "label": "Attack Helicopters",
+     "battalions": ["attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Transport Helicopters",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+    }
+   ],
+   "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "communications_company"],
+   "note": "The brigade formed around 2000 with Bo 105 helicopters."
+  },
+  {
+   "id": "13th-panzergrenadier-division-2000",
+   "type": "Mechanised infantry",
+   "era": 2000,
+   "name": "13th Panzergrenadier Division",
+   "designation": "Mechanised division in eastern Germany",
+   "role": "Mechanised defence",
+   "status": "In service",
+   "targetWidth": 47,
+   "columns": [
+    {
+     "label": "Panzergrenadierbrigade 38",
+     "battalions": ["armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Panzergrenadierbrigade 41",
+     "battalions": ["armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Divisional Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Mech_HQ_Comp"],
+   "note": "Brigade strength was cut in several reforms."
+  },
+  {
+   "id": "gebirgsj-gerbrigade-23-2000",
+   "type": "Mountain",
+   "era": 2000,
+   "name": "Gebirgsjägerbrigade 23",
+   "designation": "Mountain brigade at Bad Reichenhall",
+   "role": "Mountain warfare",
+   "status": "In service",
+   "targetWidth": 18,
+   "columns": [
+    {
+     "label": "Mountain Infantry Battalions",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Reconnaissance",
+     "battalions": ["smol_Mot_Inf_Bat", "smol_Mot_Inf_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "Three mountain infantry battalions with a mountain reconnaissance battalion."
+  },
+  {
+   "id": "franco-german-brigade-2000",
+   "type": "Franco-German",
+   "era": 2000,
+   "name": "Franco-German Brigade",
+   "designation": "Joint brigade at Müllheim",
+   "role": "Rapid joint reaction",
+   "status": "In service",
+   "targetWidth": 24,
+   "columns": [
+    {
+     "label": "German Jäger",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "French Infantry",
+     "battalions": ["Mech_Inf_Bat"]
+    },
+    {
+     "label": "French Cavalry",
+     "battalions": ["L_arm_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "Jägerbataillon 292 with French units. A second German battalion joined in 2010, so 2000 is slightly overstated."
+  },
+  {
+   "id": "kommando-spezialkr-fte-2000",
+   "type": "Special operations",
+   "era": 2000,
+   "name": "Kommando Spezialkräfte",
+   "designation": "Special forces command at Calw",
+   "role": "Special operations",
+   "status": "In service",
+   "targetWidth": 10,
+   "columns": [
+    {
+     "label": "Commando Companies",
+     "battalions": ["Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Brigade-level command with about one battalion of commandos."
+  },
+  {
+   "id": "reserve-panzergrenadier-brigade-2000",
+   "type": "Territorial defence",
+   "era": 2000,
+   "name": "Reserve Panzergrenadier Brigade",
+   "designation": "Mobilisation brigade",
+   "role": "Reserve defence",
+   "status": "In service",
+   "targetWidth": 17,
+   "columns": [
+    {
+     "label": "Mobilised Battalions",
+     "battalions": ["armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "Cadre formation filled only on mobilisation. Layout is generic."
+  },
+  {
+   "id": "panzerlehrbrigade-9-2010",
+   "type": "Armoured",
+   "era": 2010,
+   "name": "Panzerlehrbrigade 9",
+   "designation": "1st Panzer Division, Munster",
+   "role": "Armoured manoeuvre",
+   "status": "In service",
+   "targetWidth": 24,
+   "columns": [
+    {
+     "label": "Panzerlehrbataillon 93",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Panzergrenadier Battalions 33 and 92",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery Battalion 325",
+     "battalions": ["SP_Arty_Bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "One tank and two mechanised infantry battalions with a brigade artillery battalion."
+  },
+  {
+   "id": "airborne-brigade-26-saarland-2010",
+   "type": "Airborne",
+   "era": 2010,
+   "name": "Airborne Brigade 26 Saarland",
+   "designation": "Special Operations Division",
+   "role": "Airborne reaction",
+   "status": "In service",
+   "targetWidth": 12,
+   "columns": [
+    {
+     "label": "Parachute Battalions",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Support Units",
+     "battalions": ["smol_Mot_Inf_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company"],
+   "note": "Two parachute battalions."
+  },
+  {
+   "id": "airmobile-brigade-1-2010",
+   "type": "Airmobile",
+   "era": 2010,
+   "name": "Airmobile Brigade 1",
+   "designation": "Airmobile Operations Division, Fritzlar",
+   "role": "Air manoeuvre",
+   "status": "In service",
+   "targetWidth": 17,
+   "columns": [
+    {
+     "label": "Infantry Regiment 1",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat"],
+     "regimental": ["air_assault_arty_battery"]
+    },
+    {
+     "label": "Attack Helicopter Regiments 26 and 36",
+     "battalions": ["attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Transport Helicopters",
+     "battalions": ["Air_Transport_Bat"]
+    }
+   ],
+   "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "airmobile_maintenance_company", "communications_company", "medical_company"],
+   "note": "Light infantry with attack helicopter regiments. The brigade was disbanded in the 2010s reform."
+  },
+  {
+   "id": "panzergrenadierbrigade-41-vorpommern-2010",
+   "type": "Mechanised infantry",
+   "era": 2010,
+   "name": "Panzergrenadierbrigade 41 Vorpommern",
+   "designation": "Stabilisation forces brigade",
+   "role": "Stabilisation and mechanised defence",
+   "status": "In service",
+   "targetWidth": 17,
+   "columns": [
+    {
+     "label": "Panzergrenadier Battalions",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Reconnaissance Battalion",
+     "battalions": ["smol_L_arm_Bat", "smol_L_arm_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "Structured for stability operations under the 2004 reform."
+  },
+  {
+   "id": "gebirgsj-gerbrigade-23-2010",
+   "type": "Mountain",
+   "era": 2010,
+   "name": "Gebirgsjägerbrigade 23",
+   "designation": "Mountain brigade at Bad Reichenhall",
+   "role": "Mountain warfare",
+   "status": "In service",
+   "targetWidth": 18,
+   "columns": [
+    {
+     "label": "Mountain Infantry Battalions",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Reconnaissance",
+     "battalions": ["smol_Mot_Inf_Bat", "smol_Mot_Inf_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "Three mountain infantry battalions with a mountain reconnaissance battalion."
+  },
+  {
+   "id": "franco-german-brigade-2010",
+   "type": "Franco-German",
+   "era": 2010,
+   "name": "Franco-German Brigade",
+   "designation": "Joint brigade at Müllheim",
+   "role": "Rapid joint reaction",
+   "status": "In service",
+   "targetWidth": 24,
+   "columns": [
+    {
+     "label": "German Jäger",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "French Infantry",
+     "battalions": ["Mech_Inf_Bat"]
+    },
+    {
+     "label": "French Cavalry",
+     "battalions": ["L_arm_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "Jägerbataillon 292 with French units. A second German battalion joined in 2010, so 2000 is slightly overstated."
+  },
+  {
+   "id": "kommando-spezialkr-fte-2010",
+   "type": "Special operations",
+   "era": 2010,
+   "name": "Kommando Spezialkräfte",
+   "designation": "Special forces command at Calw",
+   "role": "Special operations",
+   "status": "In service",
+   "targetWidth": 10,
+   "columns": [
+    {
+     "label": "Commando Companies",
+     "battalions": ["Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Brigade-level command with about one battalion of commandos."
+  },
+  {
+   "id": "luftwaffe-security-regiment-friesland-2010",
+   "type": "Air force infantry",
+   "era": 2010,
+   "name": "Luftwaffe Security Regiment Friesland",
+   "designation": "Air base protection",
+   "role": "Force protection",
+   "status": "In service",
+   "targetWidth": 12,
+   "columns": [
+    {
+     "label": "Security Battalions",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "military_police_attachment"],
+   "note": "Called the Objektschutzregiment."
+  },
+  {
+   "id": "army-troops-brigade-2010",
+   "type": "Artillery",
+   "era": 2010,
+   "name": "Army Troops Brigade",
+   "designation": "Combat support brigade",
+   "role": "Fire support",
+   "status": "In service",
+   "targetWidth": 15,
+   "columns": [
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "communications_company", "logistics_company"],
+   "note": "A mixed support brigade. Only its artillery and air-defence part is shown."
+  },
+  {
+   "id": "panzerbrigade-12-oberpfalz-2020",
+   "type": "Armoured",
+   "era": 2020,
+   "name": "Panzerbrigade 12 Oberpfalz",
+   "designation": "Leopard 2A6 and 2A7V brigade",
+   "role": "Armoured manoeuvre",
+   "status": "In service",
+   "targetWidth": 26,
+   "columns": [
+    {
+     "label": "Panzer Battalions",
+     "battalions": ["armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Panzergrenadier Battalions",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Reconnaissance Battalion",
+     "battalions": ["smol_L_arm_Bat", "smol_L_arm_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "Armoured brigade of the 10th Panzer Division."
+  },
+  {
+   "id": "airborne-brigade-1-2020",
+   "type": "Airborne",
+   "era": 2020,
+   "name": "Airborne Brigade 1",
+   "designation": "Rapid Forces Division, Saarlouis",
+   "role": "Airborne reaction",
+   "status": "In service",
+   "targetWidth": 24,
+   "columns": [
+    {
+     "label": "Parachute Regiment 26",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Regiment 31",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "pathfinder_company", "air_recon_Comp"],
+   "note": "Two parachute regiments with airborne engineer and reconnaissance companies."
+  },
+  {
+   "id": "panzergrenadierbrigade-37-2020",
+   "type": "Mechanised infantry",
+   "era": 2020,
+   "name": "Panzergrenadierbrigade 37",
+   "designation": "10th Panzer Division, Frankenberg",
+   "role": "Mechanised defence",
+   "status": "In service",
+   "targetWidth": 24,
+   "columns": [
+    {
+     "label": "Panzerbataillon 393",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Panzergrenadier Battalions 371 and 391",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Reconnaissance Battalion 13",
+     "battalions": ["smol_L_arm_Bat", "smol_L_arm_Bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "Lead brigade for NATO’s very high readiness force in 2023. Artillery was attached from divisional level."
+  },
+  {
+   "id": "gebirgsj-gerbrigade-23-2020",
+   "type": "Mountain",
+   "era": 2020,
+   "name": "Gebirgsjägerbrigade 23",
+   "designation": "Mountain brigade at Bad Reichenhall",
+   "role": "Mountain warfare",
+   "status": "In service",
+   "targetWidth": 18,
+   "columns": [
+    {
+     "label": "Mountain Infantry Battalions",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Reconnaissance",
+     "battalions": ["smol_Mot_Inf_Bat", "smol_Mot_Inf_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "Three mountain infantry battalions with a mountain reconnaissance battalion."
+  },
+  {
+   "id": "franco-german-brigade-2020",
+   "type": "Franco-German",
+   "era": 2020,
+   "name": "Franco-German Brigade",
+   "designation": "Joint brigade at Müllheim",
+   "role": "Rapid joint reaction",
+   "status": "In service",
+   "targetWidth": 24,
+   "columns": [
+    {
+     "label": "German Jäger",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "French Infantry",
+     "battalions": ["Mech_Inf_Bat"]
+    },
+    {
+     "label": "French Cavalry",
+     "battalions": ["L_arm_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "Jägerbataillon 292 with French units. A second German battalion joined in 2010, so 2000 is slightly overstated."
+  },
+  {
+   "id": "kommando-spezialkr-fte-2020",
+   "type": "Special operations",
+   "era": 2020,
+   "name": "Kommando Spezialkräfte",
+   "designation": "Special forces command at Calw",
+   "role": "Special operations",
+   "status": "In service",
+   "targetWidth": 10,
+   "columns": [
+    {
+     "label": "Commando Companies",
+     "battalions": ["Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Brigade-level command with about one battalion of commandos."
+  },
+  {
+   "id": "luftwaffe-security-regiment-friesland-2020",
+   "type": "Air force infantry",
+   "era": 2020,
+   "name": "Luftwaffe Security Regiment Friesland",
+   "designation": "Air base protection",
+   "role": "Force protection",
+   "status": "In service",
+   "targetWidth": 12,
+   "columns": [
+    {
+     "label": "Security Battalions",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "military_police_attachment"],
+   "note": "Called the Objektschutzregiment."
+  },
+  {
+   "id": "panzerbrigade-45-litauen-2030",
+   "type": "Armoured",
+   "era": 2030,
+   "name": "Panzerbrigade 45 Litauen",
+   "designation": "Permanently stationed in Lithuania",
+   "role": "Forward armoured defence",
+   "status": "Projected",
+   "targetWidth": 25,
+   "columns": [
+    {
+     "label": "Panzerbataillon 203",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Panzergrenadierbataillon 122",
+     "battalions": ["Arm_Inf_Bat"]
+    },
+    {
+     "label": "Multinational Battlegroup",
+     "battalions": ["Arm_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "medical_company"],
+   "note": "Structure follows the Bundeswehr: two German battalions plus the multinational battlegroup, with full readiness due in the second half of 2027. No organic artillery battalion could be confirmed."
+  },
+  {
+   "id": "airborne-brigade-1-2030",
+   "type": "Airborne",
+   "era": 2030,
+   "name": "Airborne Brigade 1",
+   "designation": "Light forces brigade",
+   "role": "Airborne reaction",
+   "status": "Projected",
+   "targetWidth": 22,
+   "columns": [
+    {
+     "label": "Parachute Regiments",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company", "AT_company"]
+    },
+    {
+     "label": "Reconnaissance",
+     "battalions": ["smol_Mot_Inf_Bat", "smol_Mot_Inf_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "Drone_Recce_Comp", "Sniper_company"],
+   "note": "Two parachute regiments, each counted as two battalions."
+  },
+  {
+   "id": "panzergrenadierbrigade-37-2030",
+   "type": "Mechanised infantry",
+   "era": 2030,
+   "name": "Panzergrenadierbrigade 37",
+   "designation": "Heavy forces brigade",
+   "role": "Mechanised defence",
+   "status": "Projected",
+   "targetWidth": 25,
+   "columns": [
+    {
+     "label": "Panzer Battalion",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Panzergrenadier Battalions",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "Part of the heavy forces in the target structure."
+  },
+  {
+   "id": "panzerbrigade-21-lipperland-2030",
+   "type": "Medium forces",
+   "era": 2030,
+   "name": "Panzerbrigade 21 Lipperland",
+   "designation": "Medium forces brigade, Augustdorf",
+   "role": "Rapid road-mobile defence",
+   "status": "Projected",
+   "targetWidth": 26,
+   "columns": [
+    {
+     "label": "Medium Infantry Battalions",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["SP_Arty_Bat"]
+    },
+    {
+     "label": "Air Defence",
+     "battalions": ["smol_SP_AA_Bat", "smol_SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "medical_company"],
+   "note": "Being converted to wheeled medium forces on Boxer variants. Battalion count is an estimate based on the published concept."
+  },
+  {
+   "id": "gebirgsj-gerbrigade-23-2030",
+   "type": "Mountain",
+   "era": 2030,
+   "name": "Gebirgsjägerbrigade 23",
+   "designation": "Mountain brigade at Bad Reichenhall",
+   "role": "Mountain warfare",
+   "status": "Projected",
+   "targetWidth": 18,
+   "columns": [
+    {
+     "label": "Mountain Infantry Battalions",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Reconnaissance",
+     "battalions": ["smol_Mot_Inf_Bat", "smol_Mot_Inf_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "Three mountain infantry battalions with a mountain reconnaissance battalion."
+  },
+  {
+   "id": "franco-german-brigade-2030",
+   "type": "Franco-German",
+   "era": 2030,
+   "name": "Franco-German Brigade",
+   "designation": "Joint brigade at Müllheim",
+   "role": "Rapid joint reaction",
+   "status": "Projected",
+   "targetWidth": 24,
+   "columns": [
+    {
+     "label": "German Jäger",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "French Infantry",
+     "battalions": ["Mech_Inf_Bat"]
+    },
+    {
+     "label": "French Cavalry",
+     "battalions": ["L_arm_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "Jägerbataillon 292 with French units. A second German battalion joined in 2010, so 2000 is slightly overstated."
+  },
+  {
+   "id": "kommando-spezialkr-fte-2030",
+   "type": "Special operations",
+   "era": 2030,
+   "name": "Kommando Spezialkräfte",
+   "designation": "Special forces command at Calw",
+   "role": "Special operations",
+   "status": "Projected",
+   "targetWidth": 10,
+   "columns": [
+    {
+     "label": "Commando Companies",
+     "battalions": ["Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
+   "note": "Brigade-level command with about one battalion of commandos."
+  },
+  {
+   "id": "luftwaffe-security-regiment-friesland-2030",
+   "type": "Air force infantry",
+   "era": 2030,
+   "name": "Luftwaffe Security Regiment Friesland",
+   "designation": "Air base protection",
+   "role": "Force protection",
+   "status": "Projected",
+   "targetWidth": 12,
+   "columns": [
+    {
+     "label": "Security Battalions",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "communications_company", "military_police_attachment"],
+   "note": "Called the Objektschutzregiment."
+  },
+  {
+   "id": "homeland-defence-regiment-2030",
+   "type": "Home defence",
+   "era": 2030,
+   "name": "Homeland Defence Regiment",
+   "designation": "Homeland Defence Division, formed 2025",
+   "role": "Rear area security",
+   "status": "Projected",
+   "targetWidth": 13,
+   "columns": [
+    {
+     "label": "Homeland Defence Battalions",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    }
+   ],
+   "support": ["logistics_company", "communications_company", "military_police_attachment"],
+   "note": "Mostly reservists."
+  }
+ ],
+ "equipment": [
+  {
+   "id": "tanks",
+   "name": "Main battle tanks",
+   "class": "Main battle tank",
+   "variants": [
+    {
+     "name": "Leopard 1A5",
+     "eras": [2000],
+     "design": "medium_tank_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from 1987, retired 2003",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "anti_armor_main_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_3": "smoke_launchers_2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "spaced_armor_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Leopard 2A4",
+     "eras": [2000],
+     "design": "medium_tank_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the mid-1980s",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "anti_armor_main_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_4": "tank_battlestation_2_thermal"
+     },
+     "note": ""
+    },
+    {
+     "name": "Leopard 2A5",
+     "eras": [2000, 2010],
+     "design": "medium_tank_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Fielded from 1995",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_3": "spaced_armor_gen1",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "ammunition_load_slot": "anti_armor_main_ammo_2"
+     },
+     "note": "Wedge-shaped turret armour and independent commander’s thermal sight."
+    },
+    {
+     "name": "Leopard 2A6",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Fielded from 2001",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_3": "tank_longer_gun",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_6": "spaced_armor_gen2",
+      "ammunition_load_slot": "anti_armor_main_ammo_3"
+     },
+     "note": "Longer L/55 gun."
+    },
+    {
+     "name": "Leopard 2A6M",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_chassis_1",
+     "basis": "adapted:Leopard 2A6",
+     "status": "In service",
+     "service": "Delivered from 2004",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_3": "tank_longer_gun",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_6": "spaced_armor_gen2",
+      "ammunition_load_slot": "anti_armor_main_ammo_3"
+     },
+     "note": "Added mine protection."
+    },
+    {
+     "name": "Leopard 2A7",
+     "eras": [2020, 2030],
+     "design": "medium_tank_chassis_2",
+     "basis": "adapted:Leopard 2A7V",
+     "status": "In service",
+     "service": "Delivered from December 2014",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_3": "tank_longer_gun",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "tank_aux_engine_2",
+      "special_type_slot_6": "spaced_armor_gen3",
+      "ammunition_load_slot": "anti_armor_main_ammo_3"
+     },
+     "note": "Twenty vehicles in the first batch."
+    },
+    {
+     "name": "Leopard 2A7V",
+     "eras": [2020, 2030],
+     "design": "medium_tank_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "First handed over October 2019",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_3": "tank_longer_gun",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "tank_aux_engine_2",
+      "special_type_slot_6": "spaced_armor_gen3",
+      "ammunition_load_slot": "anti_armor_main_ammo_3"
+     },
+     "note": "Improved hull armour, L/55A1 gun, auxiliary power and cooling."
+    },
+    {
+     "name": "Leopard 2A8",
+     "eras": [2030],
+     "design": "medium_tank_chassis_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "First handed over November 2025",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_4",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "hardkill_system_gen1",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_3": "tank_longer_gun",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_6": "spaced_armor_gen3",
+      "ammunition_load_slot": "anti_armor_main_ammo_4"
+     },
+     "note": "Built with Trophy active protection. 123 ordered for Germany."
+    }
+   ]
+  },
+  {
+   "id": "cavalry",
+   "name": "Reconnaissance vehicles",
+   "class": "Reconnaissance vehicle",
+   "variants": [
+    {
+     "name": "Spähpanzer Luchs",
+     "eras": [2000],
+     "design": "medium_tank_destroyer_chassis_1",
+     "basis": "adapted:Spähpanzer 2 Luchs",
+     "status": "In service",
+     "service": "In service from 1975, retired 2009",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_2_thermal"
+     },
+     "note": ""
+    },
+    {
+     "name": "Fennek",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_destroyer_chassis_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from December 2003",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Luchs 2",
+     "eras": [2030],
+     "design": "medium_tank_destroyer_chassis_2",
+     "basis": "adapted:Spähpanzer 2 Luchs",
+     "status": "Contracted",
+     "service": "Ordered October 2025",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1"
+     },
+     "note": "Eight-wheeled Piranha-based reconnaissance vehicle."
+    }
+   ]
+  },
+  {
+   "id": "ifv",
+   "name": "Infantry fighting vehicles",
+   "class": "Infantry fighting vehicle",
+   "variants": [
+    {
+     "name": "Marder 1A3",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_tank_flame_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Fielded from 1988",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_atgm_gen2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1"
+     },
+     "note": "Added armour against 30 mm fire."
+    },
+    {
+     "name": "Marder 1A5",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_flame_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Fielded from 2002",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_atgm_gen2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "spaced_armor_gen1",
+      "ammunition_load_slot": "mixed_autocannon_ammo_2"
+     },
+     "note": "Improved mine protection for operations abroad."
+    },
+    {
+     "name": "Puma",
+     "eras": [2020, 2030],
+     "design": "medium_tank_flame_chassis_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from 2015",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_3",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "spaced_armor_gen3",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "mixed_autocannon_ammo_3"
+     },
+     "note": "Unmanned turret and modular armour. Combat readiness was declared in 2021."
+    },
+    {
+     "name": "Puma S1",
+     "eras": [2030],
+     "design": "medium_tank_flame_chassis_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "First deliveries 2023",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "defensive_jammers",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_atgm_gen4",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_6": "spaced_armor_gen3",
+      "ammunition_load_slot": "mixed_autocannon_ammo_4"
+     },
+     "note": "MELLS (Spike LR) missiles, new sights and digital radios."
+    },
+    {
+     "name": "Wiesel 1 MK20",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_flame_chassis_1",
+     "basis": "adapted:Wiesel 1A1 MK",
+     "status": "In service",
+     "service": "In service from 1990",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "afv_troop_capacity",
+      "special_type_slot_3": "smoke_launchers_2",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": "Airborne weapon carrier with a 20 mm cannon."
+    },
+    {
+     "name": "Schakal",
+     "eras": [2030],
+     "design": "medium_tank_flame_chassis_2",
+     "basis": "adapted:GTK Boxer IFV-RCT30",
+     "status": "Contracted",
+     "service": "Ordered 2025 for the medium brigades",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_mine_protection",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "afv_troop_capacity",
+      "special_type_slot_6": "spaced_armor_gen1",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1"
+     },
+     "note": "Wheeled Boxer with the Puma turret."
+    },
+    {
+     "name": "Boxer CRV (Schwerer Waffenträger)",
+     "eras": [2030],
+     "design": "medium_tank_flame_chassis_2",
+     "basis": "adapted:GTK Boxer IFV-RCT30",
+     "status": "Contracted",
+     "service": "Ordered March 2024",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_mine_protection",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "afv_troop_capacity",
+      "special_type_slot_6": "spaced_armor_gen1",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1"
+     },
+     "note": "30 mm fire support vehicle for infantry."
+    }
+   ]
+  },
+  {
+   "id": "apc",
+   "name": "Troop carriers",
+   "class": "Armoured personnel carrier",
+   "variants": [
+    {
+     "name": "M113",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the 1960s",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "special_type_slot_1": "afv_gun_ports",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "TPz 1 Fuchs",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "adapted:Tpz-1A4 Fuchs",
+     "status": "In service",
+     "service": "In service from 1979",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "afv_atgm_gen2",
+      "special_type_slot_2": "smoke_launchers_2",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "TPz 1A8 Fuchs",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "adapted:TPZ-1 Fuchs A7",
+     "status": "In service",
+     "service": "Delivered from 2008",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_3": "afv_mine_protection",
+      "special_type_slot_4": "tank_battlestation_2",
+      "special_type_slot_5": "afv_troop_capacity",
+      "special_type_slot_6": "spaced_armor_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "GTK Boxer",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_2",
+     "basis": "adapted:GTK Boxer",
+     "status": "In service",
+     "service": "Delivered from September 2009, unit use from 2011",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_mine_protection",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "afv_troop_capacity",
+      "special_type_slot_6": "spaced_armor_gen1"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "spg",
+   "name": "Self-propelled howitzers",
+   "class": "Self-propelled howitzer",
+   "variants": [
+    {
+     "name": "M109A3G",
+     "eras": [2000],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Retired 2007",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_2": "cluster_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "PzH 2000",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from 1998",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "cluster_ammo_2",
+      "special_type_slot_2": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "artillery_medium_ammo_3"
+     },
+     "note": "155 mm L/52 with automated ammunition handling."
+    },
+    {
+     "name": "PzH 2000 A4",
+     "eras": [2030],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Rolled out November 2025",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_5": "multiple_rounds_medium_gen1",
+      "ammunition_load_slot": "artillery_medium_ammo_3"
+     },
+     "note": "New electronics and fire-control system."
+    },
+    {
+     "name": "RCH 155",
+     "eras": [2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "adapted:PzH 2000",
+     "status": "Contracted",
+     "service": "Ordered for the German Army 2025",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "artillery_heavy_ammo_2"
+     },
+     "note": "Remote-controlled 155 mm gun on a Boxer chassis."
+    }
+   ]
+  },
+  {
+   "id": "rockets",
+   "name": "Rocket artillery",
+   "class": "Multiple rocket launcher",
+   "variants": [
+    {
+     "name": "LARS 110",
+     "eras": [2000],
+     "design": "medium_tank_rocket_chassis_0",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from 1969",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen1",
+      "turret_type_slot": "tank_no_turret",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "artillery_medium_ammo_1",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "afv_gasoline_engine_gen2",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": "Being withdrawn around 2000."
+    },
+    {
+     "name": "MARS (M270)",
+     "eras": [2000, 2010],
+     "design": "medium_tank_rocket_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from 1990",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen2",
+      "turret_type_slot": "tank_no_turret",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "artillery_medium_ammo_2",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "cluster_ammo_1",
+      "special_type_slot_2": "mine_ammo_1",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "MARS II",
+     "eras": [2020, 2030],
+     "design": "medium_tank_rocket_chassis_1",
+     "basis": "adapted:MARS",
+     "status": "In service",
+     "service": "Upgraded from 2011",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen3",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "cluster_ammo_1",
+      "special_type_slot_2": "mine_ammo_1",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "artillery_medium_ammo_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "EuroPULS",
+     "eras": [2030],
+     "design": "medium_tank_rocket_chassis_2",
+     "basis": "adapted:M142 HIMARS",
+     "status": "Contracted",
+     "service": "Five systems ordered January 2025",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen3",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "artillery_medium_ammo_3"
+     },
+     "note": "Truck-mounted launcher replacing vehicles given to Ukraine."
+    }
+   ]
+  },
+  {
+   "id": "airdefence",
+   "name": "Ground-based air defence",
+   "class": "Air defence vehicle",
+   "variants": [
+    {
+     "name": "Flakpanzer Gepard 1A2",
+     "eras": [2000, 2010],
+     "design": "medium_tank_aa_chassis_0",
+     "basis": "adapted:FlakPz Gepard 1A2",
+     "status": "In service",
+     "service": "In service from 1976, retired 2010–2012",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_1",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "spaa_radar_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Roland",
+     "eras": [2000],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from the 1980s, retired by 2005",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "eight_missile_pack",
+      "turret_type_slot": "tank_base_tank_turret",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "spaa_radar_gen2",
+      "ammunition_load_slot": "spaa_short_range_missiles_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "LeFlaSys Ozelot",
+     "eras": [2010, 2020],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from 2001",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "spaa_short_range_missiles_2",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_4": "spaa_radar_gen3"
+     },
+     "note": ""
+    },
+    {
+     "name": "MIM-104 Patriot",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:MIM-104 Patriot PAC-3",
+     "status": "In service",
+     "service": "In service from 1989",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_2": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "IRIS-T SLM",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:NASAM 1",
+     "status": "In service",
+     "service": "In service from September 2024",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_medium_range_missiles_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "special_type_slot_2": "tank_aux_engine",
+      "special_type_slot_3": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3"
+     },
+     "note": "Medium-range truck-mounted system."
+    },
+    {
+     "name": "Skyranger 30",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:Kentavr",
+     "status": "Contracted",
+     "service": "Ordered February 2024",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_3",
+      "secondary_armament_slot": "spaa_short_range_missiles_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "spaced_armor_gen1",
+      "special_type_slot_4": "spaa_radar_gen2",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_3"
+     },
+     "note": "30 mm air-defence turret on a Boxer."
+    }
+   ]
+  },
+  {
+   "id": "attackhelo",
+   "name": "Attack helicopters",
+   "class": "Attack helicopter",
+   "variants": [
+    {
+     "name": "Bo 105 PAH-1",
+     "eras": [2000, 2010],
+     "design": "heavy_tank_chassis_0",
+     "basis": "adapted:MBB Bo 105",
+     "status": "In service",
+     "service": "In service from 1980",
+     "modules": {
+      "chassis_type_slot": "helicopter_light_chassis",
+      "helicopter_body_layout": "light_gunship_layout",
+      "helicopter_body_mount_1": "helicopter_multiple_atgm_gen1",
+      "engine_type_slot": "helicopter_turbine_engine_gen1",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Tiger UHT",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_tank_chassis_2",
+     "basis": "adapted:Eurocopter Tiger",
+     "status": "In service",
+     "service": "Delivered from April 2005",
+     "modules": {
+      "helicopter_body_layout": "gunship_layout",
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "armor_type_slot": "helicopter_armor_gen3",
+      "helicopter_body_mount_1": "helicopter_rocket_pod_gen2",
+      "helicopter_body_mount_2": "helicopter_multiple_atgm_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "H145M LKH",
+     "eras": [2030],
+     "design": "heavy_tank_chassis_2",
+     "basis": "adapted:OH-58D Kiowa Warrior",
+     "status": "In service",
+     "service": "Delivered from November 2024",
+     "modules": {
+      "helicopter_body_layout": "light_gunship_layout",
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "engine_type_slot": "helicopter_turbine_engine_gen1",
+      "armor_type_slot": "helicopter_armor_gen1",
+      "helicopter_body_mount_1": "helicopter_rocket_pod_gen2",
+      "helicopter_body_mount_2": "helicopter_multiple_atgm_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Light combat helicopter meant to replace the Tiger."
+    }
+   ]
+  },
+  {
+   "id": "transporthelo",
+   "name": "Transport helicopters",
+   "class": "Transport helicopter",
+   "variants": [
+    {
+     "name": "UH-1D",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_tank_amphibious_chassis_0",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 1967, retired 2021",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_turbine_engine_gen1",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_1",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_light_machinegun",
+      "helicopter_body_mount_2": "defensive_light_machinegun"
+     },
+     "note": ""
+    },
+    {
+     "name": "CH-53G",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 1972",
+     "modules": {
+      "chassis_type_slot": "helicopter_heavy_chassis",
+      "helicopter_body_layout": "heavy_armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "NH90 TTH",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from December 2006",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_light_machinegun",
+      "helicopter_body_mount_2": "defensive_light_machinegun",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Sea King Mk 41",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_tank_amphibious_chassis_0",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen1",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_1",
+      "defence_type_slot": "flare_launchers"
+     },
+     "note": ""
+    },
+    {
+     "name": "CH-47F Chinook",
+     "eras": [2030],
+     "design": "heavy_tank_amphibious_chassis_3",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "60 ordered 2023",
+     "modules": {
+      "chassis_type_slot": "helicopter_heavy_chassis",
+      "helicopter_body_layout": "heavy_unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen4",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_4",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen3"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "fighters",
+   "name": "Fighters and strike aircraft",
+   "class": "Fighter",
+   "variants": [
+    {
+     "name": "F-4F ICE Phantom II",
+     "eras": [2000, 2010],
+     "design": "medium_plane_airframe_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "ICE upgrade completed in the 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_1",
+      "engine_type_slot": "engine_jet_double_1",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_refuel_1",
+      "sc_cockpit_slot": "sc_cockpit_tandem"
+     },
+     "note": "APG-65 radar and AMRAAM on an old airframe."
+    },
+    {
+     "name": "MiG-29G",
+     "eras": [2000],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:MiG-29 Fulcrum G",
+     "status": "In service",
+     "service": "Taken over in 1990, handed to Poland 2003–2004",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_light_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Tornado IDS",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_plane_cas_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from 1982",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_1",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_variable",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_3": "spec_tgp_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Tornado ECR",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_plane_cas_airframe_1",
+     "basis": "adapted:Tornado IDS/ECR ASSTA 1",
+     "status": "In service",
+     "service": "In service from 1990",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_1",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_variable",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_3": "spec_tgp_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_2"
+     },
+     "note": "Radar-hunting version."
+    },
+    {
+     "name": "Eurofighter Tranche 1",
+     "eras": [2010, 2020],
+     "design": "medium_plane_airframe_2",
+     "basis": "adapted:Typhoon Tranche 1",
+     "status": "In service",
+     "service": "Delivered from 2004",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_1",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_3": "spec_tgp_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Eurofighter Tranche 2",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_plane_fighter_airframe_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from 2008",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_redundant_2",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Main air-defence fighter."
+    },
+    {
+     "name": "Eurofighter Tranche 3A",
+     "eras": [2020, 2030],
+     "design": "medium_plane_airframe_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from 2013",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_redundant_2",
+      "special_slot_type_3": "spec_tgp_2",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Structural provisions for conformal tanks and active-array radar."
+    },
+    {
+     "name": "Eurofighter Tranche 4",
+     "eras": [2030],
+     "design": "medium_plane_airframe_2",
+     "basis": "adapted:Eurofighter Typhoon Tranche 4",
+     "status": "Contracted",
+     "service": "38 ordered November 2020",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_3",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_3",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_redundant_2",
+      "special_slot_type_3": "spec_tgp_2",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": ""
+    },
+    {
+     "name": "F-35A Lightning II",
+     "eras": [2030],
+     "design": "medium_plane_airframe_3",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "35 ordered in December 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_mp_med_hardpoint_3",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_mp_light_hardpoint_3",
+      "engine_type_slot": "engine_jet_single_4",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_diamond",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_2",
+      "special_slot_type_3": "spec_stealthmats_2",
+      "special_slot_type_4": "spec_tgp_3",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Replaces the Tornado in the nuclear-sharing role."
+    }
+   ]
+  },
+  {
+   "id": "support",
+   "name": "Patrol and transport aircraft",
+   "class": "Support aircraft",
+   "variants": [
+    {
+     "name": "Br.1150 Atlantic",
+     "eras": [2000, 2010],
+     "design": "large_plane_maritime_patrol_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from 1965",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_as_hardpoint_1",
+      "engine_type_slot": "engine_prop_double_1",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_mad_1",
+      "special_slot_type_3": "spec_refuel_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_1",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_heavy_hardpoint_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "P-3C Orion CUP",
+     "eras": [2010, 2020],
+     "design": "large_plane_maritime_patrol_airframe_1",
+     "basis": "adapted:P-3 Orion",
+     "status": "In service",
+     "service": "Delivered from 2006",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_as_hardpoint_2",
+      "engine_type_slot": "engine_prop_quad_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_mad_2",
+      "special_slot_type_3": "spec_refuel_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_as_hardpoint_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "P-8A Poseidon",
+     "eras": [2030],
+     "design": "large_plane_maritime_patrol_airframe_1",
+     "basis": "adapted:P-1",
+     "status": "In service",
+     "service": "First delivered November 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_as_hardpoint_2",
+      "engine_type_slot": "engine_prop_quad_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_mad_2",
+      "special_slot_type_3": "spec_refuel_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_as_hardpoint_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Transall C-160",
+     "eras": [2000, 2010, 2020],
+     "design": "large_plane_air_transport_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "In service from 1968, retired December 2021",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_prop_double_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "A400M",
+     "eras": [2020, 2030],
+     "design": "large_plane_air_transport_airframe_2",
+     "basis": "adapted:C-17 Globemaster III",
+     "status": "In service",
+     "service": "Delivered from December 2014",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_jet_quad_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_3": "spec_redundant_2"
+     },
+     "note": "Four-engine turboprop, shown with the nearest heavy transport loadout."
+    },
+    {
+     "name": "C-130J Super Hercules",
+     "eras": [2030],
+     "design": "large_plane_air_transport_airframe_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "Delivered from February 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_prop_quad_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_3": "spec_refuel_1"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "drones",
+   "name": "Drones",
+   "class": "Unmanned aircraft",
+   "variants": [
+    {
+     "name": "Heron 1 / Heron TP",
+     "eras": [2010, 2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "adapted:RQ-1 Predator",
+     "status": "In service",
+     "service": "Leased from 2010, Heron TP from 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "fixed_gun_slot": "spec_recon_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "ships",
+   "name": "Frigates and destroyers",
+   "class": "Frigate",
+   "variants": [
+    {
+     "name": "Lütjens class",
+     "eras": [2000],
+     "design": "destroyer_hull_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1969, retired by 2003",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_jet_turbine_power",
+      "fixed_ship_fire_control_system_slot": "module_capital_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot_3": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_2": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot": "module_127mm_guns_1",
+      "fixed_ship_battery_slot": "module_127mm_guns_1",
+      "front_1_custom_slot": "module_chain_gun",
+      "mid_1_custom_slot": "module_torpedoes_1",
+      "rear_1_custom_slot": "module_fuel_tank",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Bremen class (F122)",
+     "eras": [2000, 2010, 2020],
+     "design": "frigate_hull_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1982",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_3",
+      "fixed_ship_auxillary_slot_2": "module_naval_vls_cells_16",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "front_1_custom_slot": "module_ciws_2",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Brandenburg class (F123)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "frigate_hull_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "From 1994",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2",
+      "front_1_custom_slot": "module_torpedoes_2",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_16",
+      "fixed_ship_auxillary_slot_1": "module_naval_missile_mount_twin",
+      "fixed_ship_auxillary_slot_2": "module_ram_2",
+      "fixed_ship_radar_slot": "module_radar_3",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_engine_slot": "module_light_surface_jet_turbine_power2"
+     },
+     "note": "Anti-submarine frigate with NATO Sea Sparrow in vertical launchers."
+    },
+    {
+     "name": "Sachsen class (F124)",
+     "eras": [2010, 2020, 2030],
+     "design": "frigate_hull_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "From 2004",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_3",
+      "front_1_custom_slot": "module_torpedoes_2",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_32",
+      "fixed_ship_auxillary_slot_1": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_2": "module_ram_3",
+      "fixed_ship_radar_slot": "module_radar_4",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_engine_slot": "module_light_surface_jet_turbine_power2"
+     },
+     "note": "Air-defence frigate with APAR, SMART-L and SM-2."
+    },
+    {
+     "name": "Baden-Württemberg class (F125)",
+     "eras": [2020, 2030],
+     "design": "frigate_hull_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "From June 2019",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_4",
+      "front_1_custom_slot": "module_naval_missile_mount_quad",
+      "rear_1_custom_slot": "module_light_helipad_2",
+      "fixed_ship_battery_slot": "module_127mm_guns_3",
+      "fixed_ship_auxillary_slot": "module_ram_4",
+      "fixed_ship_auxillary_slot_1": "module_chain_gun",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_light_surface_jet_turbine_power3"
+     },
+     "note": "Stabilisation frigate designed for long deployments with a small crew."
+    },
+    {
+     "name": "MEKO A-200 DEU class",
+     "eras": [2030],
+     "design": "frigate_hull_3",
+     "basis": "adapted:Sachsen Class",
+     "status": "Contracted",
+     "service": "First four ships ordered 2026, delivery planned 2029–2032",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2",
+      "front_1_custom_slot": "module_torpedoes_2",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_battery_slot": "module_76mm_gun_3",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_16",
+      "fixed_ship_auxillary_slot_1": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_2": "module_chain_gun",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1"
+     },
+     "note": "Chosen after the F126 programme was cancelled in June 2026."
+    }
+   ]
+  },
+  {
+   "id": "corvettes",
+   "name": "Corvettes and missile boats",
+   "class": "Corvette",
+   "variants": [
+    {
+     "name": "Albatros class (143)",
+     "eras": [2000],
+     "design": "corvette_hull_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1976",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "front_1_custom_slot": "module_torpedoes_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Gepard class (143A)",
+     "eras": [2000, 2010],
+     "design": "corvette_hull_2",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From 1982, retired 2016",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "front_1_custom_slot": "module_torpedoes_1",
+      "rear_1_custom_slot": "module_chain_gun",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Braunschweig class (K130)",
+     "eras": [2010, 2020, 2030],
+     "design": "corvette_hull_3",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From April 2008",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_jet_turbine_power2",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_radar_slot": "module_sonar_4",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_3",
+      "front_1_custom_slot": "module_ram_3",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_2"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "subs",
+   "name": "Submarines",
+   "class": "Submarine",
+   "variants": [
+    {
+     "name": "Type 206A class",
+     "eras": [2000, 2010],
+     "design": "attack_submarine_hull_1",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From the 1970s, retired 2010–2011",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power",
+      "fixed_ship_radar_slot": "module_sonar_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_1": "module_minelaying",
+      "fixed_ship_auxillary_slot": "module_torpedoes_1",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Type 212A class",
+     "eras": [2010, 2020, 2030],
+     "design": "attack_submarine_hull_3",
+     "basis": "mod",
+     "status": "In service",
+     "service": "From October 2005",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power2",
+      "fixed_ship_radar_slot": "module_sonar_4",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_1",
+      "fixed_ship_auxillary_slot_1": "module_minelaying",
+      "fixed_ship_auxillary_slot": "module_torpedoes_2",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Type 212CD class",
+     "eras": [2030],
+     "design": "attack_submarine_hull_4",
+     "basis": "adapted:Type 214 Class",
+     "status": "Contracted",
+     "service": "Ordered July 2021",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power3",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_2",
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_anti_ship_3"
+     },
+     "note": "Joint German-Norwegian class."
+    }
+   ]
+  },
+  {
+   "id": "missiles",
+   "name": "Infantry missiles",
+   "class": "Portable missile",
+   "variants": [
+    {
+     "name": "MILAN 2",
+     "eras": [2000, 2010, 2020],
+     "design": "Anti_tank_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the 1970s",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "MELLS (Spike-LR)",
+     "eras": [2020, 2030],
+     "design": "Anti_tank_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Ordered June 2009",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Fliegerfaust 2 Stinger",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Anti_Air_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "In service from the early 1990s",
+     "modules": {},
+     "note": ""
+    }
+   ]
+  }
+ ],
+ "prototypes": [
+  {
+   "id": "proto-land",
+   "name": "Land vehicles",
+   "class": "Cancelled or prototype",
+   "variants": [
+    {
+     "name": "Marder 2",
+     "eras": [2000, 2010],
+     "design": "medium_tank_flame_chassis_2",
+     "basis": "mod",
+     "status": "Cancelled",
+     "service": "Prototype 1991, cancelled 1992",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1",
+      "reload_type_slot": "automatic_loading",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_atgm_gen3",
+      "special_type_slot_3": "afv_mine_protection",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "afv_troop_capacity"
+     },
+     "note": "Heavier Marder replacement with a 35/50 mm gun, stopped after the Cold War ended."
+    },
+    {
+     "name": "KF51 Panther",
+     "eras": [2030],
+     "design": "medium_tank_chassis_3",
+     "basis": "mod",
+     "status": "Prototype",
+     "service": "Shown June 2022",
+     "modules": {
+      "main_armament_slot": "tank_large_cannon_2",
+      "ammunition_load_slot": "mixed_main_ammo_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "afv_mine_protection",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_3": "hardkill_system_gen1",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_6": "spaced_armor_gen3"
+     },
+     "note": "Rheinmetall private design with a 130 mm gun."
+    },
+    {
+     "name": "Leopard 2 KWS III",
+     "eras": [2000],
+     "design": "medium_tank_chassis_1",
+     "basis": "adapted:Leopard 2KWS3",
+     "status": "Cancelled",
+     "service": "Studied in the 1990s, not built",
+     "modules": {
+      "main_armament_slot": "tank_large_cannon",
+      "ammunition_load_slot": "anti_armor_main_ammo_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_6": "spaced_armor_gen2"
+     },
+     "note": "Leopard 2 with a 140 mm gun and autoloader."
+    },
+    {
+     "name": "Neue Gepanzerte Plattform",
+     "eras": [2010],
+     "design": "medium_tank_chassis_3",
+     "basis": "adapted:Leopard 2A6",
+     "status": "Cancelled",
+     "service": "Studied 1995–2001, cancelled",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_3": "tank_longer_gun",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_6": "spaced_armor_gen2",
+      "ammunition_load_slot": "anti_armor_main_ammo_3"
+     },
+     "note": "Shared chassis for a two-crew tank and carriers. Work fed into the Puma."
+    },
+    {
+     "name": "KF41 Lynx",
+     "eras": [2020, 2030],
+     "design": "medium_tank_flame_chassis_3",
+     "basis": "adapted:Puma",
+     "status": "Export only",
+     "service": "Shown June 2018, bought by Hungary and others",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "secondary_armament_slot": "afv_atgm_gen2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_mine_protection",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1"
+     },
+     "note": "Offered for export and not ordered by the Bundeswehr."
+    }
+   ]
+  },
+  {
+   "id": "proto-air",
+   "name": "Aircraft",
+   "class": "Cancelled or prototype",
+   "variants": [
+    {
+     "name": "X-31 EFM",
+     "eras": [2000, 2010],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:F-16A Blk 20",
+     "status": "Cancelled",
+     "service": "First flight October 1990, ended 2003",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_1",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_1"
+     },
+     "note": "German-American thrust-vectoring research aircraft."
+    },
+    {
+     "name": "Mako / HEAT",
+     "eras": [2010],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:F-16A Blk 20",
+     "status": "Cancelled",
+     "service": "Proposed from the late 1990s, dropped in the 2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_1",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_diamond",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_1"
+     },
+     "note": "Light stealth trainer and attack aircraft."
+    }
+   ]
+  },
+  {
+   "id": "proto-sea",
+   "name": "Warships",
+   "class": "Cancelled or prototype",
+   "variants": [
+    {
+     "name": "Köln class extension (K131)",
+     "eras": [2030],
+     "design": "corvette_hull_4",
+     "basis": "mod",
+     "status": "Prototype",
+     "service": "Studied for the 2020s, not ordered",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_jet_turbine_power2",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_3",
+      "front_1_custom_slot": "module_ram_3",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_2"
+     },
+     "note": "Larger corvette design."
+    },
+    {
+     "name": "Niedersachsen class (F126)",
+     "eras": [2030],
+     "design": "frigate_hull_4",
+     "basis": "adapted:Baden-Württemberg class (F125)",
+     "status": "Cancelled",
+     "service": "First steel cut December 2023, cancelled June 2026",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_4",
+      "front_1_custom_slot": "module_naval_missile_mount_quad",
+      "rear_1_custom_slot": "module_light_helipad_2",
+      "fixed_ship_battery_slot": "module_127mm_guns_3",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_16",
+      "fixed_ship_auxillary_slot_1": "module_ram_4",
+      "fixed_ship_auxillary_slot_2": "module_chain_gun",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_light_surface_jet_turbine_power3"
+     },
+     "note": "Six 10,000-tonne frigates stopped after long delays and rising cost."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Bundeswehr: Brigade Litauen gains two combat battalions",
+   "url": "https://www.bundeswehr.de/de/organisation/heer/aktuelles/brigade-45-litauen-zuwachs-durch-zwei-kampfbataillone-6063494"
+  },
+  {
+   "title": "BMVg: Roll-out of the Leopard 2 A8",
+   "url": "https://www.bmvg.de/de/aktuelles/rollout-neuer-kampfpanzer-leopard-2-a8-panzerhaubitze-2000-a4-6042450"
+  },
+  {
+   "title": "Navy Leaders: Germany axes the F126 programme",
+   "url": "https://navyleaders.com/news/germany-axes-f126-programme-and-looks-to-buy-more-meko-frigates/"
+  },
+  {
+   "title": "Wikipedia: MEKO A-200 DEU",
+   "url": "https://en.wikipedia.org/wiki/MEKO_A-200_DEU-class_frigate"
+  },
+  {
+   "title": "Wikipedia: Marder and Marder 2",
+   "url": "https://en.wikipedia.org/wiki/Marder_(infantry_fighting_vehicle)"
+  }
+ ]
+});
