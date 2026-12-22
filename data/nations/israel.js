@@ -5,37 +5,68 @@ Archive.addNation({
  "summary": "Heavily protected armour and infantry brigades grouped under regional divisions.",
  "divisions": [
   {
-   "id": "36th-armoured-division-ga-ash-2000",
+   "id": "36th-armoured-division-gaash-7th-armoured-brigade-and-188th-barak-brigade-2000",
    "type": "Armoured division",
    "era": 2000,
-   "name": "36th Armoured Division Ga’ash",
+   "name": "36th Armoured Division Ga’ash: 7th Armoured Brigade and 188th Barak Brigade",
    "designation": "Northern Command, Golan Heights",
    "role": "Armoured defence",
    "status": "In service",
    "targetWidth": 56,
    "columns": [
     {
-     "label": "7th Armoured Brigade",
+     "label": "Tank battalion 1",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
-     "label": "188th Barak Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
-     "regimental": ["Arm_Recce_Comp"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "1st Golani Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
-     "regimental": ["Heavy_mortar_company"]
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Divisional Artillery",
+     "label": "Self-propelled artillery battalion",
      "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "medical_company"],
-   "note": "Two regular armoured brigades and Golani infantry holding the Golan."
+   "note": "The full division uses two of this template. Two regular armoured brigades and Golani infantry holding the Golan."
+  },
+  {
+   "id": "36th-armoured-division-gaash-1st-golani-brigade-2000",
+   "type": "Armoured division",
+   "era": 2000,
+   "name": "36th Armoured Division Ga’ash: 1st Golani Brigade",
+   "designation": "Northern Command, Golan Heights",
+   "role": "Armoured defence",
+   "status": "In service",
+   "targetWidth": 56,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "medical_company"],
+   "note": "One of the templates that make up the full division. Two regular armoured brigades and Golani infantry holding the Golan."
   },
   {
    "id": "35th-paratroopers-brigade-2000",
@@ -45,10 +76,20 @@ Archive.addNation({
    "designation": "Central Command",
    "role": "Elite infantry assault",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 33,
    "columns": [
     {
-     "label": "Parachute Battalions 101, 202 and 890",
+     "label": "Parachute Battalion 101",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Parachute Battalion 202",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Parachute Battalion 890",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["AT_company"]
     }
@@ -64,16 +105,24 @@ Archive.addNation({
    "designation": "Regular tank brigade",
    "role": "Armoured manoeuvre",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 49,
    "columns": [
     {
-     "label": "Tank Battalions",
+     "label": "Tank Battalion 1",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
+     "label": "Tank Battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Tank Battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
      "label": "Infantry",
-     "battalions": ["smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"]
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -87,53 +136,92 @@ Archive.addNation({
    "designation": "Regular infantry brigade",
    "role": "Infantry assault",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Infantry Battalions",
+     "label": "Infantry Battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
      "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Heavy_mortar_company"]
     },
     {
      "label": "Reconnaissance",
-     "battalions": ["L_Ranger_Bat"]
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
    "note": "Three battalions plus a reconnaissance battalion."
   },
   {
-   "id": "98th-paratroopers-division-2000",
+   "id": "98th-paratroopers-division-35th-brigade-2000",
    "type": "Paratroop division",
    "era": 2000,
-   "name": "98th Paratroopers Division",
+   "name": "98th Paratroopers Division: 35th Brigade",
    "designation": "Special and airborne division",
    "role": "Deep raid and assault",
    "status": "In service",
-   "targetWidth": 36,
+   "targetWidth": 44,
    "columns": [
     {
-     "label": "35th Brigade",
+     "label": "Parachute battalion 1",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
-     "label": "55th Reserve Brigade",
+     "label": "Parachute battalion 2",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
-     "label": "551st Reserve Brigade",
+     "label": "Parachute battalion 3",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "medical_company"],
-   "note": "Regular and reserve airborne brigades. The Commando Brigade joined in 2015."
+   "note": "One of the templates that make up the full division. Regular and reserve airborne brigades. The Commando Brigade joined in 2015."
+  },
+  {
+   "id": "98th-paratroopers-division-55th-and-551st-reserve-brigades-2000",
+   "type": "Paratroop division",
+   "era": 2000,
+   "name": "98th Paratroopers Division: 55th and 551st Reserve Brigades",
+   "designation": "Special and airborne division",
+   "role": "Deep raid and assault",
+   "status": "In service",
+   "targetWidth": 32,
+   "columns": [
+    {
+     "label": "Parachute battalion 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute battalion 3",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "medical_company"],
+   "note": "The full division uses two of this template. Regular and reserve airborne brigades. The Commando Brigade joined in 2015."
   },
   {
    "id": "general-staff-special-units-2000",
@@ -143,48 +231,83 @@ Archive.addNation({
    "designation": "Special reconnaissance units",
    "role": "Special operations",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Special Units",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Unit 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Unit 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
    "note": "Sayeret Matkal and others, grouped here because they had no common brigade before 2015."
   },
   {
-   "id": "252nd-reserve-division-sinai-2000",
+   "id": "252nd-reserve-division-sinai-reserve-armoured-brigade-2000",
    "type": "Reserve armoured",
    "era": 2000,
-   "name": "252nd Reserve Division Sinai",
+   "name": "252nd Reserve Division Sinai: Reserve Armoured Brigade",
    "designation": "Reserve armoured division",
    "role": "Mobilised armoured offensive",
    "status": "In service",
    "targetWidth": 54,
    "columns": [
     {
-     "label": "Reserve Armoured Brigade 1",
+     "label": "Tank battalion 1",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Reserve Armoured Brigade 2",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Reserve Infantry Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
-     "regimental": ["Mot_AT_company"]
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Artillery",
+     "label": "Self-propelled artillery battalion",
      "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Reservists with older Merkava and, in 2000, Magach tanks."
+   "note": "The full division uses two of this template. Reservists with older Merkava and, in 2000, Magach tanks."
+  },
+  {
+   "id": "252nd-reserve-division-sinai-reserve-infantry-brigade-2000",
+   "type": "Reserve armoured",
+   "era": 2000,
+   "name": "252nd Reserve Division Sinai: Reserve Infantry Brigade",
+   "designation": "Reserve armoured division",
+   "role": "Mobilised armoured offensive",
+   "status": "In service",
+   "targetWidth": 54,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Reservists with older Merkava and, in 2000, Magach tanks."
   },
   {
    "id": "5th-reserve-infantry-brigade-2000",
@@ -194,10 +317,20 @@ Archive.addNation({
    "designation": "Reserve infantry brigade",
    "role": "Holding ground",
    "status": "In service",
-   "targetWidth": 13,
+   "targetWidth": 31,
    "columns": [
     {
-     "label": "Infantry Battalions",
+     "label": "Infantry Battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     }
@@ -206,65 +339,90 @@ Archive.addNation({
    "note": "Light infantry reservists."
   },
   {
-   "id": "91st-territorial-division-galilee-2000",
+   "id": "91st-territorial-division-galilee-territorial-brigade-2000",
    "type": "Territorial",
    "era": 2000,
-   "name": "91st Territorial Division Galilee",
+   "name": "91st Territorial Division Galilee: Territorial Brigade",
    "designation": "Lebanon border command",
    "role": "Border security",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 23,
    "columns": [
     {
-     "label": "Territorial Brigade 1",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Territorial Brigade 2",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
-    },
-    {
-     "label": "Border Reconnaissance",
-     "battalions": ["L_Ranger_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "military_police_attachment", "Sniper_company"],
-   "note": "Battalions rotate through its sectors, so numbers vary."
+   "note": "The full division uses two of this template. The division has one more commando battalion, which you can add to one of its templates as an extra column. Battalions rotate through its sectors, so numbers vary."
   },
   {
-   "id": "36th-armoured-division-ga-ash-2010",
+   "id": "36th-armoured-division-gaash-7th-and-188th-armoured-brigades-2010",
    "type": "Armoured division",
    "era": 2010,
-   "name": "36th Armoured Division Ga’ash",
+   "name": "36th Armoured Division Ga’ash: 7th and 188th Armoured Brigades",
    "designation": "Northern division",
    "role": "Armoured defence",
    "status": "In service",
-   "targetWidth": 58,
+   "targetWidth": 54,
    "columns": [
     {
-     "label": "7th Armoured Brigade",
+     "label": "Tank battalion 1",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "188th Armoured Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Golani Brigade",
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
+   "note": "The full division uses two of this template. The division has one more rocket artillery battalion, which you can add to one of its templates as an extra column. Two tank brigades and the Golani infantry."
+  },
+  {
+   "id": "36th-armoured-division-gaash-golani-brigade-2010",
+   "type": "Armoured division",
+   "era": 2010,
+   "name": "36th Armoured Division Ga’ash: Golani Brigade",
+   "designation": "Northern division",
+   "role": "Armoured defence",
+   "status": "In service",
+   "targetWidth": 54,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
      "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
-   "note": "Two tank brigades and the Golani infantry."
+   "note": "One of the templates that make up the full division. The division has one more rocket artillery battalion, which you can add to one of its templates as an extra column. Two tank brigades and the Golani infantry."
   },
   {
    "id": "35th-paratroopers-brigade-2010",
@@ -274,16 +432,26 @@ Archive.addNation({
    "designation": "Regular airborne brigade",
    "role": "Elite infantry assault",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Airborne Battalions",
+     "label": "Airborne Battalion 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Airborne Battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Airborne Battalion 3",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
      "label": "Reconnaissance",
-     "battalions": ["L_Ranger_Bat"]
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "Sniper_company"],
@@ -297,12 +465,20 @@ Archive.addNation({
    "designation": "162nd Division",
    "role": "Armoured manoeuvre",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 45,
    "columns": [
     {
-     "label": "Tank Battalions 9, 46 and 52",
+     "label": "Tank Battalion 9",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["Arm_Recce_Comp"]
+    },
+    {
+     "label": "Tank Battalion 46",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Tank Battalion 52",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "medical_company"],
@@ -316,49 +492,86 @@ Archive.addNation({
    "designation": "36th Division",
    "role": "Heavy infantry assault",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 45,
    "columns": [
     {
-     "label": "Battalions 12, 13 and 51",
+     "label": "Battalion 12",
      "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Arm_Recce_Comp"]
+    },
+    {
+     "label": "Battalion 13",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Battalion 51",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "communications_company", "Drone_Recce_Comp", "Sniper_company", "medical_company"],
    "note": "Began converting to the Namer from 2008."
   },
   {
-   "id": "98th-paratroopers-division-2010",
+   "id": "98th-paratroopers-division-35th-brigade-2010",
    "type": "Paratroop division",
    "era": 2010,
-   "name": "98th Paratroopers Division",
+   "name": "98th Paratroopers Division: 35th Brigade",
    "designation": "Special and airborne division",
    "role": "Deep raid and assault",
    "status": "In service",
-   "targetWidth": 36,
+   "targetWidth": 44,
    "columns": [
     {
-     "label": "35th Brigade",
+     "label": "Parachute battalion 1",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
-     "label": "55th Reserve Brigade",
+     "label": "Parachute battalion 2",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
-     "label": "551st Reserve Brigade",
+     "label": "Parachute battalion 3",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "medical_company"],
-   "note": "Regular and reserve airborne brigades. The Commando Brigade joined in 2015."
+   "note": "One of the templates that make up the full division. Regular and reserve airborne brigades. The Commando Brigade joined in 2015."
+  },
+  {
+   "id": "98th-paratroopers-division-55th-and-551st-reserve-brigades-2010",
+   "type": "Paratroop division",
+   "era": 2010,
+   "name": "98th Paratroopers Division: 55th and 551st Reserve Brigades",
+   "designation": "Special and airborne division",
+   "role": "Deep raid and assault",
+   "status": "In service",
+   "targetWidth": 32,
+   "columns": [
+    {
+     "label": "Parachute battalion 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute battalion 3",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "medical_company"],
+   "note": "The full division uses two of this template. Regular and reserve airborne brigades. The Commando Brigade joined in 2015."
   },
   {
    "id": "900th-kfir-brigade-2010",
@@ -368,11 +581,26 @@ Archive.addNation({
    "designation": "Regular infantry brigade formed in 2005",
    "role": "Urban and counter-terror operations",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Infantry Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry Battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 4",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     }
    ],
@@ -387,48 +615,83 @@ Archive.addNation({
    "designation": "Special reconnaissance units",
    "role": "Special operations",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Special Units",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Unit 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Unit 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
    "note": "Sayeret Matkal and others, grouped here because they had no common brigade before 2015."
   },
   {
-   "id": "252nd-reserve-division-sinai-2010",
+   "id": "252nd-reserve-division-sinai-reserve-armoured-brigade-2010",
    "type": "Reserve armoured",
    "era": 2010,
-   "name": "252nd Reserve Division Sinai",
+   "name": "252nd Reserve Division Sinai: Reserve Armoured Brigade",
    "designation": "Reserve armoured division",
    "role": "Mobilised armoured offensive",
    "status": "In service",
    "targetWidth": 54,
    "columns": [
     {
-     "label": "Reserve Armoured Brigade 1",
+     "label": "Tank battalion 1",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Reserve Armoured Brigade 2",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Reserve Infantry Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
-     "regimental": ["Mot_AT_company"]
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Artillery",
+     "label": "Self-propelled artillery battalion",
      "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Reservists with older Merkava and, in 2000, Magach tanks."
+   "note": "The full division uses two of this template. Reservists with older Merkava and, in 2000, Magach tanks."
+  },
+  {
+   "id": "252nd-reserve-division-sinai-reserve-infantry-brigade-2010",
+   "type": "Reserve armoured",
+   "era": 2010,
+   "name": "252nd Reserve Division Sinai: Reserve Infantry Brigade",
+   "designation": "Reserve armoured division",
+   "role": "Mobilised armoured offensive",
+   "status": "In service",
+   "targetWidth": 54,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Reservists with older Merkava and, in 2000, Magach tanks."
   },
   {
    "id": "5th-reserve-infantry-brigade-2010",
@@ -438,10 +701,20 @@ Archive.addNation({
    "designation": "Reserve infantry brigade",
    "role": "Holding ground",
    "status": "In service",
-   "targetWidth": 13,
+   "targetWidth": 31,
    "columns": [
     {
-     "label": "Infantry Battalions",
+     "label": "Infantry Battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     }
@@ -450,65 +723,90 @@ Archive.addNation({
    "note": "Light infantry reservists."
   },
   {
-   "id": "91st-territorial-division-galilee-2010",
+   "id": "91st-territorial-division-galilee-territorial-brigade-2010",
    "type": "Territorial",
    "era": 2010,
-   "name": "91st Territorial Division Galilee",
+   "name": "91st Territorial Division Galilee: Territorial Brigade",
    "designation": "Lebanon border command",
    "role": "Border security",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 23,
    "columns": [
     {
-     "label": "Territorial Brigade 1",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Territorial Brigade 2",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
-    },
-    {
-     "label": "Border Reconnaissance",
-     "battalions": ["L_Ranger_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "military_police_attachment", "Sniper_company"],
-   "note": "Battalions rotate through its sectors, so numbers vary."
+   "note": "The full division uses two of this template. The division has one more commando battalion, which you can add to one of its templates as an extra column. Battalions rotate through its sectors, so numbers vary."
   },
   {
-   "id": "162nd-division-ha-plada-2020",
+   "id": "162nd-division-ha-plada-401st-armoured-brigade-2020",
    "type": "Armoured division",
    "era": 2020,
-   "name": "162nd Division Ha-Plada",
+   "name": "162nd Division Ha-Plada: 401st Armoured Brigade",
    "designation": "Southern Command",
    "role": "Combined arms offensive",
    "status": "In service",
-   "targetWidth": 62,
+   "targetWidth": 58,
    "columns": [
     {
-     "label": "401st Armoured Brigade",
+     "label": "Tank battalion 1",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
-     "label": "84th Givati Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
-     "regimental": ["Arm_Recce_Comp"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "933rd Nahal Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
-     "regimental": ["Arm_Recce_Comp"]
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Fire Brigade",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Sniper_company", "medical_company"],
-   "note": "One armoured and two infantry brigades. Brigade assignments change between operations."
+   "note": "One of the templates that make up the full division. The division has one more rocket artillery battalion, which you can add to one of its templates as an extra column. One armoured and two infantry brigades. Brigade assignments change between operations."
+  },
+  {
+   "id": "162nd-division-ha-plada-84th-givati-brigade-and-933rd-nahal-brigade-2020",
+   "type": "Armoured division",
+   "era": 2020,
+   "name": "162nd Division Ha-Plada: 84th Givati Brigade and 933rd Nahal Brigade",
+   "designation": "Southern Command",
+   "role": "Combined arms offensive",
+   "status": "In service",
+   "targetWidth": 58,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Arm_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Sniper_company", "medical_company"],
+   "note": "The full division uses two of this template. The division has one more rocket artillery battalion, which you can add to one of its templates as an extra column. One armoured and two infantry brigades. Brigade assignments change between operations."
   },
   {
    "id": "35th-paratroopers-brigade-2020",
@@ -518,16 +816,26 @@ Archive.addNation({
    "designation": "Regular airborne brigade",
    "role": "Elite infantry assault",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Airborne Battalions",
+     "label": "Airborne Battalion 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Airborne Battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Airborne Battalion 3",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
      "label": "Reconnaissance",
-     "battalions": ["L_Ranger_Bat"]
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "Sniper_company"],
@@ -541,16 +849,24 @@ Archive.addNation({
    "designation": "Regular tank brigade",
    "role": "Armoured manoeuvre",
    "status": "In service",
-   "targetWidth": 22,
+   "targetWidth": 54,
    "columns": [
     {
-     "label": "Tank Battalions",
+     "label": "Tank Battalion 1",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
+     "label": "Tank Battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Tank Battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
      "label": "Combat Engineers",
-     "battalions": ["Armored_Engi_Bat"]
+     "battalions": ["Armored_Engi_Bat", "Armored_Engi_Bat", "Armored_Engi_Bat"]
     }
    ],
    "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "armor_maintenance_comp"],
@@ -564,53 +880,119 @@ Archive.addNation({
    "designation": "Regular infantry brigade",
    "role": "Heavy infantry assault",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 51,
    "columns": [
     {
-     "label": "Infantry Battalions",
+     "label": "Infantry Battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
      "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Reconnaissance",
-     "battalions": ["L_Ranger_Bat"]
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "Drone_Recce_Comp"],
    "note": "Uses the Namer heavy carrier."
   },
   {
-   "id": "98th-paratroopers-division-2020",
+   "id": "98th-paratroopers-division-35th-paratroopers-brigade-2020",
    "type": "Paratroop division",
    "era": 2020,
-   "name": "98th Paratroopers Division",
+   "name": "98th Paratroopers Division: 35th Paratroopers Brigade",
    "designation": "Central Command",
    "role": "Deep raid and assault",
    "status": "In service",
-   "targetWidth": 43,
+   "targetWidth": 42,
    "columns": [
     {
-     "label": "35th Paratroopers Brigade",
+     "label": "Parachute battalion 1",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "89th Commando Brigade",
+     "label": "Parachute battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Parachute battalion 3",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "helicopter_combat_service_support", "communications_company", "medical_company", "Sniper_company"],
+   "note": "One of the templates that make up the full division. Regular paratroopers, the commando brigade formed in 2015 and reserve parachute troops."
+  },
+  {
+   "id": "98th-paratroopers-division-89th-commando-brigade-2020",
+   "type": "Paratroop division",
+   "era": 2020,
+   "name": "98th Paratroopers Division: 89th Commando Brigade",
+   "designation": "Central Command",
+   "role": "Deep raid and assault",
+   "status": "In service",
+   "targetWidth": 52,
+   "columns": [
+    {
+     "label": "Special forces battalion 1",
      "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"],
      "regimental": ["L_Recce_Comp"]
     },
     {
-     "label": "551st Reserve Brigade",
+     "label": "Special forces battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special forces battalion 3",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "helicopter_combat_service_support", "communications_company", "medical_company", "Sniper_company", "L_Ranger_Recce_Comp"],
+   "note": "One of the templates that make up the full division. Regular paratroopers, the commando brigade formed in 2015 and reserve parachute troops."
+  },
+  {
+   "id": "98th-paratroopers-division-551st-reserve-brigade-2020",
+   "type": "Paratroop division",
+   "era": 2020,
+   "name": "98th Paratroopers Division: 551st Reserve Brigade",
+   "designation": "Central Command",
+   "role": "Deep raid and assault",
+   "status": "In service",
+   "targetWidth": 33,
+   "columns": [
+    {
+     "label": "Parachute battalion 1",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "label": "Parachute battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Parachute battalion 3",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["AT_company"]
     }
    ],
-   "support": ["L_Engi_Comp", "helicopter_combat_service_support", "communications_company", "medical_company", "Sniper_company", "L_Ranger_Recce_Comp"],
-   "note": "Regular paratroopers, the commando brigade formed in 2015 and reserve parachute troops."
+   "support": ["L_Engi_Comp", "helicopter_combat_service_support", "communications_company", "medical_company", "Sniper_company"],
+   "note": "One of the templates that make up the full division. Regular paratroopers, the commando brigade formed in 2015 and reserve parachute troops."
   },
   {
    "id": "900th-kfir-brigade-2020",
@@ -620,11 +1002,26 @@ Archive.addNation({
    "designation": "Regular infantry brigade formed in 2005",
    "role": "Urban and counter-terror operations",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Infantry Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry Battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 4",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     }
    ],
@@ -639,10 +1036,18 @@ Archive.addNation({
    "designation": "Formed in 2015",
    "role": "Special operations",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Commando Units",
+     "label": "Commando Unit 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Commando Unit 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Commando Unit 3",
      "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
@@ -650,37 +1055,68 @@ Archive.addNation({
    "note": "Maglan, Duvdevan and Egoz. Rimon was merged into other units."
   },
   {
-   "id": "252nd-reserve-division-sinai-2020",
+   "id": "252nd-reserve-division-sinai-reserve-armoured-brigade-2020",
    "type": "Reserve armoured",
    "era": 2020,
-   "name": "252nd Reserve Division Sinai",
+   "name": "252nd Reserve Division Sinai: Reserve Armoured Brigade",
    "designation": "Reserve armoured division",
    "role": "Mobilised armoured offensive",
    "status": "In service",
    "targetWidth": 54,
    "columns": [
     {
-     "label": "Reserve Armoured Brigade 1",
+     "label": "Tank battalion 1",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Reserve Armoured Brigade 2",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Reserve Infantry Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
-     "regimental": ["Mot_AT_company"]
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Artillery",
+     "label": "Self-propelled artillery battalion",
      "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Reservists with older Merkava and, in 2000, Magach tanks."
+   "note": "The full division uses two of this template. Reservists with older Merkava and, in 2000, Magach tanks."
+  },
+  {
+   "id": "252nd-reserve-division-sinai-reserve-infantry-brigade-2020",
+   "type": "Reserve armoured",
+   "era": 2020,
+   "name": "252nd Reserve Division Sinai: Reserve Infantry Brigade",
+   "designation": "Reserve armoured division",
+   "role": "Mobilised armoured offensive",
+   "status": "In service",
+   "targetWidth": 54,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Reservists with older Merkava and, in 2000, Magach tanks."
   },
   {
    "id": "5th-reserve-infantry-brigade-2020",
@@ -690,10 +1126,20 @@ Archive.addNation({
    "designation": "Reserve infantry brigade",
    "role": "Holding ground",
    "status": "In service",
-   "targetWidth": 13,
+   "targetWidth": 31,
    "columns": [
     {
-     "label": "Infantry Battalions",
+     "label": "Infantry Battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     }
@@ -702,32 +1148,28 @@ Archive.addNation({
    "note": "Light infantry reservists."
   },
   {
-   "id": "91st-territorial-division-galilee-2020",
+   "id": "91st-territorial-division-galilee-territorial-brigade-2020",
    "type": "Territorial",
    "era": 2020,
-   "name": "91st Territorial Division Galilee",
+   "name": "91st Territorial Division Galilee: Territorial Brigade",
    "designation": "Lebanon border command",
    "role": "Border security",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 23,
    "columns": [
     {
-     "label": "Territorial Brigade 1",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Territorial Brigade 2",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
-    },
-    {
-     "label": "Border Reconnaissance",
-     "battalions": ["L_Ranger_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "military_police_attachment", "Sniper_company"],
-   "note": "Battalions rotate through its sectors, so numbers vary."
+   "note": "The full division uses two of this template. The division has one more commando battalion, which you can add to one of its templates as an extra column. Battalions rotate through its sectors, so numbers vary."
   },
   {
    "id": "gideon-brigade-combat-team-2020",
@@ -737,64 +1179,95 @@ Archive.addNation({
    "designation": "7th Armoured Brigade, 2018 trial",
    "role": "Combined arms manoeuvre",
    "status": "Experimental",
-   "targetWidth": 25,
+   "targetWidth": 65,
    "columns": [
     {
-     "label": "Tank Battalions",
-     "battalions": ["armor_Bat", "armor_Bat"]
+     "label": "Tank Battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Tank Battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
      "label": "Golani Battalion",
-     "battalions": ["Arm_Inf_Bat"]
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
      "label": "603rd Engineer Battalion",
-     "battalions": ["Armored_Engi_Bat"]
+     "battalions": ["Armored_Engi_Bat", "Armored_Engi_Bat", "Armored_Engi_Bat"]
     },
     {
      "label": "Artillery Battalion",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
    "note": "Tanks, infantry and engineers under one permanent brigade command, tested on the Golan Heights in 2018. The artillery battalion is an assumption."
   },
   {
-   "id": "36th-division-ga-ash-2030",
+   "id": "36th-division-gaash-7th-armoured-brigade-and-188th-barak-brigade-2030",
    "type": "Armoured division",
    "era": 2030,
-   "name": "36th Division Ga’ash",
+   "name": "36th Division Ga’ash: 7th Armoured Brigade and 188th Barak Brigade",
    "designation": "Northern Command",
    "role": "Armoured offensive",
    "status": "Projected",
-   "targetWidth": 64,
+   "targetWidth": 58,
    "columns": [
     {
-     "label": "7th Armoured Brigade",
+     "label": "Tank battalion 1",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
-     "label": "188th Barak Brigade",
+     "label": "Tank battalion 2",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
-     "regimental": ["Arm_Recce_Comp"]
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "1st Golani Brigade",
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Sniper_company", "medical_company"],
+   "note": "The full division uses two of this template. The division has one more rocket artillery battalion, which you can add to one of its templates as an extra column. Continues the current structure with Merkava Mk 4 Barak, Namer and Ro’em."
+  },
+  {
+   "id": "36th-division-gaash-1st-golani-brigade-2030",
+   "type": "Armoured division",
+   "era": 2030,
+   "name": "36th Division Ga’ash: 1st Golani Brigade",
+   "designation": "Northern Command",
+   "role": "Armoured offensive",
+   "status": "Projected",
+   "targetWidth": 58,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
      "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
-     "label": "Divisional Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Sniper_company", "medical_company"],
-   "note": "Continues the current structure with Merkava Mk 4 Barak, Namer and Ro’em."
+   "note": "One of the templates that make up the full division. The division has one more rocket artillery battalion, which you can add to one of its templates as an extra column. Continues the current structure with Merkava Mk 4 Barak, Namer and Ro’em."
   },
   {
    "id": "35th-paratroopers-brigade-2030",
@@ -804,16 +1277,26 @@ Archive.addNation({
    "designation": "Regular airborne brigade",
    "role": "Elite infantry assault",
    "status": "Projected",
-   "targetWidth": 17,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Airborne Battalions",
+     "label": "Airborne Battalion 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Airborne Battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Airborne Battalion 3",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
      "label": "Reconnaissance",
-     "battalions": ["L_Ranger_Bat"]
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "Sniper_company"],
@@ -827,16 +1310,24 @@ Archive.addNation({
    "designation": "Regular tank brigade",
    "role": "Armoured manoeuvre",
    "status": "Projected",
-   "targetWidth": 22,
+   "targetWidth": 54,
    "columns": [
     {
-     "label": "Tank Battalions",
+     "label": "Tank Battalion 1",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
+     "label": "Tank Battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Tank Battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
      "label": "Combat Engineers",
-     "battalions": ["Armored_Engi_Bat"]
+     "battalions": ["Armored_Engi_Bat", "Armored_Engi_Bat", "Armored_Engi_Bat"]
     }
    ],
    "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "armor_maintenance_comp"],
@@ -850,49 +1341,86 @@ Archive.addNation({
    "designation": "Eitan-equipped infantry brigade",
    "role": "Mobile infantry assault",
    "status": "Projected",
-   "targetWidth": 21,
+   "targetWidth": 45,
    "columns": [
     {
-     "label": "Battalions 50, 931 and 932",
+     "label": "Battalion 50",
      "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Arm_Recce_Comp"]
+    },
+    {
+     "label": "Battalion 931",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Battalion 932",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "communications_company", "Drone_Recce_Comp", "Sniper_company", "medical_company"],
    "note": "First brigade equipped with the wheeled Eitan from 2023."
   },
   {
-   "id": "98th-paratroopers-division-2030",
+   "id": "98th-paratroopers-division-35th-brigade-2030",
    "type": "Paratroop division",
    "era": 2030,
-   "name": "98th Paratroopers Division",
+   "name": "98th Paratroopers Division: 35th Brigade",
    "designation": "Special and airborne division",
    "role": "Deep raid and assault",
    "status": "Projected",
-   "targetWidth": 36,
+   "targetWidth": 44,
    "columns": [
     {
-     "label": "35th Brigade",
+     "label": "Parachute battalion 1",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
-     "label": "55th Reserve Brigade",
+     "label": "Parachute battalion 2",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
-     "label": "551st Reserve Brigade",
+     "label": "Parachute battalion 3",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "medical_company"],
-   "note": "Regular and reserve airborne brigades. The Commando Brigade joined in 2015."
+   "note": "One of the templates that make up the full division. Regular and reserve airborne brigades. The Commando Brigade joined in 2015."
+  },
+  {
+   "id": "98th-paratroopers-division-55th-and-551st-reserve-brigades-2030",
+   "type": "Paratroop division",
+   "era": 2030,
+   "name": "98th Paratroopers Division: 55th and 551st Reserve Brigades",
+   "designation": "Special and airborne division",
+   "role": "Deep raid and assault",
+   "status": "Projected",
+   "targetWidth": 32,
+   "columns": [
+    {
+     "label": "Parachute battalion 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute battalion 3",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "medical_company"],
+   "note": "The full division uses two of this template. Regular and reserve airborne brigades. The Commando Brigade joined in 2015."
   },
   {
    "id": "900th-kfir-brigade-2030",
@@ -902,11 +1430,26 @@ Archive.addNation({
    "designation": "Regular infantry brigade formed in 2005",
    "role": "Urban and counter-terror operations",
    "status": "Projected",
-   "targetWidth": 17,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Infantry Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry Battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 4",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     }
    ],
@@ -921,10 +1464,18 @@ Archive.addNation({
    "designation": "Formed in 2015",
    "role": "Special operations",
    "status": "Projected",
-   "targetWidth": 20,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Commando Units",
+     "label": "Commando Unit 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Commando Unit 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Commando Unit 3",
      "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
@@ -932,37 +1483,68 @@ Archive.addNation({
    "note": "Maglan, Duvdevan and Egoz. Rimon was merged into other units."
   },
   {
-   "id": "252nd-reserve-division-sinai-2030",
+   "id": "252nd-reserve-division-sinai-reserve-armoured-brigade-2030",
    "type": "Reserve armoured",
    "era": 2030,
-   "name": "252nd Reserve Division Sinai",
+   "name": "252nd Reserve Division Sinai: Reserve Armoured Brigade",
    "designation": "Reserve armoured division",
    "role": "Mobilised armoured offensive",
    "status": "Projected",
    "targetWidth": 54,
    "columns": [
     {
-     "label": "Reserve Armoured Brigade 1",
+     "label": "Tank battalion 1",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Reserve Armoured Brigade 2",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Reserve Infantry Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
-     "regimental": ["Mot_AT_company"]
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Artillery",
+     "label": "Self-propelled artillery battalion",
      "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Reservists with older Merkava and, in 2000, Magach tanks."
+   "note": "The full division uses two of this template. Reservists with older Merkava and, in 2000, Magach tanks."
+  },
+  {
+   "id": "252nd-reserve-division-sinai-reserve-infantry-brigade-2030",
+   "type": "Reserve armoured",
+   "era": 2030,
+   "name": "252nd Reserve Division Sinai: Reserve Infantry Brigade",
+   "designation": "Reserve armoured division",
+   "role": "Mobilised armoured offensive",
+   "status": "Projected",
+   "targetWidth": 54,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Reservists with older Merkava and, in 2000, Magach tanks."
   },
   {
    "id": "5th-reserve-infantry-brigade-2030",
@@ -972,10 +1554,20 @@ Archive.addNation({
    "designation": "Reserve infantry brigade",
    "role": "Holding ground",
    "status": "Projected",
-   "targetWidth": 13,
+   "targetWidth": 31,
    "columns": [
     {
-     "label": "Infantry Battalions",
+     "label": "Infantry Battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     }
@@ -984,58 +1576,54 @@ Archive.addNation({
    "note": "Light infantry reservists."
   },
   {
-   "id": "91st-territorial-division-galilee-2030",
+   "id": "91st-territorial-division-galilee-territorial-brigade-2030",
    "type": "Territorial",
    "era": 2030,
-   "name": "91st Territorial Division Galilee",
+   "name": "91st Territorial Division Galilee: Territorial Brigade",
    "designation": "Lebanon border command",
    "role": "Border security",
    "status": "Projected",
-   "targetWidth": 20,
+   "targetWidth": 23,
    "columns": [
     {
-     "label": "Territorial Brigade 1",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Territorial Brigade 2",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
-    },
-    {
-     "label": "Border Reconnaissance",
-     "battalions": ["L_Ranger_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "military_police_attachment", "Sniper_company"],
-   "note": "Battalions rotate through its sectors, so numbers vary."
+   "note": "The full division uses two of this template. The division has one more commando battalion, which you can add to one of its templates as an extra column. Battalions rotate through its sectors, so numbers vary."
   },
   {
-   "id": "96th-division-gilad-2030",
+   "id": "96th-division-gilad-david-brigade-2030",
    "type": "Reserve light infantry",
    "era": 2030,
-   "name": "96th Division Gilad",
+   "name": "96th Division Gilad: David Brigade",
    "designation": "Light reserve division formed after October 2023",
    "role": "Eastern border security",
    "status": "Projected",
    "targetWidth": 31,
    "columns": [
     {
-     "label": "David Brigade 1",
+     "label": "Territorial battalion 1",
      "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
     },
     {
-     "label": "David Brigade 2",
+     "label": "Territorial battalion 2",
      "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
     },
     {
-     "label": "David Brigade 3",
+     "label": "Territorial battalion 3",
      "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "logistics_company"],
-   "note": "Volunteer reservist brigades. Battalion totals are an estimate."
+   "note": "The full division uses three of this template. Volunteer reservist brigades. Battalion totals are an estimate."
   }
  ],
  "equipment": [

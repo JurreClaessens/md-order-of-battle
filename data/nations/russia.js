@@ -5,111 +5,315 @@ Archive.addNation({
  "summary": "Divisions gave way to New Look brigades in 2009, then returned from 2013 as Russia rebuilt mass on its western border.",
  "divisions": [
   {
-   "id": "4th-guards-kantemirovskaya-tank-division-2000",
+   "id": "4th-guards-kantemirovskaya-tank-division-12th-and-13th-guards-tank-regiments-2000",
    "type": "Armoured",
    "era": 2000,
-   "name": "4th Guards Kantemirovskaya Tank Division",
+   "name": "4th Guards Kantemirovskaya Tank Division: 12th and 13th Guards Tank Regiments",
    "designation": "Tank division, Moscow Military District",
    "role": "Armoured breakthrough",
    "status": "In service",
-   "targetWidth": 73,
+   "targetWidth": 67,
    "columns": [
     {
-     "label": "12th Guards Tank Regiment",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_arty_battery"]
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "13th Guards Tank Regiment",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_arty_battery"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "423rd Guards Motor Rifle Regiment",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_arty_battery"]
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "275th SP Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Motor rifle battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "538th Anti-Aircraft Regiment",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
-   "note": "Soviet-pattern regiments at one slot per battalion, with regimental howitzer batteries shown as regimental support."
+   "note": "The full division uses two of this template. Soviet-pattern division built from regiments."
   },
   {
-   "id": "76th-guards-airborne-division-2000",
+   "id": "4th-guards-kantemirovskaya-tank-division-423rd-guards-motor-rifle-regiment-2000",
+   "type": "Armoured",
+   "era": 2000,
+   "name": "4th Guards Kantemirovskaya Tank Division: 423rd Guards Motor Rifle Regiment",
+   "designation": "Tank division, Moscow Military District",
+   "role": "Armoured breakthrough",
+   "status": "In service",
+   "targetWidth": 71,
+   "columns": [
+    {
+     "label": "Motor rifle battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Motor rifle battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Motor rifle battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Soviet-pattern division built from regiments."
+  },
+  {
+   "id": "4th-guards-kantemirovskaya-tank-division-division-troops-2000",
+   "type": "Armoured",
+   "era": 2000,
+   "name": "4th Guards Kantemirovskaya Tank Division: Division troops",
+   "designation": "Tank division, Moscow Military District",
+   "role": "Armoured breakthrough",
+   "status": "In service",
+   "targetWidth": 61,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Soviet-pattern division built from regiments."
+  },
+  {
+   "id": "76th-guards-airborne-division-104th-and-234th-guards-regiments-2000",
    "type": "Airborne",
    "era": 2000,
-   "name": "76th Guards Airborne Division",
+   "name": "76th Guards Airborne Division: 104th and 234th Guards Regiments",
    "designation": "Airborne division, Pskov",
    "role": "Airborne assault",
    "status": "In service",
-   "targetWidth": 38,
+   "targetWidth": 53,
    "columns": [
     {
-     "label": "104th Guards Regiment",
+     "label": "Airborne battalion 1",
      "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
      "regimental": ["Combat_engineer_company"]
     },
     {
-     "label": "234th Guards Regiment",
+     "label": "Airborne battalion 2",
      "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
-     "regimental": ["Combat_engineer_company"]
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "1140th Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "Arty_Bat"]
+     "label": "Airborne battalion 3",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "BMD-mounted parachute regiments. 2S9 Nona batteries are represented by the divisional artillery column."
+   "note": "The full division uses two of this template. BMD-mounted parachute regiments."
   },
   {
-   "id": "2nd-guards-tamanskaya-motor-rifle-division-2000",
+   "id": "76th-guards-airborne-division-division-troops-2000",
+   "type": "Airborne",
+   "era": 2000,
+   "name": "76th Guards Airborne Division: Division troops",
+   "designation": "Airborne division, Pskov",
+   "role": "Airborne assault",
+   "status": "In service",
+   "targetWidth": 32,
+   "columns": [
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. BMD-mounted parachute regiments."
+  },
+  {
+   "id": "2nd-guards-tamanskaya-motor-rifle-division-1st-guards-motor-rifle-regiment-2000",
    "type": "Motor rifle",
    "era": 2000,
-   "name": "2nd Guards Tamanskaya Motor Rifle Division",
+   "name": "2nd Guards Tamanskaya Motor Rifle Division: 1st Guards Motor Rifle Regiment",
    "designation": "Motor rifle division near Moscow",
    "role": "Mechanised manoeuvre",
    "status": "In service",
-   "targetWidth": 89,
+   "targetWidth": 71,
    "columns": [
     {
-     "label": "1st Guards Motor Rifle Regiment",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_arty_battery"]
+     "label": "Motor rifle battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "15th Motor Rifle Regiment",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_arty_battery"]
+     "label": "Motor rifle battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "73rd Motor Rifle Regiment",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_arty_battery"]
+     "label": "Motor rifle battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "1st Guards Tank Regiment",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_arty_battery"]
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Artillery and Air Defence",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Mech_HQ_Comp"],
-   "note": "Soviet-pattern division with three motor rifle regiments and one tank regiment."
+   "note": "One of the templates that make up the full division. Soviet-pattern division with three motor rifle regiments and one tank regiment."
+  },
+  {
+   "id": "2nd-guards-tamanskaya-motor-rifle-division-15th-and-73rd-motor-rifle-regiments-2000",
+   "type": "Motor rifle",
+   "era": 2000,
+   "name": "2nd Guards Tamanskaya Motor Rifle Division: 15th and 73rd Motor Rifle Regiments",
+   "designation": "Motor rifle division near Moscow",
+   "role": "Mechanised manoeuvre",
+   "status": "In service",
+   "targetWidth": 71,
+   "columns": [
+    {
+     "label": "Motor rifle battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Motor rifle battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Motor rifle battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Mech_HQ_Comp"],
+   "note": "The full division uses two of this template. Soviet-pattern division with three motor rifle regiments and one tank regiment."
+  },
+  {
+   "id": "2nd-guards-tamanskaya-motor-rifle-division-1st-guards-tank-regiment-2000",
+   "type": "Motor rifle",
+   "era": 2000,
+   "name": "2nd Guards Tamanskaya Motor Rifle Division: 1st Guards Tank Regiment",
+   "designation": "Motor rifle division near Moscow",
+   "role": "Mechanised manoeuvre",
+   "status": "In service",
+   "targetWidth": 67,
+   "columns": [
+    {
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Motor rifle battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Mech_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Soviet-pattern division with three motor rifle regiments and one tank regiment."
+  },
+  {
+   "id": "2nd-guards-tamanskaya-motor-rifle-division-division-troops-2000",
+   "type": "Motor rifle",
+   "era": 2000,
+   "name": "2nd Guards Tamanskaya Motor Rifle Division: Division troops",
+   "designation": "Motor rifle division near Moscow",
+   "role": "Mechanised manoeuvre",
+   "status": "In service",
+   "targetWidth": 61,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Mech_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Soviet-pattern division with three motor rifle regiments and one tank regiment."
   },
   {
    "id": "61st-naval-infantry-brigade-2000",
@@ -119,56 +323,96 @@ Archive.addNation({
    "designation": "Northern Fleet marines",
    "role": "Amphibious assault",
    "status": "In service",
-   "targetWidth": 29,
+   "targetWidth": 73,
    "columns": [
     {
-     "label": "Naval Infantry Battalions",
-     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "label": "Naval Infantry Battalion 1",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
-     "label": "Armoured Battalion",
-     "battalions": ["armor_Bat"]
+     "label": "Naval Infantry Battalion 2",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Armoured Battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Special_naval_assault_team_Comp"],
-   "note": "Called a brigade or a regiment at different times. The structure is a typical one."
+   "note": "Called a brigade or a regiment at different times. The structure is a typical one. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
-   "id": "18th-machine-gun-artillery-division-2000",
+   "id": "18th-machine-gun-artillery-division-46th-and-49th-machine-gun-artillery-regiments-2000",
    "type": "Coastal defence",
    "era": 2000,
-   "name": "18th Machine Gun Artillery Division",
+   "name": "18th Machine Gun Artillery Division: 46th and 49th Machine Gun Artillery Regiments",
    "designation": "Kuril Islands garrison",
    "role": "Fixed island defence",
    "status": "In service",
-   "targetWidth": 36,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "46th Machine Gun Artillery Regiment",
+     "label": "Infantry battalion 1",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "49th Machine Gun Artillery Regiment",
+     "label": "Infantry battalion 2",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "label": "Infantry battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "The last Russian machine-gun artillery division. Its internal strength is an estimate."
+   "note": "The full division uses two of this template. The last Russian machine-gun artillery division. Its internal strength is an estimate."
+  },
+  {
+   "id": "18th-machine-gun-artillery-division-division-troops-2000",
+   "type": "Coastal defence",
+   "era": 2000,
+   "name": "18th Machine Gun Artillery Division: Division troops",
+   "designation": "Kuril Islands garrison",
+   "role": "Fixed island defence",
+   "status": "In service",
+   "targetWidth": 46,
+   "columns": [
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "One of the templates that make up the full division. The last Russian machine-gun artillery division. Its internal strength is an estimate."
   },
   {
    "id": "45th-guards-spetsnaz-unit-2000",
@@ -178,11 +422,15 @@ Archive.addNation({
    "designation": "Airborne Forces special purpose unit",
    "role": "Special reconnaissance",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Special Purpose Battalions",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Purpose Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Purpose Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -196,10 +444,18 @@ Archive.addNation({
    "designation": "Military intelligence special purpose brigade",
    "role": "Deep reconnaissance and raids",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Special Purpose Detachments",
+     "label": "Special Purpose Detachment 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Purpose Detachment 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Purpose Detachment 3",
      "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
@@ -214,11 +470,23 @@ Archive.addNation({
    "designation": "Heavy artillery brigade",
    "role": "Fortification breaking",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 52,
    "columns": [
     {
-     "label": "Heavy Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Heavy Artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Heavy Artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Heavy Artillery 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Heavy Artillery 4",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
@@ -232,60 +500,94 @@ Archive.addNation({
    "designation": "New Look tank brigade, Naro-Fominsk",
    "role": "Armoured reserve",
    "status": "In service",
-   "targetWidth": 38,
+   "targetWidth": 70,
    "columns": [
     {
-     "label": "Tank Battalions",
+     "label": "Tank Battalion 1",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
+     "label": "Tank Battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Tank Battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
      "label": "Motor Rifle Battalion",
-     "battalions": ["Arm_Inf_Bat"]
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_R_arty_battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
-    },
-    {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat", "SP_AA_Bat"]
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat", "SP_AA_Bat"],
+     "regimental": ["SP_AA_Battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Created in 2009 when the Kantemirovskaya division was cut to a brigade. Three tank battalions and one motor rifle battalion."
+   "note": "Created in 2009 when the Kantemirovskaya division was cut to a brigade. Three tank battalions and one motor rifle battalion. There is room for 9 of the 15 artillery and air defence batteries, in the artillery column and in regiment support."
   },
   {
-   "id": "98th-guards-airborne-division-2010",
+   "id": "98th-guards-airborne-division-217th-and-331st-guards-regiments-2010",
    "type": "Airborne",
    "era": 2010,
-   "name": "98th Guards Airborne Division",
+   "name": "98th Guards Airborne Division: 217th and 331st Guards Regiments",
    "designation": "Parachute division at Ivanovo",
    "role": "Airborne assault",
    "status": "In service",
-   "targetWidth": 38,
+   "targetWidth": 53,
    "columns": [
     {
-     "label": "217th Guards Regiment",
+     "label": "Airborne battalion 1",
      "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "331st Guards Regiment",
+     "label": "Airborne battalion 2",
      "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "1065th Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "Arty_Bat"]
+     "label": "Airborne battalion 3",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Two parachute regiments in BMD vehicles."
+   "note": "The full division uses two of this template. Two parachute regiments in BMD vehicles."
+  },
+  {
+   "id": "98th-guards-airborne-division-division-troops-2010",
+   "type": "Airborne",
+   "era": 2010,
+   "name": "98th Guards Airborne Division: Division troops",
+   "designation": "Parachute division at Ivanovo",
+   "role": "Airborne assault",
+   "status": "In service",
+   "targetWidth": 32,
+   "columns": [
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Two parachute regiments in BMD vehicles."
   },
   {
    "id": "5th-separate-guards-motor-rifle-brigade-2010",
@@ -295,28 +597,36 @@ Archive.addNation({
    "designation": "New Look heavy motor rifle brigade, Taman",
    "role": "Mechanised manoeuvre",
    "status": "In service",
-   "targetWidth": 39,
+   "targetWidth": 75,
    "columns": [
     {
-     "label": "Motor Rifle Battalions",
+     "label": "Motor Rifle Battalion 1",
      "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
+     "label": "Motor Rifle Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Motor Rifle Battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
      "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_R_arty_battery", "SP_arty_battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
-    },
-    {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat", "SP_AA_Bat"]
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat", "SP_AA_Bat"],
+     "regimental": ["SP_AA_Battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Sniper_company"],
-   "note": "Three motor rifle battalions and one tank battalion with unusually heavy organic artillery and air defence."
+   "note": "Three motor rifle battalions and one tank battalion with unusually heavy organic artillery and air defence. There is room for 10 of the 15 artillery and air defence batteries, in the artillery column and in regiment support."
   },
   {
    "id": "11th-guards-air-assault-brigade-2010",
@@ -326,20 +636,28 @@ Archive.addNation({
    "designation": "Separate air assault brigade",
    "role": "Air assault",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 53,
    "columns": [
     {
-     "label": "Air Assault Battalions",
-     "battalions": ["Arm_Air_Inf_Bat", "Mot_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "label": "Airborne battalion",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
      "regimental": ["Combat_engineer_company"]
     },
     {
+     "label": "Parachute battalion 1",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"]
+    },
+    {
+     "label": "Parachute battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"]
+    },
+    {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
      "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -353,20 +671,25 @@ Archive.addNation({
    "designation": "Mountain brigade in the Caucasus",
    "role": "Mountain warfare",
    "status": "In service",
-   "targetWidth": 18,
+   "targetWidth": 44,
    "columns": [
     {
-     "label": "Mountain Battalions",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "Mountain Battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mountain Battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
      "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -380,56 +703,96 @@ Archive.addNation({
    "designation": "Northern Fleet marines",
    "role": "Amphibious assault",
    "status": "In service",
-   "targetWidth": 29,
+   "targetWidth": 73,
    "columns": [
     {
-     "label": "Naval Infantry Battalions",
-     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "label": "Naval Infantry Battalion 1",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
-     "label": "Armoured Battalion",
-     "battalions": ["armor_Bat"]
+     "label": "Naval Infantry Battalion 2",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Armoured Battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Special_naval_assault_team_Comp"],
-   "note": "Called a brigade or a regiment at different times. The structure is a typical one."
+   "note": "Called a brigade or a regiment at different times. The structure is a typical one. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
-   "id": "18th-machine-gun-artillery-division-2010",
+   "id": "18th-machine-gun-artillery-division-46th-and-49th-machine-gun-artillery-regiments-2010",
    "type": "Coastal defence",
    "era": 2010,
-   "name": "18th Machine Gun Artillery Division",
+   "name": "18th Machine Gun Artillery Division: 46th and 49th Machine Gun Artillery Regiments",
    "designation": "Kuril Islands garrison",
    "role": "Fixed island defence",
    "status": "In service",
-   "targetWidth": 36,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "46th Machine Gun Artillery Regiment",
+     "label": "Infantry battalion 1",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "49th Machine Gun Artillery Regiment",
+     "label": "Infantry battalion 2",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "label": "Infantry battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "The last Russian machine-gun artillery division. Its internal strength is an estimate."
+   "note": "The full division uses two of this template. The last Russian machine-gun artillery division. Its internal strength is an estimate."
+  },
+  {
+   "id": "18th-machine-gun-artillery-division-division-troops-2010",
+   "type": "Coastal defence",
+   "era": 2010,
+   "name": "18th Machine Gun Artillery Division: Division troops",
+   "designation": "Kuril Islands garrison",
+   "role": "Fixed island defence",
+   "status": "In service",
+   "targetWidth": 46,
+   "columns": [
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "One of the templates that make up the full division. The last Russian machine-gun artillery division. Its internal strength is an estimate."
   },
   {
    "id": "45th-guards-spetsnaz-unit-2010",
@@ -439,11 +802,15 @@ Archive.addNation({
    "designation": "Airborne Forces special purpose unit",
    "role": "Special reconnaissance",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Special Purpose Battalions",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Purpose Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Purpose Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -457,10 +824,18 @@ Archive.addNation({
    "designation": "Military intelligence special purpose brigade",
    "role": "Deep reconnaissance and raids",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Special Purpose Detachments",
+     "label": "Special Purpose Detachment 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Purpose Detachment 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Purpose Detachment 3",
      "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
@@ -475,117 +850,293 @@ Archive.addNation({
    "designation": "Heavy artillery brigade",
    "role": "Fortification breaking",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 52,
    "columns": [
     {
-     "label": "Heavy Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Heavy Artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Heavy Artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Heavy Artillery 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Heavy Artillery 4",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
    "note": "2S7 guns and 2S4 mortars. Its present form dates from 2017, so earlier years show a comparable heavy gun brigade."
   },
   {
-   "id": "4th-guards-kantemirovskaya-tank-division-2020",
+   "id": "4th-guards-kantemirovskaya-tank-division-12th-and-13th-guards-tank-regiments-2020",
    "type": "Armoured",
    "era": 2020,
-   "name": "4th Guards Kantemirovskaya Tank Division",
+   "name": "4th Guards Kantemirovskaya Tank Division: 12th and 13th Guards Tank Regiments",
    "designation": "Tank division, 1st Guards Tank Army",
    "role": "Armoured breakthrough",
    "status": "In service",
-   "targetWidth": 70,
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "12th Guards Tank Regiment",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "13th Guards Tank Regiment",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "423rd Guards Motor Rifle Regiment",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "275th SP Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Motor rifle battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "538th Anti-Aircraft Regiment",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Arm_HQ_Comp"],
-   "note": "Re-formed in 2013. Equipped mainly with T-80U and T-80BVM tanks."
+   "note": "The full division uses two of this template. Re-formed in 2013. Equipped mainly with T-80U and T-80BVM tanks."
   },
   {
-   "id": "98th-guards-airborne-division-2020",
+   "id": "4th-guards-kantemirovskaya-tank-division-423rd-guards-motor-rifle-regiment-2020",
+   "type": "Armoured",
+   "era": 2020,
+   "name": "4th Guards Kantemirovskaya Tank Division: 423rd Guards Motor Rifle Regiment",
+   "designation": "Tank division, 1st Guards Tank Army",
+   "role": "Armoured breakthrough",
+   "status": "In service",
+   "targetWidth": 72,
+   "columns": [
+    {
+     "label": "Motor rifle battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Motor rifle battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Motor rifle battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Arm_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Re-formed in 2013. Equipped mainly with T-80U and T-80BVM tanks."
+  },
+  {
+   "id": "4th-guards-kantemirovskaya-tank-division-division-troops-2020",
+   "type": "Armoured",
+   "era": 2020,
+   "name": "4th Guards Kantemirovskaya Tank Division: Division troops",
+   "designation": "Tank division, 1st Guards Tank Army",
+   "role": "Armoured breakthrough",
+   "status": "In service",
+   "targetWidth": 49,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Re-formed in 2013. Equipped mainly with T-80U and T-80BVM tanks."
+  },
+  {
+   "id": "98th-guards-airborne-division-217th-and-331st-guards-regiments-2020",
    "type": "Airborne",
    "era": 2020,
-   "name": "98th Guards Airborne Division",
+   "name": "98th Guards Airborne Division: 217th and 331st Guards Regiments",
    "designation": "Parachute division at Ivanovo",
    "role": "Airborne assault",
    "status": "In service",
-   "targetWidth": 38,
+   "targetWidth": 53,
    "columns": [
     {
-     "label": "217th Guards Regiment",
+     "label": "Airborne battalion 1",
      "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "331st Guards Regiment",
+     "label": "Airborne battalion 2",
      "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "1065th Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "Arty_Bat"]
+     "label": "Airborne battalion 3",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Two parachute regiments in BMD vehicles."
+   "note": "The full division uses two of this template. Two parachute regiments in BMD vehicles."
   },
   {
-   "id": "3rd-motor-rifle-division-2020",
+   "id": "98th-guards-airborne-division-division-troops-2020",
+   "type": "Airborne",
+   "era": 2020,
+   "name": "98th Guards Airborne Division: Division troops",
+   "designation": "Parachute division at Ivanovo",
+   "role": "Airborne assault",
+   "status": "In service",
+   "targetWidth": 32,
+   "columns": [
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Two parachute regiments in BMD vehicles."
+  },
+  {
+   "id": "3rd-motor-rifle-division-252nd-and-752nd-motor-rifle-regiments-2020",
    "type": "Motor rifle",
    "era": 2020,
-   "name": "3rd Motor Rifle Division",
+   "name": "3rd Motor Rifle Division: 252nd and 752nd Motor Rifle Regiments",
    "designation": "Re-formed in 2016 near Ukraine",
    "role": "Mechanised manoeuvre",
    "status": "In service",
-   "targetWidth": 70,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "252nd Motor Rifle Regiment",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_arty_battery"]
+     "label": "Motor rifle battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "752nd Motor Rifle Regiment",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_arty_battery"]
+     "label": "Motor rifle battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "237th Tank Regiment",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_arty_battery"]
+     "label": "Motor rifle battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "99th SP Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Mech_HQ_Comp"],
-   "note": "Return to divisions after the brigade reform of 2009."
+   "note": "The full division uses two of this template. Return to divisions after the brigade reform of 2009."
+  },
+  {
+   "id": "3rd-motor-rifle-division-237th-tank-regiment-2020",
+   "type": "Motor rifle",
+   "era": 2020,
+   "name": "3rd Motor Rifle Division: 237th Tank Regiment",
+   "designation": "Re-formed in 2016 near Ukraine",
+   "role": "Mechanised manoeuvre",
+   "status": "In service",
+   "targetWidth": 68,
+   "columns": [
+    {
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Motor rifle battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Mech_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Return to divisions after the brigade reform of 2009."
+  },
+  {
+   "id": "3rd-motor-rifle-division-division-troops-2020",
+   "type": "Motor rifle",
+   "era": 2020,
+   "name": "3rd Motor Rifle Division: Division troops",
+   "designation": "Re-formed in 2016 near Ukraine",
+   "role": "Mechanised manoeuvre",
+   "status": "In service",
+   "targetWidth": 49,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Mech_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Return to divisions after the brigade reform of 2009."
   },
   {
    "id": "motor-rifle-battalion-tactical-group-2020",
@@ -595,24 +1146,24 @@ Archive.addNation({
    "designation": "BTG drawn from the 138th Separate Guards Motor Rifle Brigade",
    "role": "Task-organised strike",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 35,
    "columns": [
     {
      "label": "Motor Rifle Companies",
-     "battalions": ["smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Tank Company",
-     "battalions": ["smol_armor_Bat"]
+     "battalions": ["armor_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat", "smol_SP_R_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
     },
     {
      "label": "Air Defence",
-     "battalions": ["smol_SP_AA_Bat"]
+     "battalions": ["SP_AA_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "logistics_company", "communications_company", "Drone_Recce_Comp"],
@@ -626,20 +1177,28 @@ Archive.addNation({
    "designation": "Separate air assault brigade",
    "role": "Air assault",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 53,
    "columns": [
     {
-     "label": "Air Assault Battalions",
-     "battalions": ["Arm_Air_Inf_Bat", "Mot_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "label": "Airborne battalion",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
      "regimental": ["Combat_engineer_company"]
     },
     {
+     "label": "Parachute battalion 1",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"]
+    },
+    {
+     "label": "Parachute battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"]
+    },
+    {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
      "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -653,61 +1212,126 @@ Archive.addNation({
    "designation": "Arctic motor rifle brigade",
    "role": "Arctic defence",
    "status": "In service",
-   "targetWidth": 40,
+   "targetWidth": 76,
    "columns": [
     {
-     "label": "Motor Rifle Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
+     "label": "Motor rifle battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Motor rifle battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat", "SP_AA_Bat"]
+     "label": "Motor rifle battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_R_arty_battery", "SP_arty_battery"]
+    },
+    {
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat", "SP_AA_Bat"],
+     "regimental": ["SP_AA_Battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Sniper_company"],
-   "note": "Standard brigade with three motor rifle battalions and a tank battalion."
+   "note": "Standard brigade with three motor rifle battalions and a tank battalion. There is room for 10 of the 15 artillery and air defence batteries, in the artillery column and in regiment support."
   },
   {
-   "id": "7th-guards-mountain-air-assault-division-2020",
+   "id": "7th-guards-mountain-air-assault-division-108th-and-247th-guards-regiments-2020",
    "type": "Mountain air assault",
    "era": 2020,
-   "name": "7th Guards Mountain Air Assault Division",
+   "name": "7th Guards Mountain Air Assault Division: 108th and 247th Guards Regiments",
    "designation": "Mountain air assault division",
    "role": "Mountain and air assault",
    "status": "In service",
-   "targetWidth": 50,
+   "targetWidth": 53,
    "columns": [
     {
-     "label": "108th Guards Regiment",
+     "label": "Airborne battalion 1",
      "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "247th Guards Regiment",
+     "label": "Airborne battalion 2",
      "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "56th Guards Regiment",
-     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
-     "regimental": ["SP_AA_Battery"]
+     "label": "Airborne battalion 3",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"]
     },
     {
-     "label": "1141st Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "Arty_Bat"]
-    },
-    {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "The 56th became a regiment of this division in 2021. It was a separate brigade in 2020, with BMD, BMP and BTR vehicles. Its battalion mix is an estimate."
+   "note": "The full division uses two of this template. The 56th became a regiment of this division in 2021. It was a separate brigade in 2020, with BMD, BMP and BTR vehicles. Its battalion mix is an estimate."
+  },
+  {
+   "id": "7th-guards-mountain-air-assault-division-56th-guards-regiment-2020",
+   "type": "Mountain air assault",
+   "era": 2020,
+   "name": "7th Guards Mountain Air Assault Division: 56th Guards Regiment",
+   "designation": "Mountain air assault division",
+   "role": "Mountain and air assault",
+   "status": "In service",
+   "targetWidth": 53,
+   "columns": [
+    {
+     "label": "Airborne battalion 1",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Airborne battalion 2",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Parachute battalion",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. The 56th became a regiment of this division in 2021. It was a separate brigade in 2020, with BMD, BMP and BTR vehicles. Its battalion mix is an estimate."
+  },
+  {
+   "id": "7th-guards-mountain-air-assault-division-division-troops-2020",
+   "type": "Mountain air assault",
+   "era": 2020,
+   "name": "7th Guards Mountain Air Assault Division: Division troops",
+   "designation": "Mountain air assault division",
+   "role": "Mountain and air assault",
+   "status": "In service",
+   "targetWidth": 32,
+   "columns": [
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. The 56th became a regiment of this division in 2021. It was a separate brigade in 2020, with BMD, BMP and BTR vehicles. Its battalion mix is an estimate."
   },
   {
    "id": "34th-separate-mountain-motor-rifle-brigade-2020",
@@ -717,20 +1341,25 @@ Archive.addNation({
    "designation": "Mountain brigade in the Caucasus",
    "role": "Mountain warfare",
    "status": "In service",
-   "targetWidth": 18,
+   "targetWidth": 44,
    "columns": [
     {
-     "label": "Mountain Battalions",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "Mountain Battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mountain Battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
      "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -744,56 +1373,96 @@ Archive.addNation({
    "designation": "Northern Fleet marines",
    "role": "Amphibious assault",
    "status": "In service",
-   "targetWidth": 29,
+   "targetWidth": 73,
    "columns": [
     {
-     "label": "Naval Infantry Battalions",
-     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "label": "Naval Infantry Battalion 1",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
-     "label": "Armoured Battalion",
-     "battalions": ["armor_Bat"]
+     "label": "Naval Infantry Battalion 2",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Armoured Battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Special_naval_assault_team_Comp"],
-   "note": "Called a brigade or a regiment at different times. The structure is a typical one."
+   "note": "Called a brigade or a regiment at different times. The structure is a typical one. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
-   "id": "18th-machine-gun-artillery-division-2020",
+   "id": "18th-machine-gun-artillery-division-46th-and-49th-machine-gun-artillery-regiments-2020",
    "type": "Coastal defence",
    "era": 2020,
-   "name": "18th Machine Gun Artillery Division",
+   "name": "18th Machine Gun Artillery Division: 46th and 49th Machine Gun Artillery Regiments",
    "designation": "Kuril Islands garrison",
    "role": "Fixed island defence",
    "status": "In service",
-   "targetWidth": 36,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "46th Machine Gun Artillery Regiment",
+     "label": "Infantry battalion 1",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "49th Machine Gun Artillery Regiment",
+     "label": "Infantry battalion 2",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "label": "Infantry battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "The last Russian machine-gun artillery division. Its internal strength is an estimate."
+   "note": "The full division uses two of this template. The last Russian machine-gun artillery division. Its internal strength is an estimate."
+  },
+  {
+   "id": "18th-machine-gun-artillery-division-division-troops-2020",
+   "type": "Coastal defence",
+   "era": 2020,
+   "name": "18th Machine Gun Artillery Division: Division troops",
+   "designation": "Kuril Islands garrison",
+   "role": "Fixed island defence",
+   "status": "In service",
+   "targetWidth": 46,
+   "columns": [
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "One of the templates that make up the full division. The last Russian machine-gun artillery division. Its internal strength is an estimate."
   },
   {
    "id": "45th-guards-spetsnaz-unit-2020",
@@ -803,11 +1472,15 @@ Archive.addNation({
    "designation": "Airborne Forces special purpose unit",
    "role": "Special reconnaissance",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Special Purpose Battalions",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Purpose Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Purpose Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -821,10 +1494,18 @@ Archive.addNation({
    "designation": "Military intelligence special purpose brigade",
    "role": "Deep reconnaissance and raids",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Special Purpose Detachments",
+     "label": "Special Purpose Detachment 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Purpose Detachment 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Purpose Detachment 3",
      "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
@@ -839,11 +1520,23 @@ Archive.addNation({
    "designation": "Heavy artillery brigade",
    "role": "Fortification breaking",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 52,
    "columns": [
     {
-     "label": "Heavy Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Heavy Artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Heavy Artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Heavy Artillery 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Heavy Artillery 4",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
@@ -857,217 +1550,451 @@ Archive.addNation({
    "designation": "Airmobile battalion of a new type",
    "role": "Independent raids by helicopter",
    "status": "Experimental",
-   "targetWidth": 23,
+   "targetWidth": 49,
    "columns": [
     {
      "label": "Airmobile Battalion",
-     "battalions": ["L_Air_assault_Bat"]
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
+     "regimental": ["air_assault_arty_battery"]
     },
     {
-     "label": "Air Assault Battalions",
-     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"]
+     "label": "Air Assault Battalion 1",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
     },
     {
-     "label": "Transport Helicopters",
-     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+     "label": "Air Assault Battalion 2",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Transport helicopters (2)",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
     },
     {
      "label": "Attack Helicopters",
-     "battalions": ["attack_helo_bat"]
-    },
-    {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Tested from late 2017 and used in Vostok 2018 and Tsentr 2019. The trial battalion gave up its armoured vehicles and moved by helicopter. The size of the helicopter group is an estimate."
+   "note": "Tested from late 2017 and used in Vostok 2018 and Tsentr 2019. The trial battalion gave up its armoured vehicles and moved by helicopter. The size of the helicopter group is an estimate. Transport helicopters share one column, with 5 of 6 companies shown. All five columns hold combat battalions, so the artillery sits in regiment support."
   },
   {
-   "id": "4th-guards-kantemirovskaya-tank-division-2030",
+   "id": "4th-guards-kantemirovskaya-tank-division-12th-and-13th-guards-tank-regiments-2030",
    "type": "Armoured",
    "era": 2030,
-   "name": "4th Guards Kantemirovskaya Tank Division",
+   "name": "4th Guards Kantemirovskaya Tank Division: 12th and 13th Guards Tank Regiments",
    "designation": "1st Guards Tank Army",
    "role": "Armoured breakthrough",
    "status": "Projected",
-   "targetWidth": 70,
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "12th Guards Tank Regiment",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp", "drone_tactical_company"]
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "13th Guards Tank Regiment",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp", "drone_tactical_company"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["drone_tactical_company"]
     },
     {
-     "label": "423rd Guards Motor Rifle Regiment",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "drone_tactical_company"]
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "275th SP Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Motor rifle battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "538th Anti-Aircraft Regiment",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Arm_HQ_Comp"],
-   "note": "Two tank regiments and one motor rifle regiment, with drones added at regiment level."
+   "note": "The full division uses two of this template. Two tank regiments and one motor rifle regiment, with drones added at regiment level."
   },
   {
-   "id": "106th-guards-airborne-division-2030",
+   "id": "4th-guards-kantemirovskaya-tank-division-423rd-guards-motor-rifle-regiment-2030",
+   "type": "Armoured",
+   "era": 2030,
+   "name": "4th Guards Kantemirovskaya Tank Division: 423rd Guards Motor Rifle Regiment",
+   "designation": "1st Guards Tank Army",
+   "role": "Armoured breakthrough",
+   "status": "Projected",
+   "targetWidth": 72,
+   "columns": [
+    {
+     "label": "Motor rifle battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Motor rifle battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["drone_tactical_company"]
+    },
+    {
+     "label": "Motor rifle battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Arm_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Two tank regiments and one motor rifle regiment, with drones added at regiment level."
+  },
+  {
+   "id": "4th-guards-kantemirovskaya-tank-division-division-troops-2030",
+   "type": "Armoured",
+   "era": 2030,
+   "name": "4th Guards Kantemirovskaya Tank Division: Division troops",
+   "designation": "1st Guards Tank Army",
+   "role": "Armoured breakthrough",
+   "status": "Projected",
+   "targetWidth": 49,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Two tank regiments and one motor rifle regiment, with drones added at regiment level."
+  },
+  {
+   "id": "106th-guards-airborne-division-51st-119th-and-137th-guards-regiments-2030",
    "type": "Airborne",
    "era": 2030,
-   "name": "106th Guards Airborne Division",
+   "name": "106th Guards Airborne Division: 51st, 119th and 137th Guards Regiments",
    "designation": "Parachute division at Tula",
    "role": "Elite assault infantry",
    "status": "Projected",
-   "targetWidth": 52,
+   "targetWidth": 54,
    "columns": [
     {
-     "label": "51st Guards Regiment",
+     "label": "Airborne battalion 1",
      "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "119th Guards Regiment",
+     "label": "Airborne battalion 2",
      "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "137th Guards Regiment",
-     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
-     "regimental": ["SP_AA_Battery"]
+     "label": "Airborne battalion 3",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"]
     },
     {
-     "label": "1182nd Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
-    },
-    {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "A third parachute regiment was restored in 2023."
+   "note": "The full division uses three of this template. A third parachute regiment was restored in 2023."
   },
   {
-   "id": "150th-motor-rifle-division-2030",
+   "id": "106th-guards-airborne-division-division-troops-2030",
+   "type": "Airborne",
+   "era": 2030,
+   "name": "106th Guards Airborne Division: Division troops",
+   "designation": "Parachute division at Tula",
+   "role": "Elite assault infantry",
+   "status": "Projected",
+   "targetWidth": 36,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. A third parachute regiment was restored in 2023."
+  },
+  {
+   "id": "150th-motor-rifle-division-102nd-and-103rd-motor-rifle-regiments-2030",
    "type": "Motor rifle",
    "era": 2030,
-   "name": "150th Motor Rifle Division",
+   "name": "150th Motor Rifle Division: 102nd and 103rd Motor Rifle Regiments",
    "designation": "Idritsko-Berlinskaya division, 8th Guards Combined Arms Army",
    "role": "Positional assault",
    "status": "Projected",
-   "targetWidth": 91,
+   "targetWidth": 73,
    "columns": [
     {
-     "label": "102nd Motor Rifle Regiment",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "drone_tactical_company"]
+     "label": "Motor rifle battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "103rd Motor Rifle Regiment",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "drone_tactical_company"]
+     "label": "Motor rifle battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["drone_tactical_company"]
     },
     {
-     "label": "68th Guards Tank Regiment",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp", "drone_tactical_company"]
+     "label": "Motor rifle battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "163rd Guards Tank Regiment",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp", "drone_tactical_company"]
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "381st Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Arm_HQ_Comp", "Sniper_company"],
-   "note": "Projects the existing two-plus-two regiment structure forward, adding the drone companies now common in Russian ground units."
+   "note": "The full division uses two of this template. Projects the existing two-plus-two regiment structure forward, adding the drone companies now common in Russian ground units."
   },
   {
-   "id": "76th-guards-air-assault-division-2030",
+   "id": "150th-motor-rifle-division-68th-and-163rd-guards-tank-regiments-2030",
+   "type": "Motor rifle",
+   "era": 2030,
+   "name": "150th Motor Rifle Division: 68th and 163rd Guards Tank Regiments",
+   "designation": "Idritsko-Berlinskaya division, 8th Guards Combined Arms Army",
+   "role": "Positional assault",
+   "status": "Projected",
+   "targetWidth": 69,
+   "columns": [
+    {
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["drone_tactical_company"]
+    },
+    {
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Motor rifle battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Arm_HQ_Comp", "Sniper_company"],
+   "note": "The full division uses two of this template. Projects the existing two-plus-two regiment structure forward, adding the drone companies now common in Russian ground units."
+  },
+  {
+   "id": "150th-motor-rifle-division-division-troops-2030",
+   "type": "Motor rifle",
+   "era": 2030,
+   "name": "150th Motor Rifle Division: Division troops",
+   "designation": "Idritsko-Berlinskaya division, 8th Guards Combined Arms Army",
+   "role": "Positional assault",
+   "status": "Projected",
+   "targetWidth": 61,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Projects the existing two-plus-two regiment structure forward, adding the drone companies now common in Russian ground units."
+  },
+  {
+   "id": "76th-guards-air-assault-division-104th-234th-and-237th-guards-regiments-2030",
    "type": "Air assault",
    "era": 2030,
-   "name": "76th Guards Air Assault Division",
+   "name": "76th Guards Air Assault Division: 104th, 234th and 237th Guards Regiments",
    "designation": "Air assault division, Pskov",
    "role": "Elite assault infantry",
    "status": "Projected",
-   "targetWidth": 55,
+   "targetWidth": 54,
    "columns": [
     {
-     "label": "104th Guards Regiment",
+     "label": "Airborne battalion 1",
      "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "234th Guards Regiment",
-     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
-     "regimental": ["SP_AA_Battery"]
+     "label": "Airborne battalion 2",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"]
     },
     {
-     "label": "237th Guards Regiment",
-     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
-     "regimental": ["SP_AA_Battery"]
+     "label": "Airborne battalion 3",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"]
     },
     {
-     "label": "1140th Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "The full division uses three of this template. Three-regiment structure with a tank battalion attached. Assumes no further reorganisation of the Airborne Forces."
+  },
+  {
+   "id": "76th-guards-air-assault-division-division-troops-2030",
+   "type": "Air assault",
+   "era": 2030,
+   "name": "76th Guards Air Assault Division: Division troops",
+   "designation": "Air assault division, Pskov",
+   "role": "Elite assault infantry",
+   "status": "Projected",
+   "targetWidth": 43,
+   "columns": [
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Air Defence and Tanks",
-     "battalions": ["armor_Bat"]
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "Three-regiment structure with a tank battalion attached. Assumes no further reorganisation of the Airborne Forces."
+   "note": "One of the templates that make up the full division. Three-regiment structure with a tank battalion attached. Assumes no further reorganisation of the Airborne Forces."
   },
   {
-   "id": "7th-guards-mountain-air-assault-division-2030",
+   "id": "7th-guards-mountain-air-assault-division-108th-and-247th-guards-regiments-2030",
    "type": "Mountain air assault",
    "era": 2030,
-   "name": "7th Guards Mountain Air Assault Division",
+   "name": "7th Guards Mountain Air Assault Division: 108th and 247th Guards Regiments",
    "designation": "Mountain air assault division",
    "role": "Mountain and air assault",
    "status": "Projected",
-   "targetWidth": 50,
+   "targetWidth": 53,
    "columns": [
     {
-     "label": "108th Guards Regiment",
+     "label": "Airborne battalion 1",
      "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "247th Guards Regiment",
+     "label": "Airborne battalion 2",
      "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "56th Guards Regiment",
-     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
-     "regimental": ["SP_AA_Battery"]
+     "label": "Airborne battalion 3",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"]
     },
     {
-     "label": "1141st Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "Arty_Bat"]
-    },
-    {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "The 56th became a regiment of this division in 2021. It was a separate brigade in 2020, with BMD, BMP and BTR vehicles. Its battalion mix is an estimate."
+   "note": "The full division uses two of this template. The 56th became a regiment of this division in 2021. It was a separate brigade in 2020, with BMD, BMP and BTR vehicles. Its battalion mix is an estimate."
+  },
+  {
+   "id": "7th-guards-mountain-air-assault-division-56th-guards-regiment-2030",
+   "type": "Mountain air assault",
+   "era": 2030,
+   "name": "7th Guards Mountain Air Assault Division: 56th Guards Regiment",
+   "designation": "Mountain air assault division",
+   "role": "Mountain and air assault",
+   "status": "Projected",
+   "targetWidth": 53,
+   "columns": [
+    {
+     "label": "Airborne battalion 1",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Airborne battalion 2",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Parachute battalion",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. The 56th became a regiment of this division in 2021. It was a separate brigade in 2020, with BMD, BMP and BTR vehicles. Its battalion mix is an estimate."
+  },
+  {
+   "id": "7th-guards-mountain-air-assault-division-division-troops-2030",
+   "type": "Mountain air assault",
+   "era": 2030,
+   "name": "7th Guards Mountain Air Assault Division: Division troops",
+   "designation": "Mountain air assault division",
+   "role": "Mountain and air assault",
+   "status": "Projected",
+   "targetWidth": 32,
+   "columns": [
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. The 56th became a regiment of this division in 2021. It was a separate brigade in 2020, with BMD, BMP and BTR vehicles. Its battalion mix is an estimate."
   },
   {
    "id": "34th-separate-mountain-motor-rifle-brigade-2030",
@@ -1077,88 +2004,158 @@ Archive.addNation({
    "designation": "Mountain brigade in the Caucasus",
    "role": "Mountain warfare",
    "status": "Projected",
-   "targetWidth": 18,
+   "targetWidth": 44,
    "columns": [
     {
-     "label": "Mountain Battalions",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "Mountain Battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mountain Battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
      "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
    "note": "Mountain motor rifle brigade formed in 2006, carried in MT-LB tracked vehicles."
   },
   {
-   "id": "55th-naval-infantry-division-2030",
+   "id": "55th-naval-infantry-division-1st-and-2nd-naval-infantry-regiments-2030",
    "type": "Naval infantry",
    "era": 2030,
-   "name": "55th Naval Infantry Division",
+   "name": "55th Naval Infantry Division: 1st and 2nd Naval Infantry Regiments",
    "designation": "Pacific Fleet marines, division from December 2025",
    "role": "Assault infantry",
    "status": "Projected",
-   "targetWidth": 50,
+   "targetWidth": 55,
    "columns": [
     {
-     "label": "1st Naval Infantry Regiment",
+     "label": "Marine battalion 1",
      "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
-     "label": "2nd Naval Infantry Regiment",
+     "label": "Marine battalion 2",
      "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
-     "regimental": ["Arm_Recce_Comp"]
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "label": "Marine battalion 3",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Special_naval_assault_team_Comp"],
+   "note": "The full division uses two of this template. Expanded from the 155th Brigade. Its exact regiments are not public, so this layout is an estimate."
+  },
+  {
+   "id": "55th-naval-infantry-division-division-troops-2030",
+   "type": "Naval infantry",
+   "era": 2030,
+   "name": "55th Naval Infantry Division: Division troops",
+   "designation": "Pacific Fleet marines, division from December 2025",
+   "role": "Assault infantry",
+   "status": "Projected",
+   "targetWidth": 62,
+   "columns": [
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Special_naval_assault_team_Comp"],
-   "note": "Expanded from the 155th Brigade. Its exact regiments are not public, so this layout is an estimate."
+   "note": "One of the templates that make up the full division. Expanded from the 155th Brigade. Its exact regiments are not public, so this layout is an estimate."
   },
   {
-   "id": "18th-machine-gun-artillery-division-2030",
+   "id": "18th-machine-gun-artillery-division-46th-and-49th-machine-gun-artillery-regiments-2030",
    "type": "Coastal defence",
    "era": 2030,
-   "name": "18th Machine Gun Artillery Division",
+   "name": "18th Machine Gun Artillery Division: 46th and 49th Machine Gun Artillery Regiments",
    "designation": "Kuril Islands garrison",
    "role": "Fixed island defence",
    "status": "Projected",
-   "targetWidth": 36,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "46th Machine Gun Artillery Regiment",
+     "label": "Infantry battalion 1",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "49th Machine Gun Artillery Regiment",
+     "label": "Infantry battalion 2",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "label": "Infantry battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "The last Russian machine-gun artillery division. Its internal strength is an estimate."
+   "note": "The full division uses two of this template. The last Russian machine-gun artillery division. Its internal strength is an estimate."
+  },
+  {
+   "id": "18th-machine-gun-artillery-division-division-troops-2030",
+   "type": "Coastal defence",
+   "era": 2030,
+   "name": "18th Machine Gun Artillery Division: Division troops",
+   "designation": "Kuril Islands garrison",
+   "role": "Fixed island defence",
+   "status": "Projected",
+   "targetWidth": 46,
+   "columns": [
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "One of the templates that make up the full division. The last Russian machine-gun artillery division. Its internal strength is an estimate."
   },
   {
    "id": "45th-guards-spetsnaz-unit-2030",
@@ -1168,11 +2165,15 @@ Archive.addNation({
    "designation": "Airborne Forces special purpose unit",
    "role": "Special reconnaissance",
    "status": "Projected",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Special Purpose Battalions",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Purpose Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Purpose Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -1186,10 +2187,18 @@ Archive.addNation({
    "designation": "Military intelligence special purpose brigade",
    "role": "Deep reconnaissance and raids",
    "status": "Projected",
-   "targetWidth": 20,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Special Purpose Detachments",
+     "label": "Special Purpose Detachment 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Purpose Detachment 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Purpose Detachment 3",
      "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
@@ -1204,11 +2213,23 @@ Archive.addNation({
    "designation": "Heavy artillery brigade",
    "role": "Fortification breaking",
    "status": "Projected",
-   "targetWidth": 20,
+   "targetWidth": 52,
    "columns": [
     {
-     "label": "Heavy Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Heavy Artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Heavy Artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Heavy Artillery 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Heavy Artillery 4",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
@@ -1222,10 +2243,18 @@ Archive.addNation({
    "designation": "Mobilised rear-area troops",
    "role": "Rear area and line holding",
    "status": "Projected",
-   "targetWidth": 12,
+   "targetWidth": 30,
    "columns": [
     {
-     "label": "Rifle Battalions",
+     "label": "Rifle Battalion 1",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Rifle Battalion 2",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Rifle Battalion 3",
      "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
     }
    ],

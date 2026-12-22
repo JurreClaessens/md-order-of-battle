@@ -5,41 +5,72 @@ Archive.addNation({
  "summary": "Parallel regular army and Revolutionary Guard forces using a mix of pre-1979 Western, Soviet-pattern and domestic equipment.",
  "divisions": [
   {
-   "id": "92nd-armoured-division-2000",
+   "id": "92nd-armoured-division-armoured-brigade-2000",
    "type": "Armoured",
    "era": 2000,
-   "name": "92nd Armoured Division",
+   "name": "92nd Armoured Division: Armoured Brigade",
    "designation": "Islamic Republic of Iran Army, Ahvaz",
    "role": "Armoured defence",
    "status": "In service",
    "targetWidth": 66,
    "columns": [
     {
-     "label": "Armoured Brigade 1",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Armoured Brigade 2",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Mechanised Brigade",
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "The full division uses two of this template. Khuzestan armoured division. Battalion totals are estimates from open sources."
+  },
+  {
+   "id": "92nd-armoured-division-mechanised-brigade-2000",
+   "type": "Armoured",
+   "era": 2000,
+   "name": "92nd Armoured Division: Mechanised Brigade",
+   "designation": "Islamic Republic of Iran Army, Ahvaz",
+   "role": "Armoured defence",
+   "status": "In service",
+   "targetWidth": 51,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
      "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Artillery Group",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "Arty_Bat", "Arty_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Khuzestan armoured division. Battalion totals are estimates from open sources."
+   "note": "One of the templates that make up the full division. The division has one more towed artillery battalion, which you can add to one of its templates as an extra column. Khuzestan armoured division. Battalion totals are estimates from open sources."
   },
   {
    "id": "55th-airborne-brigade-2000",
@@ -49,12 +80,27 @@ Archive.addNation({
    "designation": "Shiraz",
    "role": "Rapid reaction",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Airborne Battalions",
-     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
-     "regimental": ["Weapons_company", "Arty_Battery"]
+     "label": "Airborne Battalion 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Airborne Battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Airborne Battalion 3",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Airborne Battalion 4",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company"],
@@ -68,114 +114,196 @@ Archive.addNation({
    "designation": "NOHED brigade",
    "role": "Special operations",
    "status": "In service",
-   "targetWidth": 25,
+   "targetWidth": 65,
    "columns": [
     {
-     "label": "Special Forces Battalions",
-     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
+     "label": "Special Forces Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Battalion 3",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Battalion 4",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
    "note": "The Army’s main special forces unit."
   },
   {
-   "id": "84th-khorramabad-division-2000",
+   "id": "84th-khorramabad-division-1st-and-2nd-brigades-2000",
    "type": "Mechanised infantry",
    "era": 2000,
-   "name": "84th Khorramabad Division",
+   "name": "84th Khorramabad Division: 1st and 2nd Brigades",
    "designation": "Army mechanised division",
    "role": "Western border defence",
    "status": "In service",
-   "targetWidth": 53,
+   "targetWidth": 63,
    "columns": [
     {
-     "label": "1st Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "2nd Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Divisions were partly split into independent brigades after 2011."
+   "note": "The full division uses two of this template. Divisions were partly split into independent brigades after 2011."
   },
   {
-   "id": "21st-hamzeh-division-2000",
+   "id": "84th-khorramabad-division-division-troops-2000",
+   "type": "Mechanised infantry",
+   "era": 2000,
+   "name": "84th Khorramabad Division: Division troops",
+   "designation": "Army mechanised division",
+   "role": "Western border defence",
+   "status": "In service",
+   "targetWidth": 27,
+   "columns": [
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Divisions were partly split into independent brigades after 2011."
+  },
+  {
+   "id": "21st-hamzeh-division-1st-2nd-and-3rd-brigades-2000",
    "type": "Infantry",
    "era": 2000,
-   "name": "21st Hamzeh Division",
+   "name": "21st Hamzeh Division: 1st, 2nd and 3rd Brigades",
    "designation": "Army infantry division at Tabriz",
    "role": "Border defence",
    "status": "In service",
-   "targetWidth": 47,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "1st Brigade",
+     "label": "Infantry battalion 1",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "2nd Brigade",
+     "label": "Infantry battalion 2",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "3rd Brigade",
+     "label": "Infantry battalion 3",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
-    },
-    {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "Foot infantry with towed guns. Battalion totals are an estimate."
+   "note": "The full division uses three of this template. Foot infantry with towed guns. Battalion totals are an estimate."
   },
   {
-   "id": "23rd-takavar-division-2000",
+   "id": "21st-hamzeh-division-division-troops-2000",
+   "type": "Infantry",
+   "era": 2000,
+   "name": "21st Hamzeh Division: Division troops",
+   "designation": "Army infantry division at Tabriz",
+   "role": "Border defence",
+   "status": "In service",
+   "targetWidth": 25,
+   "columns": [
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Foot infantry with towed guns. Battalion totals are an estimate."
+  },
+  {
+   "id": "23rd-takavar-division-commando-brigade-2000",
    "type": "Commando",
    "era": 2000,
-   "name": "23rd Takavar Division",
+   "name": "23rd Takavar Division: Commando Brigade",
    "designation": "Army commando division",
    "role": "Mobile assault infantry",
    "status": "In service",
-   "targetWidth": 38,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Commando Brigade 1",
+     "label": "Commando battalion 1",
      "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
-     "label": "Commando Brigade 2",
+     "label": "Commando battalion 2",
      "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
-     "label": "Commando Brigade 3",
+     "label": "Commando battalion 3",
      "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "Takavar light commandos."
+   "note": "The full division uses two of this template. Takavar light commandos."
+  },
+  {
+   "id": "23rd-takavar-division-commando-brigade-3-2000",
+   "type": "Commando",
+   "era": 2000,
+   "name": "23rd Takavar Division: Commando Brigade 3",
+   "designation": "Army commando division",
+   "role": "Mobile assault infantry",
+   "status": "In service",
+   "targetWidth": 32,
+   "columns": [
+    {
+     "label": "Commando battalion 1",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando battalion 2",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando battalion 3",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "One of the templates that make up the full division. Takavar light commandos."
   },
   {
    "id": "navy-marine-brigade-2000",
@@ -185,12 +313,20 @@ Archive.addNation({
    "designation": "Artesh naval infantry",
    "role": "Coastal defence",
    "status": "In service",
-   "targetWidth": 14,
+   "targetWidth": 32,
    "columns": [
     {
-     "label": "Marine Battalions",
+     "label": "Marine Battalion 1",
      "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
      "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Marine Battalion 2",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
+    },
+    {
+     "label": "Marine Battalion 3",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
@@ -204,16 +340,28 @@ Archive.addNation({
    "designation": "Guard ground forces armour",
    "role": "Armoured counter-attack",
    "status": "In service",
-   "targetWidth": 26,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Tank Battalions",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
      "label": "Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -227,11 +375,15 @@ Archive.addNation({
    "designation": "Guard special unit formed around 2000",
    "role": "Raids and counter-insurgency",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Special Battalions",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -245,11 +397,27 @@ Archive.addNation({
    "designation": "Basij combat battalions",
    "role": "Local defence",
    "status": "In service",
-   "targetWidth": 19,
+   "targetWidth": 49,
    "columns": [
     {
-     "label": "Basij Battalions",
-     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat"]
+     "label": "Basij Battalion 1",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 2",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 3",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 4",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 5",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
     }
    ],
    "support": ["logistics_company", "communications_company", "medical_company"],
@@ -263,60 +431,99 @@ Archive.addNation({
    "designation": "Independent artillery group",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 55,
    "columns": [
     {
-     "label": "Towed Artillery",
+     "label": "Towed Artillery 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed Artillery 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed Artillery 3",
      "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
      "label": "Self-Propelled Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
      "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat"]
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
    "note": "Groups such as the 11th, 22nd and 55th. Layout is generic."
   },
   {
-   "id": "16th-armoured-division-2010",
+   "id": "16th-armoured-division-armoured-brigade-2010",
    "type": "Armoured",
    "era": 2010,
-   "name": "16th Armoured Division",
+   "name": "16th Armoured Division: Armoured Brigade",
    "designation": "Qazvin",
    "role": "Armoured reserve",
    "status": "In service",
    "targetWidth": 66,
    "columns": [
     {
-     "label": "Armoured Brigade 1",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Armoured Brigade 2",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Mechanised Brigade",
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "The full division uses two of this template. Shown before the army broke its divisions into independent brigades in the early 2010s."
+  },
+  {
+   "id": "16th-armoured-division-mechanised-brigade-2010",
+   "type": "Armoured",
+   "era": 2010,
+   "name": "16th Armoured Division: Mechanised Brigade",
+   "designation": "Qazvin",
+   "role": "Armoured reserve",
+   "status": "In service",
+   "targetWidth": 51,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
      "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Artillery Group",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "Arty_Bat", "Arty_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Shown before the army broke its divisions into independent brigades in the early 2010s."
+   "note": "One of the templates that make up the full division. The division has one more towed artillery battalion, which you can add to one of its templates as an extra column. Shown before the army broke its divisions into independent brigades in the early 2010s."
   },
   {
    "id": "55th-airborne-brigade-2010",
@@ -326,49 +533,93 @@ Archive.addNation({
    "designation": "Parachute brigade at Shiraz",
    "role": "Rapid reaction",
    "status": "In service",
-   "targetWidth": 16,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "Airborne Battalions",
-     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
-     "regimental": ["Weapons_company", "Arty_Battery"]
+     "label": "Airborne Battalion 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Airborne Battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Airborne Battalion 3",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Airborne Battalion 4",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company"],
    "note": "The Army’s parachute brigade."
   },
   {
-   "id": "27th-mohammad-rasulullah-division-2010",
+   "id": "27th-mohammad-rasulullah-division-guard-infantry-brigade-2010",
    "type": "Revolutionary Guard infantry",
    "era": 2010,
-   "name": "27th Mohammad Rasulullah Division",
+   "name": "27th Mohammad Rasulullah Division: Guard Infantry Brigade",
    "designation": "Revolutionary Guard Ground Forces, Tehran",
    "role": "Territorial defence",
    "status": "In service",
-   "targetWidth": 47,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Guard Infantry Brigade 1",
+     "label": "Motorised battalion 1",
      "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_Recce_Comp"]
     },
     {
-     "label": "Guard Infantry Brigade 2",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
-     "regimental": ["Mot_Recce_Comp"]
+     "label": "Motorised battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
     },
     {
-     "label": "Basij Battalions",
-     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat"],
-     "regimental": ["Arty_Battery"]
+     "label": "Motorised battalion 3",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company"],
-   "note": "Merged with the Tehran provincial Basij in the 2008 restructuring. Basij units map to militia battalions."
+   "note": "The full division uses two of this template. Merged with the Tehran provincial Basij in the 2008 restructuring. Basij units map to militia battalions."
+  },
+  {
+   "id": "27th-mohammad-rasulullah-division-basij-battalions-2010",
+   "type": "Revolutionary Guard infantry",
+   "era": 2010,
+   "name": "27th Mohammad Rasulullah Division: Basij Battalions",
+   "designation": "Revolutionary Guard Ground Forces, Tehran",
+   "role": "Territorial defence",
+   "status": "In service",
+   "targetWidth": 41,
+   "columns": [
+    {
+     "label": "Basij Battalion 1",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Basij Battalion 2",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 3",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 4",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company"],
+   "note": "One of the templates that make up the full division. Merged with the Tehran provincial Basij in the 2008 restructuring. Basij units map to militia battalions."
   },
   {
    "id": "65th-airborne-special-forces-brigade-2010",
@@ -378,114 +629,196 @@ Archive.addNation({
    "designation": "NOHED brigade",
    "role": "Special operations",
    "status": "In service",
-   "targetWidth": 25,
+   "targetWidth": 65,
    "columns": [
     {
-     "label": "Special Forces Battalions",
-     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
+     "label": "Special Forces Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Battalion 3",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Battalion 4",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
    "note": "The Army’s main special forces unit."
   },
   {
-   "id": "84th-khorramabad-division-2010",
+   "id": "84th-khorramabad-division-1st-and-2nd-brigades-2010",
    "type": "Mechanised infantry",
    "era": 2010,
-   "name": "84th Khorramabad Division",
+   "name": "84th Khorramabad Division: 1st and 2nd Brigades",
    "designation": "Army mechanised division",
    "role": "Western border defence",
    "status": "In service",
-   "targetWidth": 53,
+   "targetWidth": 63,
    "columns": [
     {
-     "label": "1st Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "2nd Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Divisions were partly split into independent brigades after 2011."
+   "note": "The full division uses two of this template. Divisions were partly split into independent brigades after 2011."
   },
   {
-   "id": "21st-hamzeh-division-2010",
+   "id": "84th-khorramabad-division-division-troops-2010",
+   "type": "Mechanised infantry",
+   "era": 2010,
+   "name": "84th Khorramabad Division: Division troops",
+   "designation": "Army mechanised division",
+   "role": "Western border defence",
+   "status": "In service",
+   "targetWidth": 27,
+   "columns": [
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Divisions were partly split into independent brigades after 2011."
+  },
+  {
+   "id": "21st-hamzeh-division-1st-2nd-and-3rd-brigades-2010",
    "type": "Infantry",
    "era": 2010,
-   "name": "21st Hamzeh Division",
+   "name": "21st Hamzeh Division: 1st, 2nd and 3rd Brigades",
    "designation": "Army infantry division at Tabriz",
    "role": "Border defence",
    "status": "In service",
-   "targetWidth": 47,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "1st Brigade",
+     "label": "Infantry battalion 1",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "2nd Brigade",
+     "label": "Infantry battalion 2",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "3rd Brigade",
+     "label": "Infantry battalion 3",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
-    },
-    {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "Foot infantry with towed guns. Battalion totals are an estimate."
+   "note": "The full division uses three of this template. Foot infantry with towed guns. Battalion totals are an estimate."
   },
   {
-   "id": "23rd-takavar-division-2010",
+   "id": "21st-hamzeh-division-division-troops-2010",
+   "type": "Infantry",
+   "era": 2010,
+   "name": "21st Hamzeh Division: Division troops",
+   "designation": "Army infantry division at Tabriz",
+   "role": "Border defence",
+   "status": "In service",
+   "targetWidth": 25,
+   "columns": [
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Foot infantry with towed guns. Battalion totals are an estimate."
+  },
+  {
+   "id": "23rd-takavar-division-commando-brigade-2010",
    "type": "Commando",
    "era": 2010,
-   "name": "23rd Takavar Division",
+   "name": "23rd Takavar Division: Commando Brigade",
    "designation": "Army commando division",
    "role": "Mobile assault infantry",
    "status": "In service",
-   "targetWidth": 38,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Commando Brigade 1",
+     "label": "Commando battalion 1",
      "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
-     "label": "Commando Brigade 2",
+     "label": "Commando battalion 2",
      "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
-     "label": "Commando Brigade 3",
+     "label": "Commando battalion 3",
      "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "Takavar light commandos."
+   "note": "The full division uses two of this template. Takavar light commandos."
+  },
+  {
+   "id": "23rd-takavar-division-commando-brigade-3-2010",
+   "type": "Commando",
+   "era": 2010,
+   "name": "23rd Takavar Division: Commando Brigade 3",
+   "designation": "Army commando division",
+   "role": "Mobile assault infantry",
+   "status": "In service",
+   "targetWidth": 32,
+   "columns": [
+    {
+     "label": "Commando battalion 1",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando battalion 2",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando battalion 3",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "One of the templates that make up the full division. Takavar light commandos."
   },
   {
    "id": "navy-marine-brigade-2010",
@@ -495,12 +828,20 @@ Archive.addNation({
    "designation": "Artesh naval infantry",
    "role": "Coastal defence",
    "status": "In service",
-   "targetWidth": 14,
+   "targetWidth": 32,
    "columns": [
     {
-     "label": "Marine Battalions",
+     "label": "Marine Battalion 1",
      "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
      "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Marine Battalion 2",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
+    },
+    {
+     "label": "Marine Battalion 3",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
@@ -514,16 +855,28 @@ Archive.addNation({
    "designation": "Guard ground forces armour",
    "role": "Armoured counter-attack",
    "status": "In service",
-   "targetWidth": 26,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Tank Battalions",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
      "label": "Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -537,11 +890,15 @@ Archive.addNation({
    "designation": "Guard special unit formed around 2000",
    "role": "Raids and counter-insurgency",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Special Battalions",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -555,11 +912,27 @@ Archive.addNation({
    "designation": "Basij combat battalions",
    "role": "Local defence",
    "status": "In service",
-   "targetWidth": 19,
+   "targetWidth": 49,
    "columns": [
     {
-     "label": "Basij Battalions",
-     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat"]
+     "label": "Basij Battalion 1",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 2",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 3",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 4",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 5",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
     }
    ],
    "support": ["logistics_company", "communications_company", "medical_company"],
@@ -573,55 +946,99 @@ Archive.addNation({
    "designation": "Independent artillery group",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 55,
    "columns": [
     {
-     "label": "Towed Artillery",
+     "label": "Towed Artillery 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed Artillery 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed Artillery 3",
      "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
      "label": "Self-Propelled Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
      "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat"]
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
    "note": "Groups such as the 11th, 22nd and 55th. Layout is generic."
   },
   {
-   "id": "81st-armoured-division-2020",
+   "id": "81st-armoured-division-armoured-brigade-2020",
    "type": "Armoured",
    "era": 2020,
-   "name": "81st Armoured Division",
+   "name": "81st Armoured Division: Armoured Brigade",
    "designation": "Kermanshah",
    "role": "Border armoured defence",
    "status": "In service",
-   "targetWidth": 48,
+   "targetWidth": 67,
    "columns": [
     {
-     "label": "Armoured Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Mechanised Brigade",
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "One of the templates that make up the full division. Division headquarters now controls largely independent brigades. Totals are estimates."
+  },
+  {
+   "id": "81st-armoured-division-mechanised-brigade-2020",
+   "type": "Armoured",
+   "era": 2020,
+   "name": "81st Armoured Division: Mechanised Brigade",
+   "designation": "Kermanshah",
+   "role": "Border armoured defence",
+   "status": "In service",
+   "targetWidth": 55,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
      "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Artillery Group",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "Arty_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "Division headquarters now controls largely independent brigades. Totals are estimates."
+   "note": "One of the templates that make up the full division. The division has one more towed artillery battalion, which you can add to one of its templates as an extra column. Division headquarters now controls largely independent brigades. Totals are estimates."
   },
   {
    "id": "55th-airborne-brigade-2020",
@@ -631,48 +1048,90 @@ Archive.addNation({
    "designation": "Parachute brigade at Shiraz",
    "role": "Rapid reaction",
    "status": "In service",
-   "targetWidth": 16,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "Airborne Battalions",
-     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
-     "regimental": ["Weapons_company", "Arty_Battery"]
+     "label": "Airborne Battalion 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Airborne Battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Airborne Battalion 3",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Airborne Battalion 4",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company"],
    "note": "The Army’s parachute brigade."
   },
   {
-   "id": "31st-ashura-division-2020",
+   "id": "31st-ashura-division-infantry-brigade-2020",
    "type": "Revolutionary Guard infantry",
    "era": 2020,
-   "name": "31st Ashura Division",
+   "name": "31st Ashura Division: Infantry Brigade",
    "designation": "Guard division at Tabriz",
    "role": "Territorial defence",
    "status": "In service",
-   "targetWidth": 51,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Infantry Brigade 1",
+     "label": "Motorised battalion 1",
      "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
-     "label": "Infantry Brigade 2",
+     "label": "Motorised battalion 2",
      "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
-     "label": "Mechanised Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"]
+     "label": "Motorised battalion 3",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "Turned into a provincial headquarters around 2008 but still able to form combat units."
+   "note": "The full division uses two of this template. The division has one more rocket artillery battalion, which you can add to one of its templates as an extra column. Turned into a provincial headquarters around 2008 but still able to form combat units."
+  },
+  {
+   "id": "31st-ashura-division-mechanised-brigade-2020",
+   "type": "Revolutionary Guard infantry",
+   "era": 2020,
+   "name": "31st Ashura Division: Mechanised Brigade",
+   "designation": "Guard division at Tabriz",
+   "role": "Territorial defence",
+   "status": "In service",
+   "targetWidth": 41,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "One of the templates that make up the full division. The division has one more rocket artillery battalion, which you can add to one of its templates as an extra column. Turned into a provincial headquarters around 2008 but still able to form combat units."
   },
   {
    "id": "65th-airborne-special-forces-brigade-2020",
@@ -682,119 +1141,197 @@ Archive.addNation({
    "designation": "NOHED, Tehran",
    "role": "Special operations",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 60,
    "columns": [
     {
-     "label": "Special Forces Battalions",
+     "label": "Special Forces Battalion 1",
      "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"],
      "regimental": ["L_Recce_Comp"]
     },
     {
+     "label": "Special Forces Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Battalion 3",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
      "label": "Airborne Battalion",
-     "battalions": ["L_Air_Inf_Bat"]
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "Sniper_company"],
    "note": "The army’s main special forces brigade. Personnel were reported in Syria in 2016."
   },
   {
-   "id": "84th-khorramabad-division-2020",
+   "id": "84th-khorramabad-division-1st-and-2nd-brigades-2020",
    "type": "Mechanised infantry",
    "era": 2020,
-   "name": "84th Khorramabad Division",
+   "name": "84th Khorramabad Division: 1st and 2nd Brigades",
    "designation": "Army mechanised division",
    "role": "Western border defence",
    "status": "In service",
-   "targetWidth": 53,
+   "targetWidth": 63,
    "columns": [
     {
-     "label": "1st Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "2nd Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Divisions were partly split into independent brigades after 2011."
+   "note": "The full division uses two of this template. Divisions were partly split into independent brigades after 2011."
   },
   {
-   "id": "21st-hamzeh-division-2020",
+   "id": "84th-khorramabad-division-division-troops-2020",
+   "type": "Mechanised infantry",
+   "era": 2020,
+   "name": "84th Khorramabad Division: Division troops",
+   "designation": "Army mechanised division",
+   "role": "Western border defence",
+   "status": "In service",
+   "targetWidth": 27,
+   "columns": [
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Divisions were partly split into independent brigades after 2011."
+  },
+  {
+   "id": "21st-hamzeh-division-1st-2nd-and-3rd-brigades-2020",
    "type": "Infantry",
    "era": 2020,
-   "name": "21st Hamzeh Division",
+   "name": "21st Hamzeh Division: 1st, 2nd and 3rd Brigades",
    "designation": "Army infantry division at Tabriz",
    "role": "Border defence",
    "status": "In service",
-   "targetWidth": 47,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "1st Brigade",
+     "label": "Infantry battalion 1",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "2nd Brigade",
+     "label": "Infantry battalion 2",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "3rd Brigade",
+     "label": "Infantry battalion 3",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
-    },
-    {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "Foot infantry with towed guns. Battalion totals are an estimate."
+   "note": "The full division uses three of this template. Foot infantry with towed guns. Battalion totals are an estimate."
   },
   {
-   "id": "23rd-takavar-division-2020",
+   "id": "21st-hamzeh-division-division-troops-2020",
+   "type": "Infantry",
+   "era": 2020,
+   "name": "21st Hamzeh Division: Division troops",
+   "designation": "Army infantry division at Tabriz",
+   "role": "Border defence",
+   "status": "In service",
+   "targetWidth": 25,
+   "columns": [
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Foot infantry with towed guns. Battalion totals are an estimate."
+  },
+  {
+   "id": "23rd-takavar-division-commando-brigade-2020",
    "type": "Commando",
    "era": 2020,
-   "name": "23rd Takavar Division",
+   "name": "23rd Takavar Division: Commando Brigade",
    "designation": "Army commando division",
    "role": "Mobile assault infantry",
    "status": "In service",
-   "targetWidth": 38,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Commando Brigade 1",
+     "label": "Commando battalion 1",
      "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
-     "label": "Commando Brigade 2",
+     "label": "Commando battalion 2",
      "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
-     "label": "Commando Brigade 3",
+     "label": "Commando battalion 3",
      "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "Takavar light commandos."
+   "note": "The full division uses two of this template. Takavar light commandos."
+  },
+  {
+   "id": "23rd-takavar-division-commando-brigade-3-2020",
+   "type": "Commando",
+   "era": 2020,
+   "name": "23rd Takavar Division: Commando Brigade 3",
+   "designation": "Army commando division",
+   "role": "Mobile assault infantry",
+   "status": "In service",
+   "targetWidth": 32,
+   "columns": [
+    {
+     "label": "Commando battalion 1",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando battalion 2",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando battalion 3",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "One of the templates that make up the full division. Takavar light commandos."
   },
   {
    "id": "29th-airmobile-brigade-2020",
@@ -804,12 +1341,20 @@ Archive.addNation({
    "designation": "Army brigade at Kermanshah",
    "role": "Air assault",
    "status": "In service",
-   "targetWidth": 13,
+   "targetWidth": 31,
    "columns": [
     {
-     "label": "Air Assault Battalions",
+     "label": "Air Assault Battalion 1",
      "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
      "regimental": ["air_assault_arty_battery"]
+    },
+    {
+     "label": "Air Assault Battalion 2",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
+    },
+    {
+     "label": "Air Assault Battalion 3",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "helicopter_combat_service_support", "communications_company"],
@@ -823,12 +1368,20 @@ Archive.addNation({
    "designation": "Artesh naval infantry",
    "role": "Coastal defence",
    "status": "In service",
-   "targetWidth": 14,
+   "targetWidth": 32,
    "columns": [
     {
-     "label": "Marine Battalions",
+     "label": "Marine Battalion 1",
      "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
      "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Marine Battalion 2",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
+    },
+    {
+     "label": "Marine Battalion 3",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
@@ -842,16 +1395,28 @@ Archive.addNation({
    "designation": "Guard ground forces armour",
    "role": "Armoured counter-attack",
    "status": "In service",
-   "targetWidth": 26,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Tank Battalions",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
      "label": "Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -865,11 +1430,15 @@ Archive.addNation({
    "designation": "Guard special unit formed around 2000",
    "role": "Raids and counter-insurgency",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Special Battalions",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -883,11 +1452,27 @@ Archive.addNation({
    "designation": "Basij combat battalions",
    "role": "Local defence",
    "status": "In service",
-   "targetWidth": 19,
+   "targetWidth": 49,
    "columns": [
     {
-     "label": "Basij Battalions",
-     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat"]
+     "label": "Basij Battalion 1",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 2",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 3",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 4",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 5",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
     }
    ],
    "support": ["logistics_company", "communications_company", "medical_company"],
@@ -901,55 +1486,99 @@ Archive.addNation({
    "designation": "Independent artillery group",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 55,
    "columns": [
     {
-     "label": "Towed Artillery",
+     "label": "Towed Artillery 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed Artillery 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed Artillery 3",
      "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
      "label": "Self-Propelled Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
      "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat"]
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
    "note": "Groups such as the 11th, 22nd and 55th. Layout is generic."
   },
   {
-   "id": "92nd-armoured-division-2030",
+   "id": "92nd-armoured-division-armoured-brigade-2030",
    "type": "Armoured",
    "era": 2030,
-   "name": "92nd Armoured Division",
+   "name": "92nd Armoured Division: Armoured Brigade",
    "designation": "Ahvaz",
    "role": "Armoured defence",
    "status": "Projected",
-   "targetWidth": 49,
+   "targetWidth": 67,
    "columns": [
     {
-     "label": "Armoured Brigade 1",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Mechanised Brigade",
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "One of the templates that make up the full division. Losses and rebuilding after the 2026 war are not clear in open sources, so this keeps the pre-war outline."
+  },
+  {
+   "id": "92nd-armoured-division-mechanised-brigade-2030",
+   "type": "Armoured",
+   "era": 2030,
+   "name": "92nd Armoured Division: Mechanised Brigade",
+   "designation": "Ahvaz",
+   "role": "Armoured defence",
+   "status": "Projected",
+   "targetWidth": 55,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
      "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Artillery Group",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "Losses and rebuilding after the 2026 war are not clear in open sources, so this keeps the pre-war outline."
+   "note": "One of the templates that make up the full division. The division has one more rocket artillery battalion, which you can add to one of its templates as an extra column. Losses and rebuilding after the 2026 war are not clear in open sources, so this keeps the pre-war outline."
   },
   {
    "id": "55th-airborne-brigade-2030",
@@ -959,49 +1588,111 @@ Archive.addNation({
    "designation": "Parachute brigade at Shiraz",
    "role": "Rapid reaction",
    "status": "Projected",
-   "targetWidth": 16,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "Airborne Battalions",
-     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
-     "regimental": ["Weapons_company", "Arty_Battery"]
+     "label": "Airborne Battalion 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Airborne Battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Airborne Battalion 3",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Airborne Battalion 4",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company"],
    "note": "The Army’s parachute brigade."
   },
   {
-   "id": "14th-imam-hossein-division-2030",
+   "id": "14th-imam-hossein-division-guard-infantry-brigade-2030",
    "type": "Revolutionary Guard infantry",
    "era": 2030,
-   "name": "14th Imam Hossein Division",
+   "name": "14th Imam Hossein Division: Guard Infantry Brigade",
    "designation": "Revolutionary Guard Ground Forces, Isfahan",
    "role": "Territorial defence",
    "status": "Projected",
-   "targetWidth": 50,
+   "targetWidth": 42,
    "columns": [
     {
-     "label": "Guard Infantry Brigade 1",
+     "label": "Motorised battalion 1",
      "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_Recce_Comp"]
     },
     {
-     "label": "Guard Infantry Brigade 2",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
-     "regimental": ["Mot_Recce_Comp"]
+     "label": "Motorised battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
     },
     {
-     "label": "Basij Battalions",
-     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat"],
-     "regimental": ["Arty_Battery"]
-    },
-    {
-     "label": "Rocket and Missile Group",
-     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat"]
+     "label": "Motorised battalion 3",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "Drone_Recce_Comp"],
-   "note": "Guard division with Basij reserves and rocket artillery. Its post-war condition is unknown."
+   "note": "The full division uses two of this template. Guard division with Basij reserves and rocket artillery. Its post-war condition is unknown."
+  },
+  {
+   "id": "14th-imam-hossein-division-basij-battalions-2030",
+   "type": "Revolutionary Guard infantry",
+   "era": 2030,
+   "name": "14th Imam Hossein Division: Basij Battalions",
+   "designation": "Revolutionary Guard Ground Forces, Isfahan",
+   "role": "Territorial defence",
+   "status": "Projected",
+   "targetWidth": 41,
+   "columns": [
+    {
+     "label": "Basij Battalion 1",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Basij Battalion 2",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 3",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 4",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company"],
+   "note": "One of the templates that make up the full division. Guard division with Basij reserves and rocket artillery. Its post-war condition is unknown."
+  },
+  {
+   "id": "14th-imam-hossein-division-division-troops-2030",
+   "type": "Revolutionary Guard infantry",
+   "era": 2030,
+   "name": "14th Imam Hossein Division: Division troops",
+   "designation": "Revolutionary Guard Ground Forces, Isfahan",
+   "role": "Territorial defence",
+   "status": "Projected",
+   "targetWidth": 29,
+   "columns": [
+    {
+     "label": "Rocket artillery 1",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery 2",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company"],
+   "note": "One of the templates that make up the full division. Guard division with Basij reserves and rocket artillery. Its post-war condition is unknown."
   },
   {
    "id": "65th-airborne-special-forces-brigade-2030",
@@ -1011,114 +1702,196 @@ Archive.addNation({
    "designation": "NOHED brigade",
    "role": "Special operations",
    "status": "Projected",
-   "targetWidth": 25,
+   "targetWidth": 65,
    "columns": [
     {
-     "label": "Special Forces Battalions",
-     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
+     "label": "Special Forces Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Battalion 3",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Battalion 4",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
    "note": "The Army’s main special forces unit."
   },
   {
-   "id": "84th-khorramabad-division-2030",
+   "id": "84th-khorramabad-division-1st-and-2nd-brigades-2030",
    "type": "Mechanised infantry",
    "era": 2030,
-   "name": "84th Khorramabad Division",
+   "name": "84th Khorramabad Division: 1st and 2nd Brigades",
    "designation": "Army mechanised division",
    "role": "Western border defence",
    "status": "Projected",
-   "targetWidth": 53,
+   "targetWidth": 63,
    "columns": [
     {
-     "label": "1st Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "2nd Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Divisions were partly split into independent brigades after 2011."
+   "note": "The full division uses two of this template. Divisions were partly split into independent brigades after 2011."
   },
   {
-   "id": "21st-hamzeh-division-2030",
+   "id": "84th-khorramabad-division-division-troops-2030",
+   "type": "Mechanised infantry",
+   "era": 2030,
+   "name": "84th Khorramabad Division: Division troops",
+   "designation": "Army mechanised division",
+   "role": "Western border defence",
+   "status": "Projected",
+   "targetWidth": 27,
+   "columns": [
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Divisions were partly split into independent brigades after 2011."
+  },
+  {
+   "id": "21st-hamzeh-division-1st-2nd-and-3rd-brigades-2030",
    "type": "Infantry",
    "era": 2030,
-   "name": "21st Hamzeh Division",
+   "name": "21st Hamzeh Division: 1st, 2nd and 3rd Brigades",
    "designation": "Army infantry division at Tabriz",
    "role": "Border defence",
    "status": "Projected",
-   "targetWidth": 47,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "1st Brigade",
+     "label": "Infantry battalion 1",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "2nd Brigade",
+     "label": "Infantry battalion 2",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "3rd Brigade",
+     "label": "Infantry battalion 3",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
-    },
-    {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "Foot infantry with towed guns. Battalion totals are an estimate."
+   "note": "The full division uses three of this template. Foot infantry with towed guns. Battalion totals are an estimate."
   },
   {
-   "id": "23rd-takavar-division-2030",
+   "id": "21st-hamzeh-division-division-troops-2030",
+   "type": "Infantry",
+   "era": 2030,
+   "name": "21st Hamzeh Division: Division troops",
+   "designation": "Army infantry division at Tabriz",
+   "role": "Border defence",
+   "status": "Projected",
+   "targetWidth": 25,
+   "columns": [
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Foot infantry with towed guns. Battalion totals are an estimate."
+  },
+  {
+   "id": "23rd-takavar-division-commando-brigade-2030",
    "type": "Commando",
    "era": 2030,
-   "name": "23rd Takavar Division",
+   "name": "23rd Takavar Division: Commando Brigade",
    "designation": "Army commando division",
    "role": "Mobile assault infantry",
    "status": "Projected",
-   "targetWidth": 38,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Commando Brigade 1",
+     "label": "Commando battalion 1",
      "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
-     "label": "Commando Brigade 2",
+     "label": "Commando battalion 2",
      "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
-     "label": "Commando Brigade 3",
+     "label": "Commando battalion 3",
      "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "Takavar light commandos."
+   "note": "The full division uses two of this template. Takavar light commandos."
+  },
+  {
+   "id": "23rd-takavar-division-commando-brigade-3-2030",
+   "type": "Commando",
+   "era": 2030,
+   "name": "23rd Takavar Division: Commando Brigade 3",
+   "designation": "Army commando division",
+   "role": "Mobile assault infantry",
+   "status": "Projected",
+   "targetWidth": 32,
+   "columns": [
+    {
+     "label": "Commando battalion 1",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando battalion 2",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando battalion 3",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
+   "note": "One of the templates that make up the full division. Takavar light commandos."
   },
   {
    "id": "29th-airmobile-brigade-2030",
@@ -1128,12 +1901,20 @@ Archive.addNation({
    "designation": "Army brigade at Kermanshah",
    "role": "Air assault",
    "status": "Projected",
-   "targetWidth": 13,
+   "targetWidth": 31,
    "columns": [
     {
-     "label": "Air Assault Battalions",
+     "label": "Air Assault Battalion 1",
      "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
      "regimental": ["air_assault_arty_battery"]
+    },
+    {
+     "label": "Air Assault Battalion 2",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
+    },
+    {
+     "label": "Air Assault Battalion 3",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "helicopter_combat_service_support", "communications_company"],
@@ -1147,12 +1928,20 @@ Archive.addNation({
    "designation": "Artesh naval infantry",
    "role": "Coastal defence",
    "status": "Projected",
-   "targetWidth": 14,
+   "targetWidth": 32,
    "columns": [
     {
-     "label": "Marine Battalions",
+     "label": "Marine Battalion 1",
      "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
      "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Marine Battalion 2",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
+    },
+    {
+     "label": "Marine Battalion 3",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
@@ -1166,16 +1955,28 @@ Archive.addNation({
    "designation": "Guard ground forces armour",
    "role": "Armoured counter-attack",
    "status": "Projected",
-   "targetWidth": 26,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Tank Battalions",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
      "label": "Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -1189,11 +1990,15 @@ Archive.addNation({
    "designation": "Guard special unit formed around 2000",
    "role": "Raids and counter-insurgency",
    "status": "Projected",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Special Battalions",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -1207,11 +2012,27 @@ Archive.addNation({
    "designation": "Basij combat battalions",
    "role": "Local defence",
    "status": "Projected",
-   "targetWidth": 19,
+   "targetWidth": 49,
    "columns": [
     {
-     "label": "Basij Battalions",
-     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat"]
+     "label": "Basij Battalion 1",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 2",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 3",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 4",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Basij Battalion 5",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
     }
    ],
    "support": ["logistics_company", "communications_company", "medical_company"],
@@ -1225,19 +2046,27 @@ Archive.addNation({
    "designation": "Independent artillery group",
    "role": "Heavy fire support",
    "status": "Projected",
-   "targetWidth": 21,
+   "targetWidth": 55,
    "columns": [
     {
-     "label": "Towed Artillery",
+     "label": "Towed Artillery 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed Artillery 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed Artillery 3",
      "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
      "label": "Self-Propelled Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
      "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat"]
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],

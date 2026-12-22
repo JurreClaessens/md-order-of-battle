@@ -5,224 +5,467 @@ Archive.addNation({
  "summary": "Division-centred in 2000, brigade-centred from 2004 to the mid-2020s, now moving toward lighter mobile brigades alongside the armoured force.",
  "divisions": [
   {
-   "id": "1st-cavalry-division-2000",
+   "id": "1st-cavalry-division-1st-and-2nd-brigades-2000",
    "type": "Armoured",
    "era": 2000,
-   "name": "1st Cavalry Division",
+   "name": "1st Cavalry Division: 1st and 2nd Brigades",
    "designation": "Heavy division, Army of Excellence structure",
    "role": "Armoured breakthrough",
    "status": "In service",
-   "targetWidth": 66,
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "1st Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["Combat_engineer_company"]
     },
     {
-     "label": "2nd Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["Combat_engineer_company"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "3rd Brigade",
-     "battalions": ["armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["Combat_engineer_company"]
+     "label": "Mechanised infantry battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "Division Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
-    },
-    {
-     "label": "Aviation Brigade",
-     "battalions": ["attack_helo_bat", "attack_helo_bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Arm_HQ_Comp"],
-   "note": "Three ground brigades of three manoeuvre battalions each. One slot is one real battalion. The divisional cavalry squadron is folded into the brigades because the grid allows only five columns."
+   "note": "The full division uses two of this template. The division has one more rocket artillery battalion, which you can add to one of its templates as an extra column. Three ground brigades of three manoeuvre battalions each. The divisional cavalry squadron is not included."
   },
   {
-   "id": "82nd-airborne-division-2000",
+   "id": "1st-cavalry-division-3rd-brigade-2000",
+   "type": "Armoured",
+   "era": 2000,
+   "name": "1st Cavalry Division: 3rd Brigade",
+   "designation": "Heavy division, Army of Excellence structure",
+   "role": "Armoured breakthrough",
+   "status": "In service",
+   "targetWidth": 68,
+   "columns": [
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["Combat_engineer_company"]
+    },
+    {
+     "label": "Mechanised infantry battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised infantry battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Arm_HQ_Comp"],
+   "note": "One of the templates that make up the full division. The division has one more rocket artillery battalion, which you can add to one of its templates as an extra column. Three ground brigades of three manoeuvre battalions each. The divisional cavalry squadron is not included."
+  },
+  {
+   "id": "1st-cavalry-division-aviation-brigade-2000",
+   "type": "Armoured",
+   "era": 2000,
+   "name": "1st Cavalry Division: Aviation Brigade",
+   "designation": "Heavy division, Army of Excellence structure",
+   "role": "Armoured breakthrough",
+   "status": "In service",
+   "targetWidth": 23,
+   "columns": [
+    {
+     "label": "Transport helicopters",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Attack helicopters 1",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Attack helicopters 2",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Arm_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Transport battalions are added from the standard division structure of the period. Three ground brigades of three manoeuvre battalions each. The divisional cavalry squadron is not included."
+  },
+  {
+   "id": "82nd-airborne-division-504th-505th-and-325th-infantry-2000",
    "type": "Airborne",
    "era": 2000,
-   "name": "82nd Airborne Division",
+   "name": "82nd Airborne Division: 504th, 505th and 325th Infantry",
    "designation": "Airborne division",
    "role": "Strategic airborne assault",
    "status": "In service",
-   "targetWidth": 44,
+   "targetWidth": 42,
    "columns": [
     {
-     "label": "504th Infantry",
+     "label": "Parachute battalion 1",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
-     "label": "505th Infantry",
+     "label": "Parachute battalion 2",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
-     "label": "325th Infantry",
+     "label": "Parachute battalion 3",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
-     "label": "Division Artillery",
+     "label": "Towed artillery battalion",
      "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
-    },
-    {
-     "label": "Aviation Brigade",
-     "battalions": ["attack_helo_bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
-   "note": "Three parachute infantry regiments of three battalions, supported by three battalions of 105 mm towed howitzers."
+   "note": "The full division uses three of this template. Three parachute infantry regiments of three battalions, supported by three battalions of 105 mm towed howitzers."
   },
   {
-   "id": "101st-airborne-division-air-assault-2000",
+   "id": "82nd-airborne-division-aviation-brigade-2000",
+   "type": "Airborne",
+   "era": 2000,
+   "name": "82nd Airborne Division: Aviation Brigade",
+   "designation": "Airborne division",
+   "role": "Strategic airborne assault",
+   "status": "In service",
+   "targetWidth": 15,
+   "columns": [
+    {
+     "label": "Transport helicopters",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Attack helicopters",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. Transport battalions are added from the standard division structure of the period. Three parachute infantry regiments of three battalions, supported by three battalions of 105 mm towed howitzers."
+  },
+  {
+   "id": "101st-airborne-division-air-assault-327th-502nd-and-187th-infantry-2000",
    "type": "Air assault",
    "era": 2000,
-   "name": "101st Airborne Division (Air Assault)",
+   "name": "101st Airborne Division (Air Assault): 327th, 502nd and 187th Infantry",
    "designation": "The only air assault division",
    "role": "Deep air assault",
    "status": "In service",
-   "targetWidth": 49,
+   "targetWidth": 43,
    "columns": [
     {
-     "label": "327th Infantry",
+     "label": "Air assault battalion 1",
      "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
      "regimental": ["air_assault_arty_battery"]
     },
     {
-     "label": "502nd Infantry",
-     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
-     "regimental": ["air_assault_arty_battery"]
+     "label": "Air assault battalion 2",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
     },
     {
-     "label": "187th Infantry",
-     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
-     "regimental": ["air_assault_arty_battery"]
+     "label": "Air assault battalion 3",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
     },
     {
-     "label": "Division Artillery",
+     "label": "Airmobile artillery battalion",
      "battalions": ["air_assault_arty_Bat", "air_assault_arty_Bat", "air_assault_arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "military_police_attachment", "air_recon_Comp"],
+   "note": "The full division uses three of this template. Three infantry regiments moved by Black Hawk and Chinook, with three Apache battalions."
+  },
+  {
+   "id": "101st-airborne-division-air-assault-aviation-brigade-2000",
+   "type": "Air assault",
+   "era": 2000,
+   "name": "101st Airborne Division (Air Assault): Aviation Brigade",
+   "designation": "The only air assault division",
+   "role": "Deep air assault",
+   "status": "In service",
+   "targetWidth": 31,
+   "columns": [
+    {
+     "label": "Transport helicopters 1",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
     },
     {
-     "label": "Aviation Brigades",
+     "label": "Transport helicopters 2",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Attack helicopters 1",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Attack helicopters 2",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Attack helicopters 3",
      "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["L_Engi_Comp", "helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "military_police_attachment", "air_recon_Comp"],
-   "note": "Three infantry regiments moved by Black Hawk and Chinook, with three Apache battalions."
+   "note": "One of the templates that make up the full division. Transport battalions are added from the standard division structure of the period. Three infantry regiments moved by Black Hawk and Chinook, with three Apache battalions."
   },
   {
-   "id": "10th-mountain-division-light-infantry-2000",
+   "id": "10th-mountain-division-light-infantry-1st-and-2nd-brigades-2000",
    "type": "Light infantry",
    "era": 2000,
-   "name": "10th Mountain Division (Light Infantry)",
+   "name": "10th Mountain Division (Light Infantry): 1st and 2nd Brigades",
    "designation": "Light division, two active brigades",
    "role": "Light infantry combat",
    "status": "In service",
-   "targetWidth": 37,
+   "targetWidth": 42,
    "columns": [
     {
-     "label": "1st Brigade",
+     "label": "Infantry battalion 1",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "2nd Brigade",
+     "label": "Infantry battalion 2",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Division Artillery",
+     "label": "Infantry battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Towed artillery battalion",
      "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
-    },
-    {
-     "label": "Air Defence",
-     "battalions": ["AA_Inf_Bat"]
-    },
-    {
-     "label": "Aviation Brigade",
-     "battalions": ["attack_helo_bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
-   "note": "Foot infantry with towed 105 mm guns. Despite the name it was not trained as a mountain division at this time."
+   "note": "The full division uses two of this template. Foot infantry with towed 105 mm guns. Despite the name it was not trained as a mountain division at this time."
   },
   {
-   "id": "3rd-infantry-division-mechanized-2000",
+   "id": "10th-mountain-division-light-infantry-aviation-brigade-2000",
+   "type": "Light infantry",
+   "era": 2000,
+   "name": "10th Mountain Division (Light Infantry): Aviation Brigade",
+   "designation": "Light division, two active brigades",
+   "role": "Light infantry combat",
+   "status": "In service",
+   "targetWidth": 15,
+   "columns": [
+    {
+     "label": "Transport helicopters",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Attack helicopters",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. Transport battalions are added from the standard division structure of the period. Foot infantry with towed 105 mm guns. Despite the name it was not trained as a mountain division at this time."
+  },
+  {
+   "id": "10th-mountain-division-light-infantry-division-troops-2000",
+   "type": "Light infantry",
+   "era": 2000,
+   "name": "10th Mountain Division (Light Infantry): Division troops",
+   "designation": "Light division, two active brigades",
+   "role": "Light infantry combat",
+   "status": "In service",
+   "targetWidth": 21,
+   "columns": [
+    {
+     "label": "Air defence",
+     "battalions": ["AA_Inf_Bat", "AA_Inf_Bat", "AA_Inf_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. Foot infantry with towed 105 mm guns. Despite the name it was not trained as a mountain division at this time."
+  },
+  {
+   "id": "3rd-infantry-division-mechanized-1st-and-3rd-brigades-2000",
    "type": "Mechanised infantry",
    "era": 2000,
-   "name": "3rd Infantry Division (Mechanized)",
+   "name": "3rd Infantry Division (Mechanized): 1st and 3rd Brigades",
    "designation": "Heavy division with more Bradley than Abrams battalions",
    "role": "Mechanised manoeuvre",
    "status": "In service",
-   "targetWidth": 66,
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "1st Brigade",
-     "battalions": ["armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["Combat_engineer_company"]
     },
     {
-     "label": "2nd Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["Combat_engineer_company"]
+     "label": "Mechanised infantry battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "3rd Brigade",
-     "battalions": ["armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["Combat_engineer_company"]
+     "label": "Mechanised infantry battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "Division Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
-    },
-    {
-     "label": "Aviation Brigade",
-     "battalions": ["attack_helo_bat", "attack_helo_bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Mech_HQ_Comp"],
-   "note": "Three brigades, with rifle battalions in Bradleys outnumbering the tank battalions."
+   "note": "The full division uses two of this template. The division has one more rocket artillery battalion, which you can add to one of its templates as an extra column. Three brigades, with rifle battalions in Bradleys outnumbering the tank battalions."
   },
   {
-   "id": "2nd-infantry-division-korea-2000",
-   "type": "Combined forward division",
+   "id": "3rd-infantry-division-mechanized-2nd-brigade-2000",
+   "type": "Mechanised infantry",
    "era": 2000,
-   "name": "2nd Infantry Division (Korea)",
-   "designation": "Forward division in South Korea",
-   "role": "Forward defence",
+   "name": "3rd Infantry Division (Mechanized): 2nd Brigade",
+   "designation": "Heavy division with more Bradley than Abrams battalions",
+   "role": "Mechanised manoeuvre",
    "status": "In service",
-   "targetWidth": 45,
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "1st Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["Combat_engineer_company"]
     },
     {
-     "label": "2nd Brigade",
-     "battalions": ["Arm_Inf_Bat"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "2nd Brigade Air Assault",
-     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat"],
-     "regimental": ["air_assault_arty_battery"]
+     "label": "Mechanised infantry battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "Division Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Mech_HQ_Comp"],
+   "note": "One of the templates that make up the full division. The division has one more rocket artillery battalion, which you can add to one of its templates as an extra column. Three brigades, with rifle battalions in Bradleys outnumbering the tank battalions."
+  },
+  {
+   "id": "3rd-infantry-division-mechanized-aviation-brigade-2000",
+   "type": "Mechanised infantry",
+   "era": 2000,
+   "name": "3rd Infantry Division (Mechanized): Aviation Brigade",
+   "designation": "Heavy division with more Bradley than Abrams battalions",
+   "role": "Mechanised manoeuvre",
+   "status": "In service",
+   "targetWidth": 23,
+   "columns": [
+    {
+     "label": "Transport helicopters",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
     },
     {
-     "label": "Aviation Brigade",
-     "battalions": ["attack_helo_bat"]
+     "label": "Attack helicopters 1",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Attack helicopters 2",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Mech_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Transport battalions are added from the standard division structure of the period. Three brigades, with rifle battalions in Bradleys outnumbering the tank battalions."
+  },
+  {
+   "id": "2nd-infantry-division-korea-1st-brigade-2000",
+   "type": "Combined forward division",
+   "era": 2000,
+   "name": "2nd Infantry Division (Korea): 1st Brigade",
+   "designation": "Forward division in South Korea",
+   "role": "Forward defence",
+   "status": "In service",
+   "targetWidth": 67,
+   "columns": [
+    {
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["Combat_engineer_company"]
+    },
+    {
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised infantry battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
-   "note": "An unusual mix of tank, mechanised and air assault battalions. Battalion totals are approximate."
+   "note": "One of the templates that make up the full division. The division has one more rocket artillery battalion, which you can add to one of its templates as an extra column. An unusual mix of tank, mechanised and air assault battalions. Battalion totals are approximate."
+  },
+  {
+   "id": "2nd-infantry-division-korea-2nd-brigade-2000",
+   "type": "Combined forward division",
+   "era": 2000,
+   "name": "2nd Infantry Division (Korea): 2nd Brigade",
+   "designation": "Forward division in South Korea",
+   "role": "Forward defence",
+   "status": "In service",
+   "targetWidth": 53,
+   "columns": [
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Air assault battalion 1",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
+     "regimental": ["air_assault_arty_battery"]
+    },
+    {
+     "label": "Air assault battalion 2",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. The division has one more rocket artillery battalion, which you can add to one of its templates as an extra column. An unusual mix of tank, mechanised and air assault battalions. Battalion totals are approximate."
+  },
+  {
+   "id": "2nd-infantry-division-korea-aviation-brigade-2000",
+   "type": "Combined forward division",
+   "era": 2000,
+   "name": "2nd Infantry Division (Korea): Aviation Brigade",
+   "designation": "Forward division in South Korea",
+   "role": "Forward defence",
+   "status": "In service",
+   "targetWidth": 16,
+   "columns": [
+    {
+     "label": "Transport helicopters",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Attack helicopters",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. Transport battalions are added from the standard division structure of the period. An unusual mix of tank, mechanised and air assault battalions. Battalion totals are approximate."
   },
   {
    "id": "3rd-armored-cavalry-regiment-2000",
@@ -232,30 +475,30 @@ Archive.addNation({
    "designation": "Heavy cavalry regiment",
    "role": "Screening and covering force",
    "status": "In service",
-   "targetWidth": 44,
+   "targetWidth": 84,
    "columns": [
     {
      "label": "1st Squadron",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
      "label": "2nd Squadron",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
      "label": "3rd Squadron",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
-     "label": "Howitzer Batteries",
-     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+     "label": "4th Aviation Squadron",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     },
     {
-     "label": "4th Aviation Squadron",
-     "battalions": ["attack_helo_bat"]
+     "label": "Howitzer Batteries",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -269,61 +512,89 @@ Archive.addNation({
    "designation": "Light cavalry regiment",
    "role": "Fast reconnaissance",
    "status": "In service",
-   "targetWidth": 22,
+   "targetWidth": 56,
    "columns": [
     {
-     "label": "Cavalry Squadrons",
+     "label": "Cavalry Squadron 1",
      "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "label": "Cavalry Squadron 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+    },
+    {
+     "label": "Cavalry Squadron 3",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
     },
     {
      "label": "Aviation Squadron",
-     "battalions": ["attack_helo_bat"]
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
    "note": "Humvee-mounted cavalry with TOW missiles."
   },
   {
-   "id": "1st-marine-division-2000",
+   "id": "1st-marine-division-1st-5th-and-7th-marines-2000",
    "type": "Marine",
    "era": 2000,
-   "name": "1st Marine Division",
+   "name": "1st Marine Division: 1st, 5th and 7th Marines",
    "designation": "Marine ground combat element",
    "role": "Amphibious and expeditionary warfare",
    "status": "In service",
-   "targetWidth": 54,
+   "targetWidth": 43,
    "columns": [
     {
-     "label": "1st Marines",
+     "label": "Marine battalion 1",
      "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
      "regimental": ["Arty_Battery"]
     },
     {
-     "label": "5th Marines",
-     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
-     "regimental": ["Arty_Battery"]
+     "label": "Marine battalion 2",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
     },
     {
-     "label": "7th Marines",
-     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
-     "regimental": ["Arty_Battery"]
+     "label": "Marine battalion 3",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
     },
     {
-     "label": "Tanks and Light Armour",
-     "battalions": ["armor_Bat", "L_arm_Bat"]
-    },
-    {
-     "label": "11th Marines",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
-   "note": "Three infantry regiments, a tank battalion, light armoured reconnaissance and an artillery regiment."
+   "note": "The full division uses three of this template. Three infantry regiments, a tank battalion, light armoured reconnaissance and an artillery regiment."
+  },
+  {
+   "id": "1st-marine-division-division-troops-2000",
+   "type": "Marine",
+   "era": 2000,
+   "name": "1st Marine Division: Division troops",
+   "designation": "Marine ground combat element",
+   "role": "Amphibious and expeditionary warfare",
+   "status": "In service",
+   "targetWidth": 48,
+   "columns": [
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Light armour battalion",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. Three infantry regiments, a tank battalion, light armoured reconnaissance and an artillery regiment."
   },
   {
    "id": "75th-ranger-regiment-2000",
@@ -333,19 +604,19 @@ Archive.addNation({
    "designation": "Special operations light infantry",
    "role": "Raids and airfield seizure",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 33,
    "columns": [
     {
      "label": "1st Battalion",
-     "battalions": ["L_Ranger_Bat"]
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
      "label": "2nd Battalion",
-     "battalions": ["L_Ranger_Bat"]
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
      "label": "3rd Battalion",
-     "battalions": ["L_Ranger_Bat"]
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -359,19 +630,19 @@ Archive.addNation({
    "designation": "Army Special Forces group",
    "role": "Unconventional warfare",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 50,
    "columns": [
     {
      "label": "1st Battalion",
-     "battalions": ["Special_Forces"]
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     },
     {
      "label": "2nd Battalion",
-     "battalions": ["Special_Forces"]
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     },
     {
      "label": "3rd Battalion",
-     "battalions": ["Special_Forces"]
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["combat_service_support_company", "communications_company", "medical_company", "L_Ranger_Recce_Comp"],
@@ -385,21 +656,31 @@ Archive.addNation({
    "designation": "3rd Brigade, 2nd Infantry Division, Fort Lewis",
    "role": "Medium brigade trial",
    "status": "Experimental",
-   "targetWidth": 27,
+   "targetWidth": 63,
    "columns": [
     {
-     "label": "Infantry Battalions",
+     "label": "Infantry Battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
      "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Heavy_mortar_company"]
     },
     {
      "label": "Reconnaissance Squadron",
-     "battalions": ["smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
      "label": "Artillery Battalion",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -413,26 +694,26 @@ Archive.addNation({
    "designation": "1st HBCT, 3rd Infantry Division",
    "role": "Armoured manoeuvre",
    "status": "In service",
-   "targetWidth": 34,
+   "targetWidth": 60,
    "columns": [
     {
      "label": "1st CAB",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Combat_engineer_company"]
     },
     {
      "label": "2nd CAB",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Combat_engineer_company"]
     },
     {
      "label": "Cavalry Squadron",
-     "battalions": ["smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
      "label": "Fires Battalion",
-     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp", "Arm_HQ_Comp"],
@@ -446,20 +727,30 @@ Archive.addNation({
    "designation": "1st Brigade, 82nd Airborne Division",
    "role": "Airborne assault",
    "status": "In service",
-   "targetWidth": 22,
+   "targetWidth": 51,
    "columns": [
     {
-     "label": "Parachute Infantry",
+     "label": "Parachute Infantry 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Infantry 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Infantry 3",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
      "label": "Cavalry Squadron",
-     "battalions": ["Mot_Inf_Bat"]
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
     },
     {
      "label": "Fires Battalion",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "pathfinder_company"],
@@ -473,31 +764,31 @@ Archive.addNation({
    "designation": "3rd SBCT, 2nd Infantry Division",
    "role": "Medium-weight infantry",
    "status": "In service",
-   "targetWidth": 35,
+   "targetWidth": 62,
    "columns": [
     {
      "label": "1st Infantry Battalion",
-     "battalions": ["smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Heavy_mortar_company"]
     },
     {
      "label": "2nd Infantry Battalion",
-     "battalions": ["smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Heavy_mortar_company"]
     },
     {
      "label": "3rd Infantry Battalion",
-     "battalions": ["smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Heavy_mortar_company"]
     },
     {
      "label": "Cavalry Squadron",
-     "battalions": ["smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
      "label": "Fires Battalion",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp"],
@@ -511,20 +802,24 @@ Archive.addNation({
    "designation": "1st Brigade, 101st Airborne Division",
    "role": "Air assault",
    "status": "In service",
-   "targetWidth": 19,
+   "targetWidth": 42,
    "columns": [
     {
-     "label": "Infantry Battalions",
-     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat"],
+     "label": "Infantry Battalion 1",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
      "regimental": ["air_assault_arty_battery"]
     },
     {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
+    },
+    {
      "label": "Cavalry Squadron",
-     "battalions": ["Mot_Inf_Bat"]
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
     },
     {
      "label": "Fires Battalion",
-     "battalions": ["air_assault_arty_Bat"]
+     "battalions": ["air_assault_arty_Bat", "air_assault_arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "helicopter_combat_service_support", "communications_company", "military_police_attachment", "air_recon_Comp"],
@@ -538,23 +833,23 @@ Archive.addNation({
    "designation": "3rd Brigade, 10th Mountain Division",
    "role": "Light infantry combat",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 43,
    "columns": [
     {
      "label": "1st Infantry Battalion",
-     "battalions": ["L_Inf_Bat"]
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
     },
     {
      "label": "2nd Infantry Battalion",
-     "battalions": ["L_Inf_Bat"]
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
     },
     {
      "label": "Cavalry Squadron",
-     "battalions": ["Mot_Inf_Bat"]
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
     },
     {
      "label": "Fires Battalion",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Sniper_company"],
@@ -568,71 +863,91 @@ Archive.addNation({
    "designation": "Heavy cavalry regiment",
    "role": "Screening and covering force",
    "status": "In service",
-   "targetWidth": 44,
+   "targetWidth": 84,
    "columns": [
     {
      "label": "1st Squadron",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
      "label": "2nd Squadron",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
      "label": "3rd Squadron",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
-     "label": "Howitzer Batteries",
-     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+     "label": "4th Aviation Squadron",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     },
     {
-     "label": "4th Aviation Squadron",
-     "battalions": ["attack_helo_bat"]
+     "label": "Howitzer Batteries",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
    "note": "Each ground squadron had three cavalry troops, a tank company and its own howitzer battery."
   },
   {
-   "id": "1st-marine-division-2010",
+   "id": "1st-marine-division-1st-5th-and-7th-marines-2010",
    "type": "Marine",
    "era": 2010,
-   "name": "1st Marine Division",
+   "name": "1st Marine Division: 1st, 5th and 7th Marines",
    "designation": "Marine ground combat element",
    "role": "Amphibious and expeditionary warfare",
    "status": "In service",
-   "targetWidth": 54,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "1st Marines",
+     "label": "Marine battalion 1",
      "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
      "regimental": ["Arty_Battery"]
     },
     {
-     "label": "5th Marines",
-     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
-     "regimental": ["Arty_Battery"]
+     "label": "Marine battalion 2",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
     },
     {
-     "label": "7th Marines",
-     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
-     "regimental": ["Arty_Battery"]
+     "label": "Marine battalion 3",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
     },
     {
-     "label": "Tanks and Light Armour",
-     "battalions": ["armor_Bat", "L_arm_Bat"]
-    },
-    {
-     "label": "11th Marines",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
-   "note": "Three infantry regiments, a tank battalion, light armoured reconnaissance and an artillery regiment."
+   "note": "The full division uses three of this template. Three infantry regiments, a tank battalion, light armoured reconnaissance and an artillery regiment."
+  },
+  {
+   "id": "1st-marine-division-division-troops-2010",
+   "type": "Marine",
+   "era": 2010,
+   "name": "1st Marine Division: Division troops",
+   "designation": "Marine ground combat element",
+   "role": "Amphibious and expeditionary warfare",
+   "status": "In service",
+   "targetWidth": 45,
+   "columns": [
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Light armour battalion",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. Three infantry regiments, a tank battalion, light armoured reconnaissance and an artillery regiment."
   },
   {
    "id": "75th-ranger-regiment-2010",
@@ -642,19 +957,19 @@ Archive.addNation({
    "designation": "Special operations light infantry",
    "role": "Raids and airfield seizure",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 42,
    "columns": [
     {
      "label": "1st Battalion",
-     "battalions": ["L_Ranger_Bat"]
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
      "label": "2nd Battalion",
-     "battalions": ["L_Ranger_Bat"]
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
      "label": "3rd Battalion",
-     "battalions": ["L_Ranger_Bat"]
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -668,19 +983,19 @@ Archive.addNation({
    "designation": "Army Special Forces group",
    "role": "Unconventional warfare",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 50,
    "columns": [
     {
      "label": "1st Battalion",
-     "battalions": ["Special_Forces"]
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     },
     {
      "label": "2nd Battalion",
-     "battalions": ["Special_Forces"]
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     },
     {
      "label": "3rd Battalion",
-     "battalions": ["Special_Forces"]
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["combat_service_support_company", "communications_company", "medical_company", "L_Ranger_Recce_Comp"],
@@ -694,15 +1009,23 @@ Archive.addNation({
    "designation": "Division aviation brigade",
    "role": "Air manoeuvre and attack",
    "status": "In service",
-   "targetWidth": 12,
+   "targetWidth": 24,
    "columns": [
     {
-     "label": "Attack Battalions",
-     "battalions": ["attack_helo_bat", "attack_helo_bat"]
+     "label": "Assault and Lift Battalion 1",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
     },
     {
-     "label": "Assault and Lift Battalions",
-     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+     "label": "Assault and Lift Battalion 2",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Attack Battalion 1",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Attack Battalion 2",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "airmobile_maintenance_company", "communications_company", "air_recon_Comp"],
@@ -716,10 +1039,18 @@ Archive.addNation({
    "designation": "Long-range artillery brigade",
    "role": "Deep fires",
    "status": "In service",
-   "targetWidth": 16,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "Rocket Artillery",
+     "label": "Rocket Artillery 1",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery 2",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery 3",
      "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
@@ -734,31 +1065,31 @@ Archive.addNation({
    "designation": "Planned brigade built around the FCS vehicle family",
    "role": "Networked manoeuvre",
    "status": "Cancelled",
-   "targetWidth": 41,
+   "targetWidth": 75,
    "columns": [
     {
      "label": "1st Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Heavy_mortar_company"]
     },
     {
      "label": "2nd Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Heavy_mortar_company"]
     },
     {
      "label": "3rd Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Heavy_mortar_company"]
     },
     {
      "label": "Reconnaissance Squadron",
-     "battalions": ["smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
      "label": "Cannon Battalion",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
@@ -772,31 +1103,31 @@ Archive.addNation({
    "designation": "ABCT, 1st Cavalry Division",
    "role": "Armoured breakthrough",
    "status": "In service",
-   "targetWidth": 42,
+   "targetWidth": 74,
    "columns": [
     {
      "label": "1st CAB",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
      "regimental": ["Combat_engineer_company"]
     },
     {
      "label": "2nd CAB",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
      "regimental": ["Combat_engineer_company"]
     },
     {
      "label": "3rd CAB",
-     "battalions": ["smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Combat_engineer_company"]
     },
     {
      "label": "Cavalry Squadron",
-     "battalions": ["smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
      "label": "Fires Battalion",
-     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp", "Arm_HQ_Comp"],
@@ -810,20 +1141,30 @@ Archive.addNation({
    "designation": "1st Brigade, 82nd Airborne Division",
    "role": "Airborne assault",
    "status": "In service",
-   "targetWidth": 22,
+   "targetWidth": 54,
    "columns": [
     {
-     "label": "Parachute Infantry",
+     "label": "Parachute Infantry 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Infantry 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Infantry 3",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
      "label": "Cavalry Squadron",
-     "battalions": ["Mot_Inf_Bat"]
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
     },
     {
      "label": "Fires Battalion",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "pathfinder_company"],
@@ -837,31 +1178,31 @@ Archive.addNation({
    "designation": "2nd Cavalry Regiment",
    "role": "Medium-weight infantry",
    "status": "In service",
-   "targetWidth": 35,
+   "targetWidth": 65,
    "columns": [
     {
      "label": "1st Infantry Battalion",
-     "battalions": ["smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Heavy_mortar_company"]
     },
     {
      "label": "2nd Infantry Battalion",
-     "battalions": ["smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Heavy_mortar_company"]
     },
     {
      "label": "3rd Infantry Battalion",
-     "battalions": ["smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Heavy_mortar_company"]
     },
     {
      "label": "Cavalry Squadron",
-     "battalions": ["smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
      "label": "Fires Battalion",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp"],
@@ -875,7 +1216,7 @@ Archive.addNation({
    "designation": "2nd Brigade, 101st Airborne Division",
    "role": "Air assault",
    "status": "In service",
-   "targetWidth": 39,
+   "targetWidth": 42,
    "columns": [
     {
      "label": "1-502 Infantry",
@@ -894,7 +1235,7 @@ Archive.addNation({
     },
     {
      "label": "Fires Battalion",
-     "battalions": ["air_assault_arty_Bat", "air_assault_arty_Bat"]
+     "battalions": ["air_assault_arty_Bat", "air_assault_arty_Bat", "air_assault_arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "helicopter_combat_service_support", "communications_company", "military_police_attachment", "air_recon_Comp"],
@@ -908,61 +1249,110 @@ Archive.addNation({
    "designation": "2nd Brigade, 10th Mountain Division",
    "role": "Light infantry combat",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 56,
    "columns": [
     {
-     "label": "Infantry Battalions",
+     "label": "Infantry Battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
      "label": "Cavalry Squadron",
-     "battalions": ["Mot_Inf_Bat"]
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
     },
     {
      "label": "Fires Battalion",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Sniper_company", "Drone_Recce_Comp"],
    "note": "A third infantry battalion was added after 2013."
   },
   {
-   "id": "2nd-marine-division-2020",
+   "id": "2nd-marine-division-2nd-and-6th-marines-2020",
    "type": "Marine",
    "era": 2020,
-   "name": "2nd Marine Division",
+   "name": "2nd Marine Division: 2nd and 6th Marines",
    "designation": "Marine ground combat element",
    "role": "Amphibious and expeditionary warfare",
    "status": "In service",
-   "targetWidth": 46,
+   "targetWidth": 43,
    "columns": [
     {
-     "label": "2nd Marines",
+     "label": "Marine battalion 1",
      "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
      "regimental": ["Arty_Battery"]
     },
     {
-     "label": "6th Marines",
+     "label": "Marine battalion 2",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
+    },
+    {
+     "label": "Marine battalion 3",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "The full division uses two of this template. The tank battalions were disbanded during 2020 and 2021."
+  },
+  {
+   "id": "2nd-marine-division-8th-marines-2020",
+   "type": "Marine",
+   "era": 2020,
+   "name": "2nd Marine Division: 8th Marines",
+   "designation": "Marine ground combat element",
+   "role": "Amphibious and expeditionary warfare",
+   "status": "In service",
+   "targetWidth": 25,
+   "columns": [
+    {
+     "label": "Marine battalion 1",
      "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
      "regimental": ["Arty_Battery"]
     },
     {
-     "label": "8th Marines",
-     "battalions": ["L_Marine_Bat", "L_Marine_Bat"],
-     "regimental": ["Arty_Battery"]
+     "label": "Marine battalion 2",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. The tank battalions were disbanded during 2020 and 2021."
+  },
+  {
+   "id": "2nd-marine-division-division-troops-2020",
+   "type": "Marine",
+   "era": 2020,
+   "name": "2nd Marine Division: Division troops",
+   "designation": "Marine ground combat element",
+   "role": "Amphibious and expeditionary warfare",
+   "status": "In service",
+   "targetWidth": 40,
+   "columns": [
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Tanks and Light Armour",
-     "battalions": ["armor_Bat", "L_arm_Bat"]
-    },
-    {
-     "label": "10th Marines",
-     "battalions": ["Arty_Bat", "Arty_Bat"]
+     "label": "Light armour battalion",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp"],
-   "note": "The tank battalions were disbanded during 2020 and 2021."
+   "note": "One of the templates that make up the full division. The tank battalions were disbanded during 2020 and 2021."
   },
   {
    "id": "75th-ranger-regiment-2020",
@@ -972,19 +1362,19 @@ Archive.addNation({
    "designation": "Special operations light infantry",
    "role": "Raids and airfield seizure",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 42,
    "columns": [
     {
      "label": "1st Battalion",
-     "battalions": ["L_Ranger_Bat"]
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
      "label": "2nd Battalion",
-     "battalions": ["L_Ranger_Bat"]
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
      "label": "3rd Battalion",
-     "battalions": ["L_Ranger_Bat"]
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -998,19 +1388,19 @@ Archive.addNation({
    "designation": "Army Special Forces group",
    "role": "Unconventional warfare",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 50,
    "columns": [
     {
      "label": "1st Battalion",
-     "battalions": ["Special_Forces"]
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     },
     {
      "label": "2nd Battalion",
-     "battalions": ["Special_Forces"]
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     },
     {
      "label": "3rd Battalion",
-     "battalions": ["Special_Forces"]
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["combat_service_support_company", "communications_company", "medical_company", "L_Ranger_Recce_Comp"],
@@ -1024,15 +1414,23 @@ Archive.addNation({
    "designation": "Division aviation brigade",
    "role": "Air manoeuvre and attack",
    "status": "In service",
-   "targetWidth": 12,
+   "targetWidth": 24,
    "columns": [
     {
-     "label": "Attack Battalions",
-     "battalions": ["attack_helo_bat", "attack_helo_bat"]
+     "label": "Assault and Lift Battalion 1",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
     },
     {
-     "label": "Assault and Lift Battalions",
-     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+     "label": "Assault and Lift Battalion 2",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Attack Battalion 1",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Attack Battalion 2",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "airmobile_maintenance_company", "communications_company", "air_recon_Comp"],
@@ -1046,52 +1444,113 @@ Archive.addNation({
    "designation": "Long-range artillery brigade",
    "role": "Deep fires",
    "status": "In service",
-   "targetWidth": 12,
+   "targetWidth": 28,
    "columns": [
     {
-     "label": "HIMARS Battalions",
-     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat"]
+     "label": "HIMARS Battalion 1",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "HIMARS Battalion 2",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
    "note": "HIMARS brigade working for a corps."
   },
   {
-   "id": "penetration-division-2020",
+   "id": "penetration-division-1st-and-3rd-armored-brigades-2020",
    "type": "Experimental",
    "era": 2020,
-   "name": "Penetration Division",
+   "name": "Penetration Division: 1st and 3rd Armored Brigades",
    "designation": "Waypoint 2028 and Army 2030 design",
    "role": "Breaching prepared defences",
    "status": "Experimental",
-   "targetWidth": 67,
+   "targetWidth": 57,
    "columns": [
     {
-     "label": "1st Armored Brigade",
+     "label": "Combined arms battalion (armour) 1",
      "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
      "regimental": ["Combat_engineer_company"]
     },
     {
-     "label": "2nd Armored Brigade",
-     "battalions": ["armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["Combat_engineer_company"]
-    },
-    {
-     "label": "3rd Armored Brigade",
+     "label": "Combined arms battalion (armour) 2",
      "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["Combat_engineer_company"]
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Division Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Combined arms battalion (mechanised)",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"]
     },
     {
-     "label": "Aviation Brigade",
-     "battalions": ["attack_helo_bat", "attack_helo_bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "Armoured_Assault_Bridging_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp", "Arm_HQ_Comp"],
-   "note": "Three armoured brigades with balanced tank and infantry battalions, plus division engineers, artillery and protection. The division cavalry squadron does not fit in five columns. Artillery and aviation numbers are estimates."
+   "note": "The full division uses two of this template. The division has one more self-propelled artillery battalion, which you can add to one of its templates as an extra column. Three armoured brigades with balanced tank and infantry battalions, plus division engineers, artillery and protection. The division cavalry squadron is not included. Artillery and aviation numbers are estimates."
+  },
+  {
+   "id": "penetration-division-2nd-armored-brigade-2020",
+   "type": "Experimental",
+   "era": 2020,
+   "name": "Penetration Division: 2nd Armored Brigade",
+   "designation": "Waypoint 2028 and Army 2030 design",
+   "role": "Breaching prepared defences",
+   "status": "Experimental",
+   "targetWidth": 57,
+   "columns": [
+    {
+     "label": "Combined arms battalion (armour)",
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "regimental": ["Combat_engineer_company"]
+    },
+    {
+     "label": "Combined arms battalion (mechanised) 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Combined arms battalion (mechanised) 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "Armoured_Assault_Bridging_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp", "Arm_HQ_Comp"],
+   "note": "One of the templates that make up the full division. The division has one more self-propelled artillery battalion, which you can add to one of its templates as an extra column. Three armoured brigades with balanced tank and infantry battalions, plus division engineers, artillery and protection. The division cavalry squadron is not included. Artillery and aviation numbers are estimates."
+  },
+  {
+   "id": "penetration-division-aviation-brigade-2020",
+   "type": "Experimental",
+   "era": 2020,
+   "name": "Penetration Division: Aviation Brigade",
+   "designation": "Waypoint 2028 and Army 2030 design",
+   "role": "Breaching prepared defences",
+   "status": "Experimental",
+   "targetWidth": 26,
+   "columns": [
+    {
+     "label": "Transport helicopters 1",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Transport helicopters 2",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Attack helicopters 1",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Attack helicopters 2",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "Armoured_Assault_Bridging_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Arm_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Transport battalions are added from the standard division structure of the period. Three armoured brigades with balanced tank and infantry battalions, plus division engineers, artillery and protection. The division cavalry squadron is not included. Artillery and aviation numbers are estimates."
   },
   {
    "id": "armored-brigade-combat-team-m1e3-2030",
@@ -1101,31 +1560,31 @@ Archive.addNation({
    "designation": "Lead ABCT, 1st Cavalry Division",
    "role": "Armoured breakthrough",
    "status": "Planned",
-   "targetWidth": 40,
+   "targetWidth": 70,
    "columns": [
     {
      "label": "1st CAB",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
      "regimental": ["Combat_engineer_company"]
     },
     {
      "label": "2nd CAB",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
      "regimental": ["Combat_engineer_company"]
     },
     {
      "label": "3rd CAB",
-     "battalions": ["smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Combat_engineer_company"]
     },
     {
      "label": "Cavalry Squadron",
-     "battalions": ["smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
      "label": "Fires Battalion",
-     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat", "smol_SP_Arty_Bat"],
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"],
      "regimental": ["drone_tactical_company"]
     }
    ],
@@ -1140,16 +1599,26 @@ Archive.addNation({
    "designation": "82nd Airborne Division",
    "role": "Airborne assault",
    "status": "Projected",
-   "targetWidth": 20,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Parachute Infantry",
+     "label": "Parachute Infantry 1",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Infantry 2",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Infantry 3",
      "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
      "label": "Fires Battalion",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "pathfinder_company"],
@@ -1163,31 +1632,31 @@ Archive.addNation({
    "designation": "2nd Cavalry Regiment",
    "role": "Medium-weight infantry",
    "status": "Projected",
-   "targetWidth": 36,
+   "targetWidth": 66,
    "columns": [
     {
      "label": "1st Infantry Battalion",
-     "battalions": ["smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Heavy_mortar_company"]
     },
     {
      "label": "2nd Infantry Battalion",
-     "battalions": ["smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Heavy_mortar_company"]
     },
     {
      "label": "3rd Infantry Battalion",
-     "battalions": ["smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Heavy_mortar_company"]
     },
     {
      "label": "Cavalry Squadron",
-     "battalions": ["smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
      "label": "Fires Battalion",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp", "Sniper_company"],
@@ -1201,16 +1670,24 @@ Archive.addNation({
    "designation": "101st Airborne Division",
    "role": "Air assault",
    "status": "Projected",
-   "targetWidth": 18,
+   "targetWidth": 42,
    "columns": [
     {
-     "label": "Infantry Battalions",
+     "label": "Infantry Battalion 1",
      "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
      "regimental": ["air_assault_arty_battery"]
     },
     {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
+    },
+    {
      "label": "Fires Battalion",
-     "battalions": ["air_assault_arty_Bat"]
+     "battalions": ["air_assault_arty_Bat", "air_assault_arty_Bat", "air_assault_arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "air_recon_Comp"],
@@ -1224,21 +1701,21 @@ Archive.addNation({
    "designation": "2nd Mobile Brigade, 101st Airborne Division",
    "role": "Dispersed light manoeuvre",
    "status": "Projected",
-   "targetWidth": 30,
+   "targetWidth": 42,
    "columns": [
     {
      "label": "1st Battalion",
-     "battalions": ["Mot_Inf_Bat", "smol_Mot_Inf_Bat", "smol_Mot_Inf_Bat"],
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "2nd Battalion",
-     "battalions": ["Mot_Inf_Bat", "smol_Mot_Inf_Bat", "smol_Mot_Inf_Bat"],
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "3rd Battalion",
-     "battalions": ["Mot_Inf_Bat", "smol_Mot_Inf_Bat", "smol_Mot_Inf_Bat"],
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     }
    ],
@@ -1246,41 +1723,107 @@ Archive.addNation({
    "note": "About 1,900 soldiers in three infantry battalions riding Infantry Squad Vehicles, each with a multi-purpose company, plus a brigade reconnaissance company. The Army plans 25 of these brigades."
   },
   {
-   "id": "1st-marine-division-force-design-2030",
+   "id": "1st-marine-division-force-design-1st-marines-2030",
    "type": "Marine",
    "era": 2030,
-   "name": "1st Marine Division (Force Design)",
+   "name": "1st Marine Division (Force Design): 1st Marines",
    "designation": "Marine division without tanks",
    "role": "Expeditionary warfare",
    "status": "Projected",
    "targetWidth": 41,
    "columns": [
     {
-     "label": "1st Marines",
+     "label": "Marine battalion 1",
      "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
      "regimental": ["Arty_Battery"]
     },
     {
-     "label": "5th Marines",
+     "label": "Marine battalion 2",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
+    },
+    {
+     "label": "Marine battalion 3",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Infantry regiments kept for general crisis response, with HIMARS and no tanks."
+  },
+  {
+   "id": "1st-marine-division-force-design-5th-marines-2030",
+   "type": "Marine",
+   "era": 2030,
+   "name": "1st Marine Division (Force Design): 5th Marines",
+   "designation": "Marine division without tanks",
+   "role": "Expeditionary warfare",
+   "status": "Projected",
+   "targetWidth": 32,
+   "columns": [
+    {
+     "label": "Marine battalion 1",
      "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
      "regimental": ["Arty_Battery"]
     },
     {
-     "label": "7th Marines",
-     "battalions": ["L_Marine_Bat", "L_Marine_Bat"],
+     "label": "Marine battalion 2",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
+    },
+    {
+     "label": "Marine battalion 3",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Infantry regiments kept for general crisis response, with HIMARS and no tanks."
+  },
+  {
+   "id": "1st-marine-division-force-design-7th-marines-2030",
+   "type": "Marine",
+   "era": 2030,
+   "name": "1st Marine Division (Force Design): 7th Marines",
+   "designation": "Marine division without tanks",
+   "role": "Expeditionary warfare",
+   "status": "Projected",
+   "targetWidth": 23,
+   "columns": [
+    {
+     "label": "Marine battalion 1",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
      "regimental": ["Arty_Battery"]
     },
     {
-     "label": "Light Armour",
-     "battalions": ["L_arm_Bat"]
+     "label": "Marine battalion 2",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Infantry regiments kept for general crisis response, with HIMARS and no tanks."
+  },
+  {
+   "id": "1st-marine-division-force-design-division-troops-2030",
+   "type": "Marine",
+   "era": 2030,
+   "name": "1st Marine Division (Force Design): Division troops",
+   "designation": "Marine division without tanks",
+   "role": "Expeditionary warfare",
+   "status": "Projected",
+   "targetWidth": 34,
+   "columns": [
+    {
+     "label": "Light armour battalion",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
-     "label": "11th Marines",
-     "battalions": ["Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "Infantry regiments kept for general crisis response, with HIMARS and no tanks."
+   "note": "One of the templates that make up the full division. Infantry regiments kept for general crisis response, with HIMARS and no tanks."
   },
   {
    "id": "3rd-marine-littoral-regiment-2030",
@@ -1290,19 +1833,19 @@ Archive.addNation({
    "designation": "Island-based sea denial regiment",
    "role": "Sea denial",
    "status": "Projected",
-   "targetWidth": 12,
+   "targetWidth": 24,
    "columns": [
     {
      "label": "Littoral Combat Team",
-     "battalions": ["L_Marine_Bat"]
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
     },
     {
      "label": "Anti-Ship Missile Battery",
-     "battalions": ["smol_SP_R_Arty_Bat"]
+     "battalions": ["SP_R_arty_Bat"]
     },
     {
      "label": "Littoral Anti-Air Battalion",
-     "battalions": ["SP_AA_Bat"]
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "logistics_company", "communications_company", "Sniper_company"],
@@ -1316,20 +1859,25 @@ Archive.addNation({
    "designation": "Arctic parachute brigade in Alaska",
    "role": "Arctic operations",
    "status": "Projected",
-   "targetWidth": 20,
+   "targetWidth": 46,
    "columns": [
     {
-     "label": "Parachute Infantry",
-     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "label": "Parachute Infantry 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Infantry 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
      "label": "Cavalry Squadron",
-     "battalions": ["Mot_Inf_Bat"]
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
     },
     {
      "label": "Fires Battalion",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Sniper_company"],
@@ -1343,19 +1891,19 @@ Archive.addNation({
    "designation": "Special operations light infantry",
    "role": "Raids and airfield seizure",
    "status": "Projected",
-   "targetWidth": 15,
+   "targetWidth": 42,
    "columns": [
     {
      "label": "1st Battalion",
-     "battalions": ["L_Ranger_Bat"]
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
      "label": "2nd Battalion",
-     "battalions": ["L_Ranger_Bat"]
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
      "label": "3rd Battalion",
-     "battalions": ["L_Ranger_Bat"]
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -1369,19 +1917,19 @@ Archive.addNation({
    "designation": "Army Special Forces group",
    "role": "Unconventional warfare",
    "status": "Projected",
-   "targetWidth": 20,
+   "targetWidth": 50,
    "columns": [
     {
      "label": "1st Battalion",
-     "battalions": ["Special_Forces"]
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     },
     {
      "label": "2nd Battalion",
-     "battalions": ["Special_Forces"]
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     },
     {
      "label": "3rd Battalion",
-     "battalions": ["Special_Forces"]
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["combat_service_support_company", "communications_company", "medical_company", "L_Ranger_Recce_Comp"],
@@ -1395,15 +1943,23 @@ Archive.addNation({
    "designation": "Division aviation brigade",
    "role": "Air manoeuvre and attack",
    "status": "Projected",
-   "targetWidth": 12,
+   "targetWidth": 24,
    "columns": [
     {
-     "label": "Attack Battalions",
-     "battalions": ["attack_helo_bat", "attack_helo_bat"]
+     "label": "Assault and Lift Battalion 1",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
     },
     {
-     "label": "Assault and Lift Battalions",
-     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+     "label": "Assault and Lift Battalion 2",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Attack Battalion 1",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Attack Battalion 2",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "airmobile_maintenance_company", "communications_company", "air_recon_Comp"],
@@ -1417,11 +1973,15 @@ Archive.addNation({
    "designation": "Long-range artillery brigade",
    "role": "Deep fires",
    "status": "Projected",
-   "targetWidth": 12,
+   "targetWidth": 28,
    "columns": [
     {
-     "label": "HIMARS Battalions",
-     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat"]
+     "label": "HIMARS Battalion 1",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "HIMARS Battalion 2",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
@@ -1435,28 +1995,28 @@ Archive.addNation({
    "designation": "Trial with two reconnaissance-strike squadrons",
    "role": "Drone-led defence in depth",
    "status": "Experimental",
-   "targetWidth": 35,
+   "targetWidth": 67,
    "columns": [
     {
      "label": "3rd Battalion, 69th Armor",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_armor_Bat", "smol_armor_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
      "label": "2nd Battalion, 7th Infantry",
-     "battalions": ["smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"]
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
      "label": "Armoured Cavalry Platoons",
-     "battalions": ["smol_Arm_Inf_Bat", "smol_armor_Bat"]
+     "battalions": ["Arm_Inf_Bat", "armor_Bat"]
     },
     {
      "label": "ISV Cavalry Platoons",
-     "battalions": ["smol_Mot_Inf_Bat", "smol_Mot_Inf_Bat"],
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["drone_tactical_company"]
     },
     {
      "label": "Artillery Battalion",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
@@ -1470,28 +2030,28 @@ Archive.addNation({
    "designation": "Trial with one reconnaissance-strike squadron",
    "role": "Drone-led defence in depth",
    "status": "Experimental",
-   "targetWidth": 35,
+   "targetWidth": 67,
    "columns": [
     {
      "label": "1st Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"]
     },
     {
      "label": "2nd Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"]
     },
     {
      "label": "3rd Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"]
+     "battalions": ["armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
      "label": "Reconnaissance-Strike Squadron",
-     "battalions": ["smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat", "smol_armor_Bat"],
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
      "regimental": ["drone_tactical_company"]
     },
     {
      "label": "Artillery Battalion",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],

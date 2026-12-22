@@ -81,8 +81,7 @@ const Symbols = {
   echelon(id, kind) {
     if (/^Team_/.test(id)) return "ø";
     if (/^XS_/.test(id)) return "•••";
-    if (/^smol_/.test(id)) return "I";
-    if (kind === "battalion") return "II";
+    if (kind === "battalion") return "I";
     return /Battalion/.test(Archive.unit(id).name) ? "II" : "I";
   },
 

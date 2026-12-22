@@ -12,25 +12,33 @@ Archive.addNation({
    "designation": "Orléans",
    "role": "Armoured manoeuvre",
    "status": "In service",
-   "targetWidth": 27,
+   "targetWidth": 83,
    "columns": [
     {
-     "label": "Leclerc Regiments",
-     "battalions": ["armor_Bat", "armor_Bat"],
+     "label": "Leclerc Regiment 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Mechanised Infantry Regiments",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Leclerc Regiment 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Mechanised Infantry Regiment 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Infantry Regiment 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
      "label": "Artillery Regiment",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
-   "note": "Formed in 1999 from the 2nd Armoured Division. A French regiment is mapped as one battalion slot."
+   "note": "Formed in 1999 from the 2nd Armoured Division."
   },
   {
    "id": "11e-brigade-parachutiste-2000",
@@ -40,24 +48,35 @@ Archive.addNation({
    "designation": "Balma, near Toulouse",
    "role": "Airborne assault",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 65,
    "columns": [
     {
-     "label": "Parachute Infantry Regiments",
+     "label": "Parachute Infantry Regiment 1",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
-     "regimental": ["Weapons_company", "Arty_Battery"]
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Infantry Regiment 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Parachute Infantry Regiment 3",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Parachute Infantry Regiment 4",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
     },
     {
      "label": "1er Régiment de hussards parachutistes",
-     "battalions": ["Mot_Air_Inf_Bat"]
-    },
-    {
-     "label": "35e Régiment d’artillerie parachutiste",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "pathfinder_company"],
-   "note": "Four parachute infantry regiments with light cavalry, artillery and engineers."
+   "note": "Four parachute infantry regiments with light cavalry, artillery and engineers. All five columns hold combat battalions, so the artillery sits in regiment support."
   },
   {
    "id": "9e-brigade-d-infanterie-de-marine-2000",
@@ -67,20 +86,30 @@ Archive.addNation({
    "designation": "Marine infantry brigade",
    "role": "Expeditionary intervention",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 78,
    "columns": [
     {
-     "label": "Marine Infantry Regiments",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "Marine Infantry Regiment 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Marine Infantry Regiment 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Marine Infantry Regiment 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Cavalry Regiment",
-     "battalions": ["L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
@@ -94,20 +123,29 @@ Archive.addNation({
    "designation": "Light armoured brigade at Nîmes",
    "role": "Expeditionary intervention",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 78,
    "columns": [
     {
-     "label": "Cavalry Regiments",
-     "battalions": ["L_arm_Bat", "L_arm_Bat"]
+     "label": "Cavalry Regiment 1",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
-     "label": "Infantry Regiments",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "Cavalry Regiment 2",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
+    },
+    {
+     "label": "Infantry Regiment 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Infantry Regiment 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -121,20 +159,24 @@ Archive.addNation({
    "designation": "Mechanised brigade at Châlons",
    "role": "Mechanised manoeuvre",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 65,
    "columns": [
     {
      "label": "Tank Regiment",
-     "battalions": ["armor_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Infantry Regiments",
-     "battalions": ["Arm_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
      "label": "Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company"],
@@ -148,20 +190,25 @@ Archive.addNation({
    "designation": "Mechanised brigade at Clermont-Ferrand",
    "role": "Balanced manoeuvre",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 65,
    "columns": [
     {
-     "label": "Infantry Regiments",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "Infantry Regiment 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Infantry Regiment 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Cavalry Regiment",
-     "battalions": ["L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company"],
@@ -175,20 +222,30 @@ Archive.addNation({
    "designation": "Mountain brigade at Varces",
    "role": "Mountain warfare",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 78,
    "columns": [
     {
-     "label": "Mountain Battalions",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "Mountain Battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mountain Battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mountain Battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Cavalry Regiment",
-     "battalions": ["L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -202,15 +259,23 @@ Archive.addNation({
    "designation": "Airmobile brigade",
    "role": "Air manoeuvre",
    "status": "In service",
-   "targetWidth": 14,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Combat Helicopter Regiments",
+     "label": "Combat Helicopter Regiment 1",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Combat Helicopter Regiment 2",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Combat Helicopter Regiment 3",
      "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     },
     {
      "label": "Infantry",
-     "battalions": ["L_Air_assault_Bat"]
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
     }
    ],
    "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "air_recon_Comp"],
@@ -224,24 +289,29 @@ Archive.addNation({
    "designation": "Joint brigade",
    "role": "Rapid joint reaction",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "German Jäger",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "label": "German Jäger 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "German Jäger 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "French Infantry",
-     "battalions": ["Mech_Inf_Bat"]
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
      "label": "French Cavalry",
-     "battalions": ["L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
@@ -255,15 +325,19 @@ Archive.addNation({
    "designation": "Special forces brigade at Pau",
    "role": "Special operations",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Special Forces Regiments",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Forces Regiment 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Regiment 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     },
     {
      "label": "Helicopters",
-     "battalions": ["attack_helo_bat"]
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -277,15 +351,19 @@ Archive.addNation({
    "designation": "Corps artillery brigade",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 11,
+   "targetWidth": 27,
    "columns": [
     {
      "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat"]
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat", "SP_AA_Bat"]
+     "label": "Air Defence 1",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    },
+    {
+     "label": "Air Defence 2",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["logistics_company", "communications_company"],
@@ -299,25 +377,29 @@ Archive.addNation({
    "designation": "Besançon",
    "role": "Armoured manoeuvre",
    "status": "In service",
-   "targetWidth": 27,
+   "targetWidth": 67,
    "columns": [
     {
      "label": "1er Régiment de chasseurs",
-     "battalions": ["armor_Bat", "armor_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "35e and 152e Régiments d’infanterie",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "35e Régiment d’infanterie",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "152e Régiment d’infanterie",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
      "label": "68e Régiment d’artillerie",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
-   "note": "Leclerc and VBCI brigade. The two tank slots reflect the large 80-tank Leclerc regiments of the 2000s."
+   "note": "Leclerc and VBCI brigade."
   },
   {
    "id": "9e-brigade-l-g-re-blind-e-de-marine-2010",
@@ -327,20 +409,24 @@ Archive.addNation({
    "designation": "Nantes and Poitiers",
    "role": "Expeditionary intervention",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 60,
    "columns": [
     {
-     "label": "2e and 3e RIMa",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "2e RIMa",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
+     "label": "3e RIMa",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
      "label": "RICM",
-     "battalions": ["smol_L_arm_Bat", "smol_L_arm_Bat", "smol_L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
      "label": "11e RAMa",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "medical_company"],
@@ -354,20 +440,29 @@ Archive.addNation({
    "designation": "Light armoured brigade at Nîmes",
    "role": "Expeditionary intervention",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 78,
    "columns": [
     {
-     "label": "Cavalry Regiments",
-     "battalions": ["L_arm_Bat", "L_arm_Bat"]
+     "label": "Cavalry Regiment 1",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
-     "label": "Infantry Regiments",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "Cavalry Regiment 2",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
+    },
+    {
+     "label": "Infantry Regiment 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Infantry Regiment 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -381,20 +476,24 @@ Archive.addNation({
    "designation": "Mechanised brigade at Châlons",
    "role": "Mechanised manoeuvre",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 65,
    "columns": [
     {
      "label": "Tank Regiment",
-     "battalions": ["armor_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Infantry Regiments",
-     "battalions": ["Arm_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
      "label": "Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company"],
@@ -408,20 +507,25 @@ Archive.addNation({
    "designation": "Mechanised brigade at Clermont-Ferrand",
    "role": "Balanced manoeuvre",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 65,
    "columns": [
     {
-     "label": "Infantry Regiments",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "Infantry Regiment 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Infantry Regiment 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Cavalry Regiment",
-     "battalions": ["L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company"],
@@ -435,20 +539,30 @@ Archive.addNation({
    "designation": "Mountain brigade at Varces",
    "role": "Mountain warfare",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 78,
    "columns": [
     {
-     "label": "Mountain Battalions",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "Mountain Battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mountain Battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mountain Battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Cavalry Regiment",
-     "battalions": ["L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -462,15 +576,23 @@ Archive.addNation({
    "designation": "Airmobile brigade",
    "role": "Air manoeuvre",
    "status": "In service",
-   "targetWidth": 14,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Combat Helicopter Regiments",
+     "label": "Combat Helicopter Regiment 1",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Combat Helicopter Regiment 2",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Combat Helicopter Regiment 3",
      "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     },
     {
      "label": "Infantry",
-     "battalions": ["L_Air_assault_Bat"]
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
     }
    ],
    "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "air_recon_Comp"],
@@ -484,24 +606,29 @@ Archive.addNation({
    "designation": "Joint brigade",
    "role": "Rapid joint reaction",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "German Jäger",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "label": "German Jäger 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "German Jäger 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "French Infantry",
-     "battalions": ["Mech_Inf_Bat"]
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
      "label": "French Cavalry",
-     "battalions": ["L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
@@ -515,15 +642,19 @@ Archive.addNation({
    "designation": "Special forces brigade at Pau",
    "role": "Special operations",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Special Forces Regiments",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Forces Regiment 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Regiment 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     },
     {
      "label": "Helicopters",
-     "battalions": ["attack_helo_bat"]
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -537,15 +668,19 @@ Archive.addNation({
    "designation": "Corps artillery brigade",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 11,
+   "targetWidth": 27,
    "columns": [
     {
      "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat"]
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat", "SP_AA_Bat"]
+     "label": "Air Defence 1",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    },
+    {
+     "label": "Air Defence 2",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["logistics_company", "communications_company"],
@@ -559,25 +694,36 @@ Archive.addNation({
    "designation": "Strasbourg",
    "role": "Armoured manoeuvre",
    "status": "In service",
-   "targetWidth": 31,
+   "targetWidth": 99,
    "columns": [
     {
-     "label": "501e RCC and 12e Cuirassiers",
-     "battalions": ["armor_Bat", "armor_Bat"],
+     "label": "501e RCC",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "RMT, 16e BCP and 92e RI",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "12e Cuirassiers",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "RMT",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "40e Régiment d’artillerie",
-     "battalions": ["SP_Arty_Bat"]
+     "label": "16e BCP",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "92e RI",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "Two Leclerc regiments and VBCI infantry with CAESAR artillery."
+   "note": "Two Leclerc regiments and VBCI infantry with CAESAR artillery. All five columns hold combat battalions, so the artillery sits in regiment support."
   },
   {
    "id": "9e-brigade-d-infanterie-de-marine-2020",
@@ -587,20 +733,30 @@ Archive.addNation({
    "designation": "Marine infantry brigade",
    "role": "Expeditionary intervention",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 90,
    "columns": [
     {
-     "label": "Marine Infantry Regiments",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "Marine Infantry Regiment 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Marine Infantry Regiment 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Marine Infantry Regiment 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Cavalry Regiment",
-     "battalions": ["L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
@@ -614,24 +770,35 @@ Archive.addNation({
    "designation": "Nîmes",
    "role": "Expeditionary intervention",
    "status": "In service",
-   "targetWidth": 32,
+   "targetWidth": 100,
    "columns": [
     {
-     "label": "2e REI, 13e DBLE and 21e RIMa",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "2e REI",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "1er REC and 1er Spahis",
-     "battalions": ["L_arm_Bat", "L_arm_Bat"]
+     "label": "13e DBLE",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "3e RAMa",
-     "battalions": ["SP_Arty_Bat"]
+     "label": "21e RIMa",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "1er REC",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "1er Spahis",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "medical_company"],
-   "note": "Foreign Legion and marine regiments with two AMX-10 RC cavalry regiments."
+   "note": "Foreign Legion and marine regiments with two AMX-10 RC cavalry regiments. All five columns hold combat battalions, so the artillery sits in regiment support."
   },
   {
    "id": "27e-brigade-d-infanterie-de-montagne-2020",
@@ -641,20 +808,30 @@ Archive.addNation({
    "designation": "Mountain brigade at Varces",
    "role": "Mountain warfare",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 90,
    "columns": [
     {
-     "label": "Mountain Battalions",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "Mountain Battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mountain Battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mountain Battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Cavalry Regiment",
-     "battalions": ["L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -668,15 +845,27 @@ Archive.addNation({
    "designation": "Helicopter brigade created in 2016",
    "role": "Air manoeuvre",
    "status": "In service",
-   "targetWidth": 13,
+   "targetWidth": 29,
    "columns": [
     {
-     "label": "Combat Helicopter Regiments",
+     "label": "Transport Helicopters 1",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Transport Helicopters 2",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Combat Helicopter Regiment 1",
      "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     },
     {
-     "label": "Transport Helicopters",
-     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+     "label": "Combat Helicopter Regiment 2",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Combat Helicopter Regiment 3",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "air_recon_Comp"],
@@ -690,24 +879,29 @@ Archive.addNation({
    "designation": "Joint brigade",
    "role": "Rapid joint reaction",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "German Jäger",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "label": "German Jäger 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "German Jäger 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "French Infantry",
-     "battalions": ["Mech_Inf_Bat"]
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
      "label": "French Cavalry",
-     "battalions": ["L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
@@ -721,15 +915,19 @@ Archive.addNation({
    "designation": "Special forces brigade at Pau",
    "role": "Special operations",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Special Forces Regiments",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Forces Regiment 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Regiment 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     },
     {
      "label": "Helicopters",
-     "battalions": ["attack_helo_bat"]
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -743,25 +941,36 @@ Archive.addNation({
    "designation": "Besançon",
    "role": "Networked armoured combat",
    "status": "Projected",
-   "targetWidth": 34,
+   "targetWidth": 100,
    "columns": [
     {
-     "label": "1er Chasseurs and 5e Dragons",
-     "battalions": ["armor_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "1er Chasseurs",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
     },
     {
-     "label": "35e RI, 152e RI and 1er Tirailleurs",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "5e Dragons",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery", "SP_AA_Battery"]
     },
     {
-     "label": "68e Régiment d’artillerie",
-     "battalions": ["SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "35e RI",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp", "SP_arty_battery"]
+    },
+    {
+     "label": "152e RI",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "1er Tirailleurs",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "medical_company"],
-   "note": "Leclerc XLR and VBCI linked by the Scorpion combat information system. 160 of 200 XLR tanks are due by the end of 2030."
+   "note": "Leclerc XLR and VBCI linked by the Scorpion combat information system. 160 of 200 XLR tanks are due by the end of 2030. All five columns hold combat battalions, so the artillery sits in regiment support."
   },
   {
    "id": "11e-brigade-parachutiste-2030",
@@ -771,24 +980,35 @@ Archive.addNation({
    "designation": "Balma, near Toulouse",
    "role": "Airborne assault",
    "status": "Projected",
-   "targetWidth": 29,
+   "targetWidth": 98,
    "columns": [
     {
-     "label": "Parachute Infantry Regiments",
-     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
-     "regimental": ["Mot_AT_company", "Arty_Battery"]
+     "label": "Parachute Infantry Regiment 1",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Parachute Infantry Regiment 2",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Parachute Infantry Regiment 3",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Parachute Infantry Regiment 4",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
     },
     {
      "label": "1er Régiment de hussards parachutistes",
-     "battalions": ["Mot_Air_Inf_Bat"]
-    },
-    {
-     "label": "35e Régiment d’artillerie parachutiste",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "pathfinder_company", "air_recon_Comp"],
-   "note": "Keeps its four parachute infantry regiments, now mounted in Serval light armoured vehicles."
+   "note": "Keeps its four parachute infantry regiments, now mounted in Serval light armoured vehicles. All five columns hold combat battalions, so the artillery sits in regiment support."
   },
   {
    "id": "9e-brigade-d-infanterie-de-marine-2030",
@@ -798,20 +1018,30 @@ Archive.addNation({
    "designation": "Marine infantry brigade",
    "role": "Expeditionary intervention",
    "status": "Projected",
-   "targetWidth": 24,
+   "targetWidth": 90,
    "columns": [
     {
-     "label": "Marine Infantry Regiments",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "Marine Infantry Regiment 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Marine Infantry Regiment 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Marine Infantry Regiment 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Cavalry Regiment",
-     "battalions": ["L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
@@ -825,20 +1055,29 @@ Archive.addNation({
    "designation": "Light armoured brigade at Nîmes",
    "role": "Expeditionary intervention",
    "status": "Projected",
-   "targetWidth": 24,
+   "targetWidth": 86,
    "columns": [
     {
-     "label": "Cavalry Regiments",
-     "battalions": ["L_arm_Bat", "L_arm_Bat"]
+     "label": "Cavalry Regiment 1",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
-     "label": "Infantry Regiments",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "Cavalry Regiment 2",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
+    },
+    {
+     "label": "Infantry Regiment 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Infantry Regiment 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -852,20 +1091,30 @@ Archive.addNation({
    "designation": "Mountain brigade at Varces",
    "role": "Mountain warfare",
    "status": "Projected",
-   "targetWidth": 24,
+   "targetWidth": 90,
    "columns": [
     {
-     "label": "Mountain Battalions",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "Mountain Battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mountain Battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mountain Battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Cavalry Regiment",
-     "battalions": ["L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -879,15 +1128,27 @@ Archive.addNation({
    "designation": "Helicopter brigade created in 2016",
    "role": "Air manoeuvre",
    "status": "Projected",
-   "targetWidth": 13,
+   "targetWidth": 29,
    "columns": [
     {
-     "label": "Combat Helicopter Regiments",
+     "label": "Transport Helicopters 1",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Transport Helicopters 2",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Combat Helicopter Regiment 1",
      "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     },
     {
-     "label": "Transport Helicopters",
-     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+     "label": "Combat Helicopter Regiment 2",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Combat Helicopter Regiment 3",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "air_recon_Comp"],
@@ -901,24 +1162,29 @@ Archive.addNation({
    "designation": "Joint brigade",
    "role": "Rapid joint reaction",
    "status": "Projected",
-   "targetWidth": 24,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "German Jäger",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "label": "German Jäger 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "German Jäger 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "French Infantry",
-     "battalions": ["Mech_Inf_Bat"]
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
      "label": "French Cavalry",
-     "battalions": ["L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
@@ -932,15 +1198,19 @@ Archive.addNation({
    "designation": "Special forces brigade at Pau",
    "role": "Special operations",
    "status": "Projected",
-   "targetWidth": 17,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Special Forces Regiments",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Forces Regiment 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Regiment 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     },
     {
      "label": "Helicopters",
-     "battalions": ["attack_helo_bat"]
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -954,15 +1224,15 @@ Archive.addNation({
    "designation": "Artillery brigade re-created in 2024",
    "role": "Heavy fire support",
    "status": "Projected",
-   "targetWidth": 9,
+   "targetWidth": 21,
    "columns": [
     {
      "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat"]
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     },
     {
      "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["logistics_company", "communications_company"],

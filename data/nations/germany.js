@@ -5,41 +5,66 @@ Archive.addNation({
  "summary": "Cold War armour cut for expeditionary missions, then rebuilt for alliance defence after 2022.",
  "divisions": [
   {
-   "id": "1st-panzer-division-2000",
+   "id": "1st-panzer-division-panzerlehrbrigade-9-panzerbrigade-21-and-third-mechanised-brigade-2000",
    "type": "Armoured",
    "era": 2000,
-   "name": "1st Panzer Division",
+   "name": "1st Panzer Division: Panzerlehrbrigade 9, Panzerbrigade 21 and Third Mechanised Brigade",
    "designation": "Hannover",
    "role": "Armoured manoeuvre",
    "status": "In service",
-   "targetWidth": 76,
+   "targetWidth": 84,
    "columns": [
     {
-     "label": "Panzerlehrbrigade 9",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Panzerbrigade 21",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Third Mechanised Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "Air Defence Regiment",
-     "battalions": ["SP_AA_Bat", "SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
-   "note": "Mixed brigades of Leopard 2 and Marder battalions shortly before the reductions of the early 2000s."
+   "note": "The full division uses three of this template. Mixed brigades of Leopard 2 and Marder battalions shortly before the reductions of the early 2000s."
+  },
+  {
+   "id": "1st-panzer-division-division-troops-2000",
+   "type": "Armoured",
+   "era": 2000,
+   "name": "1st Panzer Division: Division troops",
+   "designation": "Hannover",
+   "role": "Armoured manoeuvre",
+   "status": "In service",
+   "targetWidth": 32,
+   "columns": [
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence 1",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    },
+    {
+     "label": "Air defence 2",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. Mixed brigades of Leopard 2 and Marder battalions shortly before the reductions of the early 2000s."
   },
   {
    "id": "airborne-brigade-31-2000",
@@ -49,10 +74,20 @@ Archive.addNation({
    "designation": "Oldenburg",
    "role": "Airborne reaction",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Parachute Battalions",
+     "label": "Parachute Battalion 1",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Battalion 2",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Battalion 3",
      "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     }
@@ -68,47 +103,85 @@ Archive.addNation({
    "designation": "Air manoeuvre brigade",
    "role": "Air manoeuvre",
    "status": "In service",
-   "targetWidth": 10,
+   "targetWidth": 22,
    "columns": [
     {
-     "label": "Attack Helicopters",
-     "battalions": ["attack_helo_bat", "attack_helo_bat"]
+     "label": "Transport Helicopters 1",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
     },
     {
-     "label": "Transport Helicopters",
-     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+     "label": "Transport Helicopters 2",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Attack Helicopters 1",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Attack Helicopters 2",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "communications_company"],
    "note": "The brigade formed around 2000 with Bo 105 helicopters."
   },
   {
-   "id": "13th-panzergrenadier-division-2000",
+   "id": "13th-panzergrenadier-division-panzergrenadierbrigade-38-and-panzergrenadierbrigade-41-2000",
    "type": "Mechanised infantry",
    "era": 2000,
-   "name": "13th Panzergrenadier Division",
+   "name": "13th Panzergrenadier Division: Panzergrenadierbrigade 38 and Panzergrenadierbrigade 41",
    "designation": "Mechanised division in eastern Germany",
    "role": "Mechanised defence",
    "status": "In service",
-   "targetWidth": 47,
+   "targetWidth": 67,
    "columns": [
     {
-     "label": "Panzergrenadierbrigade 38",
-     "battalions": ["armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Panzergrenadierbrigade 41",
-     "battalions": ["armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Divisional Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Mech_HQ_Comp"],
-   "note": "Brigade strength was cut in several reforms."
+   "note": "The full division uses two of this template. Brigade strength was cut in several reforms."
+  },
+  {
+   "id": "13th-panzergrenadier-division-division-troops-2000",
+   "type": "Mechanised infantry",
+   "era": 2000,
+   "name": "13th Panzergrenadier Division: Division troops",
+   "designation": "Mechanised division in eastern Germany",
+   "role": "Mechanised defence",
+   "status": "In service",
+   "targetWidth": 31,
+   "columns": [
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence 1",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    },
+    {
+     "label": "Air defence 2",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Mech_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Brigade strength was cut in several reforms."
   },
   {
    "id": "gebirgsj-gerbrigade-23-2000",
@@ -118,16 +191,26 @@ Archive.addNation({
    "designation": "Mountain brigade at Bad Reichenhall",
    "role": "Mountain warfare",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 49,
    "columns": [
     {
-     "label": "Mountain Infantry Battalions",
+     "label": "Mountain Infantry Battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mountain Infantry Battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mountain Infantry Battalion 3",
      "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Reconnaissance",
-     "battalions": ["smol_Mot_Inf_Bat", "smol_Mot_Inf_Bat"]
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -141,24 +224,29 @@ Archive.addNation({
    "designation": "Joint brigade at Müllheim",
    "role": "Rapid joint reaction",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "German Jäger",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "label": "German Jäger 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "German Jäger 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "French Infantry",
-     "battalions": ["Mech_Inf_Bat"]
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
      "label": "French Cavalry",
-     "battalions": ["L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
@@ -172,11 +260,11 @@ Archive.addNation({
    "designation": "Special forces command at Calw",
    "role": "Special operations",
    "status": "In service",
-   "targetWidth": 10,
+   "targetWidth": 25,
    "columns": [
     {
      "label": "Commando Companies",
-     "battalions": ["Special_Forces"]
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -190,11 +278,19 @@ Archive.addNation({
    "designation": "Mobilisation brigade",
    "role": "Reserve defence",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 53,
    "columns": [
     {
-     "label": "Mobilised Battalions",
-     "battalions": ["armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company"],
@@ -208,20 +304,24 @@ Archive.addNation({
    "designation": "1st Panzer Division, Munster",
    "role": "Armoured manoeuvre",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 56,
    "columns": [
     {
      "label": "Panzerlehrbataillon 93",
-     "battalions": ["armor_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Panzergrenadier Battalions 33 and 92",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Panzergrenadier Battalion 33",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
+     "label": "Panzergrenadier Battalion 92",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
      "label": "Artillery Battalion 325",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
@@ -235,16 +335,21 @@ Archive.addNation({
    "designation": "Special Operations Division",
    "role": "Airborne reaction",
    "status": "In service",
-   "targetWidth": 14,
+   "targetWidth": 32,
    "columns": [
     {
-     "label": "Parachute Battalions",
-     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "label": "Parachute Battalion 1",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Battalion 2",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
      "label": "Support Units",
-     "battalions": ["smol_Mot_Inf_Bat"]
+     "battalions": ["Mot_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company"],
@@ -258,20 +363,28 @@ Archive.addNation({
    "designation": "Airmobile Operations Division, Fritzlar",
    "role": "Air manoeuvre",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 39,
    "columns": [
     {
-     "label": "Infantry Regiment 1",
-     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat"],
+     "label": "Battalion 1",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
      "regimental": ["air_assault_arty_battery"]
     },
     {
-     "label": "Attack Helicopter Regiments 26 and 36",
-     "battalions": ["attack_helo_bat", "attack_helo_bat"]
+     "label": "Battalion 2",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
     },
     {
      "label": "Transport Helicopters",
-     "battalions": ["Air_Transport_Bat"]
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Attack Helicopter Regiment 26",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Attack Helicopter Regiment 36",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "airmobile_maintenance_company", "communications_company", "medical_company"],
@@ -285,15 +398,19 @@ Archive.addNation({
    "designation": "Stabilisation forces brigade",
    "role": "Stabilisation and mechanised defence",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 37,
    "columns": [
     {
-     "label": "Panzergrenadier Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"]
+     "label": "Panzergrenadier Battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Panzergrenadier Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
      "label": "Reconnaissance Battalion",
-     "battalions": ["smol_L_arm_Bat", "smol_L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company"],
@@ -307,16 +424,26 @@ Archive.addNation({
    "designation": "Mountain brigade at Bad Reichenhall",
    "role": "Mountain warfare",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 49,
    "columns": [
     {
-     "label": "Mountain Infantry Battalions",
+     "label": "Mountain Infantry Battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mountain Infantry Battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mountain Infantry Battalion 3",
      "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Reconnaissance",
-     "battalions": ["smol_Mot_Inf_Bat", "smol_Mot_Inf_Bat"]
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -330,24 +457,29 @@ Archive.addNation({
    "designation": "Joint brigade at Müllheim",
    "role": "Rapid joint reaction",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "German Jäger",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "label": "German Jäger 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "German Jäger 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "French Infantry",
-     "battalions": ["Mech_Inf_Bat"]
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
      "label": "French Cavalry",
-     "battalions": ["L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
@@ -361,11 +493,11 @@ Archive.addNation({
    "designation": "Special forces command at Calw",
    "role": "Special operations",
    "status": "In service",
-   "targetWidth": 10,
+   "targetWidth": 25,
    "columns": [
     {
      "label": "Commando Companies",
-     "battalions": ["Special_Forces"]
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -379,11 +511,15 @@ Archive.addNation({
    "designation": "Air base protection",
    "role": "Force protection",
    "status": "In service",
-   "targetWidth": 12,
+   "targetWidth": 28,
    "columns": [
     {
-     "label": "Security Battalions",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"]
+     "label": "Security Battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+    },
+    {
+     "label": "Security Battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "military_police_attachment"],
@@ -397,15 +533,19 @@ Archive.addNation({
    "designation": "Combat support brigade",
    "role": "Fire support",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     },
     {
      "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "communications_company", "logistics_company"],
@@ -419,21 +559,29 @@ Archive.addNation({
    "designation": "Leopard 2A6 and 2A7V brigade",
    "role": "Armoured manoeuvre",
    "status": "In service",
-   "targetWidth": 26,
+   "targetWidth": 62,
    "columns": [
     {
-     "label": "Panzer Battalions",
-     "battalions": ["armor_Bat", "armor_Bat"],
+     "label": "Panzer Battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Panzergrenadier Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Panzer Battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Panzergrenadier Battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
+     "label": "Panzergrenadier Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
      "label": "Reconnaissance Battalion",
-     "battalions": ["smol_L_arm_Bat", "smol_L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -447,21 +595,21 @@ Archive.addNation({
    "designation": "Rapid Forces Division, Saarlouis",
    "role": "Airborne reaction",
    "status": "In service",
-   "targetWidth": 30,
+   "targetWidth": 46,
    "columns": [
     {
      "label": "Parachute Regiment 26",
-     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
-     "regimental": ["Weapons_company"]
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Weapons_company", "Mot_AT_company"]
     },
     {
      "label": "Parachute Regiment 31",
-     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
-     "regimental": ["Weapons_company"]
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Weapons_company", "Mot_AT_company"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "pathfinder_company", "air_recon_Comp"],
-   "note": "Two parachute regiments, moving on the ground in light vehicles such as the Mungo."
+   "note": "Two parachute regiments, moving on the ground in light vehicles such as the Mungo. Each regiment is much larger than a battalion, so its column is full."
   },
   {
    "id": "panzergrenadierbrigade-37-2020",
@@ -471,20 +619,24 @@ Archive.addNation({
    "designation": "10th Panzer Division, Frankenberg",
    "role": "Mechanised defence",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 52,
    "columns": [
     {
      "label": "Panzerbataillon 393",
-     "battalions": ["armor_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Panzergrenadier Battalions 371 and 391",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Panzergrenadier Battalion 371",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
+     "label": "Panzergrenadier Battalion 391",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
      "label": "Reconnaissance Battalion 13",
-     "battalions": ["smol_L_arm_Bat", "smol_L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
@@ -498,20 +650,25 @@ Archive.addNation({
    "designation": "Mountain brigade at Bad Reichenhall",
    "role": "Mountain warfare",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 49,
    "columns": [
     {
      "label": "Battalion 231",
-     "battalions": ["Mech_Inf_Bat"]
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
-     "label": "Battalions 232 and 233",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "label": "Battalion 232",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Battalion 233",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Reconnaissance",
-     "battalions": ["smol_Mot_Inf_Bat", "smol_Mot_Inf_Bat"]
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -525,24 +682,29 @@ Archive.addNation({
    "designation": "Joint brigade at Müllheim",
    "role": "Rapid joint reaction",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "German Jäger",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "label": "German Jäger 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "German Jäger 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "French Infantry",
-     "battalions": ["Mech_Inf_Bat"]
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
      "label": "French Cavalry",
-     "battalions": ["L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
@@ -556,11 +718,11 @@ Archive.addNation({
    "designation": "Special forces command at Calw",
    "role": "Special operations",
    "status": "In service",
-   "targetWidth": 10,
+   "targetWidth": 25,
    "columns": [
     {
      "label": "Commando Companies",
-     "battalions": ["Special_Forces"]
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -574,11 +736,15 @@ Archive.addNation({
    "designation": "Air base protection",
    "role": "Force protection",
    "status": "In service",
-   "targetWidth": 12,
+   "targetWidth": 28,
    "columns": [
     {
-     "label": "Security Battalions",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"]
+     "label": "Security Battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+    },
+    {
+     "label": "Security Battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "military_police_attachment"],
@@ -592,20 +758,24 @@ Archive.addNation({
    "designation": "Permanently stationed in Lithuania",
    "role": "Forward armoured defence",
    "status": "Projected",
-   "targetWidth": 25,
+   "targetWidth": 57,
    "columns": [
     {
      "label": "Panzerbataillon 203",
-     "battalions": ["armor_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
      "label": "Panzergrenadierbataillon 122",
-     "battalions": ["Arm_Inf_Bat"]
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "Multinational Battlegroup",
-     "battalions": ["Arm_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "medical_company"],
@@ -619,20 +789,25 @@ Archive.addNation({
    "designation": "Light forces brigade",
    "role": "Airborne reaction",
    "status": "Projected",
-   "targetWidth": 26,
+   "targetWidth": 54,
    "columns": [
     {
-     "label": "Parachute Regiments",
-     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "label": "Parachute Regiment 26",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
      "regimental": ["Weapons_company", "Mot_AT_company"]
     },
     {
-     "label": "Reconnaissance",
-     "battalions": ["smol_Mot_Inf_Bat", "smol_Mot_Inf_Bat"]
+     "label": "Parachute Regiment 31",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Weapons_company", "Mot_AT_company"]
+    },
+    {
+     "label": "Airborne reconnaissance",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "Drone_Recce_Comp", "Sniper_company"],
-   "note": "Two parachute regiments, each counted as two battalions, with the Caracal replacing the Mungo."
+   "note": "Two parachute regiments, with the Caracal replacing the Mungo. Each regiment is much larger than a battalion, so its column is full."
   },
   {
    "id": "panzergrenadierbrigade-37-2030",
@@ -642,20 +817,28 @@ Archive.addNation({
    "designation": "Heavy forces brigade",
    "role": "Mechanised defence",
    "status": "Projected",
-   "targetWidth": 25,
+   "targetWidth": 61,
    "columns": [
     {
      "label": "Panzer Battalion",
-     "battalions": ["armor_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Panzergrenadier Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Panzergrenadier Battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Panzergrenadier Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
@@ -669,20 +852,28 @@ Archive.addNation({
    "designation": "Medium forces brigade, Augustdorf",
    "role": "Rapid road-mobile defence",
    "status": "Projected",
-   "targetWidth": 26,
+   "targetWidth": 60,
    "columns": [
     {
-     "label": "Medium Infantry Battalions",
+     "label": "Medium Infantry Battalion 1",
      "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
+     "label": "Medium Infantry Battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Medium Infantry Battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
      "label": "Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
      "label": "Air Defence",
-     "battalions": ["smol_SP_AA_Bat", "smol_SP_AA_Bat"]
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "medical_company"],
@@ -696,20 +887,25 @@ Archive.addNation({
    "designation": "Mountain brigade at Bad Reichenhall",
    "role": "Mountain warfare",
    "status": "Projected",
-   "targetWidth": 21,
+   "targetWidth": 49,
    "columns": [
     {
      "label": "Battalion 231",
-     "battalions": ["Mech_Inf_Bat"]
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
-     "label": "Battalions 232 and 233",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "label": "Battalion 232",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Battalion 233",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Reconnaissance",
-     "battalions": ["smol_Mot_Inf_Bat", "smol_Mot_Inf_Bat"]
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -723,24 +919,29 @@ Archive.addNation({
    "designation": "Joint brigade at Müllheim",
    "role": "Rapid joint reaction",
    "status": "Projected",
-   "targetWidth": 24,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "German Jäger",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "label": "German Jäger 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "German Jäger 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "French Infantry",
-     "battalions": ["Mech_Inf_Bat"]
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
      "label": "French Cavalry",
-     "battalions": ["L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
@@ -754,11 +955,11 @@ Archive.addNation({
    "designation": "Special forces command at Calw",
    "role": "Special operations",
    "status": "Projected",
-   "targetWidth": 10,
+   "targetWidth": 25,
    "columns": [
     {
      "label": "Commando Companies",
-     "battalions": ["Special_Forces"]
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -772,11 +973,15 @@ Archive.addNation({
    "designation": "Air base protection",
    "role": "Force protection",
    "status": "Projected",
-   "targetWidth": 12,
+   "targetWidth": 28,
    "columns": [
     {
-     "label": "Security Battalions",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"]
+     "label": "Security Battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+    },
+    {
+     "label": "Security Battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "military_police_attachment"],
@@ -790,10 +995,18 @@ Archive.addNation({
    "designation": "Homeland Defence Division, formed 2025",
    "role": "Rear area security",
    "status": "Projected",
-   "targetWidth": 13,
+   "targetWidth": 31,
    "columns": [
     {
-     "label": "Homeland Defence Battalions",
+     "label": "Homeland Defence Battalion 1",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Homeland Defence Battalion 2",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Homeland Defence Battalion 3",
      "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
     }
    ],
@@ -808,19 +1021,23 @@ Archive.addNation({
    "designation": "Planned wheeled brigade",
    "role": "Fast road-mobile combat",
    "status": "Planned",
-   "targetWidth": 23,
+   "targetWidth": 55,
    "columns": [
     {
      "label": "Wheeled Panzergrenadier Battalion",
-     "battalions": ["Arm_Inf_Bat"]
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "Jäger Battalions",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat"]
+     "label": "Jäger Battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Jäger Battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
      "label": "Artillery Battalion",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],

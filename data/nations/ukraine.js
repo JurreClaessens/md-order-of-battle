@@ -5,102 +5,245 @@ Archive.addNation({
  "summary": "A Soviet inheritance cut down to brigades, then rebuilt in combat from 2014 with Western equipment added after 2022.",
  "divisions": [
   {
-   "id": "30th-mechanised-division-2000",
+   "id": "30th-mechanised-division-mechanised-regiment-2000",
    "type": "Mechanised infantry",
    "era": 2000,
-   "name": "30th Mechanised Division",
+   "name": "30th Mechanised Division: Mechanised Regiment",
    "designation": "8th Army Corps, Novohrad-Volynskyi",
    "role": "Mechanised defence",
    "status": "In service",
-   "targetWidth": 68,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Mechanised Regiment 1",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_arty_battery"]
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Mechanised Regiment 2",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_arty_battery"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Tank Regiment",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_arty_battery"]
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Air Defence Regiment",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Soviet-pattern division before its conversion to a brigade in 2004. Regiment numbers are left out because sources for 2000 disagree."
+   "note": "The full division uses two of this template. Soviet-pattern division before its conversion to a brigade in 2004. Regiment numbers are left out because sources for 2000 disagree."
   },
   {
-   "id": "1st-airmobile-division-2000",
+   "id": "30th-mechanised-division-tank-regiment-2000",
+   "type": "Mechanised infantry",
+   "era": 2000,
+   "name": "30th Mechanised Division: Tank Regiment",
+   "designation": "8th Army Corps, Novohrad-Volynskyi",
+   "role": "Mechanised defence",
+   "status": "In service",
+   "targetWidth": 66,
+   "columns": [
+    {
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Soviet-pattern division before its conversion to a brigade in 2004. Regiment numbers are left out because sources for 2000 disagree."
+  },
+  {
+   "id": "30th-mechanised-division-division-troops-2000",
+   "type": "Mechanised infantry",
+   "era": 2000,
+   "name": "30th Mechanised Division: Division troops",
+   "designation": "8th Army Corps, Novohrad-Volynskyi",
+   "role": "Mechanised defence",
+   "status": "In service",
+   "targetWidth": 48,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Soviet-pattern division before its conversion to a brigade in 2004. Regiment numbers are left out because sources for 2000 disagree."
+  },
+  {
+   "id": "1st-airmobile-division-airmobile-brigade-2000",
    "type": "Airmobile",
    "era": 2000,
-   "name": "1st Airmobile Division",
+   "name": "1st Airmobile Division: Airmobile Brigade",
    "designation": "Airmobile Forces, Bolhrad and Zhytomyr",
    "role": "Air assault",
    "status": "In service",
-   "targetWidth": 32,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Airmobile Brigade 1",
+     "label": "Airborne battalion 1",
      "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"],
      "regimental": ["Combat_engineer_company"]
     },
     {
-     "label": "Airmobile Brigade 2",
-     "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"],
-     "regimental": ["Combat_engineer_company"]
+     "label": "Airborne battalion 2",
+     "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "label": "Airborne battalion 3",
+     "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company"],
-   "note": "Short-lived divisional headquarters over the airmobile brigades, dissolved in the early 2000s."
+   "note": "The full division uses two of this template. The division has one more towed artillery battalion, which you can add to one of its templates as an extra column. Short-lived divisional headquarters over the airmobile brigades, dissolved in the early 2000s."
   },
   {
-   "id": "17th-tank-division-2000",
+   "id": "17th-tank-division-tank-regiment-2000",
    "type": "Armoured",
    "era": 2000,
-   "name": "17th Tank Division",
+   "name": "17th Tank Division: Tank Regiment",
    "designation": "Tank division at Kryvyi Rih",
    "role": "Armoured counter-attack",
    "status": "In service",
-   "targetWidth": 73,
+   "targetWidth": 67,
    "columns": [
     {
-     "label": "Tank Regiment 1",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Tank Regiment 2",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Mechanised Regiment",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
-   "note": "Soviet-pattern division, reduced to a brigade in the early 2000s."
+   "note": "The full division uses two of this template. Soviet-pattern division, reduced to a brigade in the early 2000s."
+  },
+  {
+   "id": "17th-tank-division-mechanised-regiment-2000",
+   "type": "Armoured",
+   "era": 2000,
+   "name": "17th Tank Division: Mechanised Regiment",
+   "designation": "Tank division at Kryvyi Rih",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 67,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Soviet-pattern division, reduced to a brigade in the early 2000s."
+  },
+  {
+   "id": "17th-tank-division-division-troops-2000",
+   "type": "Armoured",
+   "era": 2000,
+   "name": "17th Tank Division: Division troops",
+   "designation": "Tank division at Kryvyi Rih",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 61,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Soviet-pattern division, reduced to a brigade in the early 2000s."
   },
   {
    "id": "128th-mountain-brigade-2000",
@@ -110,20 +253,35 @@ Archive.addNation({
    "designation": "Transcarpathian mountain unit",
    "role": "Mountain and defensive combat",
    "status": "In service",
-   "targetWidth": 34,
+   "targetWidth": 74,
    "columns": [
     {
-     "label": "Mountain Infantry Battalions",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
-     "regimental": ["Mech_Recce_Comp", "SP_AA_Battery"]
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_R_arty_battery"]
+    },
+    {
+     "label": "Artillery and rockets",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "A mechanised formation until it became a mountain brigade in the 2000s and 2010s. It carried the name assault from 2015."
+   "note": "A mechanised formation until it became a mountain brigade in the 2000s and 2010s. It carried the name assault from 2015. There is room for 7 of the 9 artillery and air defence batteries, in the artillery column and in regiment support."
   },
   {
    "id": "25th-airborne-brigade-2000",
@@ -133,16 +291,28 @@ Archive.addNation({
    "designation": "Parachute brigade at Hvardiiske",
    "role": "Rapid reaction",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 62,
    "columns": [
     {
-     "label": "Airborne Battalions",
-     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "label": "Airborne battalion 1",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "Arty_Bat"]
+     "label": "Airborne battalion 2",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"]
+    },
+    {
+     "label": "Parachute battalion",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -156,15 +326,15 @@ Archive.addNation({
    "designation": "Marines based in Crimea",
    "role": "Coastal defence",
    "status": "In service",
-   "targetWidth": 10,
+   "targetWidth": 20,
    "columns": [
     {
      "label": "Naval Infantry",
-     "battalions": ["Mech_Marine_Bat"]
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["smol_SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "Special_naval_assault_team_Comp"],
@@ -178,24 +348,36 @@ Archive.addNation({
    "designation": "Mechanised brigade in Crimea",
    "role": "Coastal defence",
    "status": "In service",
-   "targetWidth": 36,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "Mechanised Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_R_arty_battery"]
+    },
+    {
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"],
+     "regimental": ["SP_AA_Battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "The unit joined the navy in the 2000s. The 2000 entry shows its army forerunner."
+   "note": "The unit joined the navy in the 2000s. The 2000 entry shows its army forerunner. There is room for 9 of the 12 artillery and air defence batteries, in the artillery column and in regiment support."
   },
   {
    "id": "interior-troops-brigade-2000",
@@ -205,10 +387,18 @@ Archive.addNation({
    "designation": "Ministry of Internal Affairs",
    "role": "Internal security",
    "status": "In service",
-   "targetWidth": 16,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "Rifle Battalions",
+     "label": "Rifle Battalion 1",
+     "battalions": ["Mot_Militia_Bat", "Mot_Militia_Bat", "Mot_Militia_Bat"]
+    },
+    {
+     "label": "Rifle Battalion 2",
+     "battalions": ["Mot_Militia_Bat", "Mot_Militia_Bat", "Mot_Militia_Bat"]
+    },
+    {
+     "label": "Rifle Battalion 3",
      "battalions": ["Mot_Militia_Bat", "Mot_Militia_Bat", "Mot_Militia_Bat"]
     }
    ],
@@ -223,11 +413,15 @@ Archive.addNation({
    "designation": "Kropyvnytskyi",
    "role": "Special reconnaissance",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Special Purpose Battalions",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Purpose Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Purpose Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -241,15 +435,27 @@ Archive.addNation({
    "designation": "Operational artillery brigade",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 19,
+   "targetWidth": 49,
    "columns": [
     {
-     "label": "Howitzers",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
+     "label": "Anti-Tank Battalion",
+     "battalions": ["AT_Inf_Bat", "AT_Inf_Bat", "AT_Inf_Bat"]
     },
     {
-     "label": "Anti-Tank Battalion",
-     "battalions": ["AT_Inf_Bat"]
+     "label": "Towed artillery 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 3",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
@@ -263,28 +469,36 @@ Archive.addNation({
    "designation": "8th Army Corps",
    "role": "Mechanised defence",
    "status": "In service",
-   "targetWidth": 36,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "Mechanised Battalions",
+     "label": "Mechanised Battalion 1",
      "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
+     "label": "Mechanised Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Mechanised Battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
      "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_R_arty_battery"]
     },
     {
-     "label": "Artillery Group",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
-    },
-    {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"],
+     "regimental": ["SP_AA_Battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Peacetime brigade with three mechanised battalions and one tank battalion. Actual manning was well below establishment."
+   "note": "Peacetime brigade with three mechanised battalions and one tank battalion. Actual manning was well below establishment. There is room for 9 of the 12 artillery and air defence batteries, in the artillery column and in regiment support."
   },
   {
    "id": "95th-separate-airmobile-brigade-2010",
@@ -294,16 +508,20 @@ Archive.addNation({
    "designation": "Zhytomyr",
    "role": "Rapid reaction",
    "status": "In service",
-   "targetWidth": 16,
+   "targetWidth": 38,
    "columns": [
     {
-     "label": "Airmobile Battalions",
-     "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"],
+     "label": "Airmobile Battalion 1",
+     "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"],
      "regimental": ["Arty_Battery"]
     },
     {
+     "label": "Airmobile Battalion 2",
+     "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"]
+    },
+    {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "pathfinder_company"],
@@ -317,24 +535,36 @@ Archive.addNation({
    "designation": "Tank brigade at Honcharivske",
    "role": "Armoured counter-attack",
    "status": "In service",
-   "targetWidth": 36,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "Tank Battalions",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_R_arty_battery"]
+    },
+    {
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"],
+     "regimental": ["SP_AA_Battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Three tank battalions and a mechanised battalion."
+   "note": "Three tank battalions and a mechanised battalion. There is room for 9 of the 12 artillery and air defence batteries, in the artillery column and in regiment support."
   },
   {
    "id": "128th-mountain-brigade-2010",
@@ -344,20 +574,35 @@ Archive.addNation({
    "designation": "Transcarpathian mountain unit",
    "role": "Mountain and defensive combat",
    "status": "In service",
-   "targetWidth": 34,
+   "targetWidth": 74,
    "columns": [
     {
-     "label": "Mountain Infantry Battalions",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
-     "regimental": ["Mech_Recce_Comp", "SP_AA_Battery"]
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_R_arty_battery"]
+    },
+    {
+     "label": "Artillery and rockets",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "A mechanised formation until it became a mountain brigade in the 2000s and 2010s. It carried the name assault from 2015."
+   "note": "A mechanised formation until it became a mountain brigade in the 2000s and 2010s. It carried the name assault from 2015. There is room for 7 of the 9 artillery and air defence batteries, in the artillery column and in regiment support."
   },
   {
    "id": "25th-airborne-brigade-2010",
@@ -367,16 +612,28 @@ Archive.addNation({
    "designation": "Parachute brigade at Hvardiiske",
    "role": "Rapid reaction",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 62,
    "columns": [
     {
-     "label": "Airborne Battalions",
-     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "label": "Airborne battalion 1",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "Arty_Bat"]
+     "label": "Airborne battalion 2",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"]
+    },
+    {
+     "label": "Parachute battalion",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -390,15 +647,15 @@ Archive.addNation({
    "designation": "Marines based in Crimea",
    "role": "Coastal defence",
    "status": "In service",
-   "targetWidth": 10,
+   "targetWidth": 20,
    "columns": [
     {
      "label": "Naval Infantry",
-     "battalions": ["Mech_Marine_Bat"]
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["smol_SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "Special_naval_assault_team_Comp"],
@@ -412,24 +669,36 @@ Archive.addNation({
    "designation": "Mechanised brigade in Crimea",
    "role": "Coastal defence",
    "status": "In service",
-   "targetWidth": 36,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "Mechanised Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_R_arty_battery"]
+    },
+    {
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"],
+     "regimental": ["SP_AA_Battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "The unit joined the navy in the 2000s. The 2000 entry shows its army forerunner."
+   "note": "The unit joined the navy in the 2000s. The 2000 entry shows its army forerunner. There is room for 9 of the 12 artillery and air defence batteries, in the artillery column and in regiment support."
   },
   {
    "id": "interior-troops-brigade-2010",
@@ -439,10 +708,18 @@ Archive.addNation({
    "designation": "Ministry of Internal Affairs",
    "role": "Internal security",
    "status": "In service",
-   "targetWidth": 16,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "Rifle Battalions",
+     "label": "Rifle Battalion 1",
+     "battalions": ["Mot_Militia_Bat", "Mot_Militia_Bat", "Mot_Militia_Bat"]
+    },
+    {
+     "label": "Rifle Battalion 2",
+     "battalions": ["Mot_Militia_Bat", "Mot_Militia_Bat", "Mot_Militia_Bat"]
+    },
+    {
+     "label": "Rifle Battalion 3",
      "battalions": ["Mot_Militia_Bat", "Mot_Militia_Bat", "Mot_Militia_Bat"]
     }
    ],
@@ -457,11 +734,15 @@ Archive.addNation({
    "designation": "Kropyvnytskyi",
    "role": "Special reconnaissance",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Special Purpose Battalions",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Purpose Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Purpose Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -475,15 +756,27 @@ Archive.addNation({
    "designation": "Operational artillery brigade",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 19,
+   "targetWidth": 49,
    "columns": [
     {
-     "label": "Howitzers",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
+     "label": "Anti-Tank Battalion",
+     "battalions": ["AT_Inf_Bat", "AT_Inf_Bat", "AT_Inf_Bat"]
     },
     {
-     "label": "Anti-Tank Battalion",
-     "battalions": ["AT_Inf_Bat"]
+     "label": "Towed artillery 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 3",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
@@ -497,28 +790,36 @@ Archive.addNation({
    "designation": "Operational Command East",
    "role": "Mechanised defence",
    "status": "In service",
-   "targetWidth": 43,
+   "targetWidth": 69,
    "columns": [
     {
-     "label": "Mechanised Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "Mot_AT_company"]
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
      "label": "Motorised Infantry Battalion",
-     "battalions": ["Mot_Inf_Bat"]
-    },
-    {
-     "label": "Brigade Artillery Group",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
-    },
-    {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_R_arty_battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Sniper_company", "medical_company"],
-   "note": "Post-2014 standard: three mechanised battalions, one tank battalion, a motorised battalion formed from volunteers and a strong artillery group."
+   "note": "Post-2014 standard: three mechanised battalions, one tank battalion, a motorised battalion formed from volunteers and a strong artillery group. All five columns hold combat battalions, so the artillery sits in regiment support. It has room for 3 of the 12 artillery and air defence batteries."
   },
   {
    "id": "95th-air-assault-brigade-2020",
@@ -528,24 +829,33 @@ Archive.addNation({
    "designation": "Air Assault Forces",
    "role": "Elite counter-attack",
    "status": "In service",
-   "targetWidth": 29,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Air Assault Battalions",
+     "label": "Air Assault Battalion 1",
      "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
-     "label": "Tank Company",
-     "battalions": ["smol_armor_Bat"]
+     "label": "Air Assault Battalion 2",
+     "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "Arty_Bat"]
+     "label": "Air Assault Battalion 3",
+     "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"]
+    },
+    {
+     "label": "Tank Company",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Sniper_company", "medical_company"],
-   "note": "Expanded after 2014 with a third battalion, a tank company and self-propelled guns."
+   "note": "Expanded after 2014 with a third battalion, a tank company and self-propelled guns. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "1st-separate-tank-brigade-2020",
@@ -555,24 +865,36 @@ Archive.addNation({
    "designation": "Tank brigade at Honcharivske",
    "role": "Armoured counter-attack",
    "status": "In service",
-   "targetWidth": 36,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "Tank Battalions",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_R_arty_battery"]
+    },
+    {
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"],
+     "regimental": ["SP_AA_Battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Three tank battalions and a mechanised battalion."
+   "note": "Three tank battalions and a mechanised battalion. There is room for 9 of the 12 artillery and air defence batteries, in the artillery column and in regiment support."
   },
   {
    "id": "128th-mountain-brigade-2020",
@@ -582,20 +904,35 @@ Archive.addNation({
    "designation": "Transcarpathian mountain unit",
    "role": "Mountain and defensive combat",
    "status": "In service",
-   "targetWidth": 34,
+   "targetWidth": 74,
    "columns": [
     {
-     "label": "Mountain Infantry Battalions",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
-     "regimental": ["Mech_Recce_Comp", "SP_AA_Battery"]
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_R_arty_battery"]
+    },
+    {
+     "label": "Artillery and rockets",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "A mechanised formation until it became a mountain brigade in the 2000s and 2010s. It carried the name assault from 2015."
+   "note": "A mechanised formation until it became a mountain brigade in the 2000s and 2010s. It carried the name assault from 2015. There is room for 7 of the 9 artillery and air defence batteries, in the artillery column and in regiment support."
   },
   {
    "id": "56th-motorised-brigade-2020",
@@ -605,24 +942,33 @@ Archive.addNation({
    "designation": "Formed from volunteer battalions",
    "role": "Line holding",
    "status": "In service",
-   "targetWidth": 26,
+   "targetWidth": 62,
    "columns": [
     {
-     "label": "Motorised Infantry Battalions",
+     "label": "Motorised Infantry Battalion 1",
      "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
-     "label": "Tank Company",
-     "battalions": ["smol_armor_Bat"]
+     "label": "Motorised Infantry Battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "SP_Arty_Bat"]
+     "label": "Motorised Infantry Battalion 3",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+    },
+    {
+     "label": "Tank Company",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "Lighter brigades raised after 2014."
+   "note": "Lighter brigades raised after 2014. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "25th-airborne-brigade-2020",
@@ -632,16 +978,28 @@ Archive.addNation({
    "designation": "Parachute brigade at Hvardiiske",
    "role": "Rapid reaction",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 62,
    "columns": [
     {
-     "label": "Airborne Battalions",
-     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "label": "Airborne battalion 1",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "Arty_Bat"]
+     "label": "Airborne battalion 2",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"]
+    },
+    {
+     "label": "Parachute battalion",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -655,24 +1013,35 @@ Archive.addNation({
    "designation": "Marine Corps brigade",
    "role": "Coastal defence and assault",
    "status": "In service",
-   "targetWidth": 35,
+   "targetWidth": 75,
    "columns": [
     {
-     "label": "Marine Battalions",
+     "label": "Marine Battalion 1",
      "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "label": "Marine Battalion 2",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Marine Battalion 3",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["SP_R_arty_battery"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Artillery and rockets",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "Re-formed after the loss of Crimea. It lost heavily at Mariupol in 2022."
+   "note": "Re-formed after the loss of Crimea. It lost heavily at Mariupol in 2022. There is room for 8 of the 9 artillery and air defence batteries, in the artillery column and in regiment support."
   },
   {
    "id": "61st-j-ger-brigade-2020",
@@ -682,20 +1051,30 @@ Archive.addNation({
    "designation": "Forest and light terrain infantry",
    "role": "Woodland defence",
    "status": "In service",
-   "targetWidth": 23,
+   "targetWidth": 55,
    "columns": [
     {
-     "label": "Jäger Battalions",
+     "label": "Jäger Battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Jäger Battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Jäger Battalion 3",
      "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Tank Company",
-     "battalions": ["smol_armor_Bat"]
+     "battalions": ["armor_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "Drone_Recce_Comp"],
@@ -709,12 +1088,28 @@ Archive.addNation({
    "designation": "One or more per region",
    "role": "Local defence",
    "status": "In service",
-   "targetWidth": 19,
+   "targetWidth": 49,
    "columns": [
     {
-     "label": "Territorial Battalions",
-     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat"],
+     "label": "Territorial Battalion 1",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"],
      "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Territorial Battalion 2",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Territorial Battalion 3",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Territorial Battalion 4",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Territorial Battalion 5",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "logistics_company", "communications_company"],
@@ -728,19 +1123,23 @@ Archive.addNation({
    "designation": "National Guard operational brigade",
    "role": "Rapid reaction",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 53,
    "columns": [
     {
-     "label": "Operational Battalions",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat"]
+     "label": "Operational Battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Operational Battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
      "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Drone_Recce_Comp"],
@@ -754,11 +1153,15 @@ Archive.addNation({
    "designation": "Kropyvnytskyi",
    "role": "Special reconnaissance",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Special Purpose Battalions",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Purpose Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Purpose Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -772,15 +1175,27 @@ Archive.addNation({
    "designation": "Operational artillery brigade",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 19,
+   "targetWidth": 49,
    "columns": [
     {
-     "label": "Howitzers",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
+     "label": "Anti-Tank Battalion",
+     "battalions": ["AT_Inf_Bat", "AT_Inf_Bat", "AT_Inf_Bat"]
     },
     {
-     "label": "Anti-Tank Battalion",
-     "battalions": ["AT_Inf_Bat"]
+     "label": "Towed artillery 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 3",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
@@ -794,29 +1209,36 @@ Archive.addNation({
    "designation": "Western-equipped mechanised brigade",
    "role": "Mechanised counter-attack",
    "status": "Projected",
-   "targetWidth": 44,
+   "targetWidth": 78,
    "columns": [
     {
-     "label": "Mechanised Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "drone_tactical_company"]
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Assault Infantry",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
-     "regimental": ["Mot_AT_company"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["drone_tactical_company"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Motorised battalions (2)",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company", "SP_arty_battery"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Sniper_company", "medical_company"],
-   "note": "Projects the wartime structure of a brigade built around M2A2 Bradleys and M109 howitzers. Post-war force structure is undecided."
+   "note": "Projects the wartime structure of a brigade built around M2A2 Bradleys and M109 howitzers. Post-war force structure is undecided. Motorised battalions share one column, with 5 of 6 companies shown. All five columns hold combat battalions, so the artillery sits in regiment support. It has room for 3 of the 9 artillery and air defence batteries."
   },
   {
    "id": "80th-air-assault-brigade-2030",
@@ -826,24 +1248,33 @@ Archive.addNation({
    "designation": "Air Assault Forces",
    "role": "Elite counter-attack",
    "status": "Projected",
-   "targetWidth": 29,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Air Assault Battalions",
+     "label": "Air Assault Battalion 1",
      "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
      "regimental": ["drone_tactical_company"]
     },
     {
-     "label": "Tank Company",
-     "battalions": ["smol_armor_Bat"]
+     "label": "Air Assault Battalion 2",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "Arty_Bat"]
+     "label": "Air Assault Battalion 3",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"]
+    },
+    {
+     "label": "Tank Company",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Sniper_company"],
-   "note": "Fights mostly as wheeled assault infantry."
+   "note": "Fights mostly as wheeled assault infantry. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "3rd-assault-brigade-2030",
@@ -853,25 +1284,36 @@ Archive.addNation({
    "designation": "3rd Army Corps",
    "role": "Assault infantry",
    "status": "Projected",
-   "targetWidth": 42,
+   "targetWidth": 78,
    "columns": [
     {
-     "label": "Assault Battalions",
+     "label": "Assault Battalion 1",
      "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Mechanised Battalion",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["SP_AA_Battery"]
+     "label": "Assault Battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Assault Battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Mechanised battalions (2)",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery", "SP_arty_battery"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Sniper_company", "medical_company"],
-   "note": "Became the core of a corps in the 2025 reform. Drone reconnaissance is mapped to the drone support company."
+   "note": "Became the core of a corps in the 2025 reform. Drone reconnaissance is mapped to the drone support company. Mechanised battalions share one column, with 5 of 6 companies shown. All five columns hold combat battalions, so the artillery sits in regiment support. It has room for 4 of the 6 artillery and air defence batteries."
   },
   {
    "id": "1st-heavy-mechanised-brigade-2030",
@@ -881,34 +1323,36 @@ Archive.addNation({
    "designation": "Tank brigade reorganised from 2025",
    "role": "Heavy counter-attack",
    "status": "Projected",
-   "targetWidth": 45,
+   "targetWidth": 75,
    "columns": [
     {
-     "label": "Tank Battalions",
-     "battalions": ["armor_Bat", "armor_Bat"],
+     "label": "Tank Battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Mechanised Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Tank Battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Mechanised Battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["drone_tactical_company"]
     },
     {
-     "label": "Rifle Battalions",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
-     "regimental": ["drone_tactical_company"]
+     "label": "Mechanised Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
-    },
-    {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Motorised battalions (2)",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["drone_tactical_company", "SP_R_arty_battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "Two tank, two mechanised and two rifle battalions."
+   "note": "Two tank, two mechanised and two rifle battalions. Motorised battalions share one column, with 5 of 6 companies shown. All five columns hold combat battalions, so the artillery sits in regiment support. It has room for 3 of the 12 artillery and air defence batteries."
   },
   {
    "id": "128th-mountain-brigade-2030",
@@ -918,20 +1362,35 @@ Archive.addNation({
    "designation": "Transcarpathian mountain unit",
    "role": "Mountain and defensive combat",
    "status": "Projected",
-   "targetWidth": 34,
+   "targetWidth": 74,
    "columns": [
     {
-     "label": "Mountain Infantry Battalions",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
-     "regimental": ["Mech_Recce_Comp", "SP_AA_Battery"]
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_R_arty_battery"]
+    },
+    {
+     "label": "Artillery and rockets",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
-   "note": "A mechanised formation until it became a mountain brigade in the 2000s and 2010s. It carried the name assault from 2015."
+   "note": "A mechanised formation until it became a mountain brigade in the 2000s and 2010s. It carried the name assault from 2015. There is room for 7 of the 9 artillery and air defence batteries, in the artillery column and in regiment support."
   },
   {
    "id": "infantry-brigade-2030",
@@ -941,24 +1400,35 @@ Archive.addNation({
    "designation": "Defensive infantry brigade",
    "role": "Line holding",
    "status": "Projected",
-   "targetWidth": 23,
+   "targetWidth": 46,
    "columns": [
     {
-     "label": "Infantry Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company", "Arty_Battery"]
+     "label": "Infantry Battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Infantry Battalion 4",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
     },
     {
      "label": "Tank Company",
-     "battalions": ["smol_armor_Bat"]
-    },
-    {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["armor_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "Drone_Recce_Comp"],
-   "note": "Generic layout for brigades raised since 2022."
+   "note": "Generic layout for brigades raised since 2022. All five columns hold combat battalions, so the artillery sits in regiment support."
   },
   {
    "id": "25th-airborne-brigade-2030",
@@ -968,16 +1438,28 @@ Archive.addNation({
    "designation": "Parachute brigade at Hvardiiske",
    "role": "Rapid reaction",
    "status": "Projected",
-   "targetWidth": 24,
+   "targetWidth": 62,
    "columns": [
     {
-     "label": "Airborne Battalions",
-     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "label": "Airborne battalion 1",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "Arty_Bat"]
+     "label": "Airborne battalion 2",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"]
+    },
+    {
+     "label": "Parachute battalion",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -991,24 +1473,35 @@ Archive.addNation({
    "designation": "Marine Corps brigade",
    "role": "Coastal defence and assault",
    "status": "Projected",
-   "targetWidth": 35,
+   "targetWidth": 75,
    "columns": [
     {
-     "label": "Marine Battalions",
+     "label": "Marine Battalion 1",
      "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "label": "Marine Battalion 2",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Marine Battalion 3",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["SP_R_arty_battery"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Artillery and rockets",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "Re-formed after the loss of Crimea. It lost heavily at Mariupol in 2022."
+   "note": "Re-formed after the loss of Crimea. It lost heavily at Mariupol in 2022. There is room for 8 of the 9 artillery and air defence batteries, in the artillery column and in regiment support."
   },
   {
    "id": "68th-airmobile-brigade-2030",
@@ -1018,20 +1511,30 @@ Archive.addNation({
    "designation": "Air Assault Forces",
    "role": "Woodland defence",
    "status": "Projected",
-   "targetWidth": 23,
+   "targetWidth": 55,
    "columns": [
     {
-     "label": "Airmobile Battalions",
+     "label": "Airmobile Battalion 1",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Airmobile Battalion 2",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Airmobile Battalion 3",
      "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Tank Company",
-     "battalions": ["smol_armor_Bat"]
+     "battalions": ["armor_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "Drone_Recce_Comp"],
@@ -1045,12 +1548,28 @@ Archive.addNation({
    "designation": "One or more per region",
    "role": "Local defence",
    "status": "Projected",
-   "targetWidth": 19,
+   "targetWidth": 49,
    "columns": [
     {
-     "label": "Territorial Battalions",
-     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat"],
+     "label": "Territorial Battalion 1",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"],
      "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Territorial Battalion 2",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Territorial Battalion 3",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Territorial Battalion 4",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Territorial Battalion 5",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "logistics_company", "communications_company"],
@@ -1064,24 +1583,33 @@ Archive.addNation({
    "designation": "National Guard operational brigade",
    "role": "Assault and defence",
    "status": "Projected",
-   "targetWidth": 28,
+   "targetWidth": 65,
    "columns": [
     {
-     "label": "Operational Battalions",
+     "label": "Operational Battalion 1",
      "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Tank Company",
-     "battalions": ["smol_armor_Bat"]
+     "label": "Operational Battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "Arty_Bat"]
+     "label": "Operational Battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Tank Company",
+     "battalions": ["armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "Drone_Recce_Comp", "Armored_Engi_Comp"],
-   "note": "Now the core of a National Guard corps."
+   "note": "Now the core of a National Guard corps. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "3rd-special-purpose-unit-2030",
@@ -1091,11 +1619,15 @@ Archive.addNation({
    "designation": "Kropyvnytskyi",
    "role": "Special reconnaissance",
    "status": "Projected",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Special Purpose Battalions",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Purpose Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Purpose Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -1109,15 +1641,27 @@ Archive.addNation({
    "designation": "Operational artillery brigade",
    "role": "Heavy fire support",
    "status": "Projected",
-   "targetWidth": 19,
+   "targetWidth": 49,
    "columns": [
     {
-     "label": "Howitzers",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
+     "label": "Anti-Tank Battalion",
+     "battalions": ["AT_Inf_Bat", "AT_Inf_Bat", "AT_Inf_Bat"]
     },
     {
-     "label": "Anti-Tank Battalion",
-     "battalions": ["AT_Inf_Bat"]
+     "label": "Towed artillery 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 3",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
@@ -1131,16 +1675,20 @@ Archive.addNation({
    "designation": "Unmanned Systems Forces",
    "role": "Drone strike",
    "status": "Projected",
-   "targetWidth": 13,
+   "targetWidth": 29,
    "columns": [
     {
-     "label": "Strike Battalions",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "label": "Strike Battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["drone_tactical_company"]
+    },
+    {
+     "label": "Strike Battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
     }
    ],
    "support": ["logistics_company", "communications_company", "Drone_Recce_Comp", "Sniper_company"],
-   "note": "Drone units are mapped to motorised battalions with FPV and reconnaissance companies."
+   "note": "Drone units use motorised companies with FPV and reconnaissance support."
   }
  ],
  "equipment": [

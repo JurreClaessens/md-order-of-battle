@@ -12,57 +12,63 @@ Archive.addNation({
    "designation": "Hukou, Hsinchu",
    "role": "Counter-landing attack",
    "status": "In service",
-   "targetWidth": 26,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Tank Battalions",
+     "label": "Tank Battalion 1",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
+     "label": "Tank Battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Tank Battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
      "label": "Mechanised Infantry Battalion",
-     "battalions": ["Mech_Inf_Bat"]
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
      "label": "Artillery Battalion",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
    "note": "Brigade structure created by the army’s reorganisation of the late 1990s. Battalion count is an estimate."
   },
   {
-   "id": "99th-marine-division-2000",
+   "id": "99th-marine-division-marine-regiment-2000",
    "type": "Marine",
    "era": 2000,
-   "name": "99th Marine Division",
+   "name": "99th Marine Division: Marine Regiment",
    "designation": "Kaohsiung",
    "role": "Amphibious counter-attack",
    "status": "In service",
    "targetWidth": 52,
    "columns": [
     {
-     "label": "Marine Regiment 1",
+     "label": "Marine battalion 1",
      "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
      "regimental": ["Arty_Battery"]
     },
     {
-     "label": "Marine Regiment 2",
-     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
-     "regimental": ["Arty_Battery"]
+     "label": "Marine battalion 2",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"]
     },
     {
-     "label": "Marine Regiment 3",
-     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
-     "regimental": ["Arty_Battery"]
+     "label": "Marine battalion 3",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"]
     },
     {
-     "label": "Artillery Regiment",
+     "label": "Towed artillery battalion",
      "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "medical_company"],
-   "note": "Marine division before the corps was cut to brigades in the mid-2000s."
+   "note": "The full division uses three of this template. Marine division before the corps was cut to brigades in the mid-2000s."
   },
   {
    "id": "269th-mechanised-infantry-brigade-2000",
@@ -72,24 +78,33 @@ Archive.addNation({
    "designation": "Northern Taiwan",
    "role": "Capital-region defence",
    "status": "In service",
-   "targetWidth": 30,
+   "targetWidth": 74,
    "columns": [
     {
-     "label": "Mechanised Infantry Battalions",
+     "label": "Mechanised Infantry Battalion 1",
      "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "label": "Mechanised Infantry Battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Mechanised Infantry Battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "CM-21 carriers in 2000 and Clouded Leopards in later years."
+   "note": "CM-21 carriers in 2000 and Clouded Leopards in later years. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "602nd-air-cavalry-brigade-2000",
@@ -99,15 +114,19 @@ Archive.addNation({
    "designation": "Army Aviation",
    "role": "Airborne anti-armour",
    "status": "In service",
-   "targetWidth": 10,
+   "targetWidth": 20,
    "columns": [
     {
-     "label": "Attack Helicopters",
-     "battalions": ["attack_helo_bat", "attack_helo_bat"]
+     "label": "Transport Helicopters",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
     },
     {
-     "label": "Transport Helicopters",
-     "battalions": ["Air_Transport_Bat"]
+     "label": "Attack Helicopters 1",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Attack Helicopters 2",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "air_recon_Comp"],
@@ -121,16 +140,31 @@ Archive.addNation({
    "designation": "Ground force infantry brigade",
    "role": "Beach and city defence",
    "status": "In service",
-   "targetWidth": 23,
+   "targetWidth": 61,
    "columns": [
     {
-     "label": "Infantry Battalions",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "label": "Infantry Battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 4",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
@@ -144,16 +178,31 @@ Archive.addNation({
    "designation": "Reserve brigade",
    "role": "Coastal defence",
    "status": "In service",
-   "targetWidth": 19,
+   "targetWidth": 49,
    "columns": [
     {
-     "label": "Infantry Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry Battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 4",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
@@ -167,10 +216,20 @@ Archive.addNation({
    "designation": "Army paratroopers and special forces",
    "role": "Rapid counter-attack",
    "status": "In service",
-   "targetWidth": 13,
+   "targetWidth": 31,
    "columns": [
     {
-     "label": "Special Operations Battalions",
+     "label": "Special Operations Battalion 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Special Operations Battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Special Operations Battalion 3",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     }
@@ -186,24 +245,33 @@ Archive.addNation({
    "designation": "Island garrison",
    "role": "Island defence",
    "status": "In service",
-   "targetWidth": 23,
+   "targetWidth": 58,
    "columns": [
     {
-     "label": "Garrison Battalions",
+     "label": "Garrison Battalion 1",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "label": "Garrison Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat"]
+     "label": "Garrison Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "medical_company"],
-   "note": "The garrison has shrunk a great deal since 2000, so battalion totals differ by year."
+   "note": "The garrison has shrunk a great deal since 2000, so battalion totals differ by year. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "21st-artillery-command-2000",
@@ -213,15 +281,27 @@ Archive.addNation({
    "designation": "Army corps artillery",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 22,
+   "targetWidth": 58,
    "columns": [
     {
-     "label": "Howitzers",
-     "battalions": ["Arty_Bat", "Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Towed artillery 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
      "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat"]
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
@@ -235,24 +315,33 @@ Archive.addNation({
    "designation": "Southern Taiwan",
    "role": "Counter-landing attack",
    "status": "In service",
-   "targetWidth": 30,
+   "targetWidth": 74,
    "columns": [
     {
-     "label": "Tank Battalions",
+     "label": "Tank Battalion 1",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Mechanised Infantry Battalion",
-     "battalions": ["Arm_Inf_Bat"]
+     "label": "Tank Battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Tank Battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Mechanised Infantry Battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Three tank battalions with CM-11 and M60A3 tanks."
+   "note": "Three tank battalions with CM-11 and M60A3 tanks. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "99th-marine-brigade-2010",
@@ -262,20 +351,28 @@ Archive.addNation({
    "designation": "Navy marines",
    "role": "Mobile coastal defence",
    "status": "In service",
-   "targetWidth": 25,
+   "targetWidth": 63,
    "columns": [
     {
-     "label": "Marine Battalions",
+     "label": "Marine Battalion 1",
      "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
+     "label": "Marine Battalion 2",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"]
+    },
+    {
+     "label": "Marine Battalion 3",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"]
+    },
+    {
      "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
@@ -289,20 +386,28 @@ Archive.addNation({
    "designation": "6th Army Corps, Taoyuan",
    "role": "Capital-region defence",
    "status": "In service",
-   "targetWidth": 26,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Mechanised Infantry Battalions",
+     "label": "Mechanised Infantry Battalion 1",
      "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
+     "label": "Mechanised Infantry Battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised Infantry Battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
      "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
      "label": "Artillery Battalion",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -316,19 +421,23 @@ Archive.addNation({
    "designation": "Longtan, Taoyuan",
    "role": "Airborne anti-armour",
    "status": "In service",
-   "targetWidth": 13,
+   "targetWidth": 29,
    "columns": [
     {
-     "label": "Attack Helicopters",
-     "battalions": ["attack_helo_bat", "attack_helo_bat"]
-    },
-    {
      "label": "Assault Helicopter Infantry",
-     "battalions": ["L_Air_assault_Bat"]
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
     },
     {
      "label": "Transport Helicopters",
-     "battalions": ["Air_Transport_Bat"]
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Attack Helicopters 1",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Attack Helicopters 2",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "airmobile_maintenance_company", "communications_company"],
@@ -342,16 +451,31 @@ Archive.addNation({
    "designation": "Reserve brigade",
    "role": "Coastal defence",
    "status": "In service",
-   "targetWidth": 19,
+   "targetWidth": 49,
    "columns": [
     {
-     "label": "Infantry Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry Battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 4",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
@@ -365,11 +489,27 @@ Archive.addNation({
    "designation": "Airborne special forces",
    "role": "Rapid counter-attack",
    "status": "In service",
-   "targetWidth": 30,
+   "targetWidth": 80,
    "columns": [
     {
-     "label": "Special Operations Battalions",
-     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
+     "label": "Special Operations Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Operations Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Operations Battalion 3",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Operations Battalion 4",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Operations Battalion 5",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "L_Ranger_Recce_Comp"],
@@ -383,24 +523,33 @@ Archive.addNation({
    "designation": "Island garrison",
    "role": "Island defence",
    "status": "In service",
-   "targetWidth": 23,
+   "targetWidth": 58,
    "columns": [
     {
-     "label": "Garrison Battalions",
+     "label": "Garrison Battalion 1",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "label": "Garrison Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat"]
+     "label": "Garrison Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "medical_company"],
-   "note": "The garrison has shrunk a great deal since 2000, so battalion totals differ by year."
+   "note": "The garrison has shrunk a great deal since 2000, so battalion totals differ by year. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "21st-artillery-command-2010",
@@ -410,15 +559,27 @@ Archive.addNation({
    "designation": "Army corps artillery",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 22,
+   "targetWidth": 58,
    "columns": [
     {
-     "label": "Howitzers",
-     "battalions": ["Arty_Bat", "Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Towed artillery 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
      "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat"]
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
@@ -432,26 +593,26 @@ Archive.addNation({
    "designation": "6th Army Corps, Hukou",
    "role": "Counter-landing attack",
    "status": "In service",
-   "targetWidth": 35,
+   "targetWidth": 67,
    "columns": [
     {
      "label": "1st Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
      "label": "2nd Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
      "label": "3rd Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
      "label": "Artillery Battalion",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
@@ -465,20 +626,30 @@ Archive.addNation({
    "designation": "Taoyuan and Kaohsiung",
    "role": "Mobile coastal defence",
    "status": "In service",
-   "targetWidth": 23,
+   "targetWidth": 61,
    "columns": [
     {
-     "label": "Marine Battalions",
-     "battalions": ["smol_Mech_Marine_Bat", "smol_Mech_Marine_Bat", "smol_Mech_Marine_Bat", "smol_Mech_Marine_Bat"],
+     "label": "Marine Battalion 1",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Marine Battalion 2",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Marine Battalion 3",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Tank Company Group",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "medical_company", "Sniper_company"],
@@ -492,24 +663,33 @@ Archive.addNation({
    "designation": "Northern Taiwan",
    "role": "Capital-region defence",
    "status": "In service",
-   "targetWidth": 30,
+   "targetWidth": 74,
    "columns": [
     {
-     "label": "Mechanised Infantry Battalions",
+     "label": "Mechanised Infantry Battalion 1",
      "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "label": "Mechanised Infantry Battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Mechanised Infantry Battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "CM-21 carriers in 2000 and Clouded Leopards in later years."
+   "note": "CM-21 carriers in 2000 and Clouded Leopards in later years. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "601st-air-cavalry-brigade-2020",
@@ -519,15 +699,23 @@ Archive.addNation({
    "designation": "Army Aviation",
    "role": "Airborne anti-armour",
    "status": "In service",
-   "targetWidth": 12,
+   "targetWidth": 26,
    "columns": [
     {
-     "label": "Attack Helicopters",
+     "label": "Transport Helicopters",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Attack Helicopters 1",
      "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     },
     {
-     "label": "Transport Helicopters",
-     "battalions": ["Air_Transport_Bat"]
+     "label": "Attack Helicopters 2",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Attack Helicopters 3",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "air_recon_Comp"],
@@ -541,16 +729,31 @@ Archive.addNation({
    "designation": "Reserve brigade",
    "role": "Coastal defence",
    "status": "In service",
-   "targetWidth": 19,
+   "targetWidth": 49,
    "columns": [
     {
-     "label": "Infantry Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry Battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 4",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
@@ -564,11 +767,27 @@ Archive.addNation({
    "designation": "Airborne special forces",
    "role": "Rapid counter-attack",
    "status": "In service",
-   "targetWidth": 30,
+   "targetWidth": 80,
    "columns": [
     {
-     "label": "Special Operations Battalions",
-     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
+     "label": "Special Operations Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Operations Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Operations Battalion 3",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Operations Battalion 4",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Operations Battalion 5",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "L_Ranger_Recce_Comp"],
@@ -582,24 +801,33 @@ Archive.addNation({
    "designation": "Island garrison",
    "role": "Island defence",
    "status": "In service",
-   "targetWidth": 23,
+   "targetWidth": 58,
    "columns": [
     {
-     "label": "Garrison Battalions",
+     "label": "Garrison Battalion 1",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "label": "Garrison Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat"]
+     "label": "Garrison Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "medical_company"],
-   "note": "The garrison has shrunk a great deal since 2000, so battalion totals differ by year."
+   "note": "The garrison has shrunk a great deal since 2000, so battalion totals differ by year. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "21st-artillery-command-2020",
@@ -609,15 +837,27 @@ Archive.addNation({
    "designation": "Army corps artillery",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 22,
+   "targetWidth": 58,
    "columns": [
     {
-     "label": "Howitzers",
-     "battalions": ["Arty_Bat", "Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Towed artillery 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
      "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat"]
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
@@ -631,20 +871,28 @@ Archive.addNation({
    "designation": "Navy marines",
    "role": "Mobile coastal defence",
    "status": "Projected",
-   "targetWidth": 25,
+   "targetWidth": 63,
    "columns": [
     {
-     "label": "Marine Battalions",
+     "label": "Marine Battalion 1",
      "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
+     "label": "Marine Battalion 2",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"]
+    },
+    {
+     "label": "Marine Battalion 3",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"]
+    },
+    {
      "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
@@ -658,15 +906,23 @@ Archive.addNation({
    "designation": "Army Aviation",
    "role": "Airborne anti-armour",
    "status": "Projected",
-   "targetWidth": 12,
+   "targetWidth": 26,
    "columns": [
     {
-     "label": "Attack Helicopters",
+     "label": "Transport Helicopters",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Attack Helicopters 1",
      "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     },
     {
-     "label": "Transport Helicopters",
-     "battalions": ["Air_Transport_Bat"]
+     "label": "Attack Helicopters 2",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Attack Helicopters 3",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "air_recon_Comp"],
@@ -680,26 +936,26 @@ Archive.addNation({
    "designation": "Hukou, Hsinchu, M1A2T-equipped",
    "role": "Counter-landing breakthrough",
    "status": "Projected",
-   "targetWidth": 36,
+   "targetWidth": 68,
    "columns": [
     {
      "label": "1st Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
     },
     {
      "label": "2nd Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
     },
     {
      "label": "3rd Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
     },
     {
      "label": "Artillery Battalion",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
@@ -713,26 +969,26 @@ Archive.addNation({
    "designation": "10th Army Corps, Taichung",
    "role": "Mobile coastal defence",
    "status": "Projected",
-   "targetWidth": 36,
+   "targetWidth": 68,
    "columns": [
     {
      "label": "1st Combined Arms Battalion",
-     "battalions": ["smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_armor_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "2nd Combined Arms Battalion",
-     "battalions": ["smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_armor_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "3rd Combined Arms Battalion",
-     "battalions": ["smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_armor_Bat"],
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Artillery Battalion",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Sniper_company"],
@@ -746,16 +1002,31 @@ Archive.addNation({
    "designation": "Reserve brigade",
    "role": "Coastal defence",
    "status": "Projected",
-   "targetWidth": 19,
+   "targetWidth": 49,
    "columns": [
     {
-     "label": "Infantry Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry Battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 4",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
@@ -769,11 +1040,27 @@ Archive.addNation({
    "designation": "Airborne special forces",
    "role": "Rapid counter-attack",
    "status": "Projected",
-   "targetWidth": 30,
+   "targetWidth": 80,
    "columns": [
     {
-     "label": "Special Operations Battalions",
-     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
+     "label": "Special Operations Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Operations Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Operations Battalion 3",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Operations Battalion 4",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Operations Battalion 5",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "L_Ranger_Recce_Comp"],
@@ -787,24 +1074,33 @@ Archive.addNation({
    "designation": "Island garrison",
    "role": "Island defence",
    "status": "Projected",
-   "targetWidth": 23,
+   "targetWidth": 58,
    "columns": [
     {
-     "label": "Garrison Battalions",
+     "label": "Garrison Battalion 1",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "label": "Garrison Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat"]
+     "label": "Garrison Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    },
+    {
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "medical_company"],
-   "note": "The garrison has shrunk a great deal since 2000, so battalion totals differ by year."
+   "note": "The garrison has shrunk a great deal since 2000, so battalion totals differ by year. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "21st-artillery-command-2030",
@@ -814,15 +1110,27 @@ Archive.addNation({
    "designation": "Army corps artillery",
    "role": "Heavy fire support",
    "status": "Projected",
-   "targetWidth": 22,
+   "targetWidth": 58,
    "columns": [
     {
-     "label": "Howitzers",
-     "battalions": ["Arty_Bat", "Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Towed artillery 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
      "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat"]
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],

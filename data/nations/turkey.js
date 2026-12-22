@@ -12,57 +12,117 @@ Archive.addNation({
    "designation": "Şanlıurfa",
    "role": "Armoured manoeuvre",
    "status": "In service",
-   "targetWidth": 26,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Tank Battalions",
-     "battalions": ["armor_Bat", "armor_Bat"],
+     "label": "Tank Battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Mechanised Infantry Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Tank Battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Mechanised Infantry Battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Infantry Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
      "label": "Artillery Battalion",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
    "note": "Standard Turkish armoured brigade: two tank, two mechanised infantry and one self-propelled artillery battalion."
   },
   {
-   "id": "28th-infantry-division-2000",
+   "id": "28th-infantry-division-infantry-regiment-1-2000",
    "type": "Infantry division",
    "era": 2000,
-   "name": "28th Infantry Division",
+   "name": "28th Infantry Division: Infantry Regiment 1",
    "designation": "Cyprus Turkish Peace Force",
    "role": "Forward defence",
    "status": "In service",
-   "targetWidth": 45,
+   "targetWidth": 55,
    "columns": [
     {
-     "label": "Infantry Regiment 1",
+     "label": "Mechanised battalion 1",
      "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Infantry Regiment 2",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
-     "label": "Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "Arty_Bat", "Arty_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
-   "note": "One of two divisions stationed in Northern Cyprus. The regiment-level breakdown is an estimate."
+   "note": "One of the templates that make up the full division. One of two divisions stationed in Northern Cyprus. The regiment-level breakdown is an estimate."
+  },
+  {
+   "id": "28th-infantry-division-infantry-regiment-2-2000",
+   "type": "Infantry division",
+   "era": 2000,
+   "name": "28th Infantry Division: Infantry Regiment 2",
+   "designation": "Cyprus Turkish Peace Force",
+   "role": "Forward defence",
+   "status": "In service",
+   "targetWidth": 52,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. One of two divisions stationed in Northern Cyprus. The regiment-level breakdown is an estimate."
+  },
+  {
+   "id": "28th-infantry-division-division-troops-2000",
+   "type": "Infantry division",
+   "era": 2000,
+   "name": "28th Infantry Division: Division troops",
+   "designation": "Cyprus Turkish Peace Force",
+   "role": "Forward defence",
+   "status": "In service",
+   "targetWidth": 28,
+   "columns": [
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. One of two divisions stationed in Northern Cyprus. The regiment-level breakdown is an estimate."
   },
   {
    "id": "hakk-ri-mountain-and-commando-brigade-2000",
@@ -72,11 +132,23 @@ Archive.addNation({
    "designation": "South-eastern border",
    "role": "Counter-insurgency",
    "status": "In service",
-   "targetWidth": 19,
+   "targetWidth": 43,
    "columns": [
     {
-     "label": "Commando Battalions",
-     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+     "label": "Commando Battalion 1",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando Battalion 2",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando Battalion 3",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando Battalion 4",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "L_Ranger_Recce_Comp", "air_recon_Comp"],
@@ -90,11 +162,26 @@ Archive.addNation({
    "designation": "Commando brigade at Bolu",
    "role": "Counter-insurgency and raids",
    "status": "In service",
-   "targetWidth": 18,
+   "targetWidth": 42,
    "columns": [
     {
-     "label": "Commando Battalions",
-     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"],
+     "label": "Commando Battalion 1",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Commando Battalion 2",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Commando Battalion 3",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Commando Battalion 4",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"],
      "regimental": ["Weapons_company"]
     }
    ],
@@ -109,20 +196,28 @@ Archive.addNation({
    "designation": "Navy marines at Foça",
    "role": "Amphibious assault",
    "status": "In service",
-   "targetWidth": 25,
+   "targetWidth": 59,
    "columns": [
     {
-     "label": "Marine Battalions",
+     "label": "Marine Battalion 1",
      "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
+     "label": "Marine Battalion 2",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"]
+    },
+    {
+     "label": "Marine Battalion 3",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"]
+    },
+    {
      "label": "Tank Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
@@ -136,20 +231,28 @@ Archive.addNation({
    "designation": "Mechanised brigade in Thrace",
    "role": "Mechanised manoeuvre",
    "status": "In service",
-   "targetWidth": 26,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Tank Battalions",
-     "battalions": ["armor_Bat"]
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Mechanised Infantry Battalions",
+     "label": "Mechanised Infantry Battalion 1",
      "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
+     "label": "Mechanised Infantry Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised Infantry Battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
      "label": "Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -163,24 +266,36 @@ Archive.addNation({
    "designation": "Motorised brigade in the east",
    "role": "Eastern border defence",
    "status": "In service",
-   "targetWidth": 27,
+   "targetWidth": 64,
    "columns": [
     {
-     "label": "Infantry Battalions",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
-     "regimental": ["Mot_AT_company", "SP_AA_Battery"]
+     "label": "Infantry Battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Infantry Battalion 4",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
      "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
-    },
-    {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "Truck and wheeled infantry. Several brigades of this type became mechanised or commando brigades."
+   "note": "Truck and wheeled infantry. Several brigades of this type became mechanised or commando brigades. All five columns hold combat battalions, so the artillery sits in regiment support."
   },
   {
    "id": "internal-security-brigade-2000",
@@ -190,11 +305,26 @@ Archive.addNation({
    "designation": "South-eastern Turkey",
    "role": "Counter-insurgency",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Security Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Security Battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "Security Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "Security Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "Security Battalion 4",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["Heavy_mortar_company"]
     }
    ],
@@ -209,10 +339,18 @@ Archive.addNation({
    "designation": "General Staff special forces",
    "role": "Special operations",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Special Forces Brigades",
+     "label": "Special forces battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special forces battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special forces battalion 3",
      "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
@@ -227,15 +365,19 @@ Archive.addNation({
    "designation": "Helicopter regiment",
    "role": "Helicopter support",
    "status": "In service",
-   "targetWidth": 9,
+   "targetWidth": 17,
    "columns": [
     {
-     "label": "Attack Helicopters",
-     "battalions": ["attack_helo_bat"]
+     "label": "Transport Helicopters 1",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
     },
     {
-     "label": "Transport Helicopters",
-     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+     "label": "Transport Helicopters 2",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Attack Helicopters",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "air_recon_Comp"],
@@ -249,15 +391,19 @@ Archive.addNation({
    "designation": "Artillery brigade at Polatlı",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 16,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "Howitzers",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Howitzers 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Howitzers 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
      "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat"]
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
@@ -271,57 +417,121 @@ Archive.addNation({
    "designation": "Gaziantep",
    "role": "Armoured manoeuvre",
    "status": "In service",
-   "targetWidth": 26,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Tank Battalions",
-     "battalions": ["armor_Bat", "armor_Bat"],
+     "label": "Tank Battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Mechanised Infantry Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Tank Battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Mechanised Infantry Battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Infantry Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
      "label": "Artillery Battalion",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
    "note": "Syrian border brigade using the standard armoured brigade pattern."
   },
   {
-   "id": "28th-mechanised-infantry-division-2010",
+   "id": "28th-mechanised-infantry-division-mechanised-regiment-1-2010",
    "type": "Infantry division",
    "era": 2010,
-   "name": "28th Mechanised Infantry Division",
+   "name": "28th Mechanised Infantry Division: Mechanised Regiment 1",
    "designation": "Turkish Peace Force in Cyprus",
    "role": "Forward defence",
    "status": "In service",
-   "targetWidth": 48,
+   "targetWidth": 54,
    "columns": [
     {
-     "label": "Mechanised Regiment 1",
+     "label": "Mechanised battalion 1",
      "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Mechanised Regiment 2",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat", "armor_Bat"]
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Two divisions, the 28th and 39th, are based in Cyprus."
+   "note": "One of the templates that make up the full division. Two divisions, the 28th and 39th, are based in Cyprus."
+  },
+  {
+   "id": "28th-mechanised-infantry-division-mechanised-regiment-2-2010",
+   "type": "Infantry division",
+   "era": 2010,
+   "name": "28th Mechanised Infantry Division: Mechanised Regiment 2",
+   "designation": "Turkish Peace Force in Cyprus",
+   "role": "Forward defence",
+   "status": "In service",
+   "targetWidth": 51,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Two divisions, the 28th and 39th, are based in Cyprus."
+  },
+  {
+   "id": "28th-mechanised-infantry-division-division-troops-2010",
+   "type": "Infantry division",
+   "era": 2010,
+   "name": "28th Mechanised Infantry Division: Division troops",
+   "designation": "Turkish Peace Force in Cyprus",
+   "role": "Forward defence",
+   "status": "In service",
+   "targetWidth": 39,
+   "columns": [
+    {
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Two divisions, the 28th and 39th, are based in Cyprus."
   },
   {
    "id": "hakk-ri-mountain-and-commando-brigade-2010",
@@ -331,16 +541,26 @@ Archive.addNation({
    "designation": "Hakkâri",
    "role": "Counter-insurgency",
    "status": "In service",
-   "targetWidth": 19,
+   "targetWidth": 43,
    "columns": [
     {
-     "label": "Commando Battalions",
+     "label": "Commando Battalion 1",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "Commando Battalion 2",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "Commando Battalion 3",
      "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"],
      "regimental": ["Heavy_mortar_company"]
     },
     {
      "label": "Artillery Battery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "Sniper_company", "L_Ranger_Recce_Comp"],
@@ -354,11 +574,26 @@ Archive.addNation({
    "designation": "Commando brigade at Bolu",
    "role": "Counter-insurgency and raids",
    "status": "In service",
-   "targetWidth": 18,
+   "targetWidth": 42,
    "columns": [
     {
-     "label": "Commando Battalions",
-     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"],
+     "label": "Commando Battalion 1",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Commando Battalion 2",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Commando Battalion 3",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Commando Battalion 4",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"],
      "regimental": ["Weapons_company"]
     }
    ],
@@ -373,20 +608,28 @@ Archive.addNation({
    "designation": "Navy marines at Foça",
    "role": "Amphibious assault",
    "status": "In service",
-   "targetWidth": 25,
+   "targetWidth": 59,
    "columns": [
     {
-     "label": "Marine Battalions",
+     "label": "Marine Battalion 1",
      "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
+     "label": "Marine Battalion 2",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"]
+    },
+    {
+     "label": "Marine Battalion 3",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"]
+    },
+    {
      "label": "Tank Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
@@ -400,20 +643,28 @@ Archive.addNation({
    "designation": "Mechanised brigade in Thrace",
    "role": "Mechanised manoeuvre",
    "status": "In service",
-   "targetWidth": 26,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Tank Battalions",
-     "battalions": ["armor_Bat"]
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Mechanised Infantry Battalions",
+     "label": "Mechanised Infantry Battalion 1",
      "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
+     "label": "Mechanised Infantry Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised Infantry Battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
      "label": "Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -427,57 +678,124 @@ Archive.addNation({
    "designation": "Motorised brigade in the east",
    "role": "Eastern border defence",
    "status": "In service",
-   "targetWidth": 27,
+   "targetWidth": 64,
    "columns": [
     {
-     "label": "Infantry Battalions",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
-     "regimental": ["Mot_AT_company", "SP_AA_Battery"]
+     "label": "Infantry Battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Infantry Battalion 4",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
      "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
-    },
-    {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "Truck and wheeled infantry. Several brigades of this type became mechanised or commando brigades."
+   "note": "Truck and wheeled infantry. Several brigades of this type became mechanised or commando brigades. All five columns hold combat battalions, so the artillery sits in regiment support."
   },
   {
-   "id": "52nd-tactical-armoured-division-2010",
+   "id": "52nd-tactical-armoured-division-1st-and-2nd-armoured-brigades-2010",
    "type": "Armoured division",
    "era": 2010,
-   "name": "52nd Tactical Armoured Division",
+   "name": "52nd Tactical Armoured Division: 1st and 2nd Armoured Brigades",
    "designation": "Istanbul area",
    "role": "Armoured counter-attack",
    "status": "In service",
-   "targetWidth": 71,
+   "targetWidth": 67,
    "columns": [
     {
-     "label": "1st Armoured Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "2nd Armoured Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "3rd Mechanised Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
-   "note": "Headquarters that controlled several brigades. The brigade mix shown is an estimate."
+   "note": "The full division uses two of this template. Headquarters that controlled several brigades. The brigade mix shown is an estimate."
+  },
+  {
+   "id": "52nd-tactical-armoured-division-3rd-mechanised-brigade-2010",
+   "type": "Armoured division",
+   "era": 2010,
+   "name": "52nd Tactical Armoured Division: 3rd Mechanised Brigade",
+   "designation": "Istanbul area",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 67,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Headquarters that controlled several brigades. The brigade mix shown is an estimate."
+  },
+  {
+   "id": "52nd-tactical-armoured-division-division-troops-2010",
+   "type": "Armoured division",
+   "era": 2010,
+   "name": "52nd Tactical Armoured Division: Division troops",
+   "designation": "Istanbul area",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 19,
+   "columns": [
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Headquarters that controlled several brigades. The brigade mix shown is an estimate."
   },
   {
    "id": "internal-security-brigade-2010",
@@ -487,11 +805,26 @@ Archive.addNation({
    "designation": "South-eastern Turkey",
    "role": "Counter-insurgency",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Security Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Security Battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "Security Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "Security Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Heavy_mortar_company"]
+    },
+    {
+     "label": "Security Battalion 4",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["Heavy_mortar_company"]
     }
    ],
@@ -506,10 +839,18 @@ Archive.addNation({
    "designation": "General Staff special forces",
    "role": "Special operations",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Special Forces Brigades",
+     "label": "Special forces battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special forces battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special forces battalion 3",
      "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
@@ -524,15 +865,19 @@ Archive.addNation({
    "designation": "Helicopter regiment",
    "role": "Helicopter support",
    "status": "In service",
-   "targetWidth": 9,
+   "targetWidth": 17,
    "columns": [
     {
-     "label": "Attack Helicopters",
-     "battalions": ["attack_helo_bat"]
+     "label": "Transport Helicopters 1",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
     },
     {
-     "label": "Transport Helicopters",
-     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+     "label": "Transport Helicopters 2",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Attack Helicopters",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "air_recon_Comp"],
@@ -546,15 +891,19 @@ Archive.addNation({
    "designation": "Artillery brigade at Polatlı",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 16,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "Howitzers",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Howitzers 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Howitzers 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
      "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat"]
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
@@ -568,57 +917,121 @@ Archive.addNation({
    "designation": "Şanlıurfa",
    "role": "Armoured manoeuvre",
    "status": "In service",
-   "targetWidth": 28,
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "Tank Battalions",
-     "battalions": ["armor_Bat", "armor_Bat"],
+     "label": "Tank Battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Mechanised Infantry Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Tank Battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Mechanised Infantry Battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Infantry Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
      "label": "Artillery Battalion",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "medical_company"],
    "note": "Pattern used for cross-border operations in Syria, with drone reconnaissance attached."
   },
   {
-   "id": "28th-mechanised-infantry-division-2020",
+   "id": "28th-mechanised-infantry-division-mechanised-regiment-1-2020",
    "type": "Infantry division",
    "era": 2020,
-   "name": "28th Mechanised Infantry Division",
+   "name": "28th Mechanised Infantry Division: Mechanised Regiment 1",
    "designation": "Turkish Peace Force in Cyprus",
    "role": "Forward defence",
    "status": "In service",
-   "targetWidth": 48,
+   "targetWidth": 54,
    "columns": [
     {
-     "label": "Mechanised Regiment 1",
+     "label": "Mechanised battalion 1",
      "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Mechanised Regiment 2",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat", "armor_Bat"]
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Two divisions, the 28th and 39th, are based in Cyprus."
+   "note": "One of the templates that make up the full division. Two divisions, the 28th and 39th, are based in Cyprus."
+  },
+  {
+   "id": "28th-mechanised-infantry-division-mechanised-regiment-2-2020",
+   "type": "Infantry division",
+   "era": 2020,
+   "name": "28th Mechanised Infantry Division: Mechanised Regiment 2",
+   "designation": "Turkish Peace Force in Cyprus",
+   "role": "Forward defence",
+   "status": "In service",
+   "targetWidth": 51,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Two divisions, the 28th and 39th, are based in Cyprus."
+  },
+  {
+   "id": "28th-mechanised-infantry-division-division-troops-2020",
+   "type": "Infantry division",
+   "era": 2020,
+   "name": "28th Mechanised Infantry Division: Division troops",
+   "designation": "Turkish Peace Force in Cyprus",
+   "role": "Forward defence",
+   "status": "In service",
+   "targetWidth": 39,
+   "columns": [
+    {
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Two divisions, the 28th and 39th, are based in Cyprus."
   },
   {
    "id": "hakk-ri-mountain-and-commando-brigade-2020",
@@ -628,11 +1041,23 @@ Archive.addNation({
    "designation": "South-eastern border",
    "role": "Counter-insurgency",
    "status": "In service",
-   "targetWidth": 19,
+   "targetWidth": 43,
    "columns": [
     {
-     "label": "Commando Battalions",
-     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+     "label": "Commando Battalion 1",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando Battalion 2",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando Battalion 3",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando Battalion 4",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "L_Ranger_Recce_Comp", "air_recon_Comp"],
@@ -646,16 +1071,26 @@ Archive.addNation({
    "designation": "Kayseri",
    "role": "Airborne and mountain assault",
    "status": "In service",
-   "targetWidth": 22,
+   "targetWidth": 52,
    "columns": [
     {
-     "label": "Commando Battalions",
+     "label": "Commando Battalion 1",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Commando Battalion 2",
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Commando Battalion 3",
      "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "Sniper_company", "pathfinder_company", "air_recon_Comp"],
@@ -669,20 +1104,28 @@ Archive.addNation({
    "designation": "Navy marines at Foça",
    "role": "Amphibious assault",
    "status": "In service",
-   "targetWidth": 25,
+   "targetWidth": 59,
    "columns": [
     {
-     "label": "Marine Battalions",
+     "label": "Marine Battalion 1",
      "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
+     "label": "Marine Battalion 2",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"]
+    },
+    {
+     "label": "Marine Battalion 3",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"]
+    },
+    {
      "label": "Tank Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
@@ -696,20 +1139,28 @@ Archive.addNation({
    "designation": "Mechanised brigade in Thrace",
    "role": "Mechanised manoeuvre",
    "status": "In service",
-   "targetWidth": 26,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Tank Battalions",
-     "battalions": ["armor_Bat"]
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Mechanised Infantry Battalions",
+     "label": "Mechanised Infantry Battalion 1",
      "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
+     "label": "Mechanised Infantry Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised Infantry Battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
      "label": "Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -723,24 +1174,36 @@ Archive.addNation({
    "designation": "Motorised brigade in the east",
    "role": "Eastern border defence",
    "status": "In service",
-   "targetWidth": 27,
+   "targetWidth": 64,
    "columns": [
     {
-     "label": "Infantry Battalions",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
-     "regimental": ["Mot_AT_company", "SP_AA_Battery"]
+     "label": "Infantry Battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Infantry Battalion 4",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
      "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
-    },
-    {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "Truck and wheeled infantry. Several brigades of this type became mechanised or commando brigades."
+   "note": "Truck and wheeled infantry. Several brigades of this type became mechanised or commando brigades. All five columns hold combat battalions, so the artillery sits in regiment support."
   },
   {
    "id": "3rd-border-brigade-2020",
@@ -750,10 +1213,18 @@ Archive.addNation({
    "designation": "Syria and Iraq border",
    "role": "Border security",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Border Battalions",
+     "label": "Border Battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+    },
+    {
+     "label": "Border Battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+    },
+    {
+     "label": "Border Battalion 3",
      "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
     }
    ],
@@ -768,10 +1239,18 @@ Archive.addNation({
    "designation": "General Staff special forces",
    "role": "Special operations",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Special Forces Brigades",
+     "label": "Special forces battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special forces battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special forces battalion 3",
      "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
@@ -786,15 +1265,19 @@ Archive.addNation({
    "designation": "Helicopter regiment",
    "role": "Helicopter support",
    "status": "In service",
-   "targetWidth": 9,
+   "targetWidth": 17,
    "columns": [
     {
-     "label": "Attack Helicopters",
-     "battalions": ["attack_helo_bat"]
+     "label": "Transport Helicopters 1",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
     },
     {
-     "label": "Transport Helicopters",
-     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+     "label": "Transport Helicopters 2",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Attack Helicopters",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "air_recon_Comp"],
@@ -808,15 +1291,19 @@ Archive.addNation({
    "designation": "Artillery brigade at Polatlı",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 16,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "Howitzers",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Howitzers 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Howitzers 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
      "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat"]
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
@@ -830,57 +1317,121 @@ Archive.addNation({
    "designation": "Receiving brigade not confirmed",
    "role": "Armoured breakthrough",
    "status": "Projected",
-   "targetWidth": 31,
+   "targetWidth": 73,
    "columns": [
     {
-     "label": "Tank Battalions",
-     "battalions": ["armor_Bat", "armor_Bat"],
+     "label": "Tank Battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Mechanised Infantry Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Tank Battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Mechanised Infantry Battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Infantry Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
      "label": "Artillery and Air Defence",
-     "battalions": ["SP_Arty_Bat", "smol_SP_AA_Bat", "smol_SP_AA_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "medical_company"],
    "note": "Shows the standard brigade pattern re-equipped with Altay T1. 85 T1 tanks are scheduled by 2028, enough for about two battalions."
   },
   {
-   "id": "28th-mechanised-infantry-division-2030",
+   "id": "28th-mechanised-infantry-division-mechanised-regiment-1-2030",
    "type": "Infantry division",
    "era": 2030,
-   "name": "28th Mechanised Infantry Division",
+   "name": "28th Mechanised Infantry Division: Mechanised Regiment 1",
    "designation": "Turkish Peace Force in Cyprus",
    "role": "Forward defence",
    "status": "Projected",
-   "targetWidth": 48,
+   "targetWidth": 54,
    "columns": [
     {
-     "label": "Mechanised Regiment 1",
+     "label": "Mechanised battalion 1",
      "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Mechanised Regiment 2",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
-     "label": "Tank Battalion",
-     "battalions": ["armor_Bat", "armor_Bat"]
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Two divisions, the 28th and 39th, are based in Cyprus."
+   "note": "One of the templates that make up the full division. Two divisions, the 28th and 39th, are based in Cyprus."
+  },
+  {
+   "id": "28th-mechanised-infantry-division-mechanised-regiment-2-2030",
+   "type": "Infantry division",
+   "era": 2030,
+   "name": "28th Mechanised Infantry Division: Mechanised Regiment 2",
+   "designation": "Turkish Peace Force in Cyprus",
+   "role": "Forward defence",
+   "status": "Projected",
+   "targetWidth": 51,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Two divisions, the 28th and 39th, are based in Cyprus."
+  },
+  {
+   "id": "28th-mechanised-infantry-division-division-troops-2030",
+   "type": "Infantry division",
+   "era": 2030,
+   "name": "28th Mechanised Infantry Division: Division troops",
+   "designation": "Turkish Peace Force in Cyprus",
+   "role": "Forward defence",
+   "status": "Projected",
+   "targetWidth": 39,
+   "columns": [
+    {
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Two divisions, the 28th and 39th, are based in Cyprus."
   },
   {
    "id": "hakk-ri-mountain-and-commando-brigade-2030",
@@ -890,11 +1441,23 @@ Archive.addNation({
    "designation": "South-eastern border",
    "role": "Counter-insurgency",
    "status": "Projected",
-   "targetWidth": 19,
+   "targetWidth": 43,
    "columns": [
     {
-     "label": "Commando Battalions",
-     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+     "label": "Commando Battalion 1",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando Battalion 2",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando Battalion 3",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando Battalion 4",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "L_Ranger_Recce_Comp", "air_recon_Comp"],
@@ -908,15 +1471,28 @@ Archive.addNation({
    "designation": "Airborne-trained commando brigade",
    "role": "Airborne and mountain assault",
    "status": "Projected",
-   "targetWidth": 20,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Commando Battalions",
+     "label": "Commando Battalion 1",
      "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     },
     {
-     "label": "Parachute Battalions",
-     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "label": "Commando Battalion 2",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Commando Battalion 3",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Parachute Battalion 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     }
    ],
@@ -931,16 +1507,24 @@ Archive.addNation({
    "designation": "Foça, Turkish Naval Forces",
    "role": "Amphibious assault",
    "status": "Projected",
-   "targetWidth": 24,
+   "targetWidth": 56,
    "columns": [
     {
-     "label": "Marine Battalions",
+     "label": "Marine Battalion 1",
      "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
      "regimental": ["amphibious_landing_detachment"]
     },
     {
+     "label": "Marine Battalion 2",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"]
+    },
+    {
+     "label": "Marine Battalion 3",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"]
+    },
+    {
      "label": "Tank and Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "medical_company"],
@@ -954,20 +1538,28 @@ Archive.addNation({
    "designation": "Mechanised brigade in Thrace",
    "role": "Mechanised manoeuvre",
    "status": "Projected",
-   "targetWidth": 26,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Tank Battalions",
-     "battalions": ["armor_Bat"]
+     "label": "Tank Battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Mechanised Infantry Battalions",
+     "label": "Mechanised Infantry Battalion 1",
      "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
+     "label": "Mechanised Infantry Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised Infantry Battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
      "label": "Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -981,24 +1573,36 @@ Archive.addNation({
    "designation": "Motorised brigade in the east",
    "role": "Eastern border defence",
    "status": "Projected",
-   "targetWidth": 27,
+   "targetWidth": 64,
    "columns": [
     {
-     "label": "Infantry Battalions",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
-     "regimental": ["Mot_AT_company", "SP_AA_Battery"]
+     "label": "Infantry Battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Infantry Battalion 4",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
      "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
-    },
-    {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "Truck and wheeled infantry. Several brigades of this type became mechanised or commando brigades."
+   "note": "Truck and wheeled infantry. Several brigades of this type became mechanised or commando brigades. All five columns hold combat battalions, so the artillery sits in regiment support."
   },
   {
    "id": "3rd-border-brigade-2030",
@@ -1008,10 +1612,18 @@ Archive.addNation({
    "designation": "Syria and Iraq border",
    "role": "Border security",
    "status": "Projected",
-   "targetWidth": 17,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Border Battalions",
+     "label": "Border Battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+    },
+    {
+     "label": "Border Battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+    },
+    {
+     "label": "Border Battalion 3",
      "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
     }
    ],
@@ -1026,10 +1638,18 @@ Archive.addNation({
    "designation": "General Staff special forces",
    "role": "Special operations",
    "status": "Projected",
-   "targetWidth": 20,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Special Forces Brigades",
+     "label": "Special forces battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special forces battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special forces battalion 3",
      "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
@@ -1044,15 +1664,19 @@ Archive.addNation({
    "designation": "Helicopter regiment",
    "role": "Helicopter support",
    "status": "Projected",
-   "targetWidth": 9,
+   "targetWidth": 17,
    "columns": [
     {
-     "label": "Attack Helicopters",
-     "battalions": ["attack_helo_bat"]
+     "label": "Transport Helicopters 1",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
     },
     {
-     "label": "Transport Helicopters",
-     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+     "label": "Transport Helicopters 2",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Attack Helicopters",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "air_recon_Comp"],
@@ -1066,15 +1690,19 @@ Archive.addNation({
    "designation": "Artillery brigade at Polatlı",
    "role": "Heavy fire support",
    "status": "Projected",
-   "targetWidth": 16,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "Howitzers",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Howitzers 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Howitzers 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
      "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat"]
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],

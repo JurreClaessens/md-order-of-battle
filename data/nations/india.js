@@ -5,174 +5,301 @@ Archive.addNation({
  "summary": "Large strike corps for the western plains alongside mountain divisions, now adding all-arms brigades.",
  "divisions": [
   {
-   "id": "1st-armoured-division-2000",
+   "id": "1st-armoured-division-armoured-brigade-2000",
    "type": "Armoured",
    "era": 2000,
-   "name": "1st Armoured Division",
+   "name": "1st Armoured Division: Armoured Brigade",
    "designation": "II Corps, Patiala",
    "role": "Strike corps breakthrough",
    "status": "In service",
-   "targetWidth": 68,
+   "targetWidth": 71,
    "columns": [
     {
-     "label": "Armoured Brigade 1",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Armoured regiment 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Armoured Brigade 2",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Armoured regiment 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Armoured Brigade 3",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Armoured regiment 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Artillery Brigade",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "Arty_Bat"]
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "Air Defence Regiment",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
-   "note": "An Indian regiment is one battalion slot. Brigade numbers are omitted because the detailed 2000 order of battle is not confirmed."
+   "note": "The full division uses two of this template. An Indian armoured or artillery regiment is the size of a battalion. Brigade numbers are omitted because the detailed 2000 order of battle is not confirmed."
   },
   {
-   "id": "8th-mountain-division-2000",
-   "type": "Mountain",
+   "id": "1st-armoured-division-armoured-brigade-3-2000",
+   "type": "Armoured",
    "era": 2000,
-   "name": "8th Mountain Division",
-   "designation": "XV Corps, Dras and Kargil",
-   "role": "Mountain defence",
+   "name": "1st Armoured Division: Armoured Brigade 3",
+   "designation": "II Corps, Patiala",
+   "role": "Strike corps breakthrough",
    "status": "In service",
-   "targetWidth": 45,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "56th Mountain Brigade",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["Arty_Battery"]
-    },
-    {
-     "label": "121st Infantry Brigade",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["Arty_Battery"]
-    },
-    {
-     "label": "192nd Mountain Brigade",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["Arty_Battery"]
-    },
-    {
-     "label": "Artillery Brigade",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
-    }
-   ],
-   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "Sniper_company"],
-   "note": "Moved to the Kargil sector after the 1999 war. The mod has no separate mountain battalion, so light infantry is used."
-  },
-  {
-   "id": "24th-infantry-division-rapid-2000",
-   "type": "RAPID",
-   "era": 2000,
-   "name": "24th Infantry Division (RAPID)",
-   "designation": "Reorganised Army Plains Infantry Division",
-   "role": "Combined strike and holding",
-   "status": "In service",
-   "targetWidth": 57,
-   "columns": [
-    {
-     "label": "Infantry Brigade 1",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
-     "regimental": ["Mot_AT_company"]
-    },
-    {
-     "label": "Infantry Brigade 2",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
-     "regimental": ["Mot_AT_company"]
-    },
-    {
-     "label": "Mechanised Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Armoured regiment 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Artillery Brigade",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
+     "label": "Armoured regiment 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. An Indian armoured or artillery regiment is the size of a battalion. Brigade numbers are omitted because the detailed 2000 order of battle is not confirmed."
+  },
+  {
+   "id": "8th-mountain-division-56th-mountain-brigade-121st-infantry-brigade-and-192nd-mountain-brigade-2000",
+   "type": "Mountain",
+   "era": 2000,
+   "name": "8th Mountain Division: 56th Mountain Brigade, 121st Infantry Brigade and 192nd Mountain Brigade",
+   "designation": "XV Corps, Dras and Kargil",
+   "role": "Mountain defence",
+   "status": "In service",
+   "targetWidth": 51,
+   "columns": [
+    {
+     "label": "Infantry battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Infantry battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    },
+    {
+     "label": "Infantry battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "Sniper_company"],
+   "note": "The full division uses three of this template. The division has one more towed artillery battalion, which you can add to one of its templates as an extra column. Moved to the Kargil sector after the 1999 war. The mod has no separate mountain battalion, so light infantry is used."
+  },
+  {
+   "id": "24th-infantry-division-rapid-infantry-brigade-2000",
+   "type": "RAPID",
+   "era": 2000,
+   "name": "24th Infantry Division (RAPID): Infantry Brigade",
+   "designation": "Reorganised Army Plains Infantry Division",
+   "role": "Combined strike and holding",
+   "status": "In service",
+   "targetWidth": 63,
+   "columns": [
+    {
+     "label": "Motorised battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company", "SP_AA_Battery"]
+    },
+    {
+     "label": "Motorised battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Motorised battalion 3",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "One mechanised brigade and two truck-borne infantry brigades."
+   "note": "The full division uses two of this template. The division has one more towed artillery battalion, which you can add to one of its templates as an extra column. One mechanised brigade and two truck-borne infantry brigades."
   },
   {
-   "id": "15th-infantry-division-2000",
+   "id": "24th-infantry-division-rapid-mechanised-brigade-2000",
+   "type": "RAPID",
+   "era": 2000,
+   "name": "24th Infantry Division (RAPID): Mechanised Brigade",
+   "designation": "Reorganised Army Plains Infantry Division",
+   "role": "Combined strike and holding",
+   "status": "In service",
+   "targetWidth": 58,
+   "columns": [
+    {
+     "label": "Armoured regiment 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Armoured regiment 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. The division has one more towed artillery battalion, which you can add to one of its templates as an extra column. One mechanised brigade and two truck-borne infantry brigades."
+  },
+  {
+   "id": "15th-infantry-division-1st-2nd-and-3rd-brigades-2000",
    "type": "Infantry",
    "era": 2000,
-   "name": "15th Infantry Division",
+   "name": "15th Infantry Division: 1st, 2nd and 3rd Brigades",
    "designation": "Holding corps in Punjab",
    "role": "Border defence",
    "status": "In service",
-   "targetWidth": 49,
+   "targetWidth": 51,
    "columns": [
     {
-     "label": "1st Brigade",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "2nd Brigade",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "3rd Brigade",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Armoured Regiment",
-     "battalions": ["armor_Bat"]
-    },
-    {
-     "label": "Artillery Brigade",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Sniper_company"],
-   "note": "Standard division with three infantry brigades and one tank regiment."
+   "note": "The full division uses three of this template. Standard division with three infantry brigades and one tank regiment."
   },
   {
-   "id": "40th-artillery-division-2000",
+   "id": "15th-infantry-division-division-troops-2000",
+   "type": "Infantry",
+   "era": 2000,
+   "name": "15th Infantry Division: Division troops",
+   "designation": "Holding corps in Punjab",
+   "role": "Border defence",
+   "status": "In service",
+   "targetWidth": 27,
+   "columns": [
+    {
+     "label": "Armoured regiment",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Sniper_company"],
+   "note": "One of the templates that make up the full division. Standard division with three infantry brigades and one tank regiment."
+  },
+  {
+   "id": "40th-artillery-division-medium-regiments-2000",
    "type": "Artillery",
    "era": 2000,
-   "name": "40th Artillery Division",
+   "name": "40th Artillery Division: Medium Regiments",
    "designation": "Strike corps artillery",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 30,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "Medium Regiments",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+     "label": "Medium Regiment 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
-     "label": "Medium Regiments (reserve)",
-     "battalions": ["Arty_Bat", "Arty_Bat"]
+     "label": "Medium Regiment 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
-     "label": "Rocket Regiments",
-     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat"]
+     "label": "Medium Regiment 3",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Medium Regiment 4",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
+   "note": "One of the templates that make up the full division. Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
+  },
+  {
+   "id": "40th-artillery-division-medium-regiments-reserve-2000",
+   "type": "Artillery",
+   "era": 2000,
+   "name": "40th Artillery Division: Medium Regiments (reserve)",
+   "designation": "Strike corps artillery",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 22,
+   "columns": [
+    {
+     "label": "Medium Regiment (reserve) 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Medium Regiment (reserve) 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
+  },
+  {
+   "id": "40th-artillery-division-rocket-regiments-2000",
+   "type": "Artillery",
+   "era": 2000,
+   "name": "40th Artillery Division: Rocket Regiments",
+   "designation": "Strike corps artillery",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 28,
+   "columns": [
+    {
+     "label": "Rocket Regiment 1",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Rocket Regiment 2",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
   },
   {
    "id": "independent-armoured-brigade-2000",
@@ -182,20 +309,28 @@ Archive.addNation({
    "designation": "Holding corps reserve",
    "role": "Armoured counter-attack",
    "status": "In service",
-   "targetWidth": 27,
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "Armoured Regiments",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Armoured regiment 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+     "label": "Armoured regiment 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["smol_SP_AA_Bat"]
+     "label": "Armoured regiment 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -209,16 +344,31 @@ Archive.addNation({
    "designation": "Border sector brigade",
    "role": "Sector defence",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 62,
    "columns": [
     {
-     "label": "Infantry Battalions",
+     "label": "Infantry Battalion 1",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company", "Arty_Battery"]
     },
     {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 4",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -232,16 +382,26 @@ Archive.addNation({
    "designation": "The only parachute brigade",
    "role": "Airborne assault",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Parachute Battalions",
-     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "label": "Parachute Battalion 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Battalion 3",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
      "label": "Field Regiment",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "medical_company"],
@@ -255,207 +415,367 @@ Archive.addNation({
    "designation": "Army special forces",
    "role": "Raids and special reconnaissance",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 65,
    "columns": [
     {
-     "label": "Special Forces Battalions",
-     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+     "label": "Special Forces Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Battalion 3",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
    "note": "Battalions work alone under regional commands. This groups three of them."
   },
   {
-   "id": "rashtriya-rifles-force-hq-2000",
+   "id": "rashtriya-rifles-force-hq-sector-2000",
    "type": "Counter-insurgency",
    "era": 2000,
-   "name": "Rashtriya Rifles Force HQ",
+   "name": "Rashtriya Rifles Force HQ: Sector",
    "designation": "Counter-insurgency division in Kashmir",
    "role": "Counter-insurgency",
    "status": "In service",
-   "targetWidth": 33,
+   "targetWidth": 42,
    "columns": [
     {
-     "label": "Sector 1",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+     "label": "Infantry battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
     },
     {
-     "label": "Sector 2",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+     "label": "Infantry battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
     },
     {
-     "label": "Sector 3",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+     "label": "Infantry battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "military_police_attachment", "communications_company", "medical_company", "Sniper_company"],
-   "note": "Force headquarters such as Victor and Kilo, each with several sectors of three battalions."
+   "note": "The full division uses three of this template. Force headquarters such as Victor and Kilo, each with several sectors of three battalions."
   },
   {
-   "id": "31st-armoured-division-white-tiger-2010",
+   "id": "31st-armoured-division-white-tiger-armoured-brigade-2010",
    "type": "Armoured",
    "era": 2010,
-   "name": "31st Armoured Division White Tiger",
+   "name": "31st Armoured Division White Tiger: Armoured Brigade",
    "designation": "XXI Corps, Jhansi",
    "role": "Strike corps breakthrough",
    "status": "In service",
    "targetWidth": 71,
    "columns": [
     {
-     "label": "Armoured Brigade 1",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Armoured regiment 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Armoured Brigade 2",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Armoured regiment 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Armoured Brigade 3",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Armoured regiment 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Artillery Brigade",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "Arty_Bat", "Arty_Bat"]
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "Air Defence Regiment",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
-   "note": "One of three Indian armoured divisions, equipped with T-72 tanks."
+   "note": "The full division uses two of this template. One of three Indian armoured divisions, equipped with T-72 tanks."
   },
   {
-   "id": "17th-mountain-division-2010",
+   "id": "31st-armoured-division-white-tiger-armoured-brigade-3-2010",
+   "type": "Armoured",
+   "era": 2010,
+   "name": "31st Armoured Division White Tiger: Armoured Brigade 3",
+   "designation": "XXI Corps, Jhansi",
+   "role": "Strike corps breakthrough",
+   "status": "In service",
+   "targetWidth": 72,
+   "columns": [
+    {
+     "label": "Armoured regiment 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Armoured regiment 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. One of three Indian armoured divisions, equipped with T-72 tanks."
+  },
+  {
+   "id": "31st-armoured-division-white-tiger-division-troops-2010",
+   "type": "Armoured",
+   "era": 2010,
+   "name": "31st Armoured Division White Tiger: Division troops",
+   "designation": "XXI Corps, Jhansi",
+   "role": "Strike corps breakthrough",
+   "status": "In service",
+   "targetWidth": 16,
+   "columns": [
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. One of three Indian armoured divisions, equipped with T-72 tanks."
+  },
+  {
+   "id": "17th-mountain-division-mountain-brigade-2010",
    "type": "Mountain",
    "era": 2010,
-   "name": "17th Mountain Division",
+   "name": "17th Mountain Division: Mountain Brigade",
    "designation": "Eastern Himalaya",
    "role": "High-altitude defence",
    "status": "In service",
-   "targetWidth": 42,
+   "targetWidth": 51,
    "columns": [
     {
-     "label": "Mountain Brigade 1",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Mountain Brigade 2",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Mountain Brigade 3",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Artillery Brigade",
+     "label": "Towed artillery battalion",
      "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "air_recon_Comp"],
-   "note": "Faces China in Sikkim."
+   "note": "The full division uses three of this template. Faces China in Sikkim."
   },
   {
-   "id": "36th-infantry-division-rapid-2010",
+   "id": "36th-infantry-division-rapid-mechanised-brigade-2010",
    "type": "RAPID",
    "era": 2010,
-   "name": "36th Infantry Division (RAPID)",
+   "name": "36th Infantry Division (RAPID): Mechanised Brigade",
    "designation": "XXI Corps, Sagar",
    "role": "Combined strike and holding",
    "status": "In service",
-   "targetWidth": 59,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "Mechanised Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Armoured regiment 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Infantry Brigade 1",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
-     "regimental": ["Mot_Recce_Comp"]
+     "label": "Armoured regiment 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Infantry Brigade 2",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
-     "regimental": ["Mot_Recce_Comp"]
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "Artillery Brigade",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
-   "note": "Reorganised Army Plains Infantry Division: one mechanised brigade and two infantry brigades."
+   "note": "One of the templates that make up the full division. Reorganised Army Plains Infantry Division: one mechanised brigade and two infantry brigades."
   },
   {
-   "id": "15th-infantry-division-2010",
+   "id": "36th-infantry-division-rapid-infantry-brigade-2010",
+   "type": "RAPID",
+   "era": 2010,
+   "name": "36th Infantry Division (RAPID): Infantry Brigade",
+   "designation": "XXI Corps, Sagar",
+   "role": "Combined strike and holding",
+   "status": "In service",
+   "targetWidth": 64,
+   "columns": [
+    {
+     "label": "Motorised battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_Recce_Comp"]
+    },
+    {
+     "label": "Motorised battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+    },
+    {
+     "label": "Motorised battalion 3",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "The full division uses two of this template. The division has one more towed artillery battalion, which you can add to one of its templates as an extra column. Reorganised Army Plains Infantry Division: one mechanised brigade and two infantry brigades."
+  },
+  {
+   "id": "15th-infantry-division-1st-2nd-and-3rd-brigades-2010",
    "type": "Infantry",
    "era": 2010,
-   "name": "15th Infantry Division",
+   "name": "15th Infantry Division: 1st, 2nd and 3rd Brigades",
    "designation": "Holding corps in Punjab",
    "role": "Border defence",
    "status": "In service",
-   "targetWidth": 49,
+   "targetWidth": 51,
    "columns": [
     {
-     "label": "1st Brigade",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "2nd Brigade",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "3rd Brigade",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Armoured Regiment",
-     "battalions": ["armor_Bat"]
-    },
-    {
-     "label": "Artillery Brigade",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Sniper_company"],
-   "note": "Standard division with three infantry brigades and one tank regiment."
+   "note": "The full division uses three of this template. Standard division with three infantry brigades and one tank regiment."
   },
   {
-   "id": "40th-artillery-division-2010",
+   "id": "15th-infantry-division-division-troops-2010",
+   "type": "Infantry",
+   "era": 2010,
+   "name": "15th Infantry Division: Division troops",
+   "designation": "Holding corps in Punjab",
+   "role": "Border defence",
+   "status": "In service",
+   "targetWidth": 27,
+   "columns": [
+    {
+     "label": "Armoured regiment",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Sniper_company"],
+   "note": "One of the templates that make up the full division. Standard division with three infantry brigades and one tank regiment."
+  },
+  {
+   "id": "40th-artillery-division-medium-regiments-2010",
    "type": "Artillery",
    "era": 2010,
-   "name": "40th Artillery Division",
+   "name": "40th Artillery Division: Medium Regiments",
    "designation": "Strike corps artillery",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 30,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "Medium Regiments",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+     "label": "Medium Regiment 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
-     "label": "Medium Regiments (reserve)",
-     "battalions": ["Arty_Bat", "Arty_Bat"]
+     "label": "Medium Regiment 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
-     "label": "Rocket Regiments",
-     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat"]
+     "label": "Medium Regiment 3",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Medium Regiment 4",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
+   "note": "One of the templates that make up the full division. Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
+  },
+  {
+   "id": "40th-artillery-division-medium-regiments-reserve-2010",
+   "type": "Artillery",
+   "era": 2010,
+   "name": "40th Artillery Division: Medium Regiments (reserve)",
+   "designation": "Strike corps artillery",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 22,
+   "columns": [
+    {
+     "label": "Medium Regiment (reserve) 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Medium Regiment (reserve) 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
+  },
+  {
+   "id": "40th-artillery-division-rocket-regiments-2010",
+   "type": "Artillery",
+   "era": 2010,
+   "name": "40th Artillery Division: Rocket Regiments",
+   "designation": "Strike corps artillery",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 28,
+   "columns": [
+    {
+     "label": "Rocket Regiment 1",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Rocket Regiment 2",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
   },
   {
    "id": "independent-armoured-brigade-2010",
@@ -465,20 +785,28 @@ Archive.addNation({
    "designation": "Holding corps reserve",
    "role": "Armoured counter-attack",
    "status": "In service",
-   "targetWidth": 27,
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "Armoured Regiments",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Armoured regiment 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+     "label": "Armoured regiment 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["smol_SP_AA_Bat"]
+     "label": "Armoured regiment 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -492,16 +820,31 @@ Archive.addNation({
    "designation": "Border sector brigade",
    "role": "Sector defence",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 62,
    "columns": [
     {
-     "label": "Infantry Battalions",
+     "label": "Infantry Battalion 1",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company", "Arty_Battery"]
     },
     {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 4",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -515,16 +858,26 @@ Archive.addNation({
    "designation": "The only parachute brigade",
    "role": "Airborne assault",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Parachute Battalions",
-     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "label": "Parachute Battalion 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Battalion 3",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
      "label": "Field Regiment",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "medical_company"],
@@ -538,41 +891,49 @@ Archive.addNation({
    "designation": "Army special forces",
    "role": "Raids and special reconnaissance",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 65,
    "columns": [
     {
-     "label": "Special Forces Battalions",
-     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+     "label": "Special Forces Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Battalion 3",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
    "note": "Battalions work alone under regional commands. This groups three of them."
   },
   {
-   "id": "rashtriya-rifles-force-hq-2010",
+   "id": "rashtriya-rifles-force-hq-sector-2010",
    "type": "Counter-insurgency",
    "era": 2010,
-   "name": "Rashtriya Rifles Force HQ",
+   "name": "Rashtriya Rifles Force HQ: Sector",
    "designation": "Counter-insurgency division in Kashmir",
    "role": "Counter-insurgency",
    "status": "In service",
-   "targetWidth": 33,
+   "targetWidth": 42,
    "columns": [
     {
-     "label": "Sector 1",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+     "label": "Infantry battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
     },
     {
-     "label": "Sector 2",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+     "label": "Infantry battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
     },
     {
-     "label": "Sector 3",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+     "label": "Infantry battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "military_police_attachment", "communications_company", "medical_company", "Sniper_company"],
-   "note": "Force headquarters such as Victor and Kilo, each with several sectors of three battalions."
+   "note": "The full division uses three of this template. Force headquarters such as Victor and Kilo, each with several sectors of three battalions."
   },
   {
    "id": "91st-infantry-brigade-2010",
@@ -582,186 +943,339 @@ Archive.addNation({
    "designation": "Amphibious brigade at Thiruvananthapuram",
    "role": "Amphibious landing",
    "status": "In service",
-   "targetWidth": 14,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Infantry Battalions",
-     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
+     "label": "Infantry Battalion 1",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
      "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
    "note": "Trained for landings from navy ships."
   },
   {
-   "id": "1st-armoured-division-2020",
+   "id": "1st-armoured-division-armoured-brigade-2020",
    "type": "Armoured",
    "era": 2020,
-   "name": "1st Armoured Division",
+   "name": "1st Armoured Division: Armoured Brigade",
    "designation": "II Corps, Patiala",
    "role": "Strike corps breakthrough",
    "status": "In service",
-   "targetWidth": 73,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "Armoured Brigade 1",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Armoured regiment 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Armoured Brigade 2",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Armoured regiment 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Armoured Brigade 3",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Armoured regiment 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Artillery Brigade",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "Arty_Bat"]
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "Air Defence Regiment",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp"],
-   "note": "T-90S armour with K9 Vajra artillery beginning to replace older guns."
+   "note": "The full division uses two of this template. T-90S armour with K9 Vajra artillery beginning to replace older guns."
   },
   {
-   "id": "59th-mountain-division-2020",
-   "type": "Mountain",
+   "id": "1st-armoured-division-armoured-brigade-3-2020",
+   "type": "Armoured",
    "era": 2020,
-   "name": "59th Mountain Division",
-   "designation": "XVII Mountain Strike Corps, Panagarh",
-   "role": "Mountain offensive",
+   "name": "1st Armoured Division: Armoured Brigade 3",
+   "designation": "II Corps, Patiala",
+   "role": "Strike corps breakthrough",
    "status": "In service",
-   "targetWidth": 45,
+   "targetWidth": 76,
    "columns": [
     {
-     "label": "Mountain Brigade 1",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["Arty_Battery"]
-    },
-    {
-     "label": "Mountain Brigade 2",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["Arty_Battery"]
-    },
-    {
-     "label": "Mountain Brigade 3",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["Arty_Battery"]
-    },
-    {
-     "label": "Artillery Brigade",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
-    }
-   ],
-   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "Sniper_company"],
-   "note": "Raised for offensive action on the Chinese border with airlift support."
-  },
-  {
-   "id": "18th-infantry-division-rapid-2020",
-   "type": "RAPID",
-   "era": 2020,
-   "name": "18th Infantry Division (RAPID)",
-   "designation": "Reorganised Army Plains Infantry Division",
-   "role": "Combined strike and holding",
-   "status": "In service",
-   "targetWidth": 58,
-   "columns": [
-    {
-     "label": "Infantry Brigade 1",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
-     "regimental": ["Mot_AT_company"]
-    },
-    {
-     "label": "Infantry Brigade 2",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
-     "regimental": ["Mot_AT_company"]
-    },
-    {
-     "label": "Mechanised Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Armoured regiment 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Artillery Brigade",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
+     "label": "Armoured regiment 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp"],
+   "note": "One of the templates that make up the full division. T-90S armour with K9 Vajra artillery beginning to replace older guns."
+  },
+  {
+   "id": "1st-armoured-division-division-troops-2020",
+   "type": "Armoured",
+   "era": 2020,
+   "name": "1st Armoured Division: Division troops",
+   "designation": "II Corps, Patiala",
+   "role": "Strike corps breakthrough",
+   "status": "In service",
+   "targetWidth": 16,
+   "columns": [
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. T-90S armour with K9 Vajra artillery beginning to replace older guns."
+  },
+  {
+   "id": "59th-mountain-division-mountain-brigade-2020",
+   "type": "Mountain",
+   "era": 2020,
+   "name": "59th Mountain Division: Mountain Brigade",
+   "designation": "XVII Mountain Strike Corps, Panagarh",
+   "role": "Mountain offensive",
+   "status": "In service",
+   "targetWidth": 51,
+   "columns": [
+    {
+     "label": "Infantry battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Infantry battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    },
+    {
+     "label": "Infantry battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "Sniper_company"],
+   "note": "The full division uses three of this template. The division has one more towed artillery battalion, which you can add to one of its templates as an extra column. Raised for offensive action on the Chinese border with airlift support."
+  },
+  {
+   "id": "18th-infantry-division-rapid-infantry-brigade-2020",
+   "type": "RAPID",
+   "era": 2020,
+   "name": "18th Infantry Division (RAPID): Infantry Brigade",
+   "designation": "Reorganised Army Plains Infantry Division",
+   "role": "Combined strike and holding",
+   "status": "In service",
+   "targetWidth": 64,
+   "columns": [
+    {
+     "label": "Motorised battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company", "SP_AA_Battery"]
+    },
+    {
+     "label": "Motorised battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Motorised battalion 3",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "One of four divisions of this kind, with one mechanised brigade and two truck-borne infantry brigades."
+   "note": "The full division uses two of this template. The division has one more towed artillery battalion, which you can add to one of its templates as an extra column. One of four divisions of this kind, with one mechanised brigade and two truck-borne infantry brigades."
   },
   {
-   "id": "15th-infantry-division-2020",
+   "id": "18th-infantry-division-rapid-mechanised-brigade-2020",
+   "type": "RAPID",
+   "era": 2020,
+   "name": "18th Infantry Division (RAPID): Mechanised Brigade",
+   "designation": "Reorganised Army Plains Infantry Division",
+   "role": "Combined strike and holding",
+   "status": "In service",
+   "targetWidth": 59,
+   "columns": [
+    {
+     "label": "Armoured regiment 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Armoured regiment 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "One of the templates that make up the full division. The division has one more towed artillery battalion, which you can add to one of its templates as an extra column. One of four divisions of this kind, with one mechanised brigade and two truck-borne infantry brigades."
+  },
+  {
+   "id": "15th-infantry-division-1st-2nd-and-3rd-brigades-2020",
    "type": "Infantry",
    "era": 2020,
-   "name": "15th Infantry Division",
+   "name": "15th Infantry Division: 1st, 2nd and 3rd Brigades",
    "designation": "Holding corps in Punjab",
    "role": "Border defence",
    "status": "In service",
-   "targetWidth": 49,
+   "targetWidth": 51,
    "columns": [
     {
-     "label": "1st Brigade",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "2nd Brigade",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "3rd Brigade",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Armoured Regiment",
-     "battalions": ["armor_Bat"]
-    },
-    {
-     "label": "Artillery Brigade",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Sniper_company"],
-   "note": "Standard division with three infantry brigades and one tank regiment."
+   "note": "The full division uses three of this template. Standard division with three infantry brigades and one tank regiment."
   },
   {
-   "id": "40th-artillery-division-2020",
+   "id": "15th-infantry-division-division-troops-2020",
+   "type": "Infantry",
+   "era": 2020,
+   "name": "15th Infantry Division: Division troops",
+   "designation": "Holding corps in Punjab",
+   "role": "Border defence",
+   "status": "In service",
+   "targetWidth": 27,
+   "columns": [
+    {
+     "label": "Armoured regiment",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Sniper_company"],
+   "note": "One of the templates that make up the full division. Standard division with three infantry brigades and one tank regiment."
+  },
+  {
+   "id": "40th-artillery-division-medium-regiments-2020",
    "type": "Artillery",
    "era": 2020,
-   "name": "40th Artillery Division",
+   "name": "40th Artillery Division: Medium Regiments",
    "designation": "Strike corps artillery",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 30,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "Medium Regiments",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+     "label": "Medium Regiment 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
-     "label": "Medium Regiments (reserve)",
-     "battalions": ["Arty_Bat", "Arty_Bat"]
+     "label": "Medium Regiment 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
-     "label": "Rocket Regiments",
-     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat"]
+     "label": "Medium Regiment 3",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Medium Regiment 4",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
+   "note": "One of the templates that make up the full division. Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
+  },
+  {
+   "id": "40th-artillery-division-medium-regiments-reserve-2020",
+   "type": "Artillery",
+   "era": 2020,
+   "name": "40th Artillery Division: Medium Regiments (reserve)",
+   "designation": "Strike corps artillery",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 22,
+   "columns": [
+    {
+     "label": "Medium Regiment (reserve) 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Medium Regiment (reserve) 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
+  },
+  {
+   "id": "40th-artillery-division-rocket-regiments-2020",
+   "type": "Artillery",
+   "era": 2020,
+   "name": "40th Artillery Division: Rocket Regiments",
+   "designation": "Strike corps artillery",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 28,
+   "columns": [
+    {
+     "label": "Rocket Regiment 1",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Rocket Regiment 2",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
   },
   {
    "id": "independent-armoured-brigade-2020",
@@ -771,20 +1285,28 @@ Archive.addNation({
    "designation": "Holding corps reserve",
    "role": "Armoured counter-attack",
    "status": "In service",
-   "targetWidth": 27,
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "Armoured Regiments",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Armoured regiment 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+     "label": "Armoured regiment 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["smol_SP_AA_Bat"]
+     "label": "Armoured regiment 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -798,16 +1320,31 @@ Archive.addNation({
    "designation": "Border sector brigade",
    "role": "Sector defence",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 62,
    "columns": [
     {
-     "label": "Infantry Battalions",
+     "label": "Infantry Battalion 1",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company", "Arty_Battery"]
     },
     {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 4",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -821,16 +1358,26 @@ Archive.addNation({
    "designation": "The only parachute brigade",
    "role": "Airborne assault",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Parachute Battalions",
-     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "label": "Parachute Battalion 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Battalion 3",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
      "label": "Field Regiment",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "medical_company"],
@@ -844,41 +1391,49 @@ Archive.addNation({
    "designation": "Army special forces",
    "role": "Raids and special reconnaissance",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 65,
    "columns": [
     {
-     "label": "Special Forces Battalions",
-     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+     "label": "Special Forces Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Battalion 3",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
    "note": "Battalions work alone under regional commands. This groups three of them."
   },
   {
-   "id": "rashtriya-rifles-force-hq-2020",
+   "id": "rashtriya-rifles-force-hq-sector-2020",
    "type": "Counter-insurgency",
    "era": 2020,
-   "name": "Rashtriya Rifles Force HQ",
+   "name": "Rashtriya Rifles Force HQ: Sector",
    "designation": "Counter-insurgency division in Kashmir",
    "role": "Counter-insurgency",
    "status": "In service",
-   "targetWidth": 33,
+   "targetWidth": 42,
    "columns": [
     {
-     "label": "Sector 1",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+     "label": "Infantry battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
     },
     {
-     "label": "Sector 2",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+     "label": "Infantry battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
     },
     {
-     "label": "Sector 3",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+     "label": "Infantry battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "military_police_attachment", "communications_company", "medical_company", "Sniper_company"],
-   "note": "Force headquarters such as Victor and Kilo, each with several sectors of three battalions."
+   "note": "The full division uses three of this template. Force headquarters such as Victor and Kilo, each with several sectors of three battalions."
   },
   {
    "id": "91st-infantry-brigade-2020",
@@ -888,12 +1443,20 @@ Archive.addNation({
    "designation": "Amphibious brigade at Thiruvananthapuram",
    "role": "Amphibious landing",
    "status": "In service",
-   "targetWidth": 14,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Infantry Battalions",
-     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
+     "label": "Infantry Battalion 1",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
      "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
@@ -907,134 +1470,226 @@ Archive.addNation({
    "designation": "Trial formation, larger than a brigade",
    "role": "Rapid border offensive",
    "status": "Experimental",
-   "targetWidth": 36,
+   "targetWidth": 83,
    "columns": [
     {
-     "label": "Infantry Battalions",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
+     "label": "Infantry Battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery", "SP_AA_Battery"]
     },
     {
-     "label": "Armour and Mechanised Infantry",
-     "battalions": ["armor_Bat", "Arm_Inf_Bat"]
+     "label": "Infantry Battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery", "SP_AA_Battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "SP_Arty_Bat"]
+     "label": "Infantry Battalion 3",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_AA_Battery", "SP_arty_battery"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Armoured regiment",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "Tested in exercises from 2019. Each group was to be tailored to its sector, so this mix is an example."
+   "note": "Tested in exercises from 2019. Each group was to be tailored to its sector, so this mix is an example. All five columns hold combat battalions, so the artillery sits in regiment support. It has room for 8 of the 9 artillery and air defence batteries."
   },
   {
-   "id": "31st-armoured-division-white-tiger-2030",
+   "id": "31st-armoured-division-white-tiger-armoured-brigade-2030",
    "type": "Armoured",
    "era": 2030,
-   "name": "31st Armoured Division White Tiger",
+   "name": "31st Armoured Division White Tiger: Armoured Brigade",
    "designation": "XXI Corps, Jhansi",
    "role": "Strike corps breakthrough",
    "status": "Projected",
-   "targetWidth": 75,
+   "targetWidth": 73,
    "columns": [
     {
-     "label": "Armoured Brigade 1",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp", "drone_tactical_company"]
+     "label": "Armoured regiment 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Armoured Brigade 2",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp", "drone_tactical_company"]
+     "label": "Armoured regiment 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["drone_tactical_company"]
     },
     {
-     "label": "Armoured Brigade 3",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp", "drone_tactical_company"]
+     "label": "Armoured regiment 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Artillery Brigade",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "Air Defence Regiment",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp"],
-   "note": "Assumes the division survives the shift toward smaller all-arms brigades."
+   "note": "The full division uses two of this template. Assumes the division survives the shift toward smaller all-arms brigades."
   },
   {
-   "id": "17th-mountain-division-2030",
+   "id": "31st-armoured-division-white-tiger-armoured-brigade-3-2030",
+   "type": "Armoured",
+   "era": 2030,
+   "name": "31st Armoured Division White Tiger: Armoured Brigade 3",
+   "designation": "XXI Corps, Jhansi",
+   "role": "Strike corps breakthrough",
+   "status": "Projected",
+   "targetWidth": 77,
+   "columns": [
+    {
+     "label": "Armoured regiment 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Armoured regiment 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["drone_tactical_company"]
+    },
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp"],
+   "note": "One of the templates that make up the full division. Assumes the division survives the shift toward smaller all-arms brigades."
+  },
+  {
+   "id": "31st-armoured-division-white-tiger-division-troops-2030",
+   "type": "Armoured",
+   "era": 2030,
+   "name": "31st Armoured Division White Tiger: Division troops",
+   "designation": "XXI Corps, Jhansi",
+   "role": "Strike corps breakthrough",
+   "status": "Projected",
+   "targetWidth": 20,
+   "columns": [
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. Assumes the division survives the shift toward smaller all-arms brigades."
+  },
+  {
+   "id": "17th-mountain-division-mountain-brigade-2030",
    "type": "Mountain",
    "era": 2030,
-   "name": "17th Mountain Division",
+   "name": "17th Mountain Division: Mountain Brigade",
    "designation": "Eastern Himalaya",
    "role": "High-altitude defence",
    "status": "Projected",
-   "targetWidth": 42,
+   "targetWidth": 51,
    "columns": [
     {
-     "label": "Mountain Brigade 1",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Mountain Brigade 2",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Mountain Brigade 3",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Artillery Brigade",
+     "label": "Towed artillery battalion",
      "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "air_recon_Comp"],
-   "note": "Faces China in Sikkim."
+   "note": "The full division uses three of this template. Faces China in Sikkim."
   },
   {
-   "id": "18th-infantry-division-rapid-2030",
+   "id": "18th-infantry-division-rapid-infantry-brigade-2030",
    "type": "RAPID",
    "era": 2030,
-   "name": "18th Infantry Division (RAPID)",
+   "name": "18th Infantry Division (RAPID): Infantry Brigade",
    "designation": "Reorganised Army Plains Infantry Division",
    "role": "Combined strike and holding",
    "status": "Projected",
-   "targetWidth": 58,
+   "targetWidth": 64,
    "columns": [
     {
-     "label": "Infantry Brigade 1",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "label": "Motorised battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company", "SP_AA_Battery"]
+    },
+    {
+     "label": "Motorised battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
-     "label": "Infantry Brigade 2",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "label": "Motorised battalion 3",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
-     "label": "Mechanised Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
-    },
-    {
-     "label": "Artillery Brigade",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_Arty_Bat"]
-    },
-    {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "One of four divisions of this kind, with one mechanised brigade and two truck-borne infantry brigades."
+   "note": "The full division uses two of this template. The division has one more towed artillery battalion, which you can add to one of its templates as an extra column. One of four divisions of this kind, with one mechanised brigade and two truck-borne infantry brigades."
+  },
+  {
+   "id": "18th-infantry-division-rapid-mechanised-brigade-2030",
+   "type": "RAPID",
+   "era": 2030,
+   "name": "18th Infantry Division (RAPID): Mechanised Brigade",
+   "designation": "Reorganised Army Plains Infantry Division",
+   "role": "Combined strike and holding",
+   "status": "Projected",
+   "targetWidth": 59,
+   "columns": [
+    {
+     "label": "Armoured regiment 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Armoured regiment 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "One of the templates that make up the full division. The division has one more towed artillery battalion, which you can add to one of its templates as an extra column. One of four divisions of this kind, with one mechanised brigade and two truck-borne infantry brigades."
   },
   {
    "id": "rudra-brigade-2030",
@@ -1044,23 +1699,27 @@ Archive.addNation({
    "designation": "All-arms brigade, announced July 2025",
    "role": "Integrated rapid strike",
    "status": "Projected",
-   "targetWidth": 26,
+   "targetWidth": 70,
    "columns": [
     {
      "label": "Armoured Element",
-     "battalions": ["armor_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
      "label": "Mechanised Infantry",
-     "battalions": ["Arm_Inf_Bat"]
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
      "label": "Infantry and Special Forces",
-     "battalions": ["Mot_Inf_Bat"]
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"]
     },
     {
-     "label": "Artillery and Air Defence",
-     "battalions": ["SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "logistics_company", "communications_company", "Drone_Recce_Comp", "Sniper_company", "medical_company"],
@@ -1074,87 +1733,161 @@ Archive.addNation({
    "designation": "XVII Corps, re-formed 2026",
    "role": "Mountain offensive",
    "status": "Projected",
-   "targetWidth": 22,
+   "targetWidth": 63,
    "columns": [
     {
-     "label": "Infantry Battalions",
-     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
+     "label": "Infantry Battalion 1",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
      "regimental": ["air_assault_arty_battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
     },
     {
      "label": "Light Tanks",
-     "battalions": ["L_arm_Bat"]
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
+    },
+    {
+     "label": "Artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Drone_Recce_Comp", "air_recon_Comp"],
    "note": "XVII Corps changed to four battle groups and a fire support group in July 2026. The internal mix shown is an estimate."
   },
   {
-   "id": "15th-infantry-division-2030",
+   "id": "15th-infantry-division-1st-2nd-and-3rd-brigades-2030",
    "type": "Infantry",
    "era": 2030,
-   "name": "15th Infantry Division",
+   "name": "15th Infantry Division: 1st, 2nd and 3rd Brigades",
    "designation": "Holding corps in Punjab",
    "role": "Border defence",
    "status": "Projected",
-   "targetWidth": 49,
+   "targetWidth": 51,
    "columns": [
     {
-     "label": "1st Brigade",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "2nd Brigade",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "3rd Brigade",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "label": "Infantry battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company"]
     },
     {
-     "label": "Armoured Regiment",
-     "battalions": ["armor_Bat"]
-    },
-    {
-     "label": "Artillery Brigade",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Sniper_company"],
-   "note": "Standard division with three infantry brigades and one tank regiment."
+   "note": "The full division uses three of this template. Standard division with three infantry brigades and one tank regiment."
   },
   {
-   "id": "40th-artillery-division-2030",
+   "id": "15th-infantry-division-division-troops-2030",
+   "type": "Infantry",
+   "era": 2030,
+   "name": "15th Infantry Division: Division troops",
+   "designation": "Holding corps in Punjab",
+   "role": "Border defence",
+   "status": "Projected",
+   "targetWidth": 27,
+   "columns": [
+    {
+     "label": "Armoured regiment",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Towed artillery",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Sniper_company"],
+   "note": "One of the templates that make up the full division. Standard division with three infantry brigades and one tank regiment."
+  },
+  {
+   "id": "40th-artillery-division-medium-regiments-2030",
    "type": "Artillery",
    "era": 2030,
-   "name": "40th Artillery Division",
+   "name": "40th Artillery Division: Medium Regiments",
    "designation": "Strike corps artillery",
    "role": "Heavy fire support",
    "status": "Projected",
-   "targetWidth": 30,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "Medium Regiments",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "Arty_Bat"]
+     "label": "Medium Regiment 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
-     "label": "Medium Regiments (reserve)",
-     "battalions": ["Arty_Bat", "Arty_Bat"]
+     "label": "Medium Regiment 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
-     "label": "Rocket Regiments",
-     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat"]
+     "label": "Medium Regiment 3",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Medium Regiment 4",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
+   "note": "One of the templates that make up the full division. Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
+  },
+  {
+   "id": "40th-artillery-division-medium-regiments-reserve-2030",
+   "type": "Artillery",
+   "era": 2030,
+   "name": "40th Artillery Division: Medium Regiments (reserve)",
+   "designation": "Strike corps artillery",
+   "role": "Heavy fire support",
+   "status": "Projected",
+   "targetWidth": 22,
+   "columns": [
+    {
+     "label": "Medium Regiment (reserve) 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Medium Regiment (reserve) 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
+  },
+  {
+   "id": "40th-artillery-division-rocket-regiments-2030",
+   "type": "Artillery",
+   "era": 2030,
+   "name": "40th Artillery Division: Rocket Regiments",
+   "designation": "Strike corps artillery",
+   "role": "Heavy fire support",
+   "status": "Projected",
+   "targetWidth": 28,
+   "columns": [
+    {
+     "label": "Rocket Regiment 1",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Rocket Regiment 2",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Bofors, 130 mm guns, Grad and Pinaka. Regiment counts are an estimate."
   },
   {
    "id": "independent-armoured-brigade-2030",
@@ -1164,20 +1897,28 @@ Archive.addNation({
    "designation": "Holding corps reserve",
    "role": "Armoured counter-attack",
    "status": "Projected",
-   "targetWidth": 27,
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "Armoured Regiments",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Armoured regiment 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["smol_SP_Arty_Bat", "smol_SP_Arty_Bat"]
+     "label": "Armoured regiment 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["smol_SP_AA_Bat"]
+     "label": "Armoured regiment 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -1191,16 +1932,31 @@ Archive.addNation({
    "designation": "Border sector brigade",
    "role": "Sector defence",
    "status": "Projected",
-   "targetWidth": 20,
+   "targetWidth": 62,
    "columns": [
     {
-     "label": "Infantry Battalions",
+     "label": "Infantry Battalion 1",
      "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
      "regimental": ["AT_company", "Arty_Battery"]
     },
     {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Infantry Battalion 4",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -1214,16 +1970,26 @@ Archive.addNation({
    "designation": "The only parachute brigade",
    "role": "Airborne assault",
    "status": "Projected",
-   "targetWidth": 17,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Parachute Battalions",
-     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "label": "Parachute Battalion 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Battalion 3",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
      "label": "Field Regiment",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "medical_company"],
@@ -1237,41 +2003,49 @@ Archive.addNation({
    "designation": "Army special forces",
    "role": "Raids and special reconnaissance",
    "status": "Projected",
-   "targetWidth": 20,
+   "targetWidth": 65,
    "columns": [
     {
-     "label": "Special Forces Battalions",
-     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+     "label": "Special Forces Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Forces Battalion 3",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
    "note": "Battalions work alone under regional commands. This groups three of them."
   },
   {
-   "id": "rashtriya-rifles-force-hq-2030",
+   "id": "rashtriya-rifles-force-hq-sector-2030",
    "type": "Counter-insurgency",
    "era": 2030,
-   "name": "Rashtriya Rifles Force HQ",
+   "name": "Rashtriya Rifles Force HQ: Sector",
    "designation": "Counter-insurgency division in Kashmir",
    "role": "Counter-insurgency",
    "status": "Projected",
-   "targetWidth": 33,
+   "targetWidth": 42,
    "columns": [
     {
-     "label": "Sector 1",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+     "label": "Infantry battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
     },
     {
-     "label": "Sector 2",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+     "label": "Infantry battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
     },
     {
-     "label": "Sector 3",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
+     "label": "Infantry battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "military_police_attachment", "communications_company", "medical_company", "Sniper_company"],
-   "note": "Force headquarters such as Victor and Kilo, each with several sectors of three battalions."
+   "note": "The full division uses three of this template. Force headquarters such as Victor and Kilo, each with several sectors of three battalions."
   },
   {
    "id": "91st-infantry-brigade-2030",
@@ -1281,12 +2055,20 @@ Archive.addNation({
    "designation": "Amphibious brigade at Thiruvananthapuram",
    "role": "Amphibious landing",
    "status": "Projected",
-   "targetWidth": 14,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Infantry Battalions",
-     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
+     "label": "Infantry Battalion 1",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"],
      "regimental": ["Arty_Battery"]
+    },
+    {
+     "label": "Infantry Battalion 2",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
+    },
+    {
+     "label": "Infantry Battalion 3",
+     "battalions": ["L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat", "L_Marine_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
@@ -1300,11 +2082,19 @@ Archive.addNation({
    "designation": "Raised from 2025",
    "role": "Border raids",
    "status": "Projected",
-   "targetWidth": 13,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "Bhairav Battalions",
-     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+     "label": "Bhairav Battalion 1",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Bhairav Battalion 2",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
+    },
+    {
+     "label": "Bhairav Battalion 3",
+     "battalions": ["L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat", "L_Ranger_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp"],

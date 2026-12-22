@@ -51,10 +51,10 @@ Every field is required unless marked optional.
   "designation": "Kraków",
   "role": "Airborne reaction",
   "status": "In service",
-  "targetWidth": 17,
+  "targetWidth": 12,
   "columns": [
     {
-      "label": "Parachute Battalions",
+      "label": "Parachute Battalion 1",
       "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
       "regimental": ["Weapons_company"]
     }
@@ -67,8 +67,8 @@ Every field is required unless marked optional.
 - `type`: the kind of formation. Each era lists one template for every main kind the nation had. The page uses it in the jump list.
 - Infantry battalions follow how the unit normally moves: `L_Inf_Bat` and other light battalions walk, parachute or fly in, `Mot_*` battalions have their own trucks or light vehicles, and `Mech_*` and `Arm_*` battalions ride in armoured carriers or fighting vehicles.
 - `era`: 2000, 2010, 2020 or 2030, based on when the real unit had this structure. Each nation needs at least one division per era.
-- `columns`: 1 to 5 regiments, each with 1 to 5 battalions from a single battalion group.
-- `regimental` (optional): up to 2 units. The first needs 2 battalions in that column, the second needs 4.
+- `columns`: 1 to 5 real battalions. `battalions` lists the real companies in each one, 1 to 5 tiles from a single battalion group.
+- `regimental` (optional): up to 2 units. The first needs 2 tiles in that column, the second needs 4.
 - `support`: up to 16 different support units.
 - `targetWidth`: must equal the summed width of all units. The checker prints the right number if it differs.
 
@@ -157,10 +157,13 @@ Small arms, engineering and recovery vehicles, minehunters, support ships and un
 
 ## Mapping rules
 
-- One full battalion slot is one real battalion, or one regiment in armies whose regiments are battalion-sized (France, India).
-- New Companies Expanded `smol_` units are real companies. They are used where a battalion mixes tanks and infantry.
-- Counters carry echelon marks: `II` for battalions, `I` for companies.
-- The game allows five columns, so some division-level units are merged or left out. The note on each template says so where it matters.
+- One template is one brigade or regiment. A real division is split into its different brigades, and each note says how many copies the full division uses.
+- One column is one real battalion, or one regiment in armies whose regiments are battalion-sized (France, India).
+- One tile is one real company, squadron or battery, using the full-size unit. The game calls these units battalions, but gives them only 120 to 200 men, the size of a company.
+- Company counts follow each army. A tank battalion has 4 tiles in the United States, Poland and France, and 3 in most other armies. A Russian tank battalion has 3 in a tank regiment and 4 in a motor rifle regiment.
+- Artillery that does not fit in a column is attached as regiment support, one battery per slot.
+- Counters carry echelon marks: `I` for companies, `II` for support battalions.
+- The game allows five columns, so some units are merged or left out. The note on each template says so where it matters.
 
 ## Check the data
 

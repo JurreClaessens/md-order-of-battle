@@ -5,41 +5,102 @@ Archive.addNation({
  "summary": "From a shrinking Warsaw Pact legacy force to one of NATO’s largest armoured build-ups.",
  "divisions": [
   {
-   "id": "11th-lubuska-armoured-cavalry-division-2000",
+   "id": "11th-lubuska-armoured-cavalry-division-10th-and-34th-armoured-cavalry-brigades-2000",
    "type": "Armoured",
    "era": 2000,
-   "name": "11th Lubuska Armoured Cavalry Division",
+   "name": "11th Lubuska Armoured Cavalry Division: 10th and 34th Armoured Cavalry Brigades",
    "designation": "Silesian Military District, Żagań",
    "role": "Armoured counter-attack",
    "status": "In service",
-   "targetWidth": 63,
+   "targetWidth": 67,
    "columns": [
     {
-     "label": "10th Armoured Cavalry Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "34th Armoured Cavalry Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "17th Mechanised Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
-    },
-    {
-     "label": "Air Defence Regiment",
-     "battalions": ["SP_AA_Bat", "SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
-   "note": "The army’s main armoured formation, still on Soviet-pattern equipment. Leopard 2A4s arrived from 2002."
+   "note": "The full division uses two of this template. The army’s main armoured formation, still on Soviet-pattern equipment. Leopard 2A4s arrived from 2002."
+  },
+  {
+   "id": "11th-lubuska-armoured-cavalry-division-17th-mechanised-brigade-2000",
+   "type": "Armoured",
+   "era": 2000,
+   "name": "11th Lubuska Armoured Cavalry Division: 17th Mechanised Brigade",
+   "designation": "Silesian Military District, Żagań",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 67,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. The army’s main armoured formation, still on Soviet-pattern equipment. Leopard 2A4s arrived from 2002."
+  },
+  {
+   "id": "11th-lubuska-armoured-cavalry-division-division-troops-2000",
+   "type": "Armoured",
+   "era": 2000,
+   "name": "11th Lubuska Armoured Cavalry Division: Division troops",
+   "designation": "Silesian Military District, Żagań",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 67,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence 1",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    },
+    {
+     "label": "Air defence 2",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. The army’s main armoured formation, still on Soviet-pattern equipment. Leopard 2A4s arrived from 2002."
   },
   {
    "id": "25th-air-cavalry-brigade-2000",
@@ -49,16 +110,24 @@ Archive.addNation({
    "designation": "Tomaszów Mazowiecki",
    "role": "Airmobile reaction",
    "status": "In service",
-   "targetWidth": 13,
+   "targetWidth": 29,
    "columns": [
     {
-     "label": "Air Cavalry Battalions",
-     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat"],
+     "label": "Air Cavalry Battalion 1",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
      "regimental": ["air_assault_arty_battery"]
     },
     {
-     "label": "Aviation Groups",
-     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+     "label": "Air Cavalry Battalion 2",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
+    },
+    {
+     "label": "Aviation Group 1",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Aviation Group 2",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "helicopter_combat_service_support", "communications_company", "medical_company"],
@@ -72,60 +141,89 @@ Archive.addNation({
    "designation": "Parachute brigade at Kraków",
    "role": "Airborne reaction",
    "status": "In service",
-   "targetWidth": 16,
+   "targetWidth": 40,
    "columns": [
     {
      "label": "16th Battalion",
-     "battalions": ["L_Air_Inf_Bat"]
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"]
     },
     {
      "label": "18th Battalion",
-     "battalions": ["L_Air_Inf_Bat"]
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"]
     },
     {
      "label": "6th Battalion",
-     "battalions": ["L_Air_Inf_Bat"]
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company"],
    "note": "Renamed the 6th Airborne Brigade in 2010."
   },
   {
-   "id": "12th-szczecin-mechanised-division-2000",
+   "id": "12th-szczecin-mechanised-division-12th-mechanised-brigade-7th-coastal-defence-brigade-and-2nd-mechanised-brigade-2000",
    "type": "Mechanised infantry",
    "era": 2000,
-   "name": "12th Szczecin Mechanised Division",
+   "name": "12th Szczecin Mechanised Division: 12th Mechanised Brigade, 7th Coastal Defence Brigade and 2nd Mechanised Brigade",
    "designation": "Mechanised division in the north-west",
    "role": "Mechanised defence",
    "status": "In service",
-   "targetWidth": 57,
+   "targetWidth": 67,
    "columns": [
     {
-     "label": "12th Mechanised Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "7th Coastal Defence Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "2nd Mechanised Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Divisional Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Mech_HQ_Comp"],
-   "note": "Three brigades. Battalion totals changed often during the reforms."
+   "note": "The full division uses three of this template. Three brigades. Battalion totals changed often during the reforms."
+  },
+  {
+   "id": "12th-szczecin-mechanised-division-division-troops-2000",
+   "type": "Mechanised infantry",
+   "era": 2000,
+   "name": "12th Szczecin Mechanised Division: Division troops",
+   "designation": "Mechanised division in the north-west",
+   "role": "Mechanised defence",
+   "status": "In service",
+   "targetWidth": 49,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Mech_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Three brigades. Battalion totals changed often during the reforms."
   },
   {
    "id": "21st-podhale-rifles-brigade-2000",
@@ -135,16 +233,28 @@ Archive.addNation({
    "designation": "Mountain infantry in the south-east",
    "role": "Mountain and mechanised defence",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "Podhale Rifle Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -158,16 +268,28 @@ Archive.addNation({
    "designation": "Baltic coast",
    "role": "Coastal defence",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "Mechanised Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Mechanised Battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Mechanised Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised Battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -181,10 +303,18 @@ Archive.addNation({
    "designation": "Reserve brigade",
    "role": "Local defence",
    "status": "In service",
-   "targetWidth": 12,
+   "targetWidth": 30,
    "columns": [
     {
-     "label": "Territorial Battalions",
+     "label": "Territorial Battalion 1",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Territorial Battalion 2",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
+    },
+    {
+     "label": "Territorial Battalion 3",
      "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"]
     }
    ],
@@ -199,52 +329,117 @@ Archive.addNation({
    "designation": "Army commandos",
    "role": "Special operations",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Combat Teams",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Combat Team 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Combat Team 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
    "note": "The JWK unit, with GROM as a sister unit."
   },
   {
-   "id": "11th-lubuska-armoured-cavalry-division-2010",
+   "id": "11th-lubuska-armoured-cavalry-division-10th-and-34th-armoured-cavalry-brigades-2010",
    "type": "Armoured",
    "era": 2010,
-   "name": "11th Lubuska Armoured Cavalry Division",
+   "name": "11th Lubuska Armoured Cavalry Division: 10th and 34th Armoured Cavalry Brigades",
+   "designation": "2nd Mechanised Corps, Żagań",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 67,
+   "columns": [
+    {
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "The full division uses two of this template. Leopard 2A4 in the 10th Brigade and Rosomak in the 17th. Artillery is the sum of the brigade squadrons."
+  },
+  {
+   "id": "11th-lubuska-armoured-cavalry-division-17th-mechanised-brigade-2010",
+   "type": "Armoured",
+   "era": 2010,
+   "name": "11th Lubuska Armoured Cavalry Division: 17th Mechanised Brigade",
+   "designation": "2nd Mechanised Corps, Żagań",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 67,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. Leopard 2A4 in the 10th Brigade and Rosomak in the 17th. Artillery is the sum of the brigade squadrons."
+  },
+  {
+   "id": "11th-lubuska-armoured-cavalry-division-division-troops-2010",
+   "type": "Armoured",
+   "era": 2010,
+   "name": "11th Lubuska Armoured Cavalry Division: Division troops",
    "designation": "2nd Mechanised Corps, Żagań",
    "role": "Armoured counter-attack",
    "status": "In service",
    "targetWidth": 61,
    "columns": [
     {
-     "label": "10th Armoured Cavalry Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
-     "label": "34th Armoured Cavalry Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
-     "label": "17th Mechanised Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Self-propelled artillery 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     },
     {
-     "label": "Air Defence Regiment",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
-   "note": "Leopard 2A4 in the 10th Brigade and Rosomak in the 17th. Artillery is the sum of the brigade squadrons."
+   "note": "One of the templates that make up the full division. Leopard 2A4 in the 10th Brigade and Rosomak in the 17th. Artillery is the sum of the brigade squadrons."
   },
   {
    "id": "25th-air-cavalry-brigade-2010",
@@ -254,16 +449,24 @@ Archive.addNation({
    "designation": "Airmobile brigade at Tomaszów Mazowiecki",
    "role": "Airmobile reaction",
    "status": "In service",
-   "targetWidth": 13,
+   "targetWidth": 29,
    "columns": [
     {
-     "label": "Air Cavalry Battalions",
-     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat"],
+     "label": "Air Cavalry Battalion 1",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
      "regimental": ["air_assault_arty_battery"]
     },
     {
-     "label": "Aviation Groups",
-     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+     "label": "Air Cavalry Battalion 2",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
+    },
+    {
+     "label": "Aviation Group 1",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Aviation Group 2",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "helicopter_combat_service_support", "helicopter_logistics_company", "communications_company"],
@@ -277,53 +480,92 @@ Archive.addNation({
    "designation": "Kraków",
    "role": "Airborne reaction",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Parachute Battalions",
+     "label": "Parachute Battalion 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute Battalion 3",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
      "label": "Artillery Battery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "pathfinder_company"],
    "note": "Three parachute battalions: the 6th, 16th and 18th."
   },
   {
-   "id": "12th-szczecin-mechanised-division-2010",
+   "id": "12th-szczecin-mechanised-division-12th-mechanised-brigade-7th-coastal-defence-brigade-and-2nd-mechanised-brigade-2010",
    "type": "Mechanised infantry",
    "era": 2010,
-   "name": "12th Szczecin Mechanised Division",
+   "name": "12th Szczecin Mechanised Division: 12th Mechanised Brigade, 7th Coastal Defence Brigade and 2nd Mechanised Brigade",
    "designation": "Mechanised division in the north-west",
    "role": "Mechanised defence",
    "status": "In service",
-   "targetWidth": 57,
+   "targetWidth": 67,
    "columns": [
     {
-     "label": "12th Mechanised Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "7th Coastal Defence Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "2nd Mechanised Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Divisional Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Mech_HQ_Comp"],
-   "note": "Three brigades. Battalion totals changed often during the reforms."
+   "note": "The full division uses three of this template. Three brigades. Battalion totals changed often during the reforms."
+  },
+  {
+   "id": "12th-szczecin-mechanised-division-division-troops-2010",
+   "type": "Mechanised infantry",
+   "era": 2010,
+   "name": "12th Szczecin Mechanised Division: Division troops",
+   "designation": "Mechanised division in the north-west",
+   "role": "Mechanised defence",
+   "status": "In service",
+   "targetWidth": 49,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Mech_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Three brigades. Battalion totals changed often during the reforms."
   },
   {
    "id": "21st-podhale-rifles-brigade-2010",
@@ -333,16 +575,28 @@ Archive.addNation({
    "designation": "Mountain infantry in the south-east",
    "role": "Mountain and mechanised defence",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "Podhale Rifle Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -356,16 +610,28 @@ Archive.addNation({
    "designation": "Baltic coast",
    "role": "Coastal defence",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "Mechanised Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Mechanised Battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Mechanised Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised Battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -379,52 +645,117 @@ Archive.addNation({
    "designation": "Army commandos",
    "role": "Special operations",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Combat Teams",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Combat Team 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Combat Team 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
    "note": "The JWK unit, with GROM as a sister unit."
   },
   {
-   "id": "11th-lubuska-armoured-cavalry-division-2020",
+   "id": "11th-lubuska-armoured-cavalry-division-10th-and-34th-armoured-cavalry-brigades-2020",
    "type": "Armoured",
    "era": 2020,
-   "name": "11th Lubuska Armoured Cavalry Division",
+   "name": "11th Lubuska Armoured Cavalry Division: 10th and 34th Armoured Cavalry Brigades",
    "designation": "Żagań",
    "role": "Armoured counter-attack",
    "status": "In service",
-   "targetWidth": 60,
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "10th Armoured Cavalry Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "34th Armoured Cavalry Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "17th Mechanised Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "23rd Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
-    },
-    {
-     "label": "4th Air Defence Regiment",
-     "battalions": ["SP_AA_Bat", "SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp"],
-   "note": "Leopard 2A5 and 2PL tanks with Rosomak infantry."
+   "note": "The full division uses two of this template. Leopard 2A5 and 2PL tanks with Rosomak infantry."
+  },
+  {
+   "id": "11th-lubuska-armoured-cavalry-division-17th-mechanised-brigade-2020",
+   "type": "Armoured",
+   "era": 2020,
+   "name": "11th Lubuska Armoured Cavalry Division: 17th Mechanised Brigade",
+   "designation": "Żagań",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 68,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp"],
+   "note": "One of the templates that make up the full division. Leopard 2A5 and 2PL tanks with Rosomak infantry."
+  },
+  {
+   "id": "11th-lubuska-armoured-cavalry-division-division-troops-2020",
+   "type": "Armoured",
+   "era": 2020,
+   "name": "11th Lubuska Armoured Cavalry Division: Division troops",
+   "designation": "Żagań",
+   "role": "Armoured counter-attack",
+   "status": "In service",
+   "targetWidth": 55,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence 1",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    },
+    {
+     "label": "Air defence 2",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. Leopard 2A5 and 2PL tanks with Rosomak infantry."
   },
   {
    "id": "25th-air-cavalry-brigade-2020",
@@ -434,16 +765,24 @@ Archive.addNation({
    "designation": "Airmobile brigade at Tomaszów Mazowiecki",
    "role": "Airmobile reaction",
    "status": "In service",
-   "targetWidth": 13,
+   "targetWidth": 29,
    "columns": [
     {
-     "label": "Air Cavalry Battalions",
-     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat"],
+     "label": "Air Cavalry Battalion 1",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
      "regimental": ["air_assault_arty_battery"]
     },
     {
-     "label": "Aviation Groups",
-     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+     "label": "Air Cavalry Battalion 2",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
+    },
+    {
+     "label": "Aviation Group 1",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Aviation Group 2",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "helicopter_combat_service_support", "helicopter_logistics_company", "communications_company"],
@@ -457,10 +796,20 @@ Archive.addNation({
    "designation": "Parachute brigade at Kraków",
    "role": "Airborne reaction",
    "status": "In service",
-   "targetWidth": 14,
+   "targetWidth": 32,
    "columns": [
     {
-     "label": "Airborne Battalions",
+     "label": "Airborne Battalion 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Airborne Battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Airborne Battalion 3",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     }
@@ -469,74 +818,260 @@ Archive.addNation({
    "note": "Three airborne battalions: the 6th, 16th and 18th."
   },
   {
-   "id": "18th-mechanised-division-elazna-2020",
+   "id": "18th-mechanised-division-zelazna-1st-warsaw-armoured-brigade-2020",
    "type": "Mechanised infantry",
    "era": 2020,
-   "name": "18th Mechanised Division Żelazna",
+   "name": "18th Mechanised Division Żelazna: 1st Warsaw Armoured Brigade",
    "designation": "Siedlce, formed 2018",
    "role": "Eastern border defence",
    "status": "In service",
-   "targetWidth": 58,
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "1st Warsaw Armoured Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "21st Podhale Rifles Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "19th Lublin Mechanised Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat"]
-    },
-    {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp"],
-   "note": "Created to fill the gap east of the Vistula. The 19th Brigade was still forming in 2020."
+   "note": "One of the templates that make up the full division. Created to fill the gap east of the Vistula. The 19th Brigade was still forming in 2020."
   },
   {
-   "id": "12th-szczecin-mechanised-division-2020",
-   "type": "Mechanised infantry (west)",
+   "id": "18th-mechanised-division-zelazna-21st-podhale-rifles-brigade-2020",
+   "type": "Mechanised infantry",
    "era": 2020,
-   "name": "12th Szczecin Mechanised Division",
-   "designation": "Mechanised division in the north-west",
-   "role": "Mechanised defence",
+   "name": "18th Mechanised Division Żelazna: 21st Podhale Rifles Brigade",
+   "designation": "Siedlce, formed 2018",
+   "role": "Eastern border defence",
    "status": "In service",
-   "targetWidth": 62,
+   "targetWidth": 84,
    "columns": [
     {
-     "label": "12th Mechanised Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
-    },
-    {
-     "label": "2nd Legions Mechanised Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "7th Coastal Defence Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp"],
+   "note": "One of the templates that make up the full division. Created to fill the gap east of the Vistula. The 19th Brigade was still forming in 2020."
+  },
+  {
+   "id": "18th-mechanised-division-zelazna-19th-lublin-mechanised-brigade-2020",
+   "type": "Mechanised infantry",
+   "era": 2020,
+   "name": "18th Mechanised Division Żelazna: 19th Lublin Mechanised Brigade",
+   "designation": "Siedlce, formed 2018",
+   "role": "Eastern border defence",
+   "status": "In service",
+   "targetWidth": 52,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Divisional Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp"],
+   "note": "One of the templates that make up the full division. Created to fill the gap east of the Vistula. The 19th Brigade was still forming in 2020."
+  },
+  {
+   "id": "18th-mechanised-division-zelazna-division-troops-2020",
+   "type": "Mechanised infantry",
+   "era": 2020,
+   "name": "18th Mechanised Division Żelazna: Division troops",
+   "designation": "Siedlce, formed 2018",
+   "role": "Eastern border defence",
+   "status": "In service",
+   "targetWidth": 49,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. Created to fill the gap east of the Vistula. The 19th Brigade was still forming in 2020."
+  },
+  {
+   "id": "12th-szczecin-mechanised-division-12th-mechanised-brigade-2020",
+   "type": "Mechanised infantry (west)",
+   "era": 2020,
+   "name": "12th Szczecin Mechanised Division: 12th Mechanised Brigade",
+   "designation": "Mechanised division in the north-west",
+   "role": "Mechanised defence",
+   "status": "In service",
+   "targetWidth": 68,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Mech_HQ_Comp"],
-   "note": "Its 12th Brigade uses the wheeled Rosomak."
+   "note": "One of the templates that make up the full division. Its 12th Brigade uses the wheeled Rosomak."
+  },
+  {
+   "id": "12th-szczecin-mechanised-division-2nd-legions-mechanised-brigade-2020",
+   "type": "Mechanised infantry (west)",
+   "era": 2020,
+   "name": "12th Szczecin Mechanised Division: 2nd Legions Mechanised Brigade",
+   "designation": "Mechanised division in the north-west",
+   "role": "Mechanised defence",
+   "status": "In service",
+   "targetWidth": 68,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Mech_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Its 12th Brigade uses the wheeled Rosomak."
+  },
+  {
+   "id": "12th-szczecin-mechanised-division-7th-coastal-defence-brigade-2020",
+   "type": "Mechanised infantry (west)",
+   "era": 2020,
+   "name": "12th Szczecin Mechanised Division: 7th Coastal Defence Brigade",
+   "designation": "Mechanised division in the north-west",
+   "role": "Mechanised defence",
+   "status": "In service",
+   "targetWidth": 68,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Mech_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Its 12th Brigade uses the wheeled Rosomak."
+  },
+  {
+   "id": "12th-szczecin-mechanised-division-division-troops-2020",
+   "type": "Mechanised infantry (west)",
+   "era": 2020,
+   "name": "12th Szczecin Mechanised Division: Division troops",
+   "designation": "Mechanised division in the north-west",
+   "role": "Mechanised defence",
+   "status": "In service",
+   "targetWidth": 61,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Mech_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Its 12th Brigade uses the wheeled Rosomak."
   },
   {
    "id": "21st-podhale-rifles-brigade-2020",
@@ -546,16 +1081,28 @@ Archive.addNation({
    "designation": "Mountain infantry in the south-east",
    "role": "Mountain and mechanised defence",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "Podhale Rifle Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -569,16 +1116,28 @@ Archive.addNation({
    "designation": "Baltic coast",
    "role": "Coastal defence",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "Mechanised Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Mechanised Battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Mechanised Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised Battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -592,11 +1151,26 @@ Archive.addNation({
    "designation": "One or more per voivodeship",
    "role": "Local defence",
    "status": "In service",
-   "targetWidth": 16,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "Light Infantry Battalions",
-     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat"],
+     "label": "Light Infantry Battalion 1",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Light Infantry Battalion 2",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Light Infantry Battalion 3",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Light Infantry Battalion 4",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"],
      "regimental": ["AT_company"]
     }
    ],
@@ -611,11 +1185,15 @@ Archive.addNation({
    "designation": "Army commandos",
    "role": "Special operations",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Combat Teams",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Combat Team 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Combat Team 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -629,11 +1207,15 @@ Archive.addNation({
    "designation": "Attack helicopter brigade",
    "role": "Anti-tank helicopter support",
    "status": "In service",
-   "targetWidth": 9,
+   "targetWidth": 17,
    "columns": [
     {
-     "label": "Attack Squadrons",
-     "battalions": ["attack_helo_bat", "attack_helo_bat"]
+     "label": "Attack Squadron 1",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Attack Squadron 2",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "air_recon_Comp"],
@@ -647,52 +1229,125 @@ Archive.addNation({
    "designation": "Northern artillery brigade",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 52,
    "columns": [
     {
-     "label": "Howitzers",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Howitzers 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
-     "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat"]
+     "label": "Howitzers 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery 1",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery 2",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
    "note": "Krab, K9 and HIMARS battalions. In 2020 it still used Dana and Langusta."
   },
   {
-   "id": "11th-lubuska-armoured-cavalry-division-2030",
+   "id": "11th-lubuska-armoured-cavalry-division-10th-and-34th-armoured-cavalry-brigades-2030",
    "type": "Armoured",
    "era": 2030,
-   "name": "11th Lubuska Armoured Cavalry Division",
+   "name": "11th Lubuska Armoured Cavalry Division: 10th and 34th Armoured Cavalry Brigades",
    "designation": "Leopard-equipped division",
    "role": "Armoured counter-attack",
    "status": "Projected",
-   "targetWidth": 62,
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "10th Armoured Cavalry Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "34th Armoured Cavalry Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "17th Mechanised Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "Divisional Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Arm_HQ_Comp"],
-   "note": "Keeps the Leopard 2PL and 2A5 fleet."
+   "note": "The full division uses two of this template. Keeps the Leopard 2PL and 2A5 fleet."
+  },
+  {
+   "id": "11th-lubuska-armoured-cavalry-division-17th-mechanised-brigade-2030",
+   "type": "Armoured",
+   "era": 2030,
+   "name": "11th Lubuska Armoured Cavalry Division: 17th Mechanised Brigade",
+   "designation": "Leopard-equipped division",
+   "role": "Armoured counter-attack",
+   "status": "Projected",
+   "targetWidth": 68,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Arm_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Keeps the Leopard 2PL and 2A5 fleet."
+  },
+  {
+   "id": "11th-lubuska-armoured-cavalry-division-division-troops-2030",
+   "type": "Armoured",
+   "era": 2030,
+   "name": "11th Lubuska Armoured Cavalry Division: Division troops",
+   "designation": "Leopard-equipped division",
+   "role": "Armoured counter-attack",
+   "status": "Projected",
+   "targetWidth": 61,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Keeps the Leopard 2PL and 2A5 fleet."
   },
   {
    "id": "25th-air-cavalry-brigade-2030",
@@ -702,16 +1357,24 @@ Archive.addNation({
    "designation": "Airmobile brigade at Tomaszów Mazowiecki",
    "role": "Airmobile reaction",
    "status": "Projected",
-   "targetWidth": 13,
+   "targetWidth": 29,
    "columns": [
     {
-     "label": "Air Cavalry Battalions",
-     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat"],
+     "label": "Air Cavalry Battalion 1",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
      "regimental": ["air_assault_arty_battery"]
     },
     {
-     "label": "Aviation Groups",
-     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+     "label": "Air Cavalry Battalion 2",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
+    },
+    {
+     "label": "Aviation Group 1",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Aviation Group 2",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "helicopter_combat_service_support", "helicopter_logistics_company", "communications_company"],
@@ -725,10 +1388,20 @@ Archive.addNation({
    "designation": "Parachute brigade at Kraków",
    "role": "Airborne reaction",
    "status": "Projected",
-   "targetWidth": 14,
+   "targetWidth": 32,
    "columns": [
     {
-     "label": "Airborne Battalions",
+     "label": "Airborne Battalion 1",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Airborne Battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Airborne Battalion 3",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     }
@@ -737,172 +1410,508 @@ Archive.addNation({
    "note": "Three airborne battalions: the 6th, 16th and 18th."
   },
   {
-   "id": "18th-mechanised-division-elazna-2030",
+   "id": "18th-mechanised-division-zelazna-1st-warsaw-armoured-brigade-2030",
    "type": "Mechanised infantry",
    "era": 2030,
-   "name": "18th Mechanised Division Żelazna",
+   "name": "18th Mechanised Division Żelazna: 1st Warsaw Armoured Brigade",
    "designation": "Abrams-equipped division",
    "role": "Armoured defence in depth",
    "status": "Projected",
-   "targetWidth": 81,
+   "targetWidth": 85,
    "columns": [
     {
-     "label": "1st Warsaw Armoured Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
     },
     {
-     "label": "19th Mechanised Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "21st Podhale Rifles Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "18th Artillery Brigade",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "18th Air Defence Regiment",
-     "battalions": ["SP_AA_Bat", "SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp"],
-   "note": "Assumes brigades reach their planned four-battalion structure with M1A1 and M1A2 SEPv3 tanks and Borsuk vehicles."
+   "note": "One of the templates that make up the full division. Assumes brigades reach their planned four-battalion structure with M1A1 and M1A2 SEPv3 tanks and Borsuk vehicles."
   },
   {
-   "id": "16th-pomeranian-mechanised-division-2030",
+   "id": "18th-mechanised-division-zelazna-19th-mechanised-brigade-and-21st-podhale-rifles-brigade-2030",
    "type": "Mechanised infantry",
    "era": 2030,
-   "name": "16th Pomeranian Mechanised Division",
+   "name": "18th Mechanised Division Żelazna: 19th Mechanised Brigade and 21st Podhale Rifles Brigade",
+   "designation": "Abrams-equipped division",
+   "role": "Armoured defence in depth",
+   "status": "Projected",
+   "targetWidth": 85,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp"],
+   "note": "The full division uses two of this template. Assumes brigades reach their planned four-battalion structure with M1A1 and M1A2 SEPv3 tanks and Borsuk vehicles."
+  },
+  {
+   "id": "18th-mechanised-division-zelazna-division-troops-2030",
+   "type": "Mechanised infantry",
+   "era": 2030,
+   "name": "18th Mechanised Division Żelazna: Division troops",
+   "designation": "Abrams-equipped division",
+   "role": "Armoured defence in depth",
+   "status": "Projected",
+   "targetWidth": 78,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery 1",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery 2",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. Assumes brigades reach their planned four-battalion structure with M1A1 and M1A2 SEPv3 tanks and Borsuk vehicles. The artillery batteries that do not fit in a column sit in regiment support."
+  },
+  {
+   "id": "16th-pomeranian-mechanised-division-9th-armoured-cavalry-brigade-2030",
+   "type": "Mechanised infantry",
+   "era": 2030,
+   "name": "16th Pomeranian Mechanised Division: 9th Armoured Cavalry Brigade",
    "designation": "K2-equipped division, Olsztyn",
    "role": "Northern armoured defence",
    "status": "Projected",
-   "targetWidth": 81,
+   "targetWidth": 85,
    "columns": [
     {
-     "label": "9th Armoured Cavalry Brigade",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "Arm_Inf_Bat"],
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
     },
     {
-     "label": "15th Mechanised Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "20th Mechanised Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+     "label": "Mechanised battalion",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat", "SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp"],
-   "note": "First division to receive K2 tanks and K9 howitzers, facing Kaliningrad and the Suwałki gap."
+   "note": "One of the templates that make up the full division. First division to receive K2 tanks and K9 howitzers, facing Kaliningrad and the Suwałki gap."
   },
   {
-   "id": "12th-szczecin-mechanised-division-2030",
+   "id": "16th-pomeranian-mechanised-division-15th-and-20th-mechanised-brigades-2030",
+   "type": "Mechanised infantry",
+   "era": 2030,
+   "name": "16th Pomeranian Mechanised Division: 15th and 20th Mechanised Brigades",
+   "designation": "K2-equipped division, Olsztyn",
+   "role": "Northern armoured defence",
+   "status": "Projected",
+   "targetWidth": 85,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment", "Drone_Recce_Comp"],
+   "note": "The full division uses two of this template. First division to receive K2 tanks and K9 howitzers, facing Kaliningrad and the Suwałki gap."
+  },
+  {
+   "id": "16th-pomeranian-mechanised-division-division-troops-2030",
+   "type": "Mechanised infantry",
+   "era": 2030,
+   "name": "16th Pomeranian Mechanised Division: Division troops",
+   "designation": "K2-equipped division, Olsztyn",
+   "role": "Northern armoured defence",
+   "status": "Projected",
+   "targetWidth": 78,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery 1",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery 2",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
+   "note": "One of the templates that make up the full division. First division to receive K2 tanks and K9 howitzers, facing Kaliningrad and the Suwałki gap. The artillery batteries that do not fit in a column sit in regiment support."
+  },
+  {
+   "id": "12th-szczecin-mechanised-division-12th-mechanised-brigade-2030",
    "type": "Mechanised infantry (west)",
    "era": 2030,
-   "name": "12th Szczecin Mechanised Division",
+   "name": "12th Szczecin Mechanised Division: 12th Mechanised Brigade",
    "designation": "Mechanised division in the north-west",
    "role": "Mechanised defence",
    "status": "Projected",
-   "targetWidth": 62,
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "12th Mechanised Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "2nd Legions Mechanised Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "7th Coastal Defence Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "label": "Mechanised battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"]
     },
     {
-     "label": "Divisional Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Mech_HQ_Comp"],
-   "note": "Its 12th Brigade uses the wheeled Rosomak."
+   "note": "One of the templates that make up the full division. Its 12th Brigade uses the wheeled Rosomak."
   },
   {
-   "id": "1st-legions-infantry-division-2030",
-   "type": "Infantry",
+   "id": "12th-szczecin-mechanised-division-2nd-legions-mechanised-brigade-2030",
+   "type": "Mechanised infantry (west)",
    "era": 2030,
-   "name": "1st Legions Infantry Division",
-   "designation": "Re-formed January 2023 in the north-east",
-   "role": "Eastern border defence",
-   "status": "Planned",
-   "targetWidth": 61,
+   "name": "12th Szczecin Mechanised Division: 2nd Legions Mechanised Brigade",
+   "designation": "Mechanised division in the north-west",
+   "role": "Mechanised defence",
+   "status": "Projected",
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "1st Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "2nd Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "3rd Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Divisional Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
-   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "Still being built up, so this is the planned general shape."
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Mech_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Its 12th Brigade uses the wheeled Rosomak."
   },
   {
-   "id": "8th-infantry-division-2030",
-   "type": "Infantry (centre)",
+   "id": "12th-szczecin-mechanised-division-7th-coastal-defence-brigade-2030",
+   "type": "Mechanised infantry (west)",
    "era": 2030,
-   "name": "8th Infantry Division",
-   "designation": "Forming in central Poland",
-   "role": "Reserve and depth defence",
-   "status": "Planned",
-   "targetWidth": 45,
+   "name": "12th Szczecin Mechanised Division: 7th Coastal Defence Brigade",
+   "designation": "Mechanised division in the north-west",
+   "role": "Mechanised defence",
+   "status": "Projected",
+   "targetWidth": 68,
    "columns": [
     {
-     "label": "1st Brigade",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
-    },
-    {
-     "label": "2nd Brigade",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "armor_Bat"],
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Divisional Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Mech_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Its 12th Brigade uses the wheeled Rosomak."
+  },
+  {
+   "id": "12th-szczecin-mechanised-division-division-troops-2030",
+   "type": "Mechanised infantry (west)",
+   "era": 2030,
+   "name": "12th Szczecin Mechanised Division: Division troops",
+   "designation": "Mechanised division in the north-west",
+   "role": "Mechanised defence",
+   "status": "Projected",
+   "targetWidth": 61,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Mech_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Its 12th Brigade uses the wheeled Rosomak."
+  },
+  {
+   "id": "1st-legions-infantry-division-1st-2nd-and-3rd-brigades-2030",
+   "type": "Infantry",
+   "era": 2030,
+   "name": "1st Legions Infantry Division: 1st, 2nd and 3rd Brigades",
+   "designation": "Re-formed January 2023 in the north-east",
+   "role": "Eastern border defence",
+   "status": "Planned",
+   "targetWidth": 67,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "Forming, with brigades activating until 2028."
+   "note": "The full division uses three of this template. Still being built up, so this is the planned general shape."
+  },
+  {
+   "id": "1st-legions-infantry-division-division-troops-2030",
+   "type": "Infantry",
+   "era": 2030,
+   "name": "1st Legions Infantry Division: Division troops",
+   "designation": "Re-formed January 2023 in the north-east",
+   "role": "Eastern border defence",
+   "status": "Planned",
+   "targetWidth": 60,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Still being built up, so this is the planned general shape."
+  },
+  {
+   "id": "8th-infantry-division-1st-brigade-2030",
+   "type": "Infantry (centre)",
+   "era": 2030,
+   "name": "8th Infantry Division: 1st Brigade",
+   "designation": "Forming in central Poland",
+   "role": "Reserve and depth defence",
+   "status": "Planned",
+   "targetWidth": 67,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "One of the templates that make up the full division. Forming, with brigades activating until 2028."
+  },
+  {
+   "id": "8th-infantry-division-2nd-brigade-2030",
+   "type": "Infantry (centre)",
+   "era": 2030,
+   "name": "8th Infantry Division: 2nd Brigade",
+   "designation": "Forming in central Poland",
+   "role": "Reserve and depth defence",
+   "status": "Planned",
+   "targetWidth": 67,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
+   "note": "One of the templates that make up the full division. Forming, with brigades activating until 2028."
+  },
+  {
+   "id": "8th-infantry-division-division-troops-2030",
+   "type": "Infantry (centre)",
+   "era": 2030,
+   "name": "8th Infantry Division: Division troops",
+   "designation": "Forming in central Poland",
+   "role": "Reserve and depth defence",
+   "status": "Planned",
+   "targetWidth": 48,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Forming, with brigades activating until 2028."
   },
   {
    "id": "21st-podhale-rifles-brigade-2030",
@@ -912,16 +1921,28 @@ Archive.addNation({
    "designation": "Mountain infantry in the south-east",
    "role": "Mountain and mechanised defence",
    "status": "Projected",
-   "targetWidth": 24,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "Podhale Rifle Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "armor_Bat"],
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Tank battalion",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -935,16 +1956,28 @@ Archive.addNation({
    "designation": "Baltic coast",
    "role": "Coastal defence",
    "status": "Projected",
-   "targetWidth": 24,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "Mechanised Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "label": "Mechanised Battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Mechanised Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Mechanised Battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
@@ -958,11 +1991,26 @@ Archive.addNation({
    "designation": "One or more per voivodeship",
    "role": "Local defence",
    "status": "Projected",
-   "targetWidth": 16,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "Light Infantry Battalions",
-     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat", "Militia_Bat"],
+     "label": "Light Infantry Battalion 1",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Light Infantry Battalion 2",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Light Infantry Battalion 3",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Light Infantry Battalion 4",
+     "battalions": ["Militia_Bat", "Militia_Bat", "Militia_Bat"],
      "regimental": ["AT_company"]
     }
    ],
@@ -977,11 +2025,15 @@ Archive.addNation({
    "designation": "Army commandos",
    "role": "Special operations",
    "status": "Projected",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Combat Teams",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Combat Team 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Combat Team 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
@@ -995,11 +2047,15 @@ Archive.addNation({
    "designation": "Attack helicopter brigade",
    "role": "Anti-tank helicopter support",
    "status": "Projected",
-   "targetWidth": 9,
+   "targetWidth": 17,
    "columns": [
     {
-     "label": "Attack Squadrons",
-     "battalions": ["attack_helo_bat", "attack_helo_bat"]
+     "label": "Attack Squadron 1",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Attack Squadron 2",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["helicopter_combat_service_support", "helicopter_logistics_company", "communications_company", "air_recon_Comp"],
@@ -1013,15 +2069,23 @@ Archive.addNation({
    "designation": "Northern artillery brigade",
    "role": "Heavy fire support",
    "status": "Projected",
-   "targetWidth": 20,
+   "targetWidth": 52,
    "columns": [
     {
-     "label": "Howitzers",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Howitzers 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
-     "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat"]
+     "label": "Howitzers 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery 1",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery 2",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],

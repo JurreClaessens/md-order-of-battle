@@ -5,107 +5,224 @@ Archive.addNation({
  "summary": "The PLA replaced divisions and regiments with standardised combined arms brigades in the 2017 reform.",
  "divisions": [
   {
-   "id": "112th-mechanised-infantry-division-2000",
+   "id": "112th-mechanised-infantry-division-mechanised-infantry-regiment-2000",
    "type": "Mechanised infantry",
    "era": 2000,
-   "name": "112th Mechanised Infantry Division",
+   "name": "112th Mechanised Infantry Division: Mechanised Infantry Regiment",
    "designation": "38th Group Army, Beijing Military Region",
    "role": "Strategic mobile reserve",
    "status": "In service",
-   "targetWidth": 68,
+   "targetWidth": 54,
    "columns": [
     {
-     "label": "Mechanised Infantry Regiment 1",
+     "label": "Mechanised battalion 1",
      "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Mechanised Infantry Regiment 2",
+     "label": "Mechanised battalion 2",
      "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Mechanised Infantry Regiment 3",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
     },
     {
-     "label": "Armoured Regiment",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
-    },
-    {
-     "label": "Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "A showcase formation and one of the few fully mechanised PLA divisions of the time."
+   "note": "The full division uses three of this template. A showcase formation and one of the few fully mechanised PLA divisions of the time."
   },
   {
-   "id": "43rd-airborne-division-2000",
+   "id": "112th-mechanised-infantry-division-armoured-regiment-2000",
+   "type": "Mechanised infantry",
+   "era": 2000,
+   "name": "112th Mechanised Infantry Division: Armoured Regiment",
+   "designation": "38th Group Army, Beijing Military Region",
+   "role": "Strategic mobile reserve",
+   "status": "In service",
+   "targetWidth": 54,
+   "columns": [
+    {
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. A showcase formation and one of the few fully mechanised PLA divisions of the time."
+  },
+  {
+   "id": "112th-mechanised-infantry-division-division-troops-2000",
+   "type": "Mechanised infantry",
+   "era": 2000,
+   "name": "112th Mechanised Infantry Division: Division troops",
+   "designation": "38th Group Army, Beijing Military Region",
+   "role": "Strategic mobile reserve",
+   "status": "In service",
+   "targetWidth": 48,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. A showcase formation and one of the few fully mechanised PLA divisions of the time."
+  },
+  {
+   "id": "43rd-airborne-division-airborne-regiment-2000",
    "type": "Airborne",
    "era": 2000,
-   "name": "43rd Airborne Division",
+   "name": "43rd Airborne Division: Airborne Regiment",
    "designation": "15th Airborne Corps, PLA Air Force",
    "role": "Airborne reaction",
    "status": "In service",
-   "targetWidth": 25,
+   "targetWidth": 40,
    "columns": [
     {
-     "label": "Airborne Regiment 1",
+     "label": "Parachute battalion 1",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
-     "label": "Airborne Regiment 2",
+     "label": "Parachute battalion 2",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "label": "Parachute battalion 3",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "Light parachute infantry with limited lift and no airborne armour yet."
+   "note": "The full division uses two of this template. The division has one more towed artillery battalion, which you can add to one of its templates as an extra column. Light parachute infantry with limited lift and no airborne armour yet."
   },
   {
-   "id": "6th-armoured-division-2000",
+   "id": "6th-armoured-division-armoured-regiment-2000",
    "type": "Armoured",
    "era": 2000,
-   "name": "6th Armoured Division",
+   "name": "6th Armoured Division: Armoured Regiment",
    "designation": "Armoured division, 38th Group Army",
    "role": "Armoured breakthrough",
    "status": "In service",
-   "targetWidth": 69,
+   "targetWidth": 55,
    "columns": [
     {
-     "label": "Armoured Regiment 1",
+     "label": "Tank battalion 1",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Armoured Regiment 2",
+     "label": "Tank battalion 2",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Armoured Regiment 3",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Mechanised Infantry Regiment",
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
+   "note": "The full division uses three of this template. Regiment counts are typical for the period. Unit records are not public."
+  },
+  {
+   "id": "6th-armoured-division-mechanised-infantry-regiment-2000",
+   "type": "Armoured",
+   "era": 2000,
+   "name": "6th Armoured Division: Mechanised Infantry Regiment",
+   "designation": "Armoured division, 38th Group Army",
+   "role": "Armoured breakthrough",
+   "status": "In service",
+   "targetWidth": 55,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
      "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Artillery and Air Defence",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
-   "note": "Regiment counts are typical for the period. Unit records are not public."
+   "note": "One of the templates that make up the full division. Regiment counts are typical for the period. Unit records are not public."
+  },
+  {
+   "id": "6th-armoured-division-division-troops-2000",
+   "type": "Armoured",
+   "era": 2000,
+   "name": "6th Armoured Division: Division troops",
+   "designation": "Armoured division, 38th Group Army",
+   "role": "Armoured breakthrough",
+   "status": "In service",
+   "targetWidth": 49,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Regiment counts are typical for the period. Unit records are not public."
   },
   {
    "id": "armoured-brigade-2000",
@@ -115,61 +232,126 @@ Archive.addNation({
    "designation": "Separate armoured brigade in a group army",
    "role": "Armoured manoeuvre",
    "status": "In service",
-   "targetWidth": 32,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Tank Battalions",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
+     "label": "Tank Battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Tank Battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Tank Battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Tank Battalion 4",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
      "label": "Mechanised Infantry Battalion",
-     "battalions": ["Arm_Inf_Bat"]
-    },
-    {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_AA_Bat"]
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Generic layout used by the separate armoured brigades."
+   "note": "Generic layout used by the separate armoured brigades. All five columns hold combat battalions, so the artillery sits in regiment support. It has room for 4 of the 6 artillery and air defence batteries."
   },
   {
-   "id": "127th-motorised-infantry-division-2000",
+   "id": "127th-motorised-infantry-division-infantry-regiment-2000",
    "type": "Motorised infantry",
    "era": 2000,
-   "name": "127th Motorised Infantry Division",
+   "name": "127th Motorised Infantry Division: Infantry Regiment",
    "designation": "Motorised infantry division, 54th Group Army",
    "role": "Infantry manoeuvre",
    "status": "In service",
-   "targetWidth": 61,
+   "targetWidth": 51,
    "columns": [
     {
-     "label": "Infantry Regiment 1",
+     "label": "Motorised battalion 1",
      "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
-     "label": "Infantry Regiment 2",
+     "label": "Motorised battalion 2",
      "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
-     "label": "Infantry Regiment 3",
+     "label": "Motorised battalion 3",
      "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
-     "label": "Armoured Regiment",
-     "battalions": ["armor_Bat", "armor_Bat"]
-    },
-    {
-     "label": "Artillery Regiment",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_AA_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Truck-borne infantry with one armoured regiment. The 127th was later mechanised."
+   "note": "The full division uses three of this template. Truck-borne infantry with one armoured regiment. The 127th was later mechanised."
+  },
+  {
+   "id": "127th-motorised-infantry-division-armoured-regiment-2000",
+   "type": "Motorised infantry",
+   "era": 2000,
+   "name": "127th Motorised Infantry Division: Armoured Regiment",
+   "designation": "Motorised infantry division, 54th Group Army",
+   "role": "Infantry manoeuvre",
+   "status": "In service",
+   "targetWidth": 42,
+   "columns": [
+    {
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Truck-borne infantry with one armoured regiment. The 127th was later mechanised."
+  },
+  {
+   "id": "127th-motorised-infantry-division-division-troops-2000",
+   "type": "Motorised infantry",
+   "era": 2000,
+   "name": "127th Motorised Infantry Division: Division troops",
+   "designation": "Motorised infantry division, 54th Group Army",
+   "role": "Infantry manoeuvre",
+   "status": "In service",
+   "targetWidth": 39,
+   "columns": [
+    {
+     "label": "Towed artillery 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 3",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Truck-borne infantry with one armoured regiment. The 127th was later mechanised."
   },
   {
    "id": "motorised-infantry-brigade-2000",
@@ -179,24 +361,36 @@ Archive.addNation({
    "designation": "Brigade created in the 1990s and 2000s reductions",
    "role": "Infantry manoeuvre",
    "status": "In service",
-   "targetWidth": 31,
+   "targetWidth": 65,
    "columns": [
     {
-     "label": "Motorised Infantry Battalions",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
-     "regimental": ["Mot_AT_company", "SP_AA_Battery"]
+     "label": "Motorised Infantry Battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Motorised Infantry Battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Motorised Infantry Battalion 3",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Motorised Infantry Battalion 4",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
      "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
-    },
-    {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "Generic layout. Several divisions were cut to brigades of this kind."
+   "note": "Generic layout. Several divisions were cut to brigades of this kind. All five columns hold combat battalions, so the artillery sits in regiment support. It has room for 3 of the 6 artillery and air defence batteries."
   },
   {
    "id": "mechanised-infantry-brigade-2000",
@@ -206,24 +400,36 @@ Archive.addNation({
    "designation": "Early separate mechanised brigade",
    "role": "Mechanised manoeuvre",
    "status": "In service",
-   "targetWidth": 34,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Mechanised Battalions",
-     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
-     "regimental": ["Mech_Recce_Comp", "SP_AA_Battery"]
+     "label": "Mechanised Battalion 1",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Battalion 2",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised Battalion 3",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Mechanised Battalion 4",
+     "battalions": ["Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
      "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
-    },
-    {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Generic layout for the first brigades of this type."
+   "note": "Generic layout for the first brigades of this type. All five columns hold combat battalions, so the artillery sits in regiment support. It has room for 3 of the 6 artillery and air defence batteries."
   },
   {
    "id": "52nd-mountain-infantry-brigade-2000",
@@ -233,16 +439,31 @@ Archive.addNation({
    "designation": "Tibet Military Region",
    "role": "High-altitude defence",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Mountain Infantry Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company", "AA_company"]
+     "label": "Mountain Infantry Battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Mountain Infantry Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AA_company"]
+    },
+    {
+     "label": "Mountain Infantry Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Mountain Infantry Battalion 4",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -256,24 +477,35 @@ Archive.addNation({
    "designation": "People’s Liberation Army Navy Marine Corps",
    "role": "Amphibious assault",
    "status": "In service",
-   "targetWidth": 30,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Marine Battalions",
+     "label": "Marine Battalion 1",
      "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
-     "label": "Armoured Regiment",
-     "battalions": ["L_arm_Bat", "L_arm_Bat"]
+     "label": "Marine Battalion 2",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "label": "Marine Battalion 3",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Armoured Regiment 1",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Armoured Regiment 2",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
-   "note": "One of two marine brigades with Type 63A tanks and later ZBD-05 vehicles."
+   "note": "One of two marine brigades with Type 63A tanks and later ZBD-05 vehicles. All five columns hold combat battalions, so the artillery sits in regiment support."
   },
   {
    "id": "special-operations-group-2000",
@@ -283,41 +515,93 @@ Archive.addNation({
    "designation": "Military region special forces regiment",
    "role": "Special reconnaissance",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Special Operations Battalions",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Operations Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Operations Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
    "note": "Each military region had a regiment or group of about this size."
   },
   {
-   "id": "1st-artillery-division-2000",
+   "id": "1st-artillery-division-artillery-regiment-1-2000",
    "type": "Artillery",
    "era": 2000,
-   "name": "1st Artillery Division",
+   "name": "1st Artillery Division: Artillery Regiment 1",
    "designation": "Army-level artillery division",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 33,
+   "targetWidth": 31,
    "columns": [
     {
-     "label": "Artillery Regiment 1",
+     "label": "Battalion 1",
      "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
-     "label": "Artillery Regiment 2",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Battalion 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
-     "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat"]
+     "label": "Battalion 3",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Regiment counts are an estimate."
+   "note": "One of the templates that make up the full division. Regiment counts are an estimate."
+  },
+  {
+   "id": "1st-artillery-division-artillery-regiment-2-2000",
+   "type": "Artillery",
+   "era": 2000,
+   "name": "1st Artillery Division: Artillery Regiment 2",
+   "designation": "Army-level artillery division",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 40,
+   "columns": [
+    {
+     "label": "Battalion 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Battalion 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Battalion 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Regiment counts are an estimate."
+  },
+  {
+   "id": "1st-artillery-division-rocket-artillery-2000",
+   "type": "Artillery",
+   "era": 2000,
+   "name": "1st Artillery Division: Rocket Artillery",
+   "designation": "Army-level artillery division",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 28,
+   "columns": [
+    {
+     "label": "Rocket Artillery 1",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery 2",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Regiment counts are an estimate."
   },
   {
    "id": "190th-mechanised-infantry-brigade-2010",
@@ -327,154 +611,386 @@ Archive.addNation({
    "designation": "39th Group Army, Shenyang Military Region",
    "role": "Mechanised manoeuvre",
    "status": "In service",
-   "targetWidth": 37,
+   "targetWidth": 67,
    "columns": [
     {
-     "label": "Mechanised Battalions",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["Mech_Recce_Comp", "SP_AA_Battery"]
+     "label": "Mechanised Battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised Battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Mechanised Battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised Battalion 4",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
      "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
-    },
-    {
-     "label": "Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_AA_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "military_police_attachment"],
-   "note": "Represents the division-to-brigade conversions of the 2000s, before the combined arms battalion became standard."
+   "note": "Represents the division-to-brigade conversions of the 2000s, before the combined arms battalion became standard. All five columns hold combat battalions, so the artillery sits in regiment support. It has room for 4 of the 9 artillery and air defence batteries."
   },
   {
-   "id": "112th-mechanised-infantry-division-2010",
+   "id": "112th-mechanised-infantry-division-mechanised-infantry-regiment-2010",
    "type": "Mechanised infantry",
    "era": 2010,
-   "name": "112th Mechanised Infantry Division",
+   "name": "112th Mechanised Infantry Division: Mechanised Infantry Regiment",
+   "designation": "38th Group Army",
+   "role": "Strategic mobile reserve",
+   "status": "In service",
+   "targetWidth": 55,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp"]
+    },
+    {
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Mech_HQ_Comp"],
+   "note": "The full division uses two of this template. The division was split into brigades in 2011."
+  },
+  {
+   "id": "112th-mechanised-infantry-division-armoured-regiment-2010",
+   "type": "Mechanised infantry",
+   "era": 2010,
+   "name": "112th Mechanised Infantry Division: Armoured Regiment",
+   "designation": "38th Group Army",
+   "role": "Strategic mobile reserve",
+   "status": "In service",
+   "targetWidth": 55,
+   "columns": [
+    {
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Mech_HQ_Comp"],
+   "note": "One of the templates that make up the full division. The division was split into brigades in 2011."
+  },
+  {
+   "id": "112th-mechanised-infantry-division-division-troops-2010",
+   "type": "Mechanised infantry",
+   "era": 2010,
+   "name": "112th Mechanised Infantry Division: Division troops",
    "designation": "38th Group Army",
    "role": "Strategic mobile reserve",
    "status": "In service",
    "targetWidth": 61,
    "columns": [
     {
-     "label": "Mechanised Infantry Regiment 1",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
-     "label": "Mechanised Infantry Regiment 2",
-     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
-     "label": "Armoured Regiment",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+     "label": "Self-propelled artillery 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
-     "label": "Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Rocket artillery",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Mech_HQ_Comp"],
-   "note": "The division was split into brigades in 2011."
+   "note": "One of the templates that make up the full division. The division was split into brigades in 2011."
   },
   {
-   "id": "44th-airborne-division-2010",
+   "id": "44th-airborne-division-airborne-regiment-1-2010",
    "type": "Airborne",
    "era": 2010,
-   "name": "44th Airborne Division",
+   "name": "44th Airborne Division: Airborne Regiment 1",
    "designation": "15th Airborne Corps",
    "role": "Airborne reaction",
    "status": "In service",
-   "targetWidth": 28,
+   "targetWidth": 49,
    "columns": [
     {
-     "label": "Airborne Regiment 1",
+     "label": "Airborne battalion 1",
      "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
-     "label": "Airborne Regiment 2",
+     "label": "Airborne battalion 2",
+     "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Airborne battalion 3",
+     "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company"],
+   "note": "One of the templates that make up the full division. The division has one more towed artillery battalion, which you can add to one of its templates as an extra column. Two regiments, one with ZBD-03 airborne vehicles."
+  },
+  {
+   "id": "44th-airborne-division-airborne-regiment-2-2010",
+   "type": "Airborne",
+   "era": 2010,
+   "name": "44th Airborne Division: Airborne Regiment 2",
+   "designation": "15th Airborne Corps",
+   "role": "Airborne reaction",
+   "status": "In service",
+   "targetWidth": 40,
+   "columns": [
+    {
+     "label": "Parachute battalion 1",
      "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
      "regimental": ["Weapons_company"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "label": "Parachute battalion 2",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Parachute battalion 3",
+     "battalions": ["L_Air_Inf_Bat", "L_Air_Inf_Bat", "L_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
+    },
+    {
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company"],
-   "note": "Two regiments, one with ZBD-03 airborne vehicles."
+   "note": "One of the templates that make up the full division. The division has one more towed artillery battalion, which you can add to one of its templates as an extra column. Two regiments, one with ZBD-03 airborne vehicles."
   },
   {
-   "id": "1st-amphibious-mechanised-infantry-division-2010",
+   "id": "1st-amphibious-mechanised-infantry-division-amphibious-regiment-2010",
    "type": "Amphibious",
    "era": 2010,
-   "name": "1st Amphibious Mechanised Infantry Division",
+   "name": "1st Amphibious Mechanised Infantry Division: Amphibious Regiment",
    "designation": "1st Group Army, Nanjing Military Region",
    "role": "Amphibious assault",
    "status": "In service",
-   "targetWidth": 56,
+   "targetWidth": 54,
    "columns": [
     {
-     "label": "Amphibious Regiment 1",
+     "label": "Marine battalion 1",
      "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
-     "label": "Amphibious Regiment 2",
+     "label": "Marine battalion 2",
      "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
-     "regimental": ["Arm_Recce_Comp"]
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Armoured Regiment",
-     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
+     "label": "Marine battalion 3",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"]
     },
     {
-     "label": "Artillery Regiment",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Equipped for a Taiwan contingency with ZBD-05 and ZTD-05 amphibious vehicles."
+   "note": "The full division uses two of this template. Equipped for a Taiwan contingency with ZBD-05 and ZTD-05 amphibious vehicles."
   },
   {
-   "id": "6th-armoured-division-2010",
+   "id": "1st-amphibious-mechanised-infantry-division-armoured-regiment-2010",
+   "type": "Amphibious",
+   "era": 2010,
+   "name": "1st Amphibious Mechanised Infantry Division: Armoured Regiment",
+   "designation": "1st Group Army, Nanjing Military Region",
+   "role": "Amphibious assault",
+   "status": "In service",
+   "targetWidth": 54,
+   "columns": [
+    {
+     "label": "Light armour battalion 1",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Light armour battalion 2",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
+    },
+    {
+     "label": "Light armour battalion 3",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Equipped for a Taiwan contingency with ZBD-05 and ZTD-05 amphibious vehicles."
+  },
+  {
+   "id": "1st-amphibious-mechanised-infantry-division-division-troops-2010",
+   "type": "Amphibious",
+   "era": 2010,
+   "name": "1st Amphibious Mechanised Infantry Division: Division troops",
+   "designation": "1st Group Army, Nanjing Military Region",
+   "role": "Amphibious assault",
+   "status": "In service",
+   "targetWidth": 48,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Equipped for a Taiwan contingency with ZBD-05 and ZTD-05 amphibious vehicles."
+  },
+  {
+   "id": "6th-armoured-division-armoured-regiment-2010",
    "type": "Armoured",
    "era": 2010,
-   "name": "6th Armoured Division",
+   "name": "6th Armoured Division: Armoured Regiment",
    "designation": "Armoured division, 38th Group Army",
    "role": "Armoured breakthrough",
    "status": "In service",
-   "targetWidth": 69,
+   "targetWidth": 55,
    "columns": [
     {
-     "label": "Armoured Regiment 1",
+     "label": "Tank battalion 1",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
      "regimental": ["armor_Recce_Comp"]
     },
     {
-     "label": "Armoured Regiment 2",
+     "label": "Tank battalion 2",
      "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Armoured Regiment 3",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp"]
+     "label": "Tank battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
     },
     {
-     "label": "Mechanised Infantry Regiment",
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
+   "note": "The full division uses three of this template. Regiment counts are typical for the period. Unit records are not public."
+  },
+  {
+   "id": "6th-armoured-division-mechanised-infantry-regiment-2010",
+   "type": "Armoured",
+   "era": 2010,
+   "name": "6th Armoured Division: Mechanised Infantry Regiment",
+   "designation": "Armoured division, 38th Group Army",
+   "role": "Armoured breakthrough",
+   "status": "In service",
+   "targetWidth": 55,
+   "columns": [
+    {
+     "label": "Mechanised battalion 1",
      "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Artillery and Air Defence",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Mechanised battalion 2",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Mechanised battalion 3",
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
-   "note": "Regiment counts are typical for the period. Unit records are not public."
+   "note": "One of the templates that make up the full division. Regiment counts are typical for the period. Unit records are not public."
+  },
+  {
+   "id": "6th-armoured-division-division-troops-2010",
+   "type": "Armoured",
+   "era": 2010,
+   "name": "6th Armoured Division: Division troops",
+   "designation": "Armoured division, 38th Group Army",
+   "role": "Armoured breakthrough",
+   "status": "In service",
+   "targetWidth": 49,
+   "columns": [
+    {
+     "label": "Self-propelled artillery 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Arm_HQ_Comp"],
+   "note": "One of the templates that make up the full division. Regiment counts are typical for the period. Unit records are not public."
   },
   {
    "id": "armoured-brigade-2010",
@@ -484,61 +1000,126 @@ Archive.addNation({
    "designation": "Separate armoured brigade in a group army",
    "role": "Armoured manoeuvre",
    "status": "In service",
-   "targetWidth": 32,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Tank Battalions",
-     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat", "armor_Bat"],
-     "regimental": ["armor_Recce_Comp", "SP_AA_Battery"]
+     "label": "Tank Battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["armor_Recce_Comp"]
+    },
+    {
+     "label": "Tank Battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Tank Battalion 3",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Tank Battalion 4",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
      "label": "Mechanised Infantry Battalion",
-     "battalions": ["Arm_Inf_Bat"]
-    },
-    {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat", "SP_AA_Bat"]
+     "battalions": ["Arm_Inf_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Generic layout used by the separate armoured brigades."
+   "note": "Generic layout used by the separate armoured brigades. All five columns hold combat battalions, so the artillery sits in regiment support. It has room for 4 of the 6 artillery and air defence batteries."
   },
   {
-   "id": "127th-motorised-infantry-division-2010",
+   "id": "127th-motorised-infantry-division-infantry-regiment-2010",
    "type": "Motorised infantry",
    "era": 2010,
-   "name": "127th Motorised Infantry Division",
+   "name": "127th Motorised Infantry Division: Infantry Regiment",
    "designation": "Motorised infantry division, 54th Group Army",
    "role": "Infantry manoeuvre",
    "status": "In service",
-   "targetWidth": 61,
+   "targetWidth": 51,
    "columns": [
     {
-     "label": "Infantry Regiment 1",
+     "label": "Motorised battalion 1",
      "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
-     "label": "Infantry Regiment 2",
+     "label": "Motorised battalion 2",
      "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
-     "label": "Infantry Regiment 3",
+     "label": "Motorised battalion 3",
      "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
-     "label": "Armoured Regiment",
-     "battalions": ["armor_Bat", "armor_Bat"]
-    },
-    {
-     "label": "Artillery Regiment",
-     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_AA_Bat"]
+     "label": "Towed artillery battalion",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Truck-borne infantry with one armoured regiment. The 127th was later mechanised."
+   "note": "The full division uses three of this template. Truck-borne infantry with one armoured regiment. The 127th was later mechanised."
+  },
+  {
+   "id": "127th-motorised-infantry-division-armoured-regiment-2010",
+   "type": "Motorised infantry",
+   "era": 2010,
+   "name": "127th Motorised Infantry Division: Armoured Regiment",
+   "designation": "Motorised infantry division, 54th Group Army",
+   "role": "Infantry manoeuvre",
+   "status": "In service",
+   "targetWidth": 42,
+   "columns": [
+    {
+     "label": "Tank battalion 1",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Tank battalion 2",
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"]
+    },
+    {
+     "label": "Self-propelled artillery battalion",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Truck-borne infantry with one armoured regiment. The 127th was later mechanised."
+  },
+  {
+   "id": "127th-motorised-infantry-division-division-troops-2010",
+   "type": "Motorised infantry",
+   "era": 2010,
+   "name": "127th Motorised Infantry Division: Division troops",
+   "designation": "Motorised infantry division, 54th Group Army",
+   "role": "Infantry manoeuvre",
+   "status": "In service",
+   "targetWidth": 39,
+   "columns": [
+    {
+     "label": "Towed artillery 1",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Towed artillery 3",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
+    },
+    {
+     "label": "Air defence",
+     "battalions": ["SP_AA_Bat", "SP_AA_Bat", "SP_AA_Bat"]
+    }
+   ],
+   "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Truck-borne infantry with one armoured regiment. The 127th was later mechanised."
   },
   {
    "id": "motorised-infantry-brigade-2010",
@@ -548,24 +1129,36 @@ Archive.addNation({
    "designation": "Brigade created in the 1990s and 2000s reductions",
    "role": "Infantry manoeuvre",
    "status": "In service",
-   "targetWidth": 31,
+   "targetWidth": 65,
    "columns": [
     {
-     "label": "Motorised Infantry Battalions",
-     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
-     "regimental": ["Mot_AT_company", "SP_AA_Battery"]
+     "label": "Motorised Infantry Battalion 1",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
+    },
+    {
+     "label": "Motorised Infantry Battalion 2",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Motorised Infantry Battalion 3",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Motorised Infantry Battalion 4",
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
      "label": "Tank Battalion",
-     "battalions": ["armor_Bat"]
-    },
-    {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat", "Arty_Bat"]
+     "battalions": ["armor_Bat", "armor_Bat", "armor_Bat"],
+     "regimental": ["SP_arty_battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company"],
-   "note": "Generic layout. Several divisions were cut to brigades of this kind."
+   "note": "Generic layout. Several divisions were cut to brigades of this kind. All five columns hold combat battalions, so the artillery sits in regiment support. It has room for 3 of the 6 artillery and air defence batteries."
   },
   {
    "id": "52nd-mountain-infantry-brigade-2010",
@@ -575,16 +1168,31 @@ Archive.addNation({
    "designation": "Tibet Military Region",
    "role": "High-altitude defence",
    "status": "In service",
-   "targetWidth": 20,
+   "targetWidth": 50,
    "columns": [
     {
-     "label": "Mountain Infantry Battalions",
-     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
-     "regimental": ["AT_company", "AA_company"]
+     "label": "Mountain Infantry Battalion 1",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Mountain Infantry Battalion 2",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AA_company"]
+    },
+    {
+     "label": "Mountain Infantry Battalion 3",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
+    },
+    {
+     "label": "Mountain Infantry Battalion 4",
+     "battalions": ["L_Inf_Bat", "L_Inf_Bat", "L_Inf_Bat"],
+     "regimental": ["AT_company"]
     },
     {
      "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company"],
@@ -598,24 +1206,35 @@ Archive.addNation({
    "designation": "People’s Liberation Army Navy Marine Corps",
    "role": "Amphibious assault",
    "status": "In service",
-   "targetWidth": 30,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Marine Battalions",
+     "label": "Marine Battalion 1",
      "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
-     "label": "Armoured Regiment",
-     "battalions": ["L_arm_Bat", "L_arm_Bat"]
+     "label": "Marine Battalion 2",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["SP_Arty_Bat"]
+     "label": "Marine Battalion 3",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Armoured Regiment 1",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Armoured Regiment 2",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
-   "note": "One of two marine brigades with Type 63A tanks and later ZBD-05 vehicles."
+   "note": "One of two marine brigades with Type 63A tanks and later ZBD-05 vehicles. All five columns hold combat battalions, so the artillery sits in regiment support."
   },
   {
    "id": "special-operations-group-2010",
@@ -625,41 +1244,93 @@ Archive.addNation({
    "designation": "Military region special forces regiment",
    "role": "Special reconnaissance",
    "status": "In service",
-   "targetWidth": 15,
+   "targetWidth": 35,
    "columns": [
     {
-     "label": "Special Operations Battalions",
-     "battalions": ["Special_Forces", "Special_Forces"]
+     "label": "Special Operations Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Operations Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
    "support": ["L_Engi_Comp", "communications_company", "L_Ranger_Recce_Comp", "Sniper_company"],
    "note": "Each military region had a regiment or group of about this size."
   },
   {
-   "id": "1st-artillery-division-2010",
+   "id": "1st-artillery-division-artillery-regiment-1-2010",
    "type": "Artillery",
    "era": 2010,
-   "name": "1st Artillery Division",
+   "name": "1st Artillery Division: Artillery Regiment 1",
    "designation": "Army-level artillery division",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 33,
+   "targetWidth": 31,
    "columns": [
     {
-     "label": "Artillery Regiment 1",
+     "label": "Battalion 1",
      "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
-     "label": "Artillery Regiment 2",
-     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+     "label": "Battalion 2",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     },
     {
-     "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat"]
+     "label": "Battalion 3",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
    "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Regiment counts are an estimate."
+   "note": "One of the templates that make up the full division. Regiment counts are an estimate."
+  },
+  {
+   "id": "1st-artillery-division-artillery-regiment-2-2010",
+   "type": "Artillery",
+   "era": 2010,
+   "name": "1st Artillery Division: Artillery Regiment 2",
+   "designation": "Army-level artillery division",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 40,
+   "columns": [
+    {
+     "label": "Battalion 1",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Battalion 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Battalion 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    }
+   ],
+   "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Regiment counts are an estimate."
+  },
+  {
+   "id": "1st-artillery-division-rocket-artillery-2010",
+   "type": "Artillery",
+   "era": 2010,
+   "name": "1st Artillery Division: Rocket Artillery",
+   "designation": "Army-level artillery division",
+   "role": "Heavy fire support",
+   "status": "In service",
+   "targetWidth": 28,
+   "columns": [
+    {
+     "label": "Rocket Artillery 1",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery 2",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    }
+   ],
+   "support": ["combat_service_support_company", "combat_maintenance_company", "communications_company"],
+   "note": "One of the templates that make up the full division. Regiment counts are an estimate."
   },
   {
    "id": "127th-airborne-combined-arms-brigade-2020",
@@ -669,24 +1340,33 @@ Archive.addNation({
    "designation": "Airborne Corps brigade",
    "role": "Airborne assault",
    "status": "In service",
-   "targetWidth": 26,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Airborne Combined Arms Battalions",
-     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"],
-     "regimental": ["SP_AA_Battery", "Combat_engineer_company"]
+     "label": "Airborne battalion 1",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
+     "regimental": ["Combat_engineer_company"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "label": "Airborne battalion 2",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Airborne battalion 3",
+     "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"]
+    },
+    {
+     "label": "Airborne battalion 4",
+     "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"]
+    },
+    {
+     "label": "Artillery and air defence",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "pathfinder_company"],
-   "note": "Divisions were replaced by brigades in 2017."
+   "note": "Divisions were replaced by brigades in 2017. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "14th-amphibious-combined-arms-brigade-2020",
@@ -696,35 +1376,36 @@ Archive.addNation({
    "designation": "73rd Group Army, Eastern Theater Command",
    "role": "Amphibious assault",
    "status": "In service",
-   "targetWidth": 44,
+   "targetWidth": 86,
    "columns": [
     {
      "label": "1st Amphibious Battalion",
-     "battalions": ["smol_Mech_Marine_Bat", "smol_Mech_Marine_Bat", "smol_Mech_Marine_Bat", "smol_Mech_Marine_Bat"],
-     "regimental": ["Arm_Recce_Comp", "SP_arty_battery"]
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["Arm_Recce_Comp"]
     },
     {
      "label": "2nd Amphibious Battalion",
-     "battalions": ["smol_Mech_Marine_Bat", "smol_Mech_Marine_Bat", "smol_Mech_Marine_Bat", "smol_Mech_Marine_Bat"],
-     "regimental": ["Arm_Recce_Comp", "SP_arty_battery"]
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["Arm_Recce_Comp"]
     },
     {
      "label": "3rd Amphibious Battalion",
-     "battalions": ["smol_Mech_Marine_Bat", "smol_Mech_Marine_Bat", "smol_Mech_Marine_Bat", "smol_Mech_Marine_Bat"],
-     "regimental": ["Arm_Recce_Comp", "SP_arty_battery"]
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["Arm_Recce_Comp"]
     },
     {
      "label": "4th Amphibious Battalion",
-     "battalions": ["smol_Mech_Marine_Bat", "smol_Mech_Marine_Bat", "smol_Mech_Marine_Bat", "smol_Mech_Marine_Bat"],
-     "regimental": ["Arm_Recce_Comp", "SP_arty_battery"]
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["Arm_Recce_Comp"]
     },
     {
-     "label": "Artillery and Air Defence",
-     "battalions": ["SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_AA_Bat", "SP_AA_Bat"],
+     "regimental": ["SP_AA_Battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company"],
-   "note": "Based opposite Taiwan in Fujian. Assault gun companies are represented through mechanised marine companies because light tanks cannot share a marine column."
+   "note": "Based opposite Taiwan in Fujian. Assault gun companies are represented through mechanised marine companies because light tanks cannot share a marine column. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "112th-heavy-combined-arms-brigade-2020",
@@ -734,35 +1415,35 @@ Archive.addNation({
    "designation": "82nd Group Army, Central Theater Command",
    "role": "Armoured breakthrough",
    "status": "In service",
-   "targetWidth": 50,
+   "targetWidth": 90,
    "columns": [
     {
      "label": "1st Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
      "regimental": ["SP_arty_battery"]
     },
     {
      "label": "2nd Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
-     "regimental": ["SP_arty_battery"]
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
      "label": "3rd Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
-     "regimental": ["SP_arty_battery"]
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_R_arty_battery"]
     },
     {
      "label": "4th Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
-     "regimental": ["SP_arty_battery"]
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Artillery and Air Defence",
-     "battalions": ["SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Arm_HQ_Comp"],
-   "note": "Four combined arms battalions of two tank and two mechanised companies, plus reconnaissance, artillery and air defence battalions, as described by US Army TRADOC."
+   "note": "Four combined arms battalions of two tank and two mechanised companies, plus reconnaissance, artillery and air defence battalions, as described by US Army TRADOC. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "121st-air-assault-brigade-2020",
@@ -772,20 +1453,28 @@ Archive.addNation({
    "designation": "75th Group Army",
    "role": "Air assault",
    "status": "In service",
-   "targetWidth": 17,
+   "targetWidth": 41,
    "columns": [
     {
-     "label": "Air Assault Battalions",
+     "label": "Air Assault Battalion 1",
      "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
      "regimental": ["air_assault_arty_battery"]
     },
     {
-     "label": "Attack Helicopters",
-     "battalions": ["attack_helo_bat"]
+     "label": "Air Assault Battalion 2",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
+    },
+    {
+     "label": "Air Assault Battalion 3",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
     },
     {
      "label": "Transport Helicopters",
-     "battalions": ["Air_Transport_Bat"]
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
+    },
+    {
+     "label": "Attack Helicopters",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["L_Engi_Comp", "helicopter_combat_service_support", "helicopter_logistics_company", "communications_company"],
@@ -799,28 +1488,33 @@ Archive.addNation({
    "designation": "One of six Marine Corps brigades",
    "role": "Amphibious assault",
    "status": "In service",
-   "targetWidth": 27,
+   "targetWidth": 67,
    "columns": [
     {
-     "label": "Amphibious Mechanised Battalions",
-     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "label": "Amphibious Mechanised Battalion 1",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
+     "label": "Amphibious Mechanised Battalion 2",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
      "label": "Light Mechanised Battalion",
-     "battalions": ["Mot_Marine_Bat"]
+     "battalions": ["Mot_Marine_Bat", "Mot_Marine_Bat", "Mot_Marine_Bat"]
     },
     {
      "label": "Air Assault Battalion",
-     "battalions": ["L_Air_assault_Bat"]
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
     },
     {
-     "label": "Artillery and Air Defence",
-     "battalions": ["SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
-   "note": "The Marine Corps grew from two to six combat brigades after 2017."
+   "note": "The Marine Corps grew from two to six combat brigades after 2017. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "medium-combined-arms-brigade-2020",
@@ -830,35 +1524,36 @@ Archive.addNation({
    "designation": "Wheeled combined arms brigade",
    "role": "Road-mobile manoeuvre",
    "status": "In service",
-   "targetWidth": 49,
+   "targetWidth": 89,
    "columns": [
     {
      "label": "1st Combined Arms Battalion",
-     "battalions": ["smol_L_arm_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "battalions": ["L_arm_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp", "SP_arty_battery"]
     },
     {
      "label": "2nd Combined Arms Battalion",
-     "battalions": ["smol_L_arm_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "battalions": ["L_arm_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp", "SP_R_arty_battery"]
     },
     {
      "label": "3rd Combined Arms Battalion",
-     "battalions": ["smol_L_arm_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "battalions": ["L_arm_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp", "SP_AA_Battery"]
     },
     {
      "label": "4th Combined Arms Battalion",
-     "battalions": ["smol_L_arm_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["L_arm_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Artillery and Air Defence",
-     "battalions": ["SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"],
+     "regimental": ["SP_AA_Battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "Four battalions in ZBL-08 family vehicles."
+   "note": "Four battalions in ZBL-08 family vehicles. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "light-combined-arms-brigade-2020",
@@ -868,20 +1563,36 @@ Archive.addNation({
    "designation": "Motorised combined arms brigade",
    "role": "Light manoeuvre",
    "status": "In service",
-   "targetWidth": 32,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "Combined Arms Battalions",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
-     "regimental": ["Mot_AT_company", "Mot_Recce_Comp"]
+     "label": "Combined Arms Battalion 1",
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
-     "label": "Artillery and Air Defence",
-     "battalions": ["SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Combined Arms Battalion 2",
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": ["Mot_Recce_Comp"]
+    },
+    {
+     "label": "Combined Arms Battalion 3",
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Combined Arms Battalion 4",
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"],
+     "regimental": ["SP_AA_Battery"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "Four battalions in light protected vehicles."
+   "note": "Four battalions in light protected vehicles. There is room for 8 of the 9 artillery and air defence batteries, in the artillery column and in regiment support."
   },
   {
    "id": "52nd-mountain-combined-arms-brigade-2020",
@@ -891,24 +1602,36 @@ Archive.addNation({
    "designation": "Tibet Military District",
    "role": "High-altitude warfare",
    "status": "In service",
-   "targetWidth": 32,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "Combined Arms Battalions",
+     "label": "Combined Arms Battalion 1",
      "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
-     "label": "Light Tanks",
-     "battalions": ["L_arm_Bat"]
+     "label": "Combined Arms Battalion 2",
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Artillery and Air Defence",
-     "battalions": ["SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Combined Arms Battalion 3",
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Light Tanks",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat"],
+     "regimental": ["SP_R_arty_battery"]
+    },
+    {
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"],
+     "regimental": ["SP_AA_Battery"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Drone_Recce_Comp", "Sniper_company"],
-   "note": "Mountain brigade with ZTQ-15 light tanks."
+   "note": "Mountain brigade with ZTQ-15 light tanks. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "special-operations-brigade-2020",
@@ -918,10 +1641,18 @@ Archive.addNation({
    "designation": "One per group army",
    "role": "Special reconnaissance and raids",
    "status": "In service",
-   "targetWidth": 21,
+   "targetWidth": 51,
    "columns": [
     {
-     "label": "Special Operations Battalions",
+     "label": "Special Operations Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Operations Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Operations Battalion 3",
      "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
@@ -936,15 +1667,27 @@ Archive.addNation({
    "designation": "One per group army",
    "role": "Heavy fire support",
    "status": "In service",
-   "targetWidth": 24,
+   "targetWidth": 64,
    "columns": [
     {
-     "label": "Howitzers",
+     "label": "Howitzers 1",
      "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
-     "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat"]
+     "label": "Howitzers 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Howitzers 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery 1",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery 2",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
@@ -958,24 +1701,33 @@ Archive.addNation({
    "designation": "Airborne Corps brigade",
    "role": "Airborne assault",
    "status": "Projected",
-   "targetWidth": 26,
+   "targetWidth": 66,
    "columns": [
     {
-     "label": "Airborne Combined Arms Battalions",
-     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"],
-     "regimental": ["SP_AA_Battery", "Combat_engineer_company"]
+     "label": "Airborne battalion 1",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
+     "regimental": ["Combat_engineer_company"]
     },
     {
-     "label": "Artillery",
-     "battalions": ["Arty_Bat"]
+     "label": "Airborne battalion 2",
+     "battalions": ["Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat", "Arm_Air_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
     },
     {
-     "label": "Air Defence",
-     "battalions": ["SP_AA_Bat"]
+     "label": "Airborne battalion 3",
+     "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"]
+    },
+    {
+     "label": "Airborne battalion 4",
+     "battalions": ["Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat", "Mech_Air_Inf_Bat"]
+    },
+    {
+     "label": "Artillery and air defence",
+     "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "pathfinder_company"],
-   "note": "Divisions were replaced by brigades in 2017."
+   "note": "Divisions were replaced by brigades in 2017. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "112th-heavy-combined-arms-brigade-ztz-100-2030",
@@ -985,62 +1737,98 @@ Archive.addNation({
    "designation": "82nd Group Army",
    "role": "Networked armoured assault",
    "status": "Projected",
-   "targetWidth": 51,
+   "targetWidth": 91,
    "columns": [
     {
      "label": "1st Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
-     "regimental": ["SP_arty_battery", "drone_tactical_company"]
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["drone_tactical_company", "SP_arty_battery"]
     },
     {
      "label": "2nd Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
-     "regimental": ["SP_arty_battery", "drone_tactical_company"]
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["drone_tactical_company", "SP_R_arty_battery"]
     },
     {
      "label": "3rd Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
-     "regimental": ["SP_arty_battery", "drone_tactical_company"]
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["drone_tactical_company", "SP_AA_Battery"]
     },
     {
      "label": "4th Combined Arms Battalion",
-     "battalions": ["smol_armor_Bat", "smol_armor_Bat", "smol_Arm_Inf_Bat", "smol_Arm_Inf_Bat"],
-     "regimental": ["SP_arty_battery", "drone_tactical_company"]
+     "battalions": ["armor_Bat", "armor_Bat", "Arm_Inf_Bat", "Arm_Inf_Bat"],
+     "regimental": ["drone_tactical_company"]
     },
     {
-     "label": "Artillery and Air Defence",
-     "battalions": ["SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"],
+     "regimental": ["SP_AA_Battery"]
     }
    ],
    "support": ["Armored_Engi_Comp", "H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp", "Arm_HQ_Comp"],
-   "note": "Identified by the US Army War College as the test bed for operating Type 100 tanks beside upgraded ZTZ-99s."
+   "note": "Identified by the US Army War College as the test bed for operating Type 100 tanks beside upgraded ZTZ-99s. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
-   "id": "161st-air-assault-brigade-2030",
+   "id": "161st-air-assault-brigade-helicopters-2030",
    "type": "Air assault",
    "era": 2030,
-   "name": "161st Air Assault Brigade",
+   "name": "161st Air Assault Brigade: Helicopters",
    "designation": "83rd Group Army, Central Theater Command",
    "role": "Air assault",
    "status": "Projected",
    "targetWidth": 24,
    "columns": [
     {
-     "label": "Air Assault Battalions",
-     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
-     "regimental": ["air_assault_arty_battery", "attack_helo_comp"]
+     "label": "Transport helicopters 1",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
     },
     {
-     "label": "Attack Helicopters",
-     "battalions": ["attack_helo_bat", "attack_helo_bat"]
+     "label": "Transport helicopters 2",
+     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat", "Air_Transport_Bat"]
     },
     {
-     "label": "Transport Helicopters",
-     "battalions": ["Air_Transport_Bat", "Air_Transport_Bat"]
+     "label": "Attack helicopters 1",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
+    },
+    {
+     "label": "Attack helicopters 2",
+     "battalions": ["attack_helo_bat", "attack_helo_bat", "attack_helo_bat"]
     }
    ],
    "support": ["L_Engi_Comp", "helicopter_combat_service_support", "helicopter_logistics_company", "air_recon_Comp", "communications_company"],
-   "note": "Merges infantry and army aviation in one brigade. Helicopter counts are simplified to fit the grid."
+   "note": "The helicopter battalions of the brigade, used together with its infantry template. Merges infantry and army aviation in one brigade. Helicopter counts are simplified to fit the grid."
+  },
+  {
+   "id": "161st-air-assault-brigade-2030",
+   "type": "Air assault",
+   "era": 2030,
+   "name": "161st Air Assault Brigade: Infantry",
+   "designation": "83rd Group Army, Central Theater Command",
+   "role": "Air assault",
+   "status": "Projected",
+   "targetWidth": 42,
+   "columns": [
+    {
+     "label": "Air Assault Battalion 1",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
+     "regimental": ["air_assault_arty_battery"]
+    },
+    {
+     "label": "Air Assault Battalion 2",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"],
+     "regimental": ["attack_helo_comp"]
+    },
+    {
+     "label": "Air Assault Battalion 3",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
+    },
+    {
+     "label": "Air Assault Battalion 4",
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
+    }
+   ],
+   "support": ["L_Engi_Comp", "helicopter_combat_service_support", "helicopter_logistics_company", "air_recon_Comp", "communications_company"],
+   "note": "The infantry of the brigade. Its helicopters have their own template. Merges infantry and army aviation in one brigade. Helicopter counts are simplified to fit the grid."
   },
   {
    "id": "marine-combined-arms-brigade-2030",
@@ -1050,28 +1838,33 @@ Archive.addNation({
    "designation": "One of six Marine Corps brigades",
    "role": "Amphibious assault",
    "status": "Projected",
-   "targetWidth": 27,
+   "targetWidth": 67,
    "columns": [
     {
-     "label": "Amphibious Mechanised Battalions",
-     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "label": "Amphibious Mechanised Battalion 1",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
      "regimental": ["Arm_Recce_Comp"]
     },
     {
+     "label": "Amphibious Mechanised Battalion 2",
+     "battalions": ["Mech_Marine_Bat", "Mech_Marine_Bat", "Mech_Marine_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
      "label": "Light Mechanised Battalion",
-     "battalions": ["Mot_Marine_Bat"]
+     "battalions": ["Mot_Marine_Bat", "Mot_Marine_Bat", "Mot_Marine_Bat"]
     },
     {
      "label": "Air Assault Battalion",
-     "battalions": ["L_Air_assault_Bat"]
+     "battalions": ["L_Air_assault_Bat", "L_Air_assault_Bat", "L_Air_assault_Bat"]
     },
     {
-     "label": "Artillery and Air Defence",
-     "battalions": ["SP_Arty_Bat", "SP_AA_Bat"]
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat", "SP_AA_Bat", "SP_AA_Bat"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "communications_company", "Special_naval_assault_team_Comp"],
-   "note": "The Marine Corps grew from two to six combat brigades after 2017."
+   "note": "The Marine Corps grew from two to six combat brigades after 2017. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "medium-combined-arms-brigade-2030",
@@ -1081,35 +1874,36 @@ Archive.addNation({
    "designation": "Wheeled combined arms brigade",
    "role": "Road-mobile manoeuvre",
    "status": "Projected",
-   "targetWidth": 49,
+   "targetWidth": 89,
    "columns": [
     {
      "label": "1st Combined Arms Battalion",
-     "battalions": ["smol_L_arm_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "battalions": ["L_arm_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp", "SP_arty_battery"]
     },
     {
      "label": "2nd Combined Arms Battalion",
-     "battalions": ["smol_L_arm_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "battalions": ["L_arm_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp", "SP_R_arty_battery"]
     },
     {
      "label": "3rd Combined Arms Battalion",
-     "battalions": ["smol_L_arm_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
-     "regimental": ["Mech_Recce_Comp"]
+     "battalions": ["L_arm_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
+     "regimental": ["Mech_Recce_Comp", "SP_AA_Battery"]
     },
     {
      "label": "4th Combined Arms Battalion",
-     "battalions": ["smol_L_arm_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat", "smol_Mech_Inf_Bat"],
+     "battalions": ["L_arm_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat", "Mech_Inf_Bat"],
      "regimental": ["Mech_Recce_Comp"]
     },
     {
-     "label": "Artillery and Air Defence",
-     "battalions": ["SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"],
+     "regimental": ["SP_AA_Battery"]
     }
    ],
    "support": ["H_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "Four battalions in ZBL-08 family vehicles."
+   "note": "Four battalions in ZBL-08 family vehicles. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "light-combined-arms-brigade-2030",
@@ -1119,20 +1913,36 @@ Archive.addNation({
    "designation": "Motorised combined arms brigade",
    "role": "Light manoeuvre",
    "status": "Projected",
-   "targetWidth": 32,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "Combined Arms Battalions",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
-     "regimental": ["Mot_AT_company", "Mot_Recce_Comp"]
+     "label": "Combined Arms Battalion 1",
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": ["Mot_AT_company"]
     },
     {
-     "label": "Artillery and Air Defence",
-     "battalions": ["SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Combined Arms Battalion 2",
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": ["Mot_Recce_Comp"]
+    },
+    {
+     "label": "Combined Arms Battalion 3",
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
+    },
+    {
+     "label": "Combined Arms Battalion 4",
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"],
+     "regimental": ["SP_AA_Battery"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "Four battalions in light protected vehicles."
+   "note": "Four battalions in light protected vehicles. There is room for 8 of the 9 artillery and air defence batteries, in the artillery column and in regiment support."
   },
   {
    "id": "52nd-mountain-combined-arms-brigade-2030",
@@ -1142,24 +1952,36 @@ Archive.addNation({
    "designation": "Tibet Military District",
    "role": "High-altitude warfare",
    "status": "Projected",
-   "targetWidth": 32,
+   "targetWidth": 72,
    "columns": [
     {
-     "label": "Combined Arms Battalions",
+     "label": "Combined Arms Battalion 1",
      "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
-     "label": "Light Tanks",
-     "battalions": ["L_arm_Bat"]
+     "label": "Combined Arms Battalion 2",
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": ["SP_arty_battery"]
     },
     {
-     "label": "Artillery and Air Defence",
-     "battalions": ["SP_Arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"]
+     "label": "Combined Arms Battalion 3",
+     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "regimental": ["SP_AA_Battery"]
+    },
+    {
+     "label": "Light Tanks",
+     "battalions": ["L_arm_Bat", "L_arm_Bat", "L_arm_Bat"],
+     "regimental": ["SP_R_arty_battery"]
+    },
+    {
+     "label": "Artillery and air defence",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat", "SP_AA_Bat"],
+     "regimental": ["SP_AA_Battery"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Drone_Recce_Comp", "Sniper_company"],
-   "note": "Mountain brigade with ZTQ-15 light tanks."
+   "note": "Mountain brigade with ZTQ-15 light tanks. The artillery batteries that do not fit in a column sit in regiment support."
   },
   {
    "id": "special-operations-brigade-2030",
@@ -1169,10 +1991,18 @@ Archive.addNation({
    "designation": "One per group army",
    "role": "Special reconnaissance and raids",
    "status": "Projected",
-   "targetWidth": 21,
+   "targetWidth": 51,
    "columns": [
     {
-     "label": "Special Operations Battalions",
+     "label": "Special Operations Battalion 1",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Operations Battalion 2",
+     "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
+    },
+    {
+     "label": "Special Operations Battalion 3",
      "battalions": ["Special_Forces", "Special_Forces", "Special_Forces"]
     }
    ],
@@ -1187,15 +2017,27 @@ Archive.addNation({
    "designation": "One per group army",
    "role": "Heavy fire support",
    "status": "Projected",
-   "targetWidth": 24,
+   "targetWidth": 64,
    "columns": [
     {
-     "label": "Howitzers",
+     "label": "Howitzers 1",
      "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
     },
     {
-     "label": "Rocket Artillery",
-     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat"]
+     "label": "Howitzers 2",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Howitzers 3",
+     "battalions": ["SP_Arty_Bat", "SP_Arty_Bat", "SP_Arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery 1",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
+    },
+    {
+     "label": "Rocket Artillery 2",
+     "battalions": ["SP_R_arty_Bat", "SP_R_arty_Bat", "SP_R_arty_Bat"]
     }
    ],
    "support": ["logistics_company", "combat_maintenance_company", "communications_company"],
