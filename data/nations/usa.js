@@ -1664,6 +1664,26 @@ Archive.addNation({
       "special_type_slot_5": "tank_aux_engine_2"
      },
      "note": "Firepower Enhancement Package: M1A1 with better thermal sights and far-target location."
+    },
+    {
+     "name": "M60A1",
+     "eras": [2000],
+     "design": "medium_tank_chassis_0",
+     "basis": "mod",
+     "status": "Retired",
+     "service": "Replaced by the Abrams in the early 1990s, last M60-series tanks retired 1997",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon",
+      "ammunition_load_slot": "anti_armor_main_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": "Out of service before 2000, listed as an option for the player. The Marine Corps used it in the 1991 Gulf War."
     }
    ]
   },
@@ -1822,6 +1842,27 @@ Archive.addNation({
       "ammunition_load_slot": "machine_gun_ammo_3"
      },
      "note": "Military police armoured car with a grenade launcher and .50 cal machine gun."
+    },
+    {
+     "name": "M551A1 Sheridan",
+     "eras": [2000],
+     "design": "medium_tank_destroyer_chassis_0",
+     "basis": "mod",
+     "status": "Retired",
+     "service": "Left the 82nd Airborne in 1997",
+     "modules": {
+      "main_armament_slot": "afv_assault_gun_2",
+      "ammunition_load_slot": "anti_infantry_main_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "afv_composite_armor_gen1",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_2": "smoke_launchers_2",
+      "special_type_slot_3": "smoothbore_atgm_gen2",
+      "special_type_slot_4": "tank_battlestation_2_thermal"
+     },
+     "note": "Out of front-line service before 2000, listed as an option for the player. Some played enemy vehicles at the National Training Center until 2003 or 2004."
     }
    ]
   },
@@ -2593,6 +2634,24 @@ Archive.addNation({
       "ammunition_load_slot": "spaa_long_range_missiles_3"
      },
      "note": "Longer-range PAC-3 missile."
+    },
+    {
+     "name": "M163 PIVADS",
+     "eras": [2000],
+     "design": "medium_tank_aa_chassis_0",
+     "basis": "mod",
+     "status": "Retired",
+     "service": "In service from 1968, retired 1994",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_2",
+      "reload_type_slot": "automatic_loading",
+      "turret_type_slot": "tank_base_tank_turret",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_1",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_4": "spaa_optical_guidance_gen2"
+     },
+     "note": "Out of service before 2000, listed as an option for the player. Replaced by the Avenger."
     }
    ]
   },
@@ -4635,6 +4694,16 @@ Archive.addNation({
      "service": "In service from the 1980s",
      "modules": {},
      "note": "Humvee missile carrier of light and airborne units."
+    },
+    {
+     "name": "M901A3 ITV",
+     "eras": [2000],
+     "design": "Heavy_Anti_tank_2",
+     "basis": "fixed",
+     "status": "Retired",
+     "service": "Replaced by the Bradley during the 1990s",
+     "modules": {},
+     "note": "Out of service before 2000, listed as an option for the player. TOW launcher on the M113A3."
     }
    ]
   },
@@ -5910,6 +5979,18 @@ Archive.addNation({
   {
    "title": "Wikipedia: RAH-66 Comanche",
    "url": "https://en.wikipedia.org/wiki/Boeing%E2%80%93Sikorsky_RAH-66_Comanche"
+  },
+  {
+   "title": "GlobalSecurity: 3-73 Armor and the Sheridan",
+   "url": "https://www.globalsecurity.org/military/agency/army/3-73ar.htm"
+  },
+  {
+   "title": "Wikipedia: M163 VADS",
+   "url": "https://en.wikipedia.org/wiki/M163_VADS"
+  },
+  {
+   "title": "Military Wiki: M60 tank",
+   "url": "https://military-history.fandom.com/wiki/M60_tank"
   },
   {
    "title": "Battle Order: new US armored division experiment (2026)",

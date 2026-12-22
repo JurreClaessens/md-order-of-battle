@@ -4,6 +4,7 @@ from rules import ROOT, Rules, unwrap
 
 ERAS = (2000, 2010, 2020, 2030)
 STATUSES = {"In service", "Limited service", "Contracted", "Planned", "Projected", "Reserve"}
+FIELDED = STATUSES | {"Retired"}
 TRIALS = {"Experimental", "Cancelled", "Planned"}
 SHELVED = {"Cancelled", "Prototype", "Export only"}
 BASIS = ("built", "mod", "fixed", "adapted:")
@@ -76,7 +77,7 @@ def check_nation(rules, nation_id):
         errors.append(f"id is {nation['id']}, file is {nation_id}.js")
     for division in nation["divisions"]:
         errors += check_division(rules, division)
-    for key, statuses in (("equipment", STATUSES), ("prototypes", SHELVED)):
+    for key, statuses in (("equipment", FIELDED), ("prototypes", SHELVED)):
         for line in nation[key]:
             found, late = check_line(rules, line, statuses)
             errors += found

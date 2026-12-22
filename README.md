@@ -148,6 +148,7 @@ Small arms, engineering and recovery vehicles, minehunters, support ships and un
 | `In service` | Fielded |
 | `Limited service` | Fielded in small or unconfirmed numbers |
 | `Reserve` | Held in storage or reserve units |
+| `Retired` | Only for `equipment`: left service before 2000, listed for 2000 as an option for the player |
 | `Contracted` | Ordered or being delivered, not yet fully in service |
 | `Planned` | Announced programme without a confirmed production order |
 | `Projected` | Forecast of a real formation's future structure |

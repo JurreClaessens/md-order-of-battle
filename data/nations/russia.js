@@ -3931,6 +3931,25 @@ Archive.addNation({
       "special_slot_type_1": "spec_countermeasures_1"
      },
      "note": ""
+    },
+    {
+     "name": "Yak-38M",
+     "eras": [2000],
+     "design": "cv_small_plane_strike_airframe_2",
+     "basis": "adapted:AV-8B Harrier II",
+     "status": "Retired",
+     "service": "In service from 1985, withdrawn around 1991",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_thrust_vector_1"
+     },
+     "note": "Out of service before 2000, listed as an option for the player. Vertical take-off jet of the Kiev-class carriers."
     }
    ]
   },
@@ -6563,6 +6582,10 @@ Archive.addNation({
   {
    "title": "Wikipedia: 34th Mountain Motor Rifle Brigade",
    "url": "https://en.wikipedia.org/wiki/34th_Separate_Guards_Mountain_Motor_Rifle_Brigade"
+  },
+  {
+   "title": "Wikipedia: Yakovlev Yak-38",
+   "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-38"
   },
   {
    "title": "Broken Arrow unit atlas",
