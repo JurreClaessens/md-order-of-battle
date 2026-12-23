@@ -984,32 +984,31 @@ Archive.addNation({
    "columns": [
     {
      "label": "Parachute Infantry Regiment 1",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Parachute Infantry Regiment 2",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
-     "regimental": ["SP_arty_battery"]
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
     },
     {
      "label": "Parachute Infantry Regiment 3",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
-     "regimental": ["SP_arty_battery"]
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
     },
     {
      "label": "Parachute Infantry Regiment 4",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
-     "regimental": ["SP_arty_battery"]
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Arty_Battery"]
     },
     {
      "label": "1er Régiment de hussards parachutistes",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
-     "regimental": []
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"]
     }
    ],
-   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "air_recon_Comp"],
-   "note": "Keeps its four parachute infantry regiments, now mounted in Serval light armoured vehicles. All five columns hold combat battalions, so the artillery sits in regiment support. The game has no airborne battalion with IMVs. For parachute drops, use Motorized Airborne Infantry instead."
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "pathfinder_company", "air_recon_Comp"],
+   "note": "Keeps its four parachute infantry regiments, now mounted in Serval light armoured vehicles. All five columns hold combat battalions, so the artillery sits in regiment support. The game has no airborne battalion with IMVs, so these stay Motorized Airborne Infantry."
   },
   {
    "id": "9e-brigade-d-infanterie-de-marine-2030",
@@ -2969,12 +2968,12 @@ Archive.addNation({
     {
      "name": "VBMR-L Serval",
      "eras": [2030],
-     "design": "heavy_util_vehicle_6",
+     "design": "heavy_util_vehicle_7",
      "basis": "fixed",
      "status": "In service",
      "service": "Delivered from May 2022",
      "modules": {},
-     "note": "Four-wheeled protected carrier for light and airborne units."
+     "note": "Four-wheeled protected carrier for light and airborne units. The game has it as the “VBMR-L Serval” in the IMV / MRAP line."
     },
     {
      "name": "Panhard VBL",
@@ -2984,7 +2983,7 @@ Archive.addNation({
      "status": "In service",
      "service": "In service from around 1990",
      "modules": {},
-     "note": "Small armoured scout car, being modernised as the VBL Ultima."
+     "note": "Small armoured scout car, being modernised as the VBL Ultima. The game has it as the “Panhard VBL” in the IMV / MRAP line."
     },
     {
      "name": "Panhard PVP",
@@ -2994,7 +2993,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Delivered from 2008",
      "modules": {},
-     "note": "Small protected command and liaison vehicle."
+     "note": "Small protected command and liaison vehicle. The game has it as the “Auverland PVP” in the IMV / MRAP line."
     },
     {
      "name": "Aravis",
@@ -3004,7 +3003,7 @@ Archive.addNation({
      "status": "Limited service",
      "service": "Delivered from around 2009",
      "modules": {},
-     "note": "Heavily protected vehicle for route clearance teams."
+     "note": "Heavily protected vehicle for route clearance teams. The closest match in the game is the “Auverland PVP” in the IMV / MRAP line."
     }
    ]
   },
@@ -3016,32 +3015,32 @@ Archive.addNation({
     {
      "name": "Peugeot P4",
      "eras": [2000, 2010, 2020],
-     "design": "util_vehicle_2",
+     "design": "util_vehicle_3",
      "basis": "fixed",
      "status": "In service",
      "service": "In service from the early 1980s",
      "modules": {},
-     "note": "Standard light vehicle until the 2010s."
+     "note": "Standard light vehicle until the 2010s. The game has it as the “Peugeot P4” in the utility vehicle line."
     },
     {
      "name": "VT4 (Ford Everest)",
      "eras": [2020, 2030],
-     "design": "util_vehicle_6",
+     "design": "util_vehicle_7",
      "basis": "fixed",
      "status": "In service",
      "service": "Delivered from 2017",
      "modules": {},
-     "note": "Current light vehicle."
+     "note": "Current light vehicle. The game has it as the “Arquus VT4” in the utility vehicle line."
     },
     {
      "name": "GBC 180",
      "eras": [2000, 2010, 2020, 2030],
-     "design": "util_vehicle_4",
+     "design": "heavy_util_vehicle_2",
      "basis": "fixed",
      "status": "In service",
      "service": "Delivered from the late 1990s",
      "modules": {},
-     "note": "Rebuilt six-wheeled army truck."
+     "note": "Rebuilt six-wheeled army truck. The closest match in the game is the “ACMAT VLRA TPK” in the IMV / MRAP line."
     }
    ]
   },

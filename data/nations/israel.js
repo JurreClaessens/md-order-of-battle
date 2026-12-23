@@ -2930,7 +2930,7 @@ Archive.addNation({
      "status": "In service",
      "service": "In service from the mid-2000s",
      "modules": {},
-     "note": "Armoured patrol vehicle based on the Land Rover Defender."
+     "note": "Armoured patrol vehicle based on the Land Rover Defender. The game has no named vehicle for this level, only a generic one in the IMV / MRAP line."
     },
     {
      "name": "Wolf",
@@ -2940,7 +2940,7 @@ Archive.addNation({
      "status": "In service",
      "service": "In service from the mid-2000s",
      "modules": {},
-     "note": "Armoured patrol vehicle on a Ford truck chassis."
+     "note": "Armoured patrol vehicle on a Ford truck chassis. The game has no named vehicle for this level, only a generic one in the IMV / MRAP line."
     }
    ]
   },
@@ -2957,17 +2957,17 @@ Archive.addNation({
      "status": "In service",
      "service": "In service from the 1990s",
      "modules": {},
-     "note": "Standard light vehicle."
+     "note": "Standard light vehicle. The game has it as the American “M1043A2 Humvee” in the utility vehicle line."
     },
     {
      "name": "HEMTT",
      "eras": [2000, 2010, 2020, 2030],
-     "design": "util_vehicle_3",
+     "design": "heavy_util_vehicle_3",
      "basis": "fixed",
      "status": "In service",
      "service": "In service from the 1980s or 1990s",
      "modules": {},
-     "note": "Heavy truck used for tank ammunition and fuel."
+     "note": "Heavy truck used for tank ammunition and fuel. The closest match in the game is the American “M939” in the IMV / MRAP line."
     },
     {
      "name": "AIL Storm",
@@ -2977,7 +2977,7 @@ Archive.addNation({
      "status": "In service",
      "service": "In service from around 1990",
      "modules": {},
-     "note": "Israeli-built jeep."
+     "note": "Israeli-built jeep. The game has it as the “M-240 Storm” in the utility vehicle line."
     }
    ]
   },

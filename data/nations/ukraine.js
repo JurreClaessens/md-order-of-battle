@@ -1515,17 +1515,17 @@ Archive.addNation({
    "columns": [
     {
      "label": "Airmobile Battalion 1",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Airmobile Battalion 2",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Airmobile Battalion 3",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
@@ -1538,7 +1538,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Sniper_company", "Drone_Recce_Comp"],
-   "note": "A jäger brigade from 2022, transferred to the Air Assault Forces in February 2026. Rides in MaxxPro and Humvee vehicles. The game has no airborne battalion with IMVs. For parachute drops, use Motorized Airborne Infantry instead."
+   "note": "A jäger brigade from 2022, transferred to the Air Assault Forces in February 2026. Rides in MaxxPro and Humvee vehicles. The game has no airborne battalion with IMVs, so these stay Motorized Airborne Infantry."
   },
   {
    "id": "territorial-defence-brigade-2030",
@@ -4022,32 +4022,32 @@ Archive.addNation({
     {
      "name": "Kozak-2 / Kozak-2M1",
      "eras": [2020, 2030],
-     "design": "heavy_util_vehicle_6",
+     "design": "heavy_util_vehicle_7",
      "basis": "fixed",
      "status": "In service",
      "service": "In service from the late 2010s",
      "modules": {},
-     "note": "Ukrainian mine-resistant vehicle."
+     "note": "Ukrainian mine-resistant vehicle. The closest match in the game is the “Kozak-2M2” in the IMV / MRAP line."
     },
     {
      "name": "Kozak-7",
      "eras": [2030],
-     "design": "heavy_util_vehicle_6",
+     "design": "heavy_util_vehicle_7",
      "basis": "fixed",
      "status": "In service",
      "service": "Reported with air assault brigades in 2023",
      "modules": {},
-     "note": "Larger successor to the Kozak-2."
+     "note": "Larger successor to the Kozak-2. The closest match in the game is the “Kozak-2M2” in the IMV / MRAP line."
     },
     {
      "name": "Novator",
      "eras": [2020, 2030],
-     "design": "heavy_util_vehicle_6",
+     "design": "util_vehicle_7",
      "basis": "fixed",
      "status": "In service",
      "service": "In service from around 2019",
      "modules": {},
-     "note": "Ukrainian armoured vehicle on a Ford chassis."
+     "note": "Ukrainian armoured vehicle on a Ford chassis. The game has it as the “Novator” in the utility vehicle line."
     },
     {
      "name": "Varta",
@@ -4057,7 +4057,7 @@ Archive.addNation({
      "status": "In service",
      "service": "In service from the late 2010s",
      "modules": {},
-     "note": "Ukrainian armoured vehicle, first used by the National Guard and police."
+     "note": "Ukrainian armoured vehicle, first used by the National Guard and police. The game has it as the “Varta” in the IMV / MRAP line."
     },
     {
      "name": "MaxxPro",
@@ -4067,27 +4067,27 @@ Archive.addNation({
      "status": "In service",
      "service": "Supplied from 2022",
      "modules": {},
-     "note": "American mine-resistant vehicle."
+     "note": "American mine-resistant vehicle. The game has it as the American “MaxxPro” in the IMV / MRAP line."
     },
     {
      "name": "Cougar MRAP",
      "eras": [2030],
-     "design": "heavy_util_vehicle_5",
+     "design": "heavy_util_vehicle_4",
      "basis": "fixed",
      "status": "In service",
      "service": "Supplied from 2022",
      "modules": {},
-     "note": "American mine-resistant vehicle."
+     "note": "American mine-resistant vehicle. The game has it as the American “Cougar” in the IMV / MRAP line."
     },
     {
      "name": "M-ATV",
      "eras": [2030],
-     "design": "heavy_util_vehicle_5",
+     "design": "heavy_util_vehicle_6",
      "basis": "fixed",
      "status": "In service",
      "service": "Supplied from 2022 to 2023",
      "modules": {},
-     "note": "American mine-resistant patrol vehicle."
+     "note": "American mine-resistant patrol vehicle. The game has it as the American “M-ATV” in the IMV / MRAP line."
     },
     {
      "name": "Roshel Senator",
@@ -4097,17 +4097,17 @@ Archive.addNation({
      "status": "In service",
      "service": "Supplied from 2022",
      "modules": {},
-     "note": "Canadian armoured vehicle."
+     "note": "Canadian armoured vehicle. The closest match in the game is the “Varta” in the IMV / MRAP line."
     },
     {
      "name": "BMC Kirpi",
      "eras": [2030],
-     "design": "heavy_util_vehicle_6",
+     "design": "heavy_util_vehicle_5",
      "basis": "fixed",
      "status": "In service",
      "service": "Supplied from 2022",
      "modules": {},
-     "note": "Turkish mine-resistant vehicle, used by the marines and air assault forces."
+     "note": "Turkish mine-resistant vehicle, used by the marines and air assault forces. The game has it as the Turkish “BMC Kirpi I” in the IMV / MRAP line."
     },
     {
      "name": "ATF Dingo 2",
@@ -4117,7 +4117,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Supplied from 2022",
      "modules": {},
-     "note": "German mine-resistant vehicle."
+     "note": "German mine-resistant vehicle. The game has it as the German “Dingo 2” in the IMV / MRAP line."
     },
     {
      "name": "Bushmaster",
@@ -4127,7 +4127,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Supplied from 2022",
      "modules": {},
-     "note": "Australian protected vehicle."
+     "note": "Australian protected vehicle. The closest match in the game is the “Kozak-001” in the IMV / MRAP line."
     }
    ]
   },
@@ -4144,7 +4144,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Small numbers from around 2000, thousands from 2022",
      "modules": {},
-     "note": "Main American light vehicle in service."
+     "note": "Main American light vehicle in service. The game has it as the American “M1043A2 Humvee” in the utility vehicle line."
     },
     {
      "name": "UAZ-469 / 3151",
@@ -4154,27 +4154,27 @@ Archive.addNation({
      "status": "In service",
      "service": "Inherited in 1991",
      "modules": {},
-     "note": "Soviet light vehicle."
+     "note": "Soviet light vehicle. The game has it as the Russian “UAZ-469” in the utility vehicle line."
     },
     {
      "name": "Ural-4320",
      "eras": [2000, 2010, 2020, 2030],
-     "design": "util_vehicle_2",
+     "design": "heavy_util_vehicle_2",
      "basis": "fixed",
      "status": "In service",
      "service": "Inherited in 1991",
      "modules": {},
-     "note": "Standard six-wheeled truck."
+     "note": "Standard six-wheeled truck. The game has it as the Russian “Ural-4320” in the IMV / MRAP line."
     },
     {
      "name": "LMTV and MTV trucks",
      "eras": [2030],
-     "design": "util_vehicle_4",
+     "design": "heavy_util_vehicle_3",
      "basis": "fixed",
      "status": "In service",
      "service": "Supplied from 2022",
      "modules": {},
-     "note": "American medium trucks."
+     "note": "American medium trucks. The closest match in the game is the American “M939” in the IMV / MRAP line."
     }
    ]
   },

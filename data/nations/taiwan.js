@@ -2575,7 +2575,7 @@ Archive.addNation({
      "status": "In service",
      "service": "In service from the 1990s",
      "modules": {},
-     "note": "Standard light vehicle."
+     "note": "Standard light vehicle. The game has it as the “Humvee” in the utility vehicle line."
     },
     {
      "name": "M35 truck",
@@ -2585,7 +2585,7 @@ Archive.addNation({
      "status": "In service",
      "service": "In service for decades",
      "modules": {},
-     "note": "American-designed medium truck."
+     "note": "American-designed medium truck. The closest match in the game is the “M38 Jeep” in the utility vehicle line."
     }
    ]
   },

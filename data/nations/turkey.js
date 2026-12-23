@@ -1075,26 +1075,26 @@ Archive.addNation({
    "columns": [
     {
      "label": "Commando Battalion 1",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
-     "regimental": ["Mot_AT_company"]
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
     },
     {
      "label": "Commando Battalion 2",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
-     "regimental": ["Mot_AT_company"]
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
     },
     {
      "label": "Commando Battalion 3",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
-     "regimental": ["Mot_AT_company"]
+     "battalions": ["Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat", "Mot_Air_Inf_Bat"],
+     "regimental": ["Weapons_company"]
     },
     {
      "label": "Artillery",
      "battalions": ["Arty_Bat", "Arty_Bat", "Arty_Bat"]
     }
    ],
-   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "Sniper_company", "air_recon_Comp"],
-   "note": "Parachute-trained commando brigade used in Afrin and northern Iraq, moving in protected vehicles such as the Kirpi. The game has no airborne battalion with IMVs. For parachute drops, use Motorized Airborne Infantry instead."
+   "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "medical_company", "Sniper_company", "pathfinder_company", "air_recon_Comp"],
+   "note": "Parachute-trained commando brigade used in Afrin and northern Iraq, moving in protected vehicles such as the Kirpi. The game has no airborne battalion with IMVs, so these stay Motorized Airborne Infantry."
   },
   {
    "id": "amphibious-marine-brigade-2020",
@@ -3435,7 +3435,7 @@ Archive.addNation({
      "status": "In service",
      "service": "In service from 1997",
      "modules": {},
-     "note": "Light armoured vehicle on Humvee parts."
+     "note": "Light armoured vehicle on Humvee parts. The game has it as the “Otokar Cobra” in the IMV / MRAP line."
     },
     {
      "name": "Otokar Cobra II",
@@ -3445,7 +3445,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Ordered in 2015",
      "modules": {},
-     "note": "Larger and better protected Cobra."
+     "note": "Larger and better protected Cobra. The closest match in the game is the “BMC Kirpi II” in the IMV / MRAP line."
     },
     {
      "name": "BMC Kirpi",
@@ -3455,7 +3455,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Delivered from around 2010–2013",
      "modules": {},
-     "note": "Mine-resistant vehicle."
+     "note": "Mine-resistant vehicle. The game has it as the “BMC Kirpi I” in the IMV / MRAP line."
     },
     {
      "name": "BMC Kirpi II",
@@ -3465,17 +3465,17 @@ Archive.addNation({
      "status": "In service",
      "service": "Delivered from the late 2010s",
      "modules": {},
-     "note": "Kirpi with independent suspension."
+     "note": "Kirpi with independent suspension. The game has it as the “BMC Kirpi II” in the IMV / MRAP line."
     },
     {
      "name": "BMC Vuran",
      "eras": [2020, 2030],
-     "design": "heavy_util_vehicle_6",
+     "design": "heavy_util_vehicle_7",
      "basis": "fixed",
      "status": "In service",
      "service": "Delivered from around 2019",
      "modules": {},
-     "note": "Four-wheeled armoured vehicle."
+     "note": "Four-wheeled armoured vehicle. The game has it as the “BMC Vuran” in the IMV / MRAP line."
     },
     {
      "name": "Nurol Ejder Yalçın",
@@ -3485,7 +3485,7 @@ Archive.addNation({
      "status": "In service",
      "service": "In service from the mid-2010s",
      "modules": {},
-     "note": "Mine-resistant vehicle used mainly by the gendarmerie and special units."
+     "note": "Mine-resistant vehicle used mainly by the gendarmerie and special units. The closest match in the game is the “BMC Kirpi II” in the IMV / MRAP line."
     }
    ]
   },
@@ -3502,17 +3502,17 @@ Archive.addNation({
      "status": "In service",
      "service": "In service from the 1990s",
      "modules": {},
-     "note": "Light vehicle supplied by the US."
+     "note": "Light vehicle supplied by the US. The game has it as the American “M1043A2 Humvee” in the utility vehicle line."
     },
     {
      "name": "Unimog",
      "eras": [2000, 2010, 2020, 2030],
-     "design": "util_vehicle_2",
+     "design": "heavy_util_vehicle_2",
      "basis": "fixed",
      "status": "In service",
      "service": "In service from the 1970s or 1980s",
      "modules": {},
-     "note": "Light truck, also built in Turkey."
+     "note": "Light truck, also built in Turkey. The game has it as the “Unimog” in the IMV / MRAP line."
     }
    ]
   },

@@ -5253,32 +5253,32 @@ Archive.addNation({
     {
      "name": "M-ATV",
      "eras": [2010, 2020],
-     "design": "heavy_util_vehicle_5",
+     "design": "heavy_util_vehicle_6",
      "basis": "fixed",
      "status": "In service",
      "service": "Fielded from late 2009",
      "modules": {},
-     "note": "Mine-resistant patrol vehicle for Afghanistan."
+     "note": "Mine-resistant patrol vehicle for Afghanistan. The game has it as the “M-ATV” in the IMV / MRAP line."
     },
     {
      "name": "M1114 up-armoured Humvee",
      "eras": [2000, 2010],
-     "design": "heavy_util_vehicle_4",
+     "design": "util_vehicle_4",
      "basis": "fixed",
      "status": "In service",
      "service": "Fielded from the mid-1990s",
      "modules": {},
-     "note": "Humvee with factory-fitted armour."
+     "note": "Humvee with factory-fitted armour. The closest match in the game is the “M1113 Humvee ECV” in the utility vehicle line."
     },
     {
      "name": "Cougar MRAP",
      "eras": [2010],
-     "design": "heavy_util_vehicle_5",
+     "design": "heavy_util_vehicle_4",
      "basis": "fixed",
      "status": "In service",
      "service": "Bought in number from 2006",
      "modules": {},
-     "note": "Marine Corps mine-resistant vehicle for Iraq and Afghanistan."
+     "note": "Marine Corps mine-resistant vehicle for Iraq and Afghanistan. The game has it as the “Cougar” in the IMV / MRAP line."
     },
     {
      "name": "MaxxPro",
@@ -5288,7 +5288,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Bought from 2007",
      "modules": {},
-     "note": "Most numerous Army mine-resistant vehicle."
+     "note": "Most numerous Army mine-resistant vehicle. The game has it as the “MaxxPro” in the IMV / MRAP line."
     },
     {
      "name": "RG-31 Nyala",
@@ -5298,7 +5298,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Bought in number from the mid-2000s",
      "modules": {},
-     "note": "South African design used in Iraq and Afghanistan."
+     "note": "South African design used in Iraq and Afghanistan. The closest match in the game is the “MaxxPro” in the IMV / MRAP line."
     },
     {
      "name": "RG-33",
@@ -5308,17 +5308,17 @@ Archive.addNation({
      "status": "In service",
      "service": "Bought from 2007",
      "modules": {},
-     "note": "Four- and six-wheeled mine-resistant vehicle."
+     "note": "Four- and six-wheeled mine-resistant vehicle. The closest match in the game is the “MaxxPro” in the IMV / MRAP line."
     },
     {
      "name": "Joint Light Tactical Vehicle (JLTV)",
      "eras": [2020, 2030],
-     "design": "heavy_util_vehicle_6",
+     "design": "util_vehicle_6",
      "basis": "fixed",
      "status": "In service",
      "service": "First unit equipped 2019",
      "modules": {},
-     "note": "Protected vehicle replacing part of the Humvee fleet."
+     "note": "Protected vehicle replacing part of the Humvee fleet. The game has it as the “JLTV” in the utility vehicle line."
     }
    ]
   },
@@ -5335,7 +5335,7 @@ Archive.addNation({
      "status": "In service",
      "service": "In service from 1985",
      "modules": {},
-     "note": "Standard light vehicle, partly replaced by the JLTV."
+     "note": "Standard light vehicle, partly replaced by the JLTV. The game has it as the “M1043A2 Humvee” in the utility vehicle line."
     },
     {
      "name": "GMV-S",
@@ -5345,7 +5345,7 @@ Archive.addNation({
      "status": "In service",
      "service": "In service from the 1990s",
      "modules": {},
-     "note": "Humvee rebuilt for special forces."
+     "note": "Humvee rebuilt for special forces. The closest match in the game is the “M1113 Humvee ECV” in the utility vehicle line."
     },
     {
      "name": "M1288 GMV 1.1 (Flyer 72)",
@@ -5355,7 +5355,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Contract 2013, fielded from the mid-2010s",
      "modules": {},
-     "note": "Open special operations vehicle that fits inside a Chinook."
+     "note": "Open special operations vehicle that fits inside a Chinook. The closest match in the game is the “JLTV” in the utility vehicle line."
     },
     {
      "name": "M1301 Infantry Squad Vehicle",
@@ -5365,7 +5365,7 @@ Archive.addNation({
      "status": "In service",
      "service": "First unit equipped 2021",
      "modules": {},
-     "note": "Carries a nine-soldier squad."
+     "note": "Carries a nine-soldier squad. The closest match in the game is the “JLTV A2” in the utility vehicle line."
     },
     {
      "name": "Interim Fast Attack Vehicle",
@@ -5375,7 +5375,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Marine Corps service from around 2000",
      "modules": {},
-     "note": "Mercedes-based light vehicle."
+     "note": "Mercedes-based light vehicle. The closest match in the game is the “M1113 Humvee ECV” in the utility vehicle line."
     },
     {
      "name": "Ranger Special Operations Vehicle",
@@ -5385,57 +5385,57 @@ Archive.addNation({
      "status": "In service",
      "service": "Ranger Regiment service from the 1990s",
      "modules": {},
-     "note": "Modified Land Rover Defender."
+     "note": "Modified Land Rover Defender. The closest match in the game is the “M1043A2 Humvee” in the utility vehicle line."
     },
     {
      "name": "LMTV and MTV trucks",
      "eras": [2000, 2010, 2020, 2030],
-     "design": "util_vehicle_4",
+     "design": "heavy_util_vehicle_3",
      "basis": "fixed",
      "status": "In service",
      "service": "Fielded from 1996",
      "modules": {},
-     "note": "Army medium trucks."
+     "note": "Army medium trucks. The closest match in the game is the “M939” in the IMV / MRAP line."
     },
     {
      "name": "HEMTT",
      "eras": [2000, 2010, 2020, 2030],
-     "design": "util_vehicle_3",
+     "design": "heavy_util_vehicle_3",
      "basis": "fixed",
      "status": "In service",
      "service": "In service from the early 1980s",
      "modules": {},
-     "note": "Army eight-wheeled heavy truck."
+     "note": "Army eight-wheeled heavy truck. The closest match in the game is the “M939” in the IMV / MRAP line."
     },
     {
      "name": "M1075 PLS",
      "eras": [2000, 2010, 2020, 2030],
-     "design": "util_vehicle_4",
+     "design": "heavy_util_vehicle_3",
      "basis": "fixed",
      "status": "In service",
      "service": "In service from the early 1990s",
      "modules": {},
-     "note": "Ten-wheeled load-handling truck."
+     "note": "Ten-wheeled load-handling truck. The closest match in the game is the “M939” in the IMV / MRAP line."
     },
     {
      "name": "MTVR",
      "eras": [2010, 2020, 2030],
-     "design": "util_vehicle_5",
+     "design": "heavy_util_vehicle_3",
      "basis": "fixed",
      "status": "In service",
      "service": "Fielded from the early 2000s",
      "modules": {},
-     "note": "Marine Corps medium truck."
+     "note": "Marine Corps medium truck. The closest match in the game is the “M939” in the IMV / MRAP line."
     },
     {
      "name": "LVSR",
      "eras": [2010, 2020, 2030],
-     "design": "util_vehicle_5",
+     "design": "heavy_util_vehicle_3",
      "basis": "fixed",
      "status": "In service",
      "service": "Fielded from 2009",
      "modules": {},
-     "note": "Marine Corps ten-wheeled heavy truck."
+     "note": "Marine Corps ten-wheeled heavy truck. The closest match in the game is the “M939” in the IMV / MRAP line."
     }
    ]
   },

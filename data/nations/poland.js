@@ -3570,22 +3570,22 @@ Archive.addNation({
     {
      "name": "M-ATV",
      "eras": [2020, 2030],
-     "design": "heavy_util_vehicle_5",
+     "design": "heavy_util_vehicle_6",
      "basis": "fixed",
      "status": "In service",
      "service": "45 for special forces in 2015, 79 for the Land Forces from 2023",
      "modules": {},
-     "note": "Mine-resistant vehicle supplied by the US."
+     "note": "Mine-resistant vehicle supplied by the US. The game has it as the American “M-ATV” in the IMV / MRAP line."
     },
     {
      "name": "KIA KLTV Legwan",
      "eras": [2030],
-     "design": "heavy_util_vehicle_6",
+     "design": "util_vehicle_7",
      "basis": "fixed",
      "status": "In service",
      "service": "Ordered in 2023",
      "modules": {},
-     "note": "Korean light armoured vehicle for reconnaissance units."
+     "note": "Korean light armoured vehicle for reconnaissance units. The game has it as the “Legwan” in the utility vehicle line."
     }
    ]
   },
@@ -3597,12 +3597,12 @@ Archive.addNation({
     {
      "name": "HMMWV (Humvee)",
      "eras": [2010, 2020, 2030],
-     "design": "util_vehicle_4",
+     "design": "util_vehicle_3",
      "basis": "fixed",
      "status": "In service",
      "service": "In service from the mid-2000s",
      "modules": {},
-     "note": "Used mainly by the airborne forces and on missions abroad."
+     "note": "Used mainly by the airborne forces and on missions abroad. The game has it as the American “M1043A2 Humvee” in the utility vehicle line."
     },
     {
      "name": "UAZ-469B",
@@ -3612,37 +3612,37 @@ Archive.addNation({
      "status": "In service",
      "service": "In service from the 1970s",
      "modules": {},
-     "note": "Soviet light vehicle, gradually replaced."
+     "note": "Soviet light vehicle, gradually replaced. The game has it as the “UAZ-469” in the utility vehicle line."
     },
     {
      "name": "Honker",
      "eras": [2000, 2010, 2020],
-     "design": "util_vehicle_3",
+     "design": "util_vehicle_4",
      "basis": "fixed",
      "status": "In service",
      "service": "In service from the 1980s or 1990s",
      "modules": {},
-     "note": "Polish light vehicle."
+     "note": "Polish light vehicle. The game has it as the “Tarpan Honker” in the utility vehicle line."
     },
     {
      "name": "Star 266",
      "eras": [2000, 2010, 2020, 2030],
-     "design": "util_vehicle_2",
+     "design": "heavy_util_vehicle_2",
      "basis": "fixed",
      "status": "In service",
      "service": "In service from the 1970s",
      "modules": {},
-     "note": "Six-wheeled army truck, rebuilt later as the Star 266M."
+     "note": "Six-wheeled army truck, rebuilt later as the Star 266M. The game has it as the “Star 266” in the IMV / MRAP line."
     },
     {
      "name": "Jelcz trucks",
      "eras": [2020, 2030],
-     "design": "util_vehicle_6",
+     "design": "heavy_util_vehicle_4",
      "basis": "fixed",
      "status": "In service",
      "service": "Bought in number from the mid-2010s",
      "modules": {},
-     "note": "Current medium and heavy truck family."
+     "note": "Current medium and heavy truck family. The closest match in the game is the “Star 1466” in the IMV / MRAP line."
     }
    ]
   },

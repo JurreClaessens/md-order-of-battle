@@ -3635,17 +3635,17 @@ Archive.addNation({
      "status": "In service",
      "service": "Unveiled and delivered to the Guard ground forces in November 2018",
      "modules": {},
-     "note": "Four-wheeled mine-resistant vehicle."
+     "note": "Four-wheeled mine-resistant vehicle. The game has it as the “Toofan” in the IMV / MRAP line."
     },
     {
      "name": "Raad",
      "eras": [2020, 2030],
-     "design": "heavy_util_vehicle_6",
+     "design": "heavy_util_vehicle_7",
      "basis": "fixed",
      "status": "Limited service",
      "service": "Unveiled in August 2019",
      "modules": {},
-     "note": "Six-wheeled relative of the Toofan. Numbers are not public."
+     "note": "Six-wheeled relative of the Toofan. Numbers are not public. The game has it as the “Raad 2” in the IMV / MRAP line."
     }
    ]
   },
@@ -3662,7 +3662,7 @@ Archive.addNation({
      "status": "In service",
      "service": "In service from the late 2000s",
      "modules": {},
-     "note": "Iranian light vehicle, often armed with rockets or anti-tank missiles."
+     "note": "Iranian light vehicle, often armed with rockets or anti-tank missiles. The game has it as the “Safir” in the utility vehicle line."
     },
     {
      "name": "Toyota Land Cruiser pickup",
@@ -3672,7 +3672,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Long in use with the army and the Guard",
      "modules": {},
-     "note": "Common light truck."
+     "note": "Common light truck. The game has it as the “Land Cruiser J70” in the utility vehicle line."
     }
    ]
   },

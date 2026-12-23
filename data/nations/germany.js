@@ -807,12 +807,11 @@ Archive.addNation({
     },
     {
      "label": "Airborne reconnaissance",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
-     "regimental": []
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat"]
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "pathfinder_company", "Drone_Recce_Comp", "Sniper_company"],
-   "note": "Two parachute regiments, with the Caracal replacing the Mungo. Each regiment is much larger than a battalion, so its column is full. The reconnaissance unit uses the armoured Fennek."
+   "note": "Two parachute regiments, with the Caracal replacing the Mungo. Each regiment is much larger than a battalion, so its column is full."
   },
   {
    "id": "panzergrenadierbrigade-37-2030",
@@ -2718,7 +2717,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Delivered from 2000",
      "modules": {},
-     "note": "First German mine-protected patrol vehicle."
+     "note": "First German mine-protected patrol vehicle. The game has it as the “Dingo 1” in the IMV / MRAP line."
     },
     {
      "name": "ATF Dingo 2",
@@ -2728,7 +2727,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Delivered from the mid-2000s",
      "modules": {},
-     "note": "Larger Dingo used by mountain, security and support units."
+     "note": "Larger Dingo used by mountain, security and support units. The game has it as the “Dingo 2” in the IMV / MRAP line."
     },
     {
      "name": "Duro III / Yak",
@@ -2738,7 +2737,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Delivered from the mid-2000s",
      "modules": {},
-     "note": "Protected six-wheeled vehicle for medical, police and support units."
+     "note": "Protected six-wheeled vehicle for medical, police and support units. The closest match in the game is the “Dingo 2” in the IMV / MRAP line."
     },
     {
      "name": "Eagle IV",
@@ -2748,7 +2747,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Delivered from 2009",
      "modules": {},
-     "note": "Swiss-designed protected command vehicle."
+     "note": "Swiss-designed protected command vehicle. The closest match in the game is the “Dingo 2” in the IMV / MRAP line."
     },
     {
      "name": "Eagle V",
@@ -2758,17 +2757,17 @@ Archive.addNation({
      "status": "In service",
      "service": "Delivered from the mid-2010s",
      "modules": {},
-     "note": "Newer Eagle version."
+     "note": "Newer Eagle version. The game has it as the “Eagle V” in the IMV / MRAP line."
     },
     {
      "name": "Enok",
      "eras": [2010, 2020, 2030],
-     "design": "heavy_util_vehicle_5",
+     "design": "util_vehicle_5",
      "basis": "fixed",
      "status": "In service",
      "service": "Delivered from the late 2000s",
      "modules": {},
-     "note": "Armoured vehicle based on the G-Class."
+     "note": "Armoured vehicle based on the G-Class. The game has it as the “LAPV Enok” in the utility vehicle line."
     }
    ]
   },
@@ -2780,22 +2779,22 @@ Archive.addNation({
     {
      "name": "Mercedes G-Class (Wolf)",
      "eras": [2000, 2010, 2020, 2030],
-     "design": "util_vehicle_4",
+     "design": "util_vehicle_3",
      "basis": "fixed",
      "status": "In service",
      "service": "In service from 1990",
      "modules": {},
-     "note": "Standard light vehicle."
+     "note": "Standard light vehicle. The game has it as the “250 GD Wolf” in the utility vehicle line."
     },
     {
      "name": "Unimog U1300L",
      "eras": [2000, 2010, 2020, 2030],
-     "design": "util_vehicle_2",
+     "design": "heavy_util_vehicle_3",
      "basis": "fixed",
      "status": "In service",
      "service": "In service from the late 1970s",
      "modules": {},
-     "note": "Standard two-tonne truck."
+     "note": "Standard two-tonne truck. The closest match in the game is the “Unimog U4000” in the IMV / MRAP line."
     },
     {
      "name": "Mungo",
@@ -2805,7 +2804,7 @@ Archive.addNation({
      "status": "In service",
      "service": "In service from the mid-2000s",
      "modules": {},
-     "note": "Air-transportable squad carrier of the airborne forces, being replaced by the Caracal."
+     "note": "Air-transportable squad carrier of the airborne forces, being replaced by the Caracal. The closest match in the game is the “LAPV Enok” in the utility vehicle line."
     },
     {
      "name": "Caracal",
@@ -2815,7 +2814,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Ordered in 2023",
      "modules": {},
-     "note": "Airborne assault vehicle based on the G-Class."
+     "note": "Airborne assault vehicle based on the G-Class. The game has it as the “Caracal” in the utility vehicle line."
     }
    ]
   },

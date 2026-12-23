@@ -6062,22 +6062,22 @@ Archive.addNation({
     {
      "name": "GAZ Tigr",
      "eras": [2010, 2020, 2030],
-     "design": "heavy_util_vehicle_5",
+     "design": "util_vehicle_5",
      "basis": "fixed",
      "status": "In service",
      "service": "In service from around 2006",
      "modules": {},
-     "note": "Light armoured vehicle."
+     "note": "Light armoured vehicle. The game has it as the “Tigr” in the utility vehicle line."
     },
     {
      "name": "Iveco LMV Rys",
      "eras": [2020],
-     "design": "heavy_util_vehicle_5",
+     "design": "util_vehicle_5",
      "basis": "fixed",
      "status": "Limited service",
      "service": "Built in small numbers from around 2011",
      "modules": {},
-     "note": "Italian design. Later replaced by the Tigr."
+     "note": "Italian design. Later replaced by the Tigr. The closest match in the game is the “Tigr” in the utility vehicle line."
     },
     {
      "name": "Typhoon-K",
@@ -6087,7 +6087,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Fielded from the mid-2010s",
      "modules": {},
-     "note": "Mine-resistant KamAZ troop carrier."
+     "note": "Mine-resistant KamAZ troop carrier. The game has it as the “KamAZ-63968 Typhoon-K” in the IMV / MRAP line."
     },
     {
      "name": "Typhoon-U",
@@ -6097,37 +6097,37 @@ Archive.addNation({
      "status": "Limited service",
      "service": "Small numbers from the mid-2010s",
      "modules": {},
-     "note": "Ural version of the Typhoon."
+     "note": "Ural version of the Typhoon. The closest match in the game is the “KamAZ-63968 Typhoon-K” in the IMV / MRAP line."
     },
     {
      "name": "K-4386 Typhoon-VDV",
      "eras": [2030],
-     "design": "heavy_util_vehicle_6",
+     "design": "util_vehicle_8",
      "basis": "fixed",
      "status": "In service",
      "service": "Accepted 2021",
      "modules": {},
-     "note": "Airborne forces version with a remote 30 mm gun."
+     "note": "Airborne forces version with a remote 30 mm gun. The game has it as the “KamAZ K-4386” in the utility vehicle line."
     },
     {
      "name": "BPM-97 Vystrel",
      "eras": [2010, 2020],
-     "design": "heavy_util_vehicle_4",
+     "design": "heavy_util_vehicle_5",
      "basis": "fixed",
      "status": "Limited service",
      "service": "Small numbers with the Border Guards",
      "modules": {},
-     "note": "KamAZ-based armoured vehicle."
+     "note": "KamAZ-based armoured vehicle. The closest match in the game is the “KamAZ-5350-379” in the IMV / MRAP line."
     },
     {
      "name": "Z-STS Akhmat",
      "eras": [2030],
-     "design": "heavy_util_vehicle_6",
+     "design": "util_vehicle_6",
      "basis": "fixed",
      "status": "In service",
      "service": "Used in Ukraine from 2022",
      "modules": {},
-     "note": "Simple mine-resistant vehicle on a KamAZ chassis."
+     "note": "Simple mine-resistant vehicle on a KamAZ chassis. The closest match in the game is the “KamAZ-53949” in the utility vehicle line."
     }
    ]
   },
@@ -6144,27 +6144,27 @@ Archive.addNation({
      "status": "In service",
      "service": "In service from the 1970s",
      "modules": {},
-     "note": "Standard light vehicle."
+     "note": "Standard light vehicle. The game has it as the “UAZ-469” in the utility vehicle line."
     },
     {
      "name": "Ural-4320",
      "eras": [2000, 2010, 2020, 2030],
-     "design": "util_vehicle_2",
+     "design": "heavy_util_vehicle_2",
      "basis": "fixed",
      "status": "In service",
      "service": "In service from the late 1970s",
      "modules": {},
-     "note": "Standard six-wheeled army truck."
+     "note": "Standard six-wheeled army truck. The game has it as the “Ural-4320” in the IMV / MRAP line."
     },
     {
      "name": "KamAZ Mustang trucks",
      "eras": [2010, 2020, 2030],
-     "design": "util_vehicle_5",
+     "design": "heavy_util_vehicle_4",
      "basis": "fixed",
      "status": "In service",
      "service": "Accepted in the early 2000s",
      "modules": {},
-     "note": "Family of four-, six- and eight-wheeled trucks."
+     "note": "Family of four-, six- and eight-wheeled trucks. The game has it as the “KamAZ-4350” in the IMV / MRAP line."
     },
     {
      "name": "DT-30 Vityaz",

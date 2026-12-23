@@ -4132,7 +4132,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Bought around 2000",
      "modules": {},
-     "note": "South African mine-protected vehicle used on counter-insurgency duty."
+     "note": "South African mine-protected vehicle used on counter-insurgency duty. The game has no named vehicle for this level, only a generic one in the IMV / MRAP line."
     },
     {
      "name": "Kalyani M4",
@@ -4142,7 +4142,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Bought after the 2020 border clash",
      "modules": {},
-     "note": "Mine-protected vehicle used by Northern Command in Ladakh."
+     "note": "Mine-protected vehicle used by Northern Command in Ladakh. The game has no named vehicle for this level, only a generic one in the IMV / MRAP line."
     },
     {
      "name": "Tata QRFV Medium",
@@ -4152,7 +4152,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Inducted April 2022",
      "modules": {},
-     "note": "Four-wheeled quick reaction vehicle."
+     "note": "Four-wheeled quick reaction vehicle. The game has no named vehicle for this level, only a generic one in the IMV / MRAP line."
     },
     {
      "name": "Mahindra Armado",
@@ -4162,7 +4162,7 @@ Archive.addNation({
      "status": "In service",
      "service": "Deliveries began in 2023",
      "modules": {},
-     "note": "Light armoured vehicle for reconnaissance and light units."
+     "note": "Light armoured vehicle for reconnaissance and light units. The game has no named vehicle for this level, only a generic one in the IMV / MRAP line."
     }
    ]
   },
@@ -4174,32 +4174,32 @@ Archive.addNation({
     {
      "name": "Maruti Gypsy",
      "eras": [2000, 2010, 2020, 2030],
-     "design": "util_vehicle_3",
+     "design": "util_vehicle_2",
      "basis": "fixed",
      "status": "In service",
      "service": "In service from the 1990s",
      "modules": {},
-     "note": "Standard light vehicle for three decades."
+     "note": "Standard light vehicle for three decades. The game has it as the “Maruti Gypsy” in the utility vehicle line."
     },
     {
      "name": "Tata Safari Storme GS800",
      "eras": [2020, 2030],
-     "design": "util_vehicle_6",
+     "design": "util_vehicle_5",
      "basis": "fixed",
      "status": "In service",
      "service": "Delivered from the late 2010s",
      "modules": {},
-     "note": "Hard-top light vehicle."
+     "note": "Hard-top light vehicle. The closest match in the game is the “TATA LAMV” in the utility vehicle line."
     },
     {
      "name": "Ashok Leyland Stallion",
      "eras": [2000, 2010, 2020, 2030],
-     "design": "util_vehicle_4",
+     "design": "util_vehicle_1",
      "basis": "fixed",
      "status": "In service",
      "service": "In service from the late 1990s",
      "modules": {},
-     "note": "Standard army truck."
+     "note": "Standard army truck. The game has it as the “Ashok Stallion” in the utility vehicle line."
     }
    ]
   },

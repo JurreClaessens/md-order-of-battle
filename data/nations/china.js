@@ -1567,22 +1567,22 @@ Archive.addNation({
    "columns": [
     {
      "label": "Combined Arms Battalion 1",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Combined Arms Battalion 2",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_Recce_Comp"]
     },
     {
      "label": "Combined Arms Battalion 3",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["SP_arty_battery"]
     },
     {
      "label": "Combined Arms Battalion 4",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
@@ -1592,7 +1592,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "Four battalions in light protected vehicles. There is room for 8 of the 9 artillery and air defence batteries, in the artillery column and in regiment support."
+   "note": "Four battalions in light protected vehicles. There is room for 8 of the 9 artillery and air defence batteries, in the artillery column and in regiment support. China’s IMVs are in the utility vehicle line of the game, and its IMV / MRAP line is mostly trucks. These battalions are therefore Motorized Infantry."
   },
   {
    "id": "52nd-mountain-combined-arms-brigade-2020",
@@ -1606,17 +1606,17 @@ Archive.addNation({
    "columns": [
     {
      "label": "Combined Arms Battalion 1",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Combined Arms Battalion 2",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["SP_arty_battery"]
     },
     {
      "label": "Combined Arms Battalion 3",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
@@ -1631,7 +1631,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Drone_Recce_Comp", "Sniper_company"],
-   "note": "Mountain brigade with ZTQ-15 light tanks. The artillery batteries that do not fit in a column sit in regiment support."
+   "note": "Mountain brigade with ZTQ-15 light tanks. The artillery batteries that do not fit in a column sit in regiment support. China’s IMVs are in the utility vehicle line of the game, and its IMV / MRAP line is mostly trucks. These battalions are therefore Motorized Infantry."
   },
   {
    "id": "special-operations-brigade-2020",
@@ -1917,22 +1917,22 @@ Archive.addNation({
    "columns": [
     {
      "label": "Combined Arms Battalion 1",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Combined Arms Battalion 2",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_Recce_Comp"]
     },
     {
      "label": "Combined Arms Battalion 3",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["SP_arty_battery"]
     },
     {
      "label": "Combined Arms Battalion 4",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
@@ -1942,7 +1942,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "combat_maintenance_company", "communications_company", "Drone_Recce_Comp"],
-   "note": "Four battalions in light protected vehicles. There is room for 8 of the 9 artillery and air defence batteries, in the artillery column and in regiment support."
+   "note": "Four battalions in light protected vehicles. There is room for 8 of the 9 artillery and air defence batteries, in the artillery column and in regiment support. China’s IMVs are in the utility vehicle line of the game, and its IMV / MRAP line is mostly trucks. These battalions are therefore Motorized Infantry."
   },
   {
    "id": "52nd-mountain-combined-arms-brigade-2030",
@@ -1956,17 +1956,17 @@ Archive.addNation({
    "columns": [
     {
      "label": "Combined Arms Battalion 1",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["Mot_AT_company"]
     },
     {
      "label": "Combined Arms Battalion 2",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["SP_arty_battery"]
     },
     {
      "label": "Combined Arms Battalion 3",
-     "battalions": ["Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat", "Hvy_Mot_Inf_Bat"],
+     "battalions": ["Mot_Inf_Bat", "Mot_Inf_Bat", "Mot_Inf_Bat"],
      "regimental": ["SP_AA_Battery"]
     },
     {
@@ -1981,7 +1981,7 @@ Archive.addNation({
     }
    ],
    "support": ["L_Engi_Comp", "combat_service_support_company", "communications_company", "Drone_Recce_Comp", "Sniper_company"],
-   "note": "Mountain brigade with ZTQ-15 light tanks. The artillery batteries that do not fit in a column sit in regiment support."
+   "note": "Mountain brigade with ZTQ-15 light tanks. The artillery batteries that do not fit in a column sit in regiment support. China’s IMVs are in the utility vehicle line of the game, and its IMV / MRAP line is mostly trucks. These battalions are therefore Motorized Infantry."
   },
   {
    "id": "special-operations-brigade-2030",
@@ -4677,22 +4677,22 @@ Archive.addNation({
     {
      "name": "CSK-131",
      "eras": [2020, 2030],
-     "design": "heavy_util_vehicle_6",
+     "design": "util_vehicle_4",
      "basis": "fixed",
      "status": "In service",
      "service": "In service from the 2010s",
      "modules": {},
-     "note": "Dongfeng Mengshi with light armour."
+     "note": "Dongfeng Mengshi with light armour. The game has it as the “CSK-131” in the utility vehicle line."
     },
     {
      "name": "CSK-181",
      "eras": [2020, 2030],
-     "design": "heavy_util_vehicle_6",
+     "design": "util_vehicle_7",
      "basis": "fixed",
      "status": "In service",
      "service": "Paraded in 2019 and in army service by 2020",
      "modules": {},
-     "note": "Third-generation Mengshi that carries light combined arms battalions."
+     "note": "Third-generation Mengshi that carries light combined arms battalions. The game has it as the “CSK-181” in the utility vehicle line."
     }
    ]
   },
@@ -4704,12 +4704,12 @@ Archive.addNation({
     {
      "name": "BJ2020",
      "eras": [2000, 2010, 2020],
-     "design": "util_vehicle_2",
+     "design": "util_vehicle_3",
      "basis": "fixed",
      "status": "In service",
      "service": "In service from the 1980s",
      "modules": {},
-     "note": "Beijing light vehicle."
+     "note": "Beijing light vehicle. The game has it as the “BJ2020” in the utility vehicle line."
     },
     {
      "name": "EQ2050 Mengshi",
@@ -4719,7 +4719,7 @@ Archive.addNation({
      "status": "In service",
      "service": "In service from the mid-2000s",
      "modules": {},
-     "note": "First-generation Mengshi, similar to the Humvee."
+     "note": "First-generation Mengshi, similar to the Humvee. The game has it as the “EQ2050” in the utility vehicle line."
     },
     {
      "name": "VP4 Lynx",
@@ -4729,17 +4729,17 @@ Archive.addNation({
      "status": "In service",
      "service": "In service from the 2010s",
      "modules": {},
-     "note": "Eight-wheeled all-terrain vehicle of mountain, airborne and marine light units."
+     "note": "Eight-wheeled all-terrain vehicle of mountain, airborne and marine light units. The closest match in the game is the “CSK-141” in the utility vehicle line."
     },
     {
      "name": "EQ2102 truck",
      "eras": [2000, 2010, 2020, 2030],
-     "design": "util_vehicle_4",
+     "design": "heavy_util_vehicle_4",
      "basis": "fixed",
      "status": "In service",
      "service": "In service from the 1990s",
      "modules": {},
-     "note": "Dongfeng six-wheeled army truck."
+     "note": "Dongfeng six-wheeled army truck. The game has it as the “Dongfeng EQ2102” in the IMV / MRAP line."
     }
    ]
   },

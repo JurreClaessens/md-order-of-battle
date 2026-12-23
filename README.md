@@ -162,7 +162,9 @@ Small arms, engineering and recovery vehicles, minehunters, support ships and un
 - One tile is one real company, squadron or battery, using the full-size unit. The game calls these units battalions, but gives them only 120 to 200 men, the size of a company.
 - Company counts follow each army. A tank battalion has 4 tiles in the United States, Poland and France, and 3 in most other armies. A Russian tank battalion has 3 in a tank regiment and 4 in a motor rifle regiment.
 - Artillery that does not fit in a column is attached as regiment support, one battery per slot.
-- The game has no airborne or marine battalion with IMVs or MRAPs. Airborne units that ride in them use `Hvy_Mot_Inf_Bat`, and the note says so.
+- The game has no airborne or marine battalion with IMVs or MRAPs, so those units stay `Mot_Air_Inf_Bat` or `Mot_Marine_Bat`.
+- `Hvy_Mot_Inf_Bat` is used only where the country's own research tree has an IMV or MRAP at that level. China's line is mostly trucks and its IMVs are utility vehicles, so its light brigades use `Mot_Inf_Bat`.
+- Each IMV, MRAP, utility vehicle and truck uses the level where the mod names it, or the closest one. Its note gives the name shown in the game.
 - Counters carry echelon marks: `I` for companies, `II` for support battalions.
 - The game allows five columns, so some units are merged or left out. The note on each template says so where it matters.
 
