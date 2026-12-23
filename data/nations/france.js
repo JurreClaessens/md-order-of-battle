@@ -2049,7 +2049,7 @@ Archive.addNation({
      "modules": {
       "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
       "fixed_gun_slot": "weap_multi_gun_2",
-      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_2",
       "engine_type_slot": "engine_light_single_2",
       "avionics_type_slot": "avionics_manned_2",
       "wingform_type_slot": "wing_delta",

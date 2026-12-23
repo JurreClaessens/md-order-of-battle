@@ -1,21 +1,24 @@
 "use strict";
 
 const App = {
-  state: { nation: "", era: "2000", view: "divisions" },
+  state: { nation: "", era: "2000", view: "divisions", design: "" },
+  focus: "",
   views: { divisions: "Divisions", equipment: "Equipment", prototypes: "Prototypes", playset: "Playset" },
 
   read() {
-    const [nation, era, view] = location.hash.slice(1).split("/");
+    const [nation, era, view, design] = location.hash.slice(1).split("/");
     this.state = {
       nation: Archive.nations.has(nation) ? nation : Archive.order[0],
       era: era === "all" || Archive.eras.includes(Number(era)) ? era : "2000",
       view: Object.hasOwn(this.views, view) ? view : "divisions",
+      design: /^[\w.-]+$/.test(design || "") ? design : "",
     };
   },
 
   link(change) {
-    const next = { ...this.state, ...change };
-    return `#${next.nation}/${next.era}/${next.view}`;
+    const kept = "nation" in change || "view" in change ? { design: "" } : {};
+    const next = { ...this.state, ...kept, ...change };
+    return `#${next.nation}/${next.era}/${next.view}${next.design ? `/${next.design}` : ""}`;
   },
 
   segment(label, items, current, key) {
@@ -58,6 +61,28 @@ const App = {
     document.getElementById("filters").innerHTML = this.filters();
     document.getElementById("main").innerHTML = this.body();
     document.querySelector("#nations [aria-current]")?.scrollIntoView({ block: "nearest", inline: "nearest" });
+    const list = document.getElementById("designs");
+    const current = list?.querySelector("[aria-current]");
+    if (current) list.scrollTop = current.offsetTop - list.clientHeight / 3;
+  },
+
+  open(design, focus = "sheet") {
+    this.focus = focus;
+    location.hash = this.link({ design });
+  },
+
+  move() {
+    const before = this.state;
+    const { focus } = this;
+    this.focus = "";
+    this.render();
+    const same = ["nation", "era", "view"].every((key) => before[key] === this.state[key]);
+    const sheet = document.getElementById("design");
+    if (!same || !sheet) return scrollTo(0, 0);
+    if (focus === "list") document.querySelector("#designs [aria-current]")?.focus({ preventScroll: true });
+    if (focus === "select") document.querySelector("[data-choose]").focus({ preventScroll: true });
+    if (focus === "sheet") sheet.focus({ preventScroll: true });
+    if (focus === "sheet" || sheet.getBoundingClientRect().top < 0) sheet.scrollIntoView({ block: "start" });
   },
 
   fail(message) {
@@ -74,10 +99,10 @@ const App = {
       }
       addEventListener("hashchange", () => {
         if (location.hash === "#main") return;
-        this.render();
-        scrollTo(0, 0);
+        this.move();
       });
-      document.getElementById("main").addEventListener("click", (event) => {
+      const main = document.getElementById("main");
+      main.addEventListener("click", (event) => {
         const jump = event.target.closest("[data-jump]");
         if (jump) {
           const target = document.getElementById(jump.dataset.jump);
@@ -86,17 +111,23 @@ const App = {
           target.scrollIntoView({ block: "start" });
           return;
         }
-        const button = event.target.closest("[data-era]");
-        if (!button) return;
-        const top = button.getBoundingClientRect().top;
-        const card = button.closest("article").id;
-        history.pushState(null, "", this.link({ era: button.dataset.era }));
-        this.render();
-        const next = document.getElementById(card).querySelector(`[data-era="${button.dataset.era}"]`);
-        scrollBy(0, next.getBoundingClientRect().top - top);
-        next.focus({ preventScroll: true });
+        if (event.target.closest("[data-pick]")) this.focus = "list";
+        const done = event.target.closest("[data-done]");
+        if (done) {
+          const marked = done.getAttribute("aria-pressed") !== "true";
+          Equipment.mark(done.dataset.done, marked);
+          const next = main.querySelector("[data-open]:last-of-type");
+          if (marked && !next.disabled) return this.open(next.dataset.open);
+          this.render();
+          main.querySelector("[data-done]").focus({ preventScroll: true });
+          return;
+        }
+        const open = event.target.closest("[data-open]");
+        if (open) this.open(open.dataset.open);
       });
-      addEventListener("popstate", () => this.render());
+      main.addEventListener("change", (event) => {
+        if (event.target.matches("[data-choose]")) this.open(event.target.value, "select");
+      });
     } catch (error) {
       this.fail(`Could not load ${error.message}. Run tools/extract_playset.py if data/playset.js is missing.`);
     }

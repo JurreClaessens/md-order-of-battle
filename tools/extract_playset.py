@@ -51,6 +51,38 @@ def stats(items, key):
     return out
 
 
+SKIP = {"year", "priority", "visual_level", "air_map_icon_frame", "interface_overview_category_index", "lend_lease_cost", "manpower", "carrier_size"}
+
+
+def base_stats(items, variables):
+    out = {}
+    for k, v in items:
+        if k and isinstance(v, str) and k not in SKIP:
+            n = number(variables.get(v, v))
+            if n is not None:
+                out[k] = n
+    return out
+
+
+def limits(items):
+    out = []
+    for b in children(items, "module_count_limit"):
+        count = re.search(r"\d+", str(one(b, "count")))
+        if count:
+            kind = "category" if one(b, "category") else "module"
+            out.append([kind, one(b, kind), int(count[0]) - 1])
+    return out
+
+
+def missions(items):
+    out = []
+    for block in children(items, "mission_type_stats"):
+        entries = [v for k, v in block if k is None and isinstance(v, list)] or [block]
+        for b in entries:
+            out.append({"for": all_words(b, "limit"), "add": stats(b, "add_stats"), "average": stats(b, "add_average_stats"), "multiply": stats(b, "multiply_stats")})
+    return out
+
+
 def active_playset(user_dir):
     enabled = json.loads(read(user_dir / "dlc_load.json"))["enabled_mods"]
     mods = []
@@ -115,6 +147,7 @@ def main():
     home = Path.home() / "Documents/Paradox Interactive/Hearts of Iron IV"
     ap = argparse.ArgumentParser()
     ap.add_argument("--user-dir", type=Path, default=home)
+    ap.add_argument("--game-dir", type=Path, default=Path("C:/Program Files (x86)/Steam/steamapps/common/Hearts of Iron IV"))
     args = ap.parse_args()
     playset, mods = active_playset(args.user_dir)
     loc = localisation(mods)
@@ -165,15 +198,18 @@ def main():
                     "forbidExact": all_words(b, "forbid_equipment_type_exact_match"),
                     "forbidExactFor": exact_for,
                     "forbidCategories": all_words(b, "forbid_module_categories"),
-                    "add": {**stats(b, "add_stats"), **stats(b, "add_average_stats")}, "multiply": stats(b, "multiply_stats"),
+                    "add": stats(b, "add_stats"), "average": stats(b, "add_average_stats"), "multiply": stats(b, "multiply_stats"),
+                    "missions": missions(b), "allows": all_words(b, "allow_mission_type"),
                 }, "module")
 
     files, o = merged(mods, "common/units/equipment"); overrides += o
     for fn, path, mod in files:
         tree = parse(read(path))
+        variables = {k: v for k, v in tree if k and k.startswith("@")}
         for block in children(tree, "duplicate_archetypes"):
             for eid, b in block:
-                put(equipment, eid, {"name": loc.get(eid, eid), "mod": mod, "duplicateOf": one(b, "archetype"), "types": all_words(b, "type")}, "equipment")
+                put(equipment, eid, {"name": loc.get(eid, eid), "mod": mod, "duplicateOf": one(b, "archetype"), "types": all_words(b, "type"),
+                                          "sets": {k: number(one(v, "set")) for each in children(b, "for_each") for k, v in each if isinstance(v, list) and number(one(v, "set")) is not None}}, "equipment")
         for block in children(tree, "equipments"):
             for eid, b in block:
                 if not isinstance(b, list):
@@ -182,6 +218,7 @@ def main():
                     "name": loc.get(eid, eid), "mod": mod, "year": number(one(b, "year")),
                     "archetype": one(b, "archetype"), "parent": one(b, "parent"), "types": all_words(b, "type"),
                     "slots": slot_map(one(b, "module_slots")), "base": one(b, "is_archetype") == "yes",
+                    "stats": base_stats(b, variables), "limits": limits(b),
                 }, "equipment")
 
     files, o = merged(mods, "common/technologies"); overrides += o
@@ -198,6 +235,15 @@ def main():
                             if old is None or year < old:
                                 target[i].update(tech=tid, techYear=year)
 
+    titles = {}
+    loc = {**localisation([{"path": args.game_dir}]), **loc}
+    for key, text in sorted(loc.items()):
+        m = re.fullmatch(r"EQ_MOD_SLOT_(.+)_TITLE", key)
+        if m:
+            while text.startswith("$") and text.strip("$") in loc:
+                text = loc[text.strip("$")]
+            titles[m[1]] = text
+
     needed = set(equipment)
     for uid, u in units.items():
         missing = sorted(k for k in u["need"] if k not in needed)
@@ -205,7 +251,7 @@ def main():
             u["missing"] = missing
 
     data = {"playset": playset, "mods": [{"id": m["id"], "name": m["name"]} for m in mods],
-            "conflicts": conflicts, "overrides": overrides, "units": units, "modules": modules, "equipment": equipment}
+            "conflicts": conflicts, "overrides": overrides, "slotTitles": titles, "units": units, "modules": modules, "equipment": equipment}
     (ROOT / "data").mkdir(exist_ok=True)
     (ROOT / "data/playset.js").write_text("Archive.setPlayset(" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ");\n", encoding="utf-8")
 

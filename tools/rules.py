@@ -78,6 +78,11 @@ class Rules:
         for slot, body in slots.items():
             if body["required"] and slot not in chosen:
                 errors.append(f"required slot {slot} is empty")
+        caps = {(k, i): n for h in (base, hull) for k, i, n in self.equipment[h].get("limits", [])}
+        for (kind, item), most in caps.items():
+            count = sum(1 for m in chosen.values() if item == (m if kind == "module" else self.modules[m]["category"]))
+            if count > most:
+                errors.append(f"{count} of {item}, limit {most}")
         missing = types - granted
         if missing:
             errors.append(f"no module unlocks the {', '.join(sorted(missing))} role")

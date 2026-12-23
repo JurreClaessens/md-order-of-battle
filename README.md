@@ -11,6 +11,8 @@ A static catalogue of real divisions and equipment, mapped to the units and desi
 | `data/playset.js` | Units, modules and hulls read from your mods. Generated, do not edit |
 | `data/playset-modules.txt` | The same modules as a readable list, for looking up IDs |
 | `assets/js/` | Interface code |
+| `assets/js/design.js` | Slot order and expected stats of a design |
+| `assets/js/silhouettes-*.js` | Vehicle icons: land, air, aircraft, sea and missile |
 | `tools/` | Playset reader and data checker (Python 3, no packages needed) |
 
 ## Add a nation
@@ -110,6 +112,18 @@ One entry per type of equipment, with every main model inside it. Models that se
 
 `prototypes` uses the same format as `equipment`, with statuses `Cancelled`, `Prototype` or `Export only`. `eras` are the years in which production would have been a realistic choice. Start each `id` with `proto-` so it stays unique. Never put anything here that was in normal service with the nation.
 
+### Design page
+
+Each vehicle has its own page address, `#nation/year/equipment/<line id>.<vehicle name>`. The page builds itself from the data:
+
+- Slots appear in the order of the game's designer. A slot missing from `modules` shows as "Leave empty".
+- "What you should see" adds the hull and module stats from `data/playset.js`. It leaves out national bonuses, upgrades and doctrine.
+- "Done" marks are saved in the visitor's own browser.
+
+### Icons
+
+Icons are simplified drawings made in code, picked by vehicle name. Close relatives share one. To give a vehicle its own icon, add a row above the general ones in the matching `silhouettes-*.js` file: a name pattern, then a drawing with its measurements. A vehicle without its own row gets the general icon of its type.
+
 ### Not covered
 
 Small arms, engineering and recovery vehicles, minehunters, support ships and unarmed trainers are left out. Formations without a matching unit in the game, such as ground-robot battalions, are left out too. Minor models built in very small numbers may be missing.
@@ -183,7 +197,7 @@ python tools/extract_playset.py
 python tools/validate.py
 ```
 
-The first command reads the active launcher playset again. The second shows which templates the change broke.
+The first command reads the active launcher playset again, and the slot names from Hearts of Iron IV itself. If the game is not in the default Steam folder, add `--game-dir "<folder>"`. The second shows which templates the change broke.
 
 ## Restyle
 
