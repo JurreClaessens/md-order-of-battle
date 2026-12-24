@@ -133,7 +133,7 @@ const Equipment = {
 
   picture(variant) {
     const e = Archive.escape;
-    const photo = Archive.photo(variant.name);
+    const photo = Archive.photo(variant);
     if (!photo) {
       return `<figure class="mt-4"><div class="blueprint h-40 p-4 sm:h-52">${Silhouette.draw(variant)}</div><figcaption class="mt-1 text-xs text-dust">${App.nation.fiction ? "Drawing. This design is fictional." : Archive.photos.files.length ? "Drawing. No free photo found." : "Drawing."}</figcaption></figure>`;
     }
@@ -143,7 +143,7 @@ const Equipment = {
   },
 
   thumb(variant) {
-    const photo = Archive.photo(variant.name);
+    const photo = Archive.photo(variant);
     return photo ? `<img src="assets/photos/${Archive.escape(photo.file)}" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover">` : Silhouette.draw(variant);
   },
 

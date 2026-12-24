@@ -136,7 +136,7 @@ Each vehicle has its own page address, `#nation/year/equipment/<line id>.<vehicl
 
 ### Photos
 
-`data/photos.js` holds `Archive.setPhotos({"names": {...}, "files": [...]})`. `names` maps a design name to a position in `files`. Each file has `file`, `author`, `page`, `licence`, `terms` and, when the picture is not exactly that model, `shows`. Use only public domain or Creative Commons pictures that allow changes and reuse, and never a picture of a different vehicle. A design without a photo gets its icon as a blueprint, labelled as a drawing.
+`data/photos.js` holds `Archive.setPhotos({"names": {...}, "files": [...]})`. `names` maps a design name to a position in `files`. Each file has `file`, `author`, `page`, `licence`, `terms` and, when the picture is not exactly that model, `shows`. Use only public domain or Creative Commons pictures that allow changes and reuse, and never a picture of a different vehicle. When two different vehicles share a name, add a `name|design ID` key for one of them, with `-1` for no photo. A design without a photo gets its icon as a blueprint, labelled as a drawing.
 
 ### Icons
 

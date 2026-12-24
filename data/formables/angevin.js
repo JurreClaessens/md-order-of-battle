@@ -959,27 +959,23 @@ Archive.addNation({
    "class": "Submarine",
    "variants": [
     {
-     "name": "Suffren class",
+     "name": "Suffren class submarine",
      "eras": [2020, 2030],
-     "design": "destroyer_hull_1",
-     "basis": "mod",
+     "design": "attack_submarine_hull_4",
+     "basis": "adapted:Barracuda Class",
      "status": "Fictional",
      "service": "Real design, imagined user",
      "modules": {
-      "fixed_ship_engine_slot": "module_surface_jet_turbine_power",
-      "fixed_ship_fire_control_system_slot": "module_capital_analog_fire_control",
-      "fixed_ship_radar_slot": "module_radar_1",
-      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
-      "fixed_ship_auxillary_slot_2": "module_naval_missile_mount_quad",
-      "fixed_ship_auxillary_slot": "module_ciws_1",
-      "fixed_ship_battery_slot": "module_100mm_battery",
-      "front_1_custom_slot": "module_torpedoes_1",
-      "mid_1_custom_slot": "module_naval_missile_mount_quad",
-      "mid_2_custom_slot": "module_chain_gun",
-      "rear_1_custom_slot": "module_naval_missile_mount_quad",
-      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2"
+      "fixed_ship_engine_slot": "module_sub_mod_reactor_power",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_3",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_3",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_3",
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_anti_ship_3"
      },
-     "note": ""
+     "note": "Barracuda programme attack submarine."
     },
     {
      "name": "Henry II class",

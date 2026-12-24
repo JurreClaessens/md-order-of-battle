@@ -112,7 +112,7 @@ def check_photos():
     files, names = photos["files"], photos["names"]
     folder = ROOT / "assets" / "photos"
     stored = {p.name for p in folder.iterdir()}
-    errors = [f"photo of {name} points to nothing" for name, i in names.items() if not 0 <= i < len(files)]
+    errors = [f"photo of {name} points to nothing" for name, i in names.items() if not (-1 if "|" in name else 0) <= i < len(files)]
     for item in files:
         errors += [f"photo {item.get('file')} has no {key}" for key in ("file", "author", "page", "licence") if not item.get(key)]
         if item.get("licence", "").startswith("CC BY") and not item.get("terms"):

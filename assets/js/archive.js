@@ -27,8 +27,9 @@ const Archive = {
     this.photos = photos;
   },
 
-  photo(name) {
-    return this.photos.files[this.photos.names[name]] || null;
+  photo({ name, design }) {
+    const { names, files } = this.photos;
+    return files[names[`${name}|${design}`] ?? names[name]] || null;
   },
 
   load(path) {
