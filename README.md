@@ -10,6 +10,7 @@ A static catalogue of real divisions and equipment, plus clearly marked fictiona
 | `data/nations/<id>.js` | One real nation: JSON inside `Archive.addNation(...)` |
 | `data/alternates/<id>.js` | Alt-history version of that nation, fictional |
 | `data/formables/<id>.js` | A nation that can be formed in Millennium Dawn, fictional |
+| `data/game.js`, `assets/game/` | Equipment pictures from Millennium Dawn and its submods, used with permission. Optional |
 | `data/photos.js`, `assets/photos/` | Free photos with their credits. Optional |
 | `data/playset.js` | Units, modules and hulls read from your mods. Generated, do not edit |
 | `data/playset-modules.txt` | The same modules as a readable list, for looking up IDs |
@@ -136,11 +137,13 @@ Each vehicle has its own page address, `#nation/year/equipment/<line id>.<vehicl
 
 ### Photos
 
+Each design shows the first picture it has: your own, the game picture, the photo, then the drawing. `data/game.js` holds `Archive.setGame({"names": {...}, "files": [...]})`, where `names` maps `name|design ID`, or `nation/name|design ID` for one nation, to a position in `files`. The game pictures belong to the [Millennium Dawn](https://github.com/MillenniumDawn/Millennium-Dawn) team ([website](https://millenniumdawn.github.io/Millennium-Dawn/)) and the submod makers, who gave permission for this site. Ask them before you reuse the pictures.
+
 `data/photos.js` holds `Archive.setPhotos({"names": {...}, "files": [...]})`. `names` maps a design name to a position in `files`. Each file has `file`, `author`, `page`, `licence`, `terms` and, when the picture is not exactly that model, `shows`. Use only public domain or Creative Commons pictures that allow changes and reuse, and never a picture of a different vehicle. When two different vehicles share a name, add a `name|design ID` key for one of them, with `-1` for no photo. A `nation/name|design ID` key gives one nation its own photo and wins over both. A design without a photo gets its icon as a blueprint, labelled as a drawing.
 
 ### Your own pictures
 
-`assets/js/pictures.js` lets a visitor paste, drop or choose a picture for any design. It is shrunk to 1,000 pixels, stored in that browser with IndexedDB and shown instead of the site's photo or drawing. Nothing is uploaded or added to this repository. Each nation keeps its own picture of a design. Keys that start with `game:` in a backup file fill only the designs without a photo; the artwork of the mods is not in this repository. Each address has its own storage, so a local copy and the online site do not share pictures. The backup file on each design page moves them.
+`assets/js/pictures.js` lets a visitor paste, drop or choose a picture for any design. It is shrunk to 1,000 pixels, stored in that browser with IndexedDB and shown instead of the site's photo or drawing. Nothing is uploaded or added to this repository. Each nation keeps its own picture of a design. Each address has its own storage, so a local copy and the online site do not share pictures. The backup file on each design page moves them.
 
 ### Icons
 

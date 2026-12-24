@@ -11,20 +11,8 @@ const Pictures = {
     return !this.saved.has(own) && this.saved.has(variant.name) ? variant.name : own;
   },
 
-  own() {
-    return [...this.saved].filter(([key]) => !key.startsWith("game:"));
-  },
-
-  game(variant) {
-    return this.source(`game:${Archive.owned(variant)}`);
-  },
-
   url(variant) {
-    return this.source(this.key(variant));
-  },
-
-  source(key) {
-    const item = this.saved.get(key);
+    const item = this.saved.get(this.key(variant));
     if (!item) return "";
     item.url ||= URL.createObjectURL(item.blob);
     return item.url;
@@ -54,7 +42,7 @@ const Pictures = {
       this.db = await this.finish(request);
       const store = this.db.transaction("pictures").objectStore("pictures");
       const [keys, blobs] = await Promise.all([this.finish(store.getAllKeys()), this.finish(store.getAll())]);
-      keys.forEach((key, i) => this.saved.set(key, { blob: blobs[i] }));
+      keys.forEach((key, i) => key.startsWith("game:") || this.saved.set(key, { blob: blobs[i] }));
     } catch {
       this.db = null;
     }
@@ -122,7 +110,7 @@ const Pictures = {
 
   async backup() {
     const parts = [];
-    for (const [key, { blob }] of this.own()) parts.push(`${parts.length ? ",\n" : "{\n"}${JSON.stringify(key)}: ${JSON.stringify(await this.read(blob))}`);
+    for (const [key, { blob }] of this.saved) parts.push(`${parts.length ? ",\n" : "{\n"}${JSON.stringify(key)}: ${JSON.stringify(await this.read(blob))}`);
     const url = URL.createObjectURL(new Blob([...parts, "\n}\n"], { type: "application/json" }));
     const link = document.createElement("a");
     link.href = url;
@@ -135,28 +123,14 @@ const Pictures = {
   async restore(file) {
     try {
       const entries = Object.entries(JSON.parse(await file.text()));
-      if (!entries.length || !entries.every(([, data]) => /^data:image\/(jpeg|png);base64,[A-Za-z0-9+/]+=*$/.test(data))) throw new Error("wrong file");
-      const items = entries.map(([key, data]) => {
-        const [head, body] = data.split(",");
-        return [key, new Blob([Uint8Array.from(atob(body), (c) => c.charCodeAt(0))], { type: head.slice(5, -7) })];
-      });
+      if (!entries.length || !entries.every(([, data]) => /^data:image\/jpeg;base64,[A-Za-z0-9+/]+=*$/.test(data))) throw new Error("wrong file");
+      const items = entries.map(([key, data]) => [key, new Blob([Uint8Array.from(atob(data.slice(23)), (c) => c.charCodeAt(0))], { type: "image/jpeg" })]);
       await this.commit((store) => items.forEach(([key, blob]) => store.put(blob, key)));
       items.forEach(([key, blob]) => this.keep(key, blob));
       return `Pictures loaded: ${items.length}.`;
     } catch {
       return "No pictures were loaded. Choose a backup file made by this site.";
     }
-  },
-
-  async clearGame() {
-    const keys = [...this.saved.keys()].filter((key) => key.startsWith("game:"));
-    try {
-      await this.commit((store) => keys.forEach((key) => store.delete(key)));
-    } catch {
-      return "The game pictures were not removed. Reload the page and try again.";
-    }
-    keys.forEach((key) => this.forget(key));
-    return "Game pictures removed.";
   },
 
   search(variant, type) {
@@ -175,7 +149,7 @@ const Pictures = {
     const e = Archive.escape;
     const own = this.saved.has(this.key(variant));
     const button = "cursor-pointer border border-seam bg-deck px-3 py-1 text-sm hover:bg-plate";
-    const count = this.own().length;
+    const count = this.saved.size;
     const link = (url, label) => url ? `<a href="${e(url)}" target="_blank" rel="noopener noreferrer" class="px-3 py-1 text-sm text-line underline">${label}</a>` : "";
     const text = this.note;
     this.note = "";
@@ -185,7 +159,7 @@ ${own ? `<button type="button" data-remove class="${button}">Remove my picture</
 ${fiction ? "" : link(this.search(variant, type), "Find photos") + link(this.encyclopedia(variant), "Tank Encyclopedia")}</div>
 <p class="mt-1 text-xs leading-relaxed text-dust">Or copy a picture anywhere and paste it here with Ctrl+V. It stays in this browser and is not uploaded.</p>
 <p role="status" class="text-sm text-brass">${e(text)}</p>
-<details class="mt-1"><summary class="cursor-pointer text-sm text-line">Back up my pictures (${count})</summary><p class="mt-2 max-w-prose text-xs leading-relaxed text-dust">Pictures are lost if you clear this browser's data. A backup file keeps them safe and moves them to another browser or device.</p><div class="mt-2 flex flex-wrap gap-2">${count ? `<button type="button" data-backup class="${button}">Download backup</button>` : ""}<button type="button" data-restore class="${button}">Load backup</button>${this.saved.size > count ? `<button type="button" data-clear-game class="${button}">Remove game pictures</button>` : ""}</div></details>
+<details class="mt-1"><summary class="cursor-pointer text-sm text-line">Back up my pictures (${count})</summary><p class="mt-2 max-w-prose text-xs leading-relaxed text-dust">Pictures are lost if you clear this browser's data. A backup file keeps them safe and moves them to another browser or device.</p><div class="mt-2 flex flex-wrap gap-2">${count ? `<button type="button" data-backup class="${button}">Download backup</button>` : ""}<button type="button" data-restore class="${button}">Load backup</button></div></details>
 <input type="file" accept="image/*" data-file hidden><input type="file" accept=".json,application/json" data-archive hidden></div>`;
   },
 
@@ -207,7 +181,6 @@ ${fiction ? "" : link(this.search(variant, type), "Find photos") + link(this.enc
       if (event.target.closest("[data-add]")) area.querySelector("[data-file]").click();
       if (event.target.closest("[data-restore]")) area.querySelector("[data-archive]").click();
       if (event.target.closest("[data-remove]")) await this.show(await this.remove(area.dataset.picture), "[data-add]");
-      if (event.target.closest("[data-clear-game]")) await this.show(await this.clearGame(), "summary");
       if (event.target.closest("[data-backup]")) area.querySelector("[role=status]").textContent = await this.backup();
     });
     main.addEventListener("change", async (event) => {

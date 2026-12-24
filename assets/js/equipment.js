@@ -135,9 +135,15 @@ const Equipment = {
     const e = Archive.escape;
     const own = Pictures.url(variant);
     if (own) return `<figure class="mt-4"><img src="${own}" alt="${e(variant.name)}" class="max-h-96 w-full bg-well object-contain"><figcaption class="mt-1 text-xs text-dust">Your own picture.</figcaption></figure>`;
+    const game = Archive.game(variant);
+    if (game) {
+      const link = (url, label) => `<a href="${url}" rel="noopener" target="_blank" class="text-line underline">${label}</a>`;
+      const mod = Archive.playset.mods.find((item) => item.name === game.mod);
+      const source = mod ? link(Archive.workshop(mod.id), e(mod.name)) : `${link("https://github.com/MillenniumDawn/Millennium-Dawn", "Millennium Dawn on GitHub")} (${link("https://millenniumdawn.github.io/Millennium-Dawn/", "website")})`;
+      return `<figure class="mt-4"><div class="blueprint h-40 p-4 sm:h-52"><img src="assets/game/${e(game.file)}" alt="${e(variant.name)}" class="h-full w-full object-contain"></div>
+<figcaption class="mt-1 text-xs leading-relaxed text-dust">Game picture from ${source}, used with permission.</figcaption></figure>`;
+    }
     const photo = Archive.photo(variant);
-    const game = photo ? "" : Pictures.game(variant);
-    if (game) return `<figure class="mt-4"><img src="${game}" alt="${e(variant.name)}" class="h-40 w-full bg-well object-contain p-4 sm:h-52"><figcaption class="mt-1 text-xs text-dust">Picture from the game, shown only in this browser. No free photo found.</figcaption></figure>`;
     if (!photo) {
       return `<figure class="mt-4"><div class="blueprint h-40 p-4 sm:h-52">${Silhouette.draw(variant)}</div><figcaption class="mt-1 text-xs text-dust">${App.nation.fiction ? "Drawing. This design is fictional." : Archive.photos.files.length ? "Drawing. No free photo found." : "Drawing."}</figcaption></figure>`;
     }
@@ -149,10 +155,10 @@ const Equipment = {
   thumb(variant) {
     const own = Pictures.url(variant);
     if (own) return `<img src="${own}" alt="" decoding="async" class="h-full w-full object-cover">`;
+    const game = Archive.game(variant);
+    if (game) return `<img src="assets/game/${Archive.escape(game.file)}" alt="" loading="lazy" decoding="async" class="h-full w-full object-contain">`;
     const photo = Archive.photo(variant);
-    if (photo) return `<img src="assets/photos/${Archive.escape(photo.file)}" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover">`;
-    const game = Pictures.game(variant);
-    return game ? `<img src="${game}" alt="" decoding="async" class="h-full w-full object-contain">` : Silhouette.draw(variant);
+    return photo ? `<img src="assets/photos/${Archive.escape(photo.file)}" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover">` : Silhouette.draw(variant);
   },
 
   sheet(entries, entry, id) {

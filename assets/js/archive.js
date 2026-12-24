@@ -6,6 +6,7 @@ const Archive = {
   nations: new Map(),
   playset: null,
   photos: { names: {}, files: [] },
+  art: { names: {}, files: [] },
 
   setNations(nations) {
     nations.forEach((item) => this.index.set(item.id, { group: "Nations", ...item }));
@@ -27,8 +28,21 @@ const Archive = {
     this.photos = photos;
   },
 
+  setGame(art) {
+    this.art = art;
+  },
+
+  workshop(id) {
+    return `https://steamcommunity.com/sharedfiles/filedetails/?id=${id}`;
+  },
+
   owned({ name, design }) {
     return `${App.nation.id.replace(/-alt$/, "")}/${name}|${design}`;
+  },
+
+  game(variant) {
+    const { names, files } = this.art;
+    return files[names[this.owned(variant)] ?? names[`${variant.name}|${variant.design}`]] || null;
   },
 
   photo(variant) {
@@ -49,7 +63,7 @@ const Archive = {
 
   async start() {
     await Promise.all([this.load("data/nations.js"), this.load("data/playset.js")]);
-    await this.load("data/photos.js").catch(() => null);
+    await Promise.all(["data/photos.js", "data/game.js"].map((path) => this.load(path).catch(() => null)));
   },
 
   file(id, alt) {

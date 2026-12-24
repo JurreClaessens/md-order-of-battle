@@ -123,6 +123,18 @@ def check_photos():
     return errors
 
 
+def check_game():
+    path = ROOT / "data" / "game.js"
+    if not path.exists():
+        return []
+    art = unwrap(path)
+    files, names = [item["file"] for item in art["files"]], art["names"]
+    stored = {p.name for p in (ROOT / "assets" / "game").iterdir()}
+    errors = [f"game picture of {name} points to nothing" for name, i in names.items() if not 0 <= i < len(files)]
+    errors += [f"game picture {name} is missing" for name in sorted(set(files) - stored)]
+    return errors + [f"game picture {name} is not used" for name in sorted(stored - set(files))]
+
+
 def main():
     rules = Rules(unwrap(ROOT / "data" / "playset.js"))
     jobs = listing()
@@ -142,7 +154,7 @@ def main():
             if (folder, path.stem) not in listed:
                 failures += 1
                 print(f"error: data/{folder}/{path.name} is not listed in data/nations.js")
-    for line in check_photos():
+    for line in check_photos() + check_game():
         failures += 1
         print(f"error: {line}")
     print("All checks passed." if not failures else f"{failures} errors.")
