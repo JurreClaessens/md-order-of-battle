@@ -133,6 +133,8 @@ const Equipment = {
 
   picture(variant) {
     const e = Archive.escape;
+    const own = Pictures.url(variant);
+    if (own) return `<figure class="mt-4"><img src="${own}" alt="${e(variant.name)}" class="max-h-96 w-full bg-well object-contain"><figcaption class="mt-1 text-xs text-dust">Your own picture.</figcaption></figure>`;
     const photo = Archive.photo(variant);
     if (!photo) {
       return `<figure class="mt-4"><div class="blueprint h-40 p-4 sm:h-52">${Silhouette.draw(variant)}</div><figcaption class="mt-1 text-xs text-dust">${App.nation.fiction ? "Drawing. This design is fictional." : Archive.photos.files.length ? "Drawing. No free photo found." : "Drawing."}</figcaption></figure>`;
@@ -143,6 +145,8 @@ const Equipment = {
   },
 
   thumb(variant) {
+    const own = Pictures.url(variant);
+    if (own) return `<img src="${own}" alt="" decoding="async" class="h-full w-full object-cover">`;
     const photo = Archive.photo(variant);
     return photo ? `<img src="assets/photos/${Archive.escape(photo.file)}" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover">` : Silhouette.draw(variant);
   },
@@ -159,6 +163,7 @@ const Equipment = {
 <p class="mt-3">${Object.keys(variant.modules).length ? "Start from" : "Produce"}: <b class="font-semibold text-brass">${e(Archive.hull(variant.design).name)}</b></p>
 ${variant.note ? `<p class="mt-2 max-w-prose leading-relaxed">${e(variant.note)}</p>` : ""}
 ${this.picture(variant)}
+${Pictures.controls(variant, this.type(line, variant), App.nation.fiction)}
 ${Object.keys(variant.modules).length ? this.loadout(variant) : ""}
 <h4 class="mb-2 mt-6 font-sign text-lg text-line">What you should see</h4>
 <dl class="grid grid-cols-[repeat(auto-fill,minmax(8.25rem,1fr))] gap-x-4 gap-y-3">${Design.sheet(variant).map(([label, value]) => `<div class="border-t border-seam pt-1"><dt class="text-xs text-dust">${label}</dt><dd class="font-sign text-xl leading-tight">${value}</dd></div>`).join("")}</dl>

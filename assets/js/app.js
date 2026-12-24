@@ -136,8 +136,11 @@ const App = {
 
   async start() {
     try {
-      await Archive.start();
+      const pictures = Pictures.start();
+      await Promise.all([Archive.start(), Promise.race([pictures, new Promise((resolve) => { setTimeout(resolve, 800); })])]);
+      const late = !Pictures.db;
       await this.render();
+      if (late) pictures.then(() => Pictures.db && this.render());
       addEventListener("hashchange", () => {
         if (location.hash === "#main") return;
         this.move().catch((error) => this.fail(`Could not load ${error.message}. Pick another nation, or reload the page.`));
@@ -147,6 +150,7 @@ const App = {
         if (event.target.matches("[data-nation]")) location.hash = event.target.value;
       });
       const main = document.getElementById("main");
+      Pictures.listen(main);
       main.addEventListener("click", (event) => {
         const jump = event.target.closest("[data-jump]");
         if (jump) {

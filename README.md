@@ -138,6 +138,10 @@ Each vehicle has its own page address, `#nation/year/equipment/<line id>.<vehicl
 
 `data/photos.js` holds `Archive.setPhotos({"names": {...}, "files": [...]})`. `names` maps a design name to a position in `files`. Each file has `file`, `author`, `page`, `licence`, `terms` and, when the picture is not exactly that model, `shows`. Use only public domain or Creative Commons pictures that allow changes and reuse, and never a picture of a different vehicle. When two different vehicles share a name, add a `name|design ID` key for one of them, with `-1` for no photo. A design without a photo gets its icon as a blueprint, labelled as a drawing.
 
+### Your own pictures
+
+`assets/js/pictures.js` lets a visitor paste, drop or choose a picture for any design. It is shrunk to 1,000 pixels, stored in that browser with IndexedDB and shown instead of the site's photo or drawing. Nothing is uploaded or added to this repository. Each address has its own storage, so a local copy and the online site do not share pictures. The backup file on each design page moves them.
+
 ### Icons
 
 Icons are simplified drawings made in code, picked by vehicle name. Close relatives share one. To give a vehicle its own icon, add a row above the general ones in the matching `silhouettes-*.js` file: a name pattern, then a drawing with its measurements. A vehicle without its own row gets the icon of the design it is adapted from, or a general one that follows its hull and modules.
@@ -217,6 +221,14 @@ python tools/validate.py
 ```
 
 The first command reads the active launcher playset again, and the slot names from Hearts of Iron IV itself. If the game is not in the default Steam folder, add `--game-dir "<folder>"`. The second shows which templates the change broke.
+
+## Private hosting
+
+`worker/index.js` puts the whole site behind one password on Cloudflare Workers. Every request goes through it, including photos and data files. `wrangler.jsonc` holds the hosting settings and `.assetsignore` limits the upload to `index.html`, `assets/` and `data/`.
+
+The password is a Cloudflare secret named `SITE_PASSWORD`, at least 14 characters long. It is never stored in this repository. Without it the site stays locked. Changing it signs everyone out. A sign-in lasts 90 days.
+
+Opening `index.html` from a folder needs no password.
 
 ## Restyle
 
