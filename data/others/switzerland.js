@@ -1,0 +1,5 @@
+Archive.addOther("switzerland", [
+{"id": "other-ifv", "name": "Infantry fighting vehicles", "class": "Infantry fighting vehicle", "variants": [
+ {"name": "Piranha IIIC with turret", "eras": [2000, 2010, 2020, 2030], "design": "medium_tank_flame_chassis_2", "basis": "adapted:Spz 2000 (CV9030CH)", "status": "Not in service", "service": "Never used by this nation", "modules": {"main_armament_slot": "small_autocannon_2", "secondary_armament_slot": "afv_coax_machine_gun_2", "reload_type_slot": "automatic_loading", "ammunition_load_slot": "mixed_autocannon_ammo_2", "turret_type_slot": "tank_base_tank_turret", "suspension_type_slot": "tank_torsion_bar_suspension_medium", "armor_type_slot": "tank_steel_armor_gen2", "engine_type_slot": "tank_diesel_engine_gen3", "special_type_slot_1": "smoke_launchers_2", "special_type_slot_2": "afv_troop_capacity", "special_type_slot_3": "afv_reverse_doors", "special_type_slot_4": "tank_battlestation_2_thermal", "special_type_slot_6": "spaced_armor_gen1"}, "note": ""}
+]}
+]);

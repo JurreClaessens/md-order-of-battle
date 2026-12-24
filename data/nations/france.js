@@ -2743,6 +2743,28 @@ Archive.addNation({
       "fixed_ship_engine_slot": "module_surface_mod_reactor_power"
      },
      "note": "Nuclear carrier of about 80,000 tonnes with electromagnetic catapults, replaces the Charles de Gaulle."
+    },
+    {
+     "name": "Bougainville",
+     "eras": [2000],
+     "design": "helicopter_operator_hull_1",
+     "basis": "adapted:Ouragan class",
+     "status": "Retired",
+     "service": "Transport ship, retired 2008",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot_3": "module_chain_gun",
+      "fixed_ship_auxillary_slot_2": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot": "module_ram_1",
+      "fixed_ship_battery_slot": "module_light_flight_deck_1",
+      "front_1_custom_slot": "module_helipads_1",
+      "mid_1_custom_slot": "module_fuel_tank",
+      "rear_1_custom_slot": "module_helipads_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_1"
+     },
+     "note": ""
     }
    ]
   },
@@ -4266,6 +4288,25 @@ Archive.addNation({
       "rear_1_custom_slot": "module_light_helipad_2"
      },
      "note": "3,000-tonne corvette with patrol and combat versions."
+    },
+    {
+     "name": "PR-72",
+     "eras": [2000],
+     "design": "corvette_hull_1",
+     "basis": "adapted:Type 037 class",
+     "status": "Export only",
+     "service": "Missile boat built for export",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_sonar_2",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "front_1_custom_slot": "module_torpedoes_1",
+      "rear_1_custom_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_1"
+     },
+     "note": ""
     }
    ]
   },

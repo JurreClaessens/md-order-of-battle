@@ -3315,6 +3315,24 @@ Archive.addNation({
       "sc_cockpit_slot": "sc_cockpit_single"
      },
      "note": "Twin-engine stealth fighter."
+    },
+    {
+     "name": "HAL HJT-16 Kiran",
+     "eras": [2000, 2010],
+     "design": "small_plane_strike_airframe_1",
+     "basis": "adapted:MiG-21 Bison",
+     "status": "In service",
+     "service": "Jet trainer from 1968",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_light_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_1"
+     },
+     "note": ""
     }
    ]
   },

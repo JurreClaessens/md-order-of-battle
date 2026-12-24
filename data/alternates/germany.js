@@ -1066,6 +1066,64 @@ Archive.addNation({
       "sc_cockpit_slot": "sc_cockpit_single"
      },
      "note": "Stealth fighter from the secret MBB project of the 1980s."
+    },
+    {
+     "name": "F-35C Lightning II (Marineflieger)",
+     "eras": [2020, 2030],
+     "design": "cv_small_plane_airframe_3",
+     "basis": "adapted:F-35C Lightning II",
+     "status": "Fictional",
+     "service": "Real design, imagined user",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_diamond",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthmats_1",
+      "special_slot_type_3": "spec_stealthshape_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_a2a_hardpoint_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "JAS 39 Gripen (Luftwaffe)",
+     "eras": [2010, 2020, 2030],
+     "design": "small_plane_airframe_2",
+     "basis": "adapted:Mirage 2000 (offer)",
+     "status": "Fictional",
+     "service": "Real design, imagined user",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Sea Gripen (Marineflieger)",
+     "eras": [2020, 2030],
+     "design": "cv_small_plane_airframe_2",
+     "basis": "adapted:AV-8B Harrier II",
+     "status": "Fictional",
+     "service": "Real design, imagined user",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_thrust_vector_1",
+      "special_slot_type_3": "spec_tgp_2"
+     },
+     "note": ""
     }
    ]
   },
@@ -1251,6 +1309,33 @@ Archive.addNation({
       "wingform_type_slot": "sc_cm_af_lo"
      },
      "note": "Longer-range Taurus."
+    }
+   ]
+  },
+  {
+   "id": "naval",
+   "name": "Carrier aircraft",
+   "class": "Carrier fighter",
+   "variants": [
+    {
+     "name": "Naval Eurofighter (Marineflieger)",
+     "eras": [2020, 2030],
+     "design": "cv_medium_plane_airframe_2",
+     "basis": "adapted:F/A-18F Super Hornet",
+     "status": "Fictional",
+     "service": "Real design, imagined user",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2"
+     },
+     "note": ""
     }
    ]
   }

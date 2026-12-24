@@ -2951,6 +2951,27 @@ Archive.addNation({
       "fixed_ship_engine_slot": "module_light_surface_diesel_power_3"
      },
      "note": ""
+    },
+    {
+     "name": "FREMM EVO",
+     "eras": [2030],
+     "design": "frigate_hull_5",
+     "basis": "adapted:Paolo Thaon di Revel class (PPA)",
+     "status": "Contracted",
+     "service": "Two ordered in 2024",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_4",
+      "front_1_custom_slot": "module_torpedoes_4",
+      "rear_1_custom_slot": "module_light_helipad_2",
+      "fixed_ship_battery_slot": "module_76mm_gun_3",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_16",
+      "fixed_ship_auxillary_slot_1": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_2": "module_ram_4",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_3"
+     },
+     "note": ""
     }
    ]
   },

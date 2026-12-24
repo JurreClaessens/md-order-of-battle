@@ -1152,7 +1152,37 @@ Archive.addNation({
    ]
   }
  ],
- "prototypes": [],
+ "prototypes": [
+  {
+   "id": "proto-land",
+   "name": "Land vehicles",
+   "class": "Cancelled or prototype",
+   "variants": [
+    {
+     "name": "T-72 Moderna",
+     "eras": [2000],
+     "design": "medium_tank_chassis_1",
+     "basis": "adapted:T-72M1",
+     "status": "Prototype",
+     "service": "Shown in the 1990s",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
+    }
+   ]
+  }
+ ],
  "sources": [
   {
    "title": "Millennium Dawn: starting forces in 2000 (game files)",

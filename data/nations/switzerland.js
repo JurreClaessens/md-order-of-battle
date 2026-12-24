@@ -1113,6 +1113,24 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_1"
      },
      "note": "Dropped when Switzerland bought the Leopard 2."
+    },
+    {
+     "name": "Fliegerabwehrpanzer 68",
+     "eras": [2000],
+     "design": "medium_tank_aa_chassis_0",
+     "basis": "adapted:Rapier",
+     "status": "Prototype",
+     "service": "Prototype, late 1970s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "spaa_short_range_missiles_1",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "special_type_slot_4": "spaa_radar_gen1"
+     },
+     "note": ""
     }
    ]
   }

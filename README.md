@@ -127,6 +127,10 @@ One entry per type of equipment, with every main model inside it. Models that se
 
 `prototypes` uses the same format as `equipment`, with the statuses listed for prototypes below. `eras` are the years in which production would have been a realistic choice. Start each `id` with `proto-` so it stays unique. Never put anything here that was in normal service with the nation.
 
+`data/others/<id>.js` holds the Other tab: `Archive.addOther("id", [lines])`, with lines in the same format as `equipment`. It is for vehicles the mods have pictures of that fit no other tab: retired before 2000, never used by the nation, or with no real counterpart. Give the nation `"other": true` in `data/nations.js`, so the page knows the file exists. It is only loaded when someone opens the tab.
+
+The Suggestions tab opens a filled-in issue on GitHub, using `.github/ISSUE_TEMPLATE/suggestion.yml`. If you copy this site, change `repository` in `assets/js/suggestions.js`.
+
 ### Design page
 
 Each vehicle has its own page address, `#nation/year/equipment/<line id>.<vehicle name>`. The page builds itself from the data:
@@ -192,7 +196,8 @@ Small arms, engineering and recovery vehicles, minehunters, support ships and un
 | `Planned` | Announced programme without a confirmed production order |
 | `Projected` | Forecast of a real formation's future structure |
 | `Cancelled`, `Prototype`, `Export only`, `Concept`, `Lost contest` | Only for `prototypes`. `Planned` may be used there too |
-| `Fictional` | The only value in `data/alternates/` and `data/formables/` |
+| `Retired before 2000`, `Not in service` | Only for `data/others/` |
+| `Fictional` | The only value in `data/alternates/` and `data/formables/`. Also used in `data/others/` |
 | `Experimental`, `Cancelled`, `Planned` | The only values for divisions with the type `Experimental` |
 
 ## Mapping rules

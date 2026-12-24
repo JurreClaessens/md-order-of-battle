@@ -131,31 +131,58 @@ const Equipment = {
     return `<details class="mt-5"><summary class="cursor-pointer text-sm text-line">Game IDs</summary><dl class="mt-2 grid gap-x-6 gap-y-1 text-xs sm:grid-cols-2">${rows.map(([label, id]) => `<div class="min-w-0"><dt class="inline text-dust">${e(label)}</dt> <dd class="inline"><code class="break-all">${e(id)}</code></dd></div>`).join("")}</dl></details>`;
   },
 
+  credit(game) {
+    const e = Archive.escape;
+    const link = (url, label) => `<a href="${url}" rel="noopener" target="_blank" class="text-line underline">${label}</a>`;
+    const mod = Archive.playset.mods.find((item) => item.name === game.mod);
+    const source = mod ? link(Archive.workshop(mod.id), e(mod.name)) : `${link("https://github.com/MillenniumDawn/Millennium-Dawn", "Millennium Dawn on GitHub")} (${link("https://millenniumdawn.github.io/Millennium-Dawn/", "website")})`;
+    return `Game picture${game.shows ? ` of the ${e(game.shows)}` : ""} from ${source}, used with permission.`;
+  },
+
+  acknowledge(photo) {
+    const e = Archive.escape;
+    const licence = photo.terms ? `<a href="${e(photo.terms)}" rel="license noopener" target="_blank" class="text-line underline">${e(photo.licence)}</a>` : e(photo.licence);
+    return `${photo.shows ? `<b class="font-semibold text-paper">${e(photo.shows)}.</b> ` : ""}${/artwork|drawing/i.test(photo.shows || "") ? "Image" : "Photo"} by ${e(photo.author)}, <a href="${e(photo.page)}" rel="noopener" target="_blank" class="text-line underline">source</a>, ${licence}. Resized.`;
+  },
+
+  slides(variant) {
+    const e = Archive.escape;
+    const photo = Archive.photo(variant);
+    return [
+      ...Archive.games(variant).map((game) => [`<div class="blueprint h-full p-4"><img src="assets/game/${e(game.file)}" alt="${e(game.shows || variant.name)}" loading="lazy" class="h-full w-full object-contain"></div>`, this.credit(game)]),
+      ...(photo ? [[`<img src="assets/photos/${e(photo.file)}" alt="${e(photo.shows || variant.name)}" loading="lazy" decoding="async" class="h-full w-full bg-well object-contain">`, this.acknowledge(photo)]] : []),
+    ];
+  },
+
   picture(variant) {
     const e = Archive.escape;
     const own = Pictures.url(variant);
     if (own) return `<figure class="mt-4"><img src="${own}" alt="${e(variant.name)}" class="max-h-96 w-full bg-well object-contain"><figcaption class="mt-1 text-xs text-dust">Your own picture.</figcaption></figure>`;
-    const game = Archive.game(variant);
-    if (game) {
-      const link = (url, label) => `<a href="${url}" rel="noopener" target="_blank" class="text-line underline">${label}</a>`;
-      const mod = Archive.playset.mods.find((item) => item.name === game.mod);
-      const source = mod ? link(Archive.workshop(mod.id), e(mod.name)) : `${link("https://github.com/MillenniumDawn/Millennium-Dawn", "Millennium Dawn on GitHub")} (${link("https://millenniumdawn.github.io/Millennium-Dawn/", "website")})`;
-      return `<figure class="mt-4"><div class="blueprint h-40 p-4 sm:h-52"><img src="assets/game/${e(game.file)}" alt="${e(variant.name)}" class="h-full w-full object-contain"></div>
-<figcaption class="mt-1 text-xs leading-relaxed text-dust">Game picture${game.shows ? ` of the ${e(game.shows)}` : ""} from ${source}, used with permission.</figcaption></figure>`;
+    const slides = this.slides(variant);
+    if (!slides.length) {
+      return `<figure class="mt-4"><div class="blueprint h-40 p-4 sm:h-52">${Silhouette.draw(variant)}</div><figcaption class="mt-1 text-xs text-dust">${App.nation.fiction || variant.status === "Fictional" ? "Drawing. This design is fictional." : Archive.photos.files.length ? "Drawing. No free photo found." : "Drawing."}</figcaption></figure>`;
     }
-    const photo = Archive.photo(variant);
-    if (!photo) {
-      return `<figure class="mt-4"><div class="blueprint h-40 p-4 sm:h-52">${Silhouette.draw(variant)}</div><figcaption class="mt-1 text-xs text-dust">${App.nation.fiction ? "Drawing. This design is fictional." : Archive.photos.files.length ? "Drawing. No free photo found." : "Drawing."}</figcaption></figure>`;
-    }
-    const licence = photo.terms ? `<a href="${e(photo.terms)}" rel="license noopener" target="_blank" class="text-line underline">${e(photo.licence)}</a>` : e(photo.licence);
-    return `<figure class="mt-4"><img src="assets/photos/${e(photo.file)}" alt="${e(photo.shows || variant.name)}" decoding="async" class="max-h-96 w-full bg-well object-contain">
-<figcaption class="mt-1 text-xs leading-relaxed text-dust">${photo.shows ? `<b class="font-semibold text-paper">${e(photo.shows)}.</b> ` : ""}${/artwork|drawing/i.test(photo.shows || "") ? "Image" : "Photo"} by ${e(photo.author)}, <a href="${e(photo.page)}" rel="noopener" target="_blank" class="text-line underline">source</a>, ${licence}. Resized.</figcaption></figure>`;
+    const many = slides.length > 1;
+    const height = Archive.games(variant).length ? (many ? "h-48 sm:h-72" : "h-40 sm:h-52") : "h-64 sm:h-96";
+    const figures = slides.map(([image, credit], i) => `<figure data-slide ${i ? "hidden" : ""}><div class="${height}">${image}</div><figcaption class="mt-1 text-xs leading-relaxed text-dust">${credit}</figcaption></figure>`).join("");
+    if (!many) return `<div class="mt-4">${figures}</div>`;
+    const button = (step, label) => `<button type="button" data-turn="${step}" class="min-h-11 cursor-pointer border border-seam bg-deck px-4 font-sign text-base leading-tight hover:bg-plate">${label}</button>`;
+    return `<section data-slides aria-label="Pictures of the ${e(variant.name)}" class="mt-4">${figures}<div class="mt-2 flex items-center gap-3">${button(-1, "Previous picture")}${button(1, "Next picture")}<p data-count aria-live="polite" class="text-sm text-dust">1 of ${slides.length}</p></div></section>`;
+  },
+
+  turn(button) {
+    const box = button.closest("[data-slides]");
+    const slides = [...box.querySelectorAll("[data-slide]")];
+    const now = slides.findIndex((slide) => !slide.hidden);
+    const next = (now + Number(button.dataset.turn) + slides.length) % slides.length;
+    slides.forEach((slide, i) => { slide.hidden = i !== next; });
+    box.querySelector("[data-count]").textContent = `${next + 1} of ${slides.length}`;
   },
 
   thumb(variant) {
     const own = Pictures.url(variant);
     if (own) return `<img src="${own}" alt="" decoding="async" class="h-full w-full object-cover">`;
-    const game = Archive.game(variant);
+    const [game] = Archive.games(variant);
     if (game) return `<img src="assets/game/${Archive.escape(game.file)}" alt="" loading="lazy" decoding="async" class="h-full w-full object-contain">`;
     const photo = Archive.photo(variant);
     return photo ? `<img src="assets/photos/${Archive.escape(photo.file)}" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover">` : Silhouette.draw(variant);
@@ -236,5 +263,13 @@ const Prototypes = {
     if (nation.fiction) return '<p class="text-dust">Everything in this timeline is under Equipment.</p>';
     if (!nation.prototypes?.length) return '<p class="text-dust">No cancelled or prototype designs recorded for this nation.</p>';
     return `<p class="mb-5 max-w-prose text-sm leading-relaxed">These never entered normal service with this nation. They are here for players who want to put them into production. Each sits in the years when that was a realistic choice. The expected stats leave out national bonuses, upgrades and doctrine.</p>${Equipment.list(nation.prototypes, eras)}`;
+  },
+};
+
+const Others = {
+  render(nation, eras) {
+    const lines = Archive.others.get(App.state.nation) || [];
+    if (!lines.length) return '<p class="text-dust">Nothing here for this nation yet. Everything the mods have a picture of is under Equipment, Prototypes or Alt-history.</p>';
+    return `<p class="mb-5 max-w-prose text-sm leading-relaxed">Vehicles the mods have pictures of that fit no other tab. "Retired before 2000" was real but gone by the start of the game. "Not in service" is a real vehicle this nation never used. "Fictional" has no real counterpart that we found, so its loadout is a best guess. The expected stats leave out national bonuses, upgrades and doctrine.</p>${Equipment.list(lines, eras)}`;
   },
 };

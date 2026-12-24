@@ -4,6 +4,7 @@ const Archive = {
   eras: [2000, 2010, 2020, 2030],
   index: new Map(),
   nations: new Map(),
+  others: new Map(),
   playset: null,
   photos: { names: {}, files: [] },
   art: { names: {}, files: [] },
@@ -18,6 +19,10 @@ const Archive = {
 
   addNation(nation) {
     this.nations.set(nation.id, nation);
+  },
+
+  addOther(id, lines) {
+    this.others.set(id, lines);
   },
 
   setPlayset(playset) {
@@ -40,9 +45,10 @@ const Archive = {
     return `${App.nation.id.replace(/-alt$/, "")}/${name}|${design}`;
   },
 
-  game(variant) {
+  games(variant) {
     const { names, files } = this.art;
-    return files[names[this.owned(variant)] ?? names[`${variant.name}|${variant.design}`]] || null;
+    const found = names[this.owned(variant)] ?? names[`${variant.name}|${variant.design}`] ?? [];
+    return [found].flat().map((i) => files[i]);
   },
 
   photo(variant) {
@@ -76,6 +82,12 @@ const Archive = {
     if (!this.nations.has(key)) await this.load(this.file(id, alt));
     if (!this.nations.has(key)) throw new Error(this.file(id, alt));
     return this.nations.get(key);
+  },
+
+  async openOther(id) {
+    if (!this.index.get(id).other) return [];
+    if (!this.others.has(id)) await this.load(`data/others/${id}.js`);
+    return this.others.get(id) || [];
   },
 
   unit(id) {

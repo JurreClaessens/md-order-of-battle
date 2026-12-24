@@ -572,6 +572,28 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_1"
      },
      "note": ""
+    },
+    {
+     "name": "BTRG-127",
+     "eras": [2020, 2030],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "adapted:BTR-70",
+     "status": "Limited service",
+     "service": "Troop carrier rebuilt from GMZ minelayers",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "afv_gasoline_engine_gen2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_1": "afv_gun_ports",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
     }
    ]
   },
@@ -632,6 +654,25 @@ Archive.addNation({
       "engine_type_slot": "afv_gasoline_engine_gen2",
       "special_type_slot_1": "fire_ammo_1",
       "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "2ST Pribor-2",
+     "eras": [2020],
+     "design": "medium_tank_rocket_chassis_1",
+     "basis": "adapted:Astros II",
+     "status": "Limited service",
+     "service": "Shown 2015",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "artillery_medium_ammo_2",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "afv_gasoline_engine_gen3",
+      "special_type_slot_1": "mine_ammo_2",
+      "special_type_slot_4": "tank_battlestation_2"
      },
      "note": ""
     }

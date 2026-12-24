@@ -926,6 +926,27 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen2"
      },
      "note": ""
+    },
+    {
+     "name": "AW249 Fenice (Poland)",
+     "eras": [2030],
+     "design": "heavy_tank_chassis_3",
+     "basis": "adapted:AH-1Z Viper (Poland)",
+     "status": "Fictional",
+     "service": "Real design, imagined user",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_layout",
+      "helicopter_wing_mount_1": "helicopter_rocket_pod_gen1",
+      "nose_gun_type_slot": "helicopter_medium_nose_gun_gen2",
+      "armor_type_slot": "helicopter_armor_gen2",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "helicopter_wing_mount_2": "helicopter_multiple_atgm_gen2",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": ""
     }
    ]
   },
@@ -1182,6 +1203,81 @@ Archive.addNation({
       "wingform_type_slot": "sc_sd_af_xwing"
      },
      "note": "Long-range loitering munition."
+    }
+   ]
+  },
+  {
+   "id": "support",
+   "name": "Patrol, early warning and transport aircraft",
+   "class": "Support aircraft",
+   "variants": [
+    {
+     "name": "A330 MRTT (Poland)",
+     "eras": [2020, 2030],
+     "design": "large_plane_air_transport_airframe_2",
+     "basis": "adapted:A330 MRTT",
+     "status": "Fictional",
+     "service": "Real design, imagined user",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_jet_quad_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_3": "spec_redundant_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "A400M Atlas (Poland)",
+     "eras": [2020, 2030],
+     "design": "large_plane_air_transport_airframe_2",
+     "basis": "adapted:A400M Atlas",
+     "status": "Fictional",
+     "service": "Real design, imagined user",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_jet_quad_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_3": "spec_redundant_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "KC-46 Pegasus (Poland)",
+     "eras": [2020, 2030],
+     "design": "large_plane_air_transport_airframe_2",
+     "basis": "adapted:KC-46A Pegasus",
+     "status": "Fictional",
+     "service": "Real design, imagined user",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_jet_quad_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_3": "spec_redundant_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "P-8 Poseidon (Poland)",
+     "eras": [2020, 2030],
+     "design": "large_plane_maritime_patrol_airframe_2",
+     "basis": "adapted:RAS-72 Sea Eagle",
+     "status": "Fictional",
+     "service": "Real design, imagined user",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_as_hardpoint_1",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_1"
+     },
+     "note": ""
     }
    ]
   }

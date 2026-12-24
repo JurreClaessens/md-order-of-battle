@@ -1262,6 +1262,25 @@ Archive.addNation({
       "fixed_ship_engine_slot": "module_sub_mod_reactor_power"
      },
      "note": "29 were built, not three."
+    },
+    {
+     "name": "SSN-AUKUS (US Navy)",
+     "eras": [2030],
+     "design": "attack_submarine_hull_5",
+     "basis": "adapted:SSN-AUKUS",
+     "status": "Fictional",
+     "service": "Real design, imagined user",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_land_attack_3",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_4",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_16",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_4",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_4",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_engine_slot": "module_sub_mod_reactor_power"
+     },
+     "note": ""
     }
    ]
   },

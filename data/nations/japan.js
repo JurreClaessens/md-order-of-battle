@@ -2043,6 +2043,23 @@ Archive.addNation({
       "special_slot_type_1": "spec_countermeasures_2"
      },
      "note": ""
+    },
+    {
+     "name": "E-767",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "large_plane_awacs_airframe_1",
+     "basis": "adapted:EL/M-2075 Phalcon",
+     "status": "In service",
+     "service": "Early warning aircraft, in service from 2000",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_awacs_1",
+      "engine_type_slot": "engine_jet_quad_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": ""
     }
    ]
   },

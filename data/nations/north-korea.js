@@ -1782,6 +1782,25 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_1"
      },
      "note": ""
+    },
+    {
+     "name": "BM-11",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_tank_rocket_chassis_0",
+     "basis": "adapted:BM-21 Grad",
+     "status": "In service",
+     "service": "122 mm rocket launcher on a truck",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen1",
+      "turret_type_slot": "tank_no_turret",
+      "reload_type_slot": "thirty_two_missile_pack",
+      "ammunition_load_slot": "artillery_light_ammo_1",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "afv_gasoline_engine_gen2",
+      "special_type_slot_1": "fire_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
     }
    ]
   },

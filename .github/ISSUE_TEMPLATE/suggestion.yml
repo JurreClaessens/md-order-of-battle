@@ -1,0 +1,36 @@
+name: Suggestion
+description: Ask for a vehicle, division, picture or correction
+labels: ["suggestion"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Vehicle, ship or aircraft
+        - Division template
+        - Picture
+        - Correction
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: nation
+    attributes:
+      label: Nation
+  - type: input
+    id: name
+    attributes:
+      label: What should be added or changed?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Years, version, loadout, or what is wrong now
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link that shows it is accurate

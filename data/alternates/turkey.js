@@ -931,6 +931,25 @@ Archive.addNation({
       "sc_cockpit_slot": "sc_cockpit_single"
      },
      "note": ""
+    },
+    {
+     "name": "AV-8B Harrier II (Turkey)",
+     "eras": [2010, 2020],
+     "design": "cv_small_plane_airframe_2",
+     "basis": "adapted:Hürjet (carrier version)",
+     "status": "Fictional",
+     "service": "Real design, imagined user",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_1",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_1"
+     },
+     "note": ""
     }
    ]
   },

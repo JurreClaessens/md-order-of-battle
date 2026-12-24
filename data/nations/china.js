@@ -2279,6 +2279,27 @@ Archive.addNation({
       "ammunition_load_slot": "anti_armor_main_ammo_4"
      },
      "note": "Unmanned turret, 105 mm high-pressure gun, hybrid drive and active protection. The smaller gun is why it uses the light-medium cannon module."
+    },
+    {
+     "name": "Type 69-I",
+     "eras": [2000],
+     "design": "medium_tank_chassis_0",
+     "basis": "adapted:Type-69-I",
+     "status": "Limited service",
+     "service": "Built in small numbers",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon",
+      "secondary_armament_slot": "afv_coax_machine_gun",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
     }
    ]
   },
@@ -2395,6 +2416,52 @@ Archive.addNation({
       "ammunition_load_slot": "anti_armor_main_ammo_3"
      },
      "note": "Light tank for plateau and southern terrain."
+    },
+    {
+     "name": "PTL-02",
+     "eras": [2010, 2020],
+     "design": "medium_tank_destroyer_chassis_1",
+     "basis": "adapted:BMPT Strazh",
+     "status": "In service",
+     "service": "100 mm assault gun from the 2000s",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "secondary_armament_slot": "afv_coax_autocannon_3",
+      "ammunition_load_slot": "mixed_autocannon_ammo_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "afv_atgm_gen3",
+      "special_type_slot_2": "crows_mg",
+      "special_type_slot_3": "smoke_launchers_2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "reactive_armor_gen3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Type 63 amphibious tank",
+     "eras": [2000],
+     "design": "medium_tank_destroyer_chassis_0",
+     "basis": "adapted:ZTS-63A",
+     "status": "In service",
+     "service": "In service from 1963",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "ammunition_load_slot": "mixed_main_ammo_2"
+     },
+     "note": ""
     }
    ]
   },
@@ -2675,6 +2742,49 @@ Archive.addNation({
       "special_type_slot_1": "afv_troop_capacity"
      },
      "note": ""
+    },
+    {
+     "name": "Type 77",
+     "eras": [2000],
+     "design": "medium_tank_amphibious_chassis_0",
+     "basis": "adapted:Type-77",
+     "status": "In service",
+     "service": "Amphibious troop carrier",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "ZSL-10",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_2",
+     "basis": "adapted:VN22-E",
+     "status": "In service",
+     "service": "Eight-wheeled troop carrier",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_4",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_mine_protection",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_5": "afv_troop_capacity"
+     },
+     "note": ""
     }
    ]
   },
@@ -2836,6 +2946,48 @@ Archive.addNation({
       "special_type_slot_5": "multiple_rounds_medium_gen1"
      },
      "note": "122 mm gun on an armoured truck."
+    },
+    {
+     "name": "PCL-171",
+     "eras": [2020, 2030],
+     "design": "medium_tank_artillery_chassis_3",
+     "basis": "adapted:PCL-161",
+     "status": "In service",
+     "service": "122 mm truck howitzer, shown 2019",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_3",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "afv_gasoline_engine_gen3",
+      "special_type_slot_1": "cluster_ammo_2",
+      "special_type_slot_2": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "multiple_rounds_medium_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "PLL-09",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "adapted:PCL-09",
+     "status": "In service",
+     "service": "122 mm wheeled howitzer",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "afv_gasoline_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "cluster_ammo_2",
+      "special_type_slot_2": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "multiple_rounds_medium_gen1",
+      "ammunition_load_slot": "artillery_medium_ammo_2"
+     },
+     "note": ""
     }
    ]
   },
@@ -2987,6 +3139,64 @@ Archive.addNation({
       "ammunition_load_slot": "artillery_heavy_ammo_3"
      },
      "note": "Modular launcher for 300 and 370 mm guided rockets and tactical missiles."
+    },
+    {
+     "name": "PHL-11",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_rocket_chassis_2",
+     "basis": "adapted:PHL-16",
+     "status": "In service",
+     "service": "122 mm rocket launcher",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen3",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "cluster_ammo_2",
+      "special_type_slot_2": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "artillery_heavy_ammo_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Type 83 (273 mm)",
+     "eras": [2000],
+     "design": "medium_tank_rocket_chassis_1",
+     "basis": "adapted:PHZ-89",
+     "status": "Retired",
+     "service": "Rocket launcher from the 1980s",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "thirty_two_missile_pack",
+      "special_type_slot_1": "cluster_ammo_1",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "artillery_light_ammo_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "PHL-90",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_tank_rocket_chassis_1",
+     "basis": "adapted:PHZ-89",
+     "status": "In service",
+     "service": "122 mm rocket launcher",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "thirty_two_missile_pack",
+      "special_type_slot_1": "cluster_ammo_1",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "artillery_light_ammo_2"
+     },
+     "note": ""
     }
    ]
   },
@@ -3242,6 +3452,102 @@ Archive.addNation({
       "ammunition_load_slot": "proximity_fuze_autocannon_ammo_4"
      },
      "note": "Eight-wheel 25 mm gun and missile vehicle."
+    },
+    {
+     "name": "HQ-11",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:HQ-9E",
+     "status": "In service",
+     "service": "In service in the 2020s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine_2",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen4",
+      "ammunition_load_slot": "spaa_long_range_missiles_4"
+     },
+     "note": ""
+    },
+    {
+     "name": "HQ-64 (HQ-6D)",
+     "eras": [2000, 2010],
+     "design": "medium_tank_aa_chassis_2",
+     "basis": "adapted:MEADS",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "HQ-6A",
+     "eras": [2010, 2020],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:HQ-9E",
+     "status": "In service",
+     "service": "Missile and gun system",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine_2",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen4",
+      "ammunition_load_slot": "spaa_long_range_missiles_4"
+     },
+     "note": ""
+    },
+    {
+     "name": "PGL-12",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_2",
+     "basis": "adapted:MEADS (Poland)",
+     "status": "In service",
+     "service": "Wheeled 35 mm gun",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "PGZ-04A",
+     "eras": [2010, 2020],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:PGZ-09",
+     "status": "In service",
+     "service": "PGZ-95 with better missiles",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "secondary_armament_slot": "spaa_light_autocannon2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "spaa_radar_gen3",
+      "ammunition_load_slot": "spaa_short_range_missiles_2"
+     },
+     "note": ""
     }
    ]
   },
@@ -3306,6 +3612,42 @@ Archive.addNation({
       "defence_type_slot": "flare_launchers"
      },
      "note": "Armed reconnaissance helicopter."
+    },
+    {
+     "name": "Z-10K",
+     "eras": [2020],
+     "design": "heavy_tank_chassis_2",
+     "basis": "adapted:Z-19",
+     "status": "In service",
+     "service": "Airborne corps version",
+     "modules": {
+      "helicopter_body_layout": "gunship_layout",
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "helicopter_body_mount_1": "helicopter_multiple_atgm_gen1",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen1",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers"
+     },
+     "note": ""
+    },
+    {
+     "name": "Z-11W",
+     "eras": [2000, 2010],
+     "design": "heavy_tank_chassis_0",
+     "basis": "adapted:BK 117",
+     "status": "In service",
+     "service": "Armed light helicopter",
+     "modules": {
+      "chassis_type_slot": "helicopter_light_chassis",
+      "helicopter_body_layout": "light_gunship_layout",
+      "helicopter_body_mount_1": "helicopter_multiple_atgm_gen1",
+      "engine_type_slot": "helicopter_turbine_engine_gen1",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2"
+     },
+     "note": ""
     }
    ]
   },
@@ -3461,6 +3803,25 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen2"
      },
      "note": "Navy version of the Z-20."
+    },
+    {
+     "name": "Z-20T",
+     "eras": [2030],
+     "design": "heavy_tank_amphibious_chassis_3",
+     "basis": "adapted:Z-20",
+     "status": "In service",
+     "service": "Assault version, seen from 2024",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_light_machinegun",
+      "helicopter_body_mount_2": "defensive_light_machinegun",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": ""
     }
    ]
   },
@@ -3794,6 +4155,170 @@ Archive.addNation({
       "special_slot_type_4": "spec_recon_3"
      },
      "note": "Two-seat J-20 that can command drones."
+    },
+    {
+     "name": "J-10AH",
+     "eras": [2010, 2020, 2030],
+     "design": "small_plane_airframe_2",
+     "basis": "adapted:Atlas Cheetah C",
+     "status": "In service",
+     "service": "Naval J-10A from 2010",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "J-10S",
+     "eras": [2010, 2020, 2030],
+     "design": "small_plane_airframe_2",
+     "basis": "adapted:F-20 Tigershark",
+     "status": "In service",
+     "service": "Two-seat J-10A",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "J-11BG",
+     "eras": [2030],
+     "design": "medium_plane_airframe_2",
+     "basis": "adapted:J-16",
+     "status": "In service",
+     "service": "Upgraded J-11B, early 2020s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "J-7B",
+     "eras": [2000],
+     "design": "small_plane_airframe_1",
+     "basis": "adapted:YF-17 Cobra",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "J-7D",
+     "eras": [2000, 2010],
+     "design": "small_plane_airframe_1",
+     "basis": "adapted:YF-17 Cobra",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "J-8A",
+     "eras": [2000],
+     "design": "medium_plane_airframe_1",
+     "basis": "adapted:A-7 Corsair II",
+     "status": "Retired",
+     "service": "In service from the 1980s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_jet_double_1",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_refuel_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "J-8F",
+     "eras": [2010, 2020],
+     "design": "medium_plane_airframe_1",
+     "basis": "adapted:F-4E Phantom II",
+     "status": "In service",
+     "service": "In service from the 2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_jet_double_1",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_refuel_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "JH-7A2",
+     "eras": [2020, 2030],
+     "design": "medium_plane_airframe_2",
+     "basis": "adapted:J-16",
+     "status": "In service",
+     "service": "Shown 2019",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "J-10SH",
+     "eras": [2010, 2020, 2030],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:J-10A",
+     "status": "In service",
+     "service": "Naval two-seat J-10",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_1",
+      "special_slot_type_3": "spec_tgp_1",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": ""
     }
    ]
   },
@@ -3939,6 +4464,24 @@ Archive.addNation({
       "wingform_type_slot": "wing_swept",
       "special_slot_type_1": "spec_countermeasures_1",
       "special_slot_type_2": "spec_tgp_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Q-5L",
+     "eras": [2010],
+     "design": "small_plane_cas_airframe_1",
+     "basis": "adapted:Q-5",
+     "status": "In service",
+     "service": "Laser-guided bomb version",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_1",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_tgp_1"
      },
      "note": ""
     }
@@ -4239,6 +4782,61 @@ Archive.addNation({
       "special_slot_type_3": "spec_recon_3"
      },
      "note": "New radar aircraft on the Y-20B."
+    },
+    {
+     "name": "Tu-154M/D",
+     "eras": [2000, 2010, 2020],
+     "design": "large_plane_awacs_airframe_1",
+     "basis": "adapted:S-100B Argus",
+     "status": "In service",
+     "service": "Electronic surveillance conversion",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_awacs_1",
+      "engine_type_slot": "engine_prop_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Y-20B",
+     "eras": [2030],
+     "design": "large_plane_air_transport_airframe_2",
+     "basis": "adapted:Y-20",
+     "status": "In service",
+     "service": "WS-20 engines, in service from 2023",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_jet_quad_3",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_2",
+      "special_slot_type_3": "spec_refuel_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Y-8X",
+     "eras": [2000, 2010],
+     "design": "large_plane_maritime_patrol_airframe_1",
+     "basis": "adapted:KQ-200 (Y-8Q)",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_as_hardpoint_2",
+      "engine_type_slot": "engine_prop_quad_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_mad_2",
+      "special_slot_type_3": "spec_refuel_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_as_hardpoint_2"
+     },
+     "note": ""
     }
    ]
   },
@@ -5174,6 +5772,25 @@ Archive.addNation({
       "fixed_ship_engine_slot": "module_sub_mod_reactor_power"
      },
      "note": "Next ballistic missile submarine with the JL-4. Details are estimates."
+    },
+    {
+     "name": "Type 039C class",
+     "eras": [2030],
+     "design": "attack_submarine_hull_5",
+     "basis": "adapted:Type 095 class",
+     "status": "In service",
+     "service": "Angled sail, in service from the early 2020s",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_land_attack_3",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_4",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_16",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_4",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_4",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_engine_slot": "module_sub_mod_reactor_power"
+     },
+     "note": ""
     }
    ]
   },
@@ -6311,6 +6928,379 @@ Archive.addNation({
       "ammunition_load_slot": "mixed_main_ammo_2"
      },
      "note": "Export tank with a 125 mm gun."
+    },
+    {
+     "name": "AR1",
+     "eras": [2000, 2010],
+     "design": "medium_tank_rocket_chassis_2",
+     "basis": "adapted:PHL-16",
+     "status": "Export only",
+     "service": "Export rocket launcher",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen3",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "cluster_ammo_2",
+      "special_type_slot_2": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "artillery_heavy_ammo_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "AR3",
+     "eras": [2010, 2020],
+     "design": "medium_tank_rocket_chassis_3",
+     "basis": "adapted:MARS 3",
+     "status": "Export only",
+     "service": "Export rocket launcher, shown 2010",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen4",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "laser_guided_ammo_3",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "artillery_heavy_ammo_4"
+     },
+     "note": ""
+    },
+    {
+     "name": "CS/SA1",
+     "eras": [2010, 2020],
+     "design": "medium_tank_aa_chassis_2",
+     "basis": "adapted:MEADS / TLVS",
+     "status": "Export only",
+     "service": "Truck-mounted twin 35 mm gun",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "CS/SA3",
+     "eras": [2020],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:HQ-9E",
+     "status": "Export only",
+     "service": "Export air defence gun",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine_2",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen4",
+      "ammunition_load_slot": "spaa_long_range_missiles_4"
+     },
+     "note": ""
+    },
+    {
+     "name": "FK-3000",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:FK-2000 (RSF)",
+     "status": "Export only",
+     "service": "Shown 2022",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_3",
+      "secondary_armament_slot": "spaa_short_range_missiles_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "spaced_armor_gen1",
+      "special_type_slot_4": "spaa_radar_gen2",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "HQ-16FE",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_2",
+     "basis": "adapted:HQ-16A",
+     "status": "Export only",
+     "service": "Export version, shown 2022",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_medium_range_missiles_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_radar_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "LD-2000",
+     "eras": [2010],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:PGZ-625E",
+     "status": "Export only",
+     "service": "Land version of the Type 730 gun",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_4": "spaa_radar_gen3",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_4"
+     },
+     "note": ""
+    },
+    {
+     "name": "LD-3000",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:HQ-9E",
+     "status": "Export only",
+     "service": "Land version of the Type 1130 gun",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine_2",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen4",
+      "ammunition_load_slot": "spaa_long_range_missiles_4"
+     },
+     "note": ""
+    },
+    {
+     "name": "LD35",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:PGZ-625E",
+     "status": "Export only",
+     "service": "Export 35 mm gun",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_4": "spaa_radar_gen3",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_4"
+     },
+     "note": ""
+    },
+    {
+     "name": "SH16",
+     "eras": [2030],
+     "design": "medium_tank_artillery_chassis_3",
+     "basis": "adapted:SH-15P",
+     "status": "Export only",
+     "service": "Shown in the 2020s",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "artillery_medium_ammo_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Type 69-II",
+     "eras": [2000],
+     "design": "medium_tank_chassis_0",
+     "basis": "adapted:Type-69-III",
+     "status": "Export only",
+     "service": "Exported in the 1980s",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_2_thermal"
+     },
+     "note": ""
+    },
+    {
+     "name": "Type 85 (YW531H)",
+     "eras": [2000],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "adapted:ZSD-89",
+     "status": "Export only",
+     "service": "Exported troop carrier",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "afv_reverse_doors",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "VN12",
+     "eras": [2010, 2020],
+     "design": "medium_tank_flame_chassis_2",
+     "basis": "adapted:VN-1",
+     "status": "Export only",
+     "service": "Export fighting vehicle",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_reverse_doors",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "ammunition_load_slot": "mixed_autocannon_ammo_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "VN17",
+     "eras": [2020],
+     "design": "medium_tank_flame_chassis_2",
+     "basis": "adapted:VN-1",
+     "status": "Export only",
+     "service": "Shown 2017",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_reverse_doors",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "ammunition_load_slot": "mixed_autocannon_ammo_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "VN1",
+     "eras": [2010, 2020],
+     "design": "medium_tank_amphibious_chassis_2",
+     "basis": "adapted:VN22-E",
+     "status": "Export only",
+     "service": "Export version of the ZBL-08",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_4",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_mine_protection",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_5": "afv_troop_capacity"
+     },
+     "note": ""
+    },
+    {
+     "name": "ST1 (VN1 fire support)",
+     "eras": [2010, 2020],
+     "design": "medium_tank_destroyer_chassis_2",
+     "basis": "adapted:ZTL-11",
+     "status": "Export only",
+     "service": "105 mm export version",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "mixed_main_ammo_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "VN2",
+     "eras": [2010],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "adapted:ZSL-92A",
+     "status": "Export only",
+     "service": "Export troop carrier",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_4": "tank_battlestation_1",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_1": "afv_troop_capacity"
+     },
+     "note": ""
+    },
+    {
+     "name": "VN20",
+     "eras": [2030],
+     "design": "medium_tank_flame_chassis_3",
+     "basis": "adapted:ZBD-04E",
+     "status": "Export only",
+     "service": "Heavy fighting vehicle, shown 2022",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen6",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "hardkill_system_gen1",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_atgm_gen4",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_6": "spaced_armor_gen3",
+      "ammunition_load_slot": "mixed_autocannon_ammo_4"
+     },
+     "note": ""
     }
    ]
   },
@@ -6560,6 +7550,147 @@ Archive.addNation({
       "sc_cockpit_slot": "sc_cockpit_single"
      },
      "note": "Three-surface stealth fighter design that lost to the Chengdu J-20."
+    },
+    {
+     "name": "CH-5",
+     "eras": [2020],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "adapted:CH-95",
+     "status": "Export only",
+     "service": "First flight 2015",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "fixed_gun_slot": "spec_recon_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight"
+     },
+     "note": ""
+    },
+    {
+     "name": "CH-6",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "adapted:TB-001 Scorpion",
+     "status": "Prototype",
+     "service": "Shown 2021",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_2",
+      "engine_type_slot": "engine_prop_double_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Wind Shadow",
+     "eras": [2020],
+     "design": "small_plane_suicide_airframe_3",
+     "basis": "adapted:GJ-11 Sharp Sword",
+     "status": "Export only",
+     "service": "Shown 2016",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_3",
+      "fixed_gun_slot": "spec_recon_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_ag_cas_hardpoint_3",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_flyingwing",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_2",
+      "special_slot_type_3": "spec_stealthmats_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Wing Loong III",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "adapted:GJ-2 (Wing Loong II)",
+     "status": "Export only",
+     "service": "Shown 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "fixed_gun_slot": "spec_recon_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight"
+     },
+     "note": ""
+    },
+    {
+     "name": "Y-30",
+     "eras": [2020, 2030],
+     "design": "large_plane_air_transport_airframe_3",
+     "basis": "adapted:Y-20",
+     "status": "Concept",
+     "service": "Four-engine transport concept",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_jet_quad_3",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_2",
+      "special_slot_type_3": "spec_refuel_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Z-11WB",
+     "eras": [2020],
+     "design": "heavy_tank_chassis_2",
+     "basis": "adapted:Z-19",
+     "status": "Export only",
+     "service": "Shown 2015",
+     "modules": {
+      "helicopter_body_layout": "gunship_layout",
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "helicopter_body_mount_1": "helicopter_multiple_atgm_gen1",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen1",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers"
+     },
+     "note": ""
+    },
+    {
+     "name": "Z-6",
+     "eras": [2000],
+     "design": "heavy_tank_amphibious_chassis_0",
+     "basis": "adapted:Z-8",
+     "status": "Cancelled",
+     "service": "Flew 1969, not produced",
+     "modules": {
+      "chassis_type_slot": "helicopter_heavy_chassis",
+      "helicopter_body_layout": "heavy_unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen1",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_1",
+      "defence_type_slot": "flare_launchers"
+     },
+     "note": ""
+    },
+    {
+     "name": "Y-600",
+     "eras": [2030],
+     "design": "large_plane_air_transport_airframe_2",
+     "basis": "adapted:Y-20",
+     "status": "Concept",
+     "service": "Carrier transport based on the KJ-600",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_jet_quad_3",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_2",
+      "special_slot_type_3": "spec_refuel_2"
+     },
+     "note": ""
     }
    ]
   },

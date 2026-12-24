@@ -2256,6 +2256,30 @@ Archive.addNation({
       "ammunition_load_slot": "mixed_main_ammo_3"
      },
      "note": "T-72-based design with welded turret and remote weapon station. The number delivered is not known."
+    },
+    {
+     "name": "Mobarez",
+     "eras": [2000, 2010],
+     "design": "medium_tank_chassis_0",
+     "basis": "adapted:T-55 / Safir-74",
+     "status": "Limited service",
+     "service": "Upgraded Chieftain",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen1",
+      "special_type_slot_4": "tank_battlestation_2",
+      "special_type_slot_6": "reactive_armor_gen1"
+     },
+     "note": ""
     }
    ]
   },
@@ -2594,6 +2618,26 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_1"
      },
      "note": "North Korean 170 mm gun."
+    },
+    {
+     "name": "HM-41",
+     "eras": [2010, 2020],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "adapted:Raad 3 “K9IR”",
+     "status": "In service",
+     "service": "Truck-mounted 155 mm howitzer",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_3": "laser_guided_ammo_1",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "multiple_rounds_medium_gen1"
+     },
+     "note": ""
     }
    ]
   },
@@ -2892,6 +2936,139 @@ Archive.addNation({
       "ammunition_load_slot": "spaa_long_range_missiles_3"
      },
      "note": "Truck system that also engages ballistic missiles."
+    },
+    {
+     "name": "9 Dey",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_2",
+     "basis": "adapted:MEADS",
+     "status": "In service",
+     "service": "Short-range missiles, shown 2021",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Azarakhsh",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_2",
+     "basis": "adapted:MEADS",
+     "status": "In service",
+     "service": "Shown 2024",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Herz-9",
+     "eras": [2010, 2020],
+     "design": "medium_tank_aa_chassis_2",
+     "basis": "adapted:MEADS",
+     "status": "In service",
+     "service": "Ya Zahra missiles on a truck",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "AD-08 Majid",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_2",
+     "basis": "adapted:MEADS (Poland)",
+     "status": "In service",
+     "service": "Shown 2021",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Toyota pickup with 23 mm gun",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_0",
+     "basis": "adapted:ZSU-23-4 Shilka",
+     "status": "In service",
+     "service": "Common improvised air defence",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_2",
+      "reload_type_slot": "automatic_loading",
+      "turret_type_slot": "tank_base_tank_turret",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_1",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_radar_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Ya Zahra-3",
+     "eras": [2010, 2020],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:Bavar-373",
+     "status": "In service",
+     "service": "Based on the Crotale",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen2",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Zoubin",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_2",
+     "basis": "adapted:MEADS (Poland)",
+     "status": "In service",
+     "service": "Shown in the 2020s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
     }
    ]
   },
@@ -3397,6 +3574,54 @@ Archive.addNation({
       "special_slot_type_2": "spec_redundant_3"
      },
      "note": ""
+    },
+    {
+     "name": "Boeing 707-3J9C",
+     "eras": [2000, 2010, 2020],
+     "design": "large_plane_air_transport_airframe_1",
+     "basis": "adapted:An-74",
+     "status": "In service",
+     "service": "Tanker and transport from the 1970s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_2": "spec_redundant_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Boeing 747",
+     "eras": [2000, 2010, 2020],
+     "design": "large_plane_air_transport_airframe_1",
+     "basis": "adapted:An-74",
+     "status": "In service",
+     "service": "Freighter and tanker from the 1970s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_2": "spec_redundant_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "HESA IrAn-140",
+     "eras": [2010],
+     "design": "large_plane_air_transport_airframe_1",
+     "basis": "adapted:An-74",
+     "status": "Limited service",
+     "service": "Licence-built An-140",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_2": "spec_redundant_3"
+     },
+     "note": ""
     }
    ]
   },
@@ -3523,6 +3748,26 @@ Archive.addNation({
       "special_slot_type_3": "spec_stealthmats_1"
      },
      "note": "Small jet flying wing based on the captured RQ-170."
+    },
+    {
+     "name": "Shahed 171 Simorgh",
+     "eras": [2020, 2030],
+     "design": "small_plane_suicide_airframe_3",
+     "basis": "adapted:Simorgh UCAV",
+     "status": "In service",
+     "service": "Based on the captured RQ-170",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_3",
+      "fixed_gun_slot": "spec_recon_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_ag_cas_hardpoint_3",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_flyingwing",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_2",
+      "special_slot_type_3": "spec_stealthmats_2"
+     },
+     "note": ""
     }
    ]
   },
@@ -4675,6 +4920,95 @@ Archive.addNation({
       "ammunition_load_slot": "mixed_main_ammo_2"
      },
      "note": "M47 hull with a Type 59 turret and reactive armour."
+    },
+    {
+     "name": "Heidar-6",
+     "eras": [2010],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "adapted:Makran",
+     "status": "Prototype",
+     "service": "Shown 2014",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_gun_ports",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "mixed_autocannon_ammo_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Qaem-118",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_2",
+     "basis": "adapted:MEADS",
+     "status": "Prototype",
+     "service": "Shown 2025",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Samsam",
+     "eras": [2010],
+     "design": "medium_tank_chassis_1",
+     "basis": "adapted:Tiam",
+     "status": "Prototype",
+     "service": "Upgraded M60A1",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen2",
+      "special_type_slot_4": "tank_battlestation_1",
+      "special_type_slot_6": "reactive_armor_gen1",
+      "ammunition_load_slot": "mixed_main_ammo_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Soleiman-402",
+     "eras": [2030],
+     "design": "medium_tank_chassis_1",
+     "basis": "adapted:Zulfiqar 1",
+     "status": "Prototype",
+     "service": "Upgraded M60, shown in the 2020s",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_2",
+      "special_type_slot_6": "reactive_armor_gen1"
+     },
+     "note": ""
     }
    ]
   },
@@ -4791,6 +5125,23 @@ Archive.addNation({
       "special_slot_type_2": "spec_tgp_1"
      },
      "note": "Cancelled after the revolution. Many went to Israel."
+    },
+    {
+     "name": "Simourgh",
+     "eras": [2030],
+     "design": "large_plane_air_transport_airframe_1",
+     "basis": "adapted:C-130E/H Hercules",
+     "status": "Prototype",
+     "service": "Transport based on the IrAn-140, shown 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_prop_quad_1",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_1"
+     },
+     "note": ""
     }
    ]
   },

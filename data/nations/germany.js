@@ -2527,6 +2527,75 @@ Archive.addNation({
       "special_slot_type_3": "spec_refuel_1"
      },
      "note": ""
+    },
+    {
+     "name": "A310 MRTT",
+     "eras": [2000, 2010, 2020],
+     "design": "large_plane_air_transport_airframe_2",
+     "basis": "adapted:A400M",
+     "status": "In service",
+     "service": "Tanker conversions from 2004",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_jet_quad_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_3": "spec_redundant_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "E-3A Sentry (NATO)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "large_plane_awacs_airframe_1",
+     "basis": "adapted:Saab 340 Erieye",
+     "status": "In service",
+     "service": "Multinational unit at Geilenkirchen since 1982",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_awacs_1",
+      "engine_type_slot": "engine_prop_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "PEGASUS (Global 6000)",
+     "eras": [2030],
+     "design": "large_plane_awacs_airframe_2",
+     "basis": "adapted:E-7T Peace Eagle",
+     "status": "Contracted",
+     "service": "Signals aircraft ordered 2021",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_awacs_2",
+      "engine_type_slot": "engine_jet_quad_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Tornado IDS (Marineflieger)",
+     "eras": [2000],
+     "design": "medium_plane_maritime_patrol_airframe_1",
+     "basis": "adapted:BN-2 Defender",
+     "status": "Retired",
+     "service": "Naval aviation, until 2005",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_as_hardpoint_1",
+      "engine_type_slot": "engine_jet_double_1",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_mad_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_1"
+     },
+     "note": ""
     }
    ]
   },
@@ -2803,6 +2872,25 @@ Archive.addNation({
       "front_1_custom_slot": "module_ram_3",
       "rear_1_custom_slot": "module_light_helipad_1",
       "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Frankenthal class",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "corvette_hull_2",
+     "basis": "adapted:Gepard class (143A)",
+     "status": "In service",
+     "service": "Minehunters, in service from the 1990s",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "front_1_custom_slot": "module_torpedoes_1",
+      "rear_1_custom_slot": "module_chain_gun",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_1"
      },
      "note": ""
     }
@@ -3759,6 +3847,285 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_1"
      },
      "note": "Joint tank with the USA that led to the Leopard 2."
+    },
+    {
+     "name": "Begleitpanzer 57",
+     "eras": [2000],
+     "design": "medium_tank_destroyer_chassis_1",
+     "basis": "adapted:Spähpanzer Luchs",
+     "status": "Prototype",
+     "service": "Shown in the late 1970s",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_2_thermal"
+     },
+     "note": ""
+    },
+    {
+     "name": "EMBT",
+     "eras": [2020, 2030],
+     "design": "medium_tank_chassis_3",
+     "basis": "adapted:EMBT",
+     "status": "Prototype",
+     "service": "Shown by KNDS in 2018 and 2022",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_4",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "hardkill_system_gen1",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_3": "tank_longer_gun",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_6": "spaced_armor_gen3",
+      "ammunition_load_slot": "anti_armor_main_ammo_4"
+     },
+     "note": ""
+    },
+    {
+     "name": "Fuchs 2",
+     "eras": [2010],
+     "design": "medium_tank_amphibious_chassis_3",
+     "basis": "adapted:Eitan",
+     "status": "Export only",
+     "service": "Export version of the Fuchs",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_4",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "hardkill_system_gen1",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "machine_gun_ammo_4"
+     },
+     "note": ""
+    },
+    {
+     "name": "FFG Genesis",
+     "eras": [2020],
+     "design": "medium_tank_destroyer_chassis_4",
+     "basis": "adapted:Fennek",
+     "status": "Prototype",
+     "service": "Hybrid 8x8, shown 2020",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Leopard 2 with 140 mm gun",
+     "eras": [2000],
+     "design": "medium_tank_chassis_1",
+     "basis": "adapted:Leopard 2A4",
+     "status": "Prototype",
+     "service": "Tested around 1990",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "anti_armor_main_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_4": "tank_battlestation_2_thermal"
+     },
+     "note": ""
+    },
+    {
+     "name": "Leopard 2A7 with 140 mm gun",
+     "eras": [2030],
+     "design": "medium_tank_chassis_2",
+     "basis": "adapted:Leopard 2A7",
+     "status": "Concept",
+     "service": "Never entered service",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_3": "tank_longer_gun",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "tank_aux_engine_2",
+      "special_type_slot_6": "spaced_armor_gen3",
+      "ammunition_load_slot": "anti_armor_main_ammo_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Leopard 2 PSO",
+     "eras": [2010],
+     "design": "medium_tank_chassis_1",
+     "basis": "adapted:Leopard 2A4",
+     "status": "Prototype",
+     "service": "Urban combat version, shown 2006",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "anti_armor_main_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_4": "tank_battlestation_2_thermal"
+     },
+     "note": ""
+    },
+    {
+     "name": "Leopard 1 with Cockerill 3105",
+     "eras": [2030],
+     "design": "medium_tank_chassis_0",
+     "basis": "adapted:Leopard 1A5",
+     "status": "Prototype",
+     "service": "Shown in the 2020s",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "anti_armor_main_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_3": "smoke_launchers_2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "spaced_armor_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Leopard 1 Skyranger 35",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_0",
+     "basis": "adapted:Flakpanzer Gepard 1A2",
+     "status": "Prototype",
+     "service": "Offered for Ukraine in 2024",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_1",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "spaa_radar_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Lynx 120",
+     "eras": [2030],
+     "design": "medium_tank_destroyer_chassis_3",
+     "basis": "adapted:Luchs 2",
+     "status": "Prototype",
+     "service": "Shown 2022",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Radkampfwagen 90",
+     "eras": [2000],
+     "design": "medium_tank_destroyer_chassis_1",
+     "basis": "adapted:Spähpanzer Luchs",
+     "status": "Prototype",
+     "service": "Shown 1986",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_2_thermal"
+     },
+     "note": ""
+    },
+    {
+     "name": "Tracked Boxer",
+     "eras": [2030],
+     "design": "medium_tank_amphibious_chassis_3",
+     "basis": "adapted:GTK Boxer",
+     "status": "Prototype",
+     "service": "Shown 2022",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_mine_protection",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "afv_troop_capacity",
+      "special_type_slot_6": "spaced_armor_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Wildcat",
+     "eras": [2000],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:Roland",
+     "status": "Prototype",
+     "service": "Shown in the 1980s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "eight_missile_pack",
+      "turret_type_slot": "tank_base_tank_turret",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "spaa_radar_gen2",
+      "ammunition_load_slot": "spaa_short_range_missiles_2"
+     },
+     "note": ""
     }
    ]
   },

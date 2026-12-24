@@ -1893,6 +1893,28 @@ Archive.addNation({
       "ammunition_load_slot": "anti_armor_main_ammo_4"
      },
      "note": "Altay with the Turkish BATU engine and better protection."
+    },
+    {
+     "name": "M48A5T1",
+     "eras": [2000],
+     "design": "medium_tank_chassis_0",
+     "basis": "adapted:M48A5T2",
+     "status": "In service",
+     "service": "Upgraded in the 1980s",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
     }
    ]
   },
@@ -1920,6 +1942,26 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_3"
      },
      "note": "Anti-tank missile carrier."
+    },
+    {
+     "name": "FNSS Pars 4x4",
+     "eras": [2020, 2030],
+     "design": "medium_tank_destroyer_chassis_3",
+     "basis": "adapted:FNSS Kaplan 10 STA",
+     "status": "In service",
+     "service": "Anti-tank vehicle, delivered around 2020",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_3"
+     },
+     "note": ""
     }
    ]
   },
@@ -1973,6 +2015,30 @@ Archive.addNation({
       "ammunition_load_slot": "mixed_autocannon_ammo_3"
      },
      "note": "New Turkish turret, sights and added armour."
+    },
+    {
+     "name": "FNSS Pars IV 6x6",
+     "eras": [2030],
+     "design": "medium_tank_flame_chassis_3",
+     "basis": "adapted:Tulpar-S",
+     "status": "In service",
+     "service": "Mine-protected 6x6",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen6",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "hardkill_system_gen1",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_atgm_gen4",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_6": "spaced_armor_gen3",
+      "ammunition_load_slot": "mixed_autocannon_ammo_4"
+     },
+     "note": ""
     }
    ]
   },
@@ -2318,6 +2384,44 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_2"
      },
      "note": ""
+    },
+    {
+     "name": "T-107",
+     "eras": [2000, 2010],
+     "design": "medium_tank_rocket_chassis_0",
+     "basis": "adapted:T-122 Sakarya",
+     "status": "In service",
+     "service": "107 mm rocket launcher",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen3",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "afv_gasoline_engine_gen2",
+      "reload_type_slot": "thirty_two_missile_pack",
+      "special_type_slot_1": "fire_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1",
+      "ammunition_load_slot": "artillery_light_ammo_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "TRG-230",
+     "eras": [2020, 2030],
+     "design": "medium_tank_rocket_chassis_3",
+     "basis": "adapted:EuroPULS-T",
+     "status": "In service",
+     "service": "230 mm guided rocket launcher",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen4",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "laser_guided_ammo_3",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "artillery_heavy_ammo_4"
+     },
+     "note": ""
     }
    ]
   },
@@ -2461,6 +2565,25 @@ Archive.addNation({
       "ammunition_load_slot": "proximity_fuze_autocannon_ammo_4"
      },
      "note": "Wheeled 35 mm gun with two kinds of missiles."
+    },
+    {
+     "name": "Atılgan",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_2",
+     "basis": "adapted:MEADS (Poland)",
+     "status": "In service",
+     "service": "Stinger launcher on an M113, from the early 2000s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
     }
    ]
   },
@@ -2910,6 +3033,83 @@ Archive.addNation({
       "sc_cockpit_slot": "sc_cockpit_tandem"
      },
      "note": "Turboprop trainer and light attack aircraft."
+    },
+    {
+     "name": "F-16C Özgür",
+     "eras": [2030],
+     "design": "small_plane_airframe_2",
+     "basis": "adapted:MiG-29 Fulcrum",
+     "status": "In service",
+     "service": "Local upgrade of Block 30, from the 2020s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "F-16D",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "small_plane_airframe_2",
+     "basis": "adapted:MiG-29MU1",
+     "status": "In service",
+     "service": "In service from 1987",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "F-4E Phantom II",
+     "eras": [2000],
+     "design": "medium_plane_airframe_1",
+     "basis": "adapted:F-4E Terminator 2020",
+     "status": "Retired",
+     "service": "In service from 1974",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_light_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_jet_double_1",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_1",
+      "special_slot_type_3": "spec_redundant_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "RF-4ETM Işık",
+     "eras": [2000],
+     "design": "medium_plane_airframe_1",
+     "basis": "adapted:F-4E Terminator 2020",
+     "status": "Retired",
+     "service": "Retired by 2015",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_light_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_jet_double_1",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_1",
+      "special_slot_type_3": "spec_redundant_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_2"
+     },
+     "note": ""
     }
    ]
   },
@@ -3035,6 +3235,23 @@ Archive.addNation({
       "special_slot_type_3": "spec_refuel_1"
      },
      "note": "Refurbished in the UK."
+    },
+    {
+     "name": "HAVA SOJ",
+     "eras": [2030],
+     "design": "large_plane_awacs_airframe_2",
+     "basis": "adapted:E-7T Peace Eagle",
+     "status": "Contracted",
+     "service": "Jamming aircraft based on the Global 6000",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_awacs_2",
+      "engine_type_slot": "engine_jet_quad_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": ""
     }
    ]
   },
@@ -4468,6 +4685,318 @@ Archive.addNation({
       "ammunition_load_slot": "mixed_autocannon_ammo_3"
      },
      "note": "Low armoured scout with an electric or diesel drive."
+    },
+    {
+     "name": "Altay AHT",
+     "eras": [2020],
+     "design": "medium_tank_chassis_3",
+     "basis": "adapted:Altay T1",
+     "status": "Prototype",
+     "service": "Urban combat version, shown 2017",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_4",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "hardkill_system_gen1",
+      "special_type_slot_2": "crows_mg",
+      "special_type_slot_3": "tank_longer_gun",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_5": "wet_ammo_storage",
+      "special_type_slot_6": "reactive_armor_gen4",
+      "ammunition_load_slot": "anti_armor_main_ammo_4"
+     },
+     "note": ""
+    },
+    {
+     "name": "BMC Altuğ 8x8",
+     "eras": [2030],
+     "design": "medium_tank_amphibious_chassis_3",
+     "basis": "adapted:Eitan",
+     "status": "Prototype",
+     "service": "Shown in the 2020s",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_4",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "hardkill_system_gen1",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "machine_gun_ammo_4"
+     },
+     "note": ""
+    },
+    {
+     "name": "Otokar Arma II",
+     "eras": [2030],
+     "design": "medium_tank_amphibious_chassis_3",
+     "basis": "adapted:Otokar Arma 8x8",
+     "status": "Prototype",
+     "service": "Shown in the 2020s",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_3",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_mine_protection",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "afv_troop_capacity"
+     },
+     "note": ""
+    },
+    {
+     "name": "Otokar Arma 6x6",
+     "eras": [2010, 2020],
+     "design": "medium_tank_flame_chassis_2",
+     "basis": "adapted:ACV-15 modernised (ZMA)",
+     "status": "Export only",
+     "service": "Exported from 2010",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "spaced_armor_gen3",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "mixed_autocannon_ammo_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Arpan 155",
+     "eras": [2030],
+     "design": "medium_tank_artillery_chassis_3",
+     "basis": "adapted:SH-15P",
+     "status": "Prototype",
+     "service": "Truck howitzer, shown in the 2020s",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "artillery_medium_ammo_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Burç",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:GÜRZ",
+     "status": "Prototype",
+     "service": "Air defence vehicle, shown in the 2020s",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_4": "spaa_radar_gen3",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_4"
+     },
+     "note": ""
+    },
+    {
+     "name": "FNSS Kaplan 20",
+     "eras": [2020],
+     "design": "medium_tank_flame_chassis_3",
+     "basis": "adapted:Tulpar",
+     "status": "Prototype",
+     "service": "Shown in the 2010s",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "secondary_armament_slot": "afv_atgm_gen2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_mine_protection",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Korhan",
+     "eras": [2020],
+     "design": "medium_tank_flame_chassis_3",
+     "basis": "adapted:Tulpar",
+     "status": "Prototype",
+     "service": "Shown 2019",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "secondary_armament_slot": "afv_atgm_gen2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_mine_protection",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Leopard 2NG",
+     "eras": [2010],
+     "design": "medium_tank_chassis_2",
+     "basis": "adapted:Leclerc (Turkey)",
+     "status": "Prototype",
+     "service": "Aselsan upgrade, shown 2011",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "nera_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "revolver_magazine",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_3": "spaced_armor_gen2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_5": "tank_aux_engine_2",
+      "ammunition_load_slot": "anti_armor_main_ammo_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Leopard 2A4 with Altay turret",
+     "eras": [2030],
+     "design": "medium_tank_chassis_2",
+     "basis": "adapted:M1A2 Abrams (Turkey)",
+     "status": "Prototype",
+     "service": "Shown 2021",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen2",
+      "engine_type_slot": "tank_gas_turbine_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "crows_mg",
+      "special_type_slot_3": "wet_ammo_storage",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "anti_armor_main_ammo_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "FNSS Pars III 8x8",
+     "eras": [2020],
+     "design": "medium_tank_flame_chassis_2",
+     "basis": "adapted:FNSS ACV-19",
+     "status": "Export only",
+     "service": "Exported to Oman",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_gun_ports",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1",
+      "special_type_slot_5": "afv_reverse_doors",
+      "special_type_slot_6": "spaced_armor_gen1",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Tolga",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:GÜRZ",
+     "status": "Prototype",
+     "service": "Close air defence system, shown in the 2020s",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_4": "spaa_radar_gen3",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_4"
+     },
+     "note": ""
+    },
+    {
+     "name": "Tulpar light tank",
+     "eras": [2020],
+     "design": "medium_tank_destroyer_chassis_3",
+     "basis": "adapted:Otokar Akrep II",
+     "status": "Prototype",
+     "service": "105 and 120 mm versions",
+     "modules": {
+      "main_armament_slot": "big_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_electric_engine_gen1",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "mixed_autocannon_ammo_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Yavuz",
+     "eras": [2020],
+     "design": "medium_tank_artillery_chassis_3",
+     "basis": "adapted:SIAC móvil",
+     "status": "Prototype",
+     "service": "Truck howitzer by MKE",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "artillery_medium_ammo_3"
+     },
+     "note": ""
     }
    ]
   },
@@ -4617,6 +5146,46 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen2"
      },
      "note": "Lost the utility helicopter contest to the S-70i, built as the T-70."
+    },
+    {
+     "name": "T629",
+     "eras": [2030],
+     "design": "heavy_tank_chassis_3",
+     "basis": "adapted:T929 ATAK II",
+     "status": "Prototype",
+     "service": "Mock-up shown 2021",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_mount_1": "helicopter_multiple_atgm_gen4",
+      "helicopter_body_layout": "gunship_layout",
+      "nose_gun_type_slot": "helicopter_heavy_nose_gun_gen3",
+      "armor_type_slot": "helicopter_armor_gen3",
+      "engine_type_slot": "helicopter_turbine_engine_gen4",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_4",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen4",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "T925",
+     "eras": [2030],
+     "design": "heavy_tank_amphibious_chassis_3",
+     "basis": "adapted:T625 Gökbey",
+     "status": "Planned",
+     "service": "Heavy transport helicopter in design",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen4",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_4",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_minigun",
+      "helicopter_body_mount_2": "defensive_minigun",
+      "defence_type_slot_2": "em_lock_detection_system_gen3"
+     },
+     "note": ""
     }
    ]
   },
@@ -4663,6 +5232,47 @@ Archive.addNation({
       "fixed_ship_battery_slot": "module_anti_ship_torpedoes_2"
      },
      "note": "Lost the submarine contest to the Type 214."
+    },
+    {
+     "name": "Dearsan fast attack craft",
+     "eras": [2020],
+     "design": "corvette_hull_4",
+     "basis": "adapted:Ada class (MİLGEM)",
+     "status": "Export only",
+     "service": "Offered for export",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_3",
+      "fixed_ship_battery_slot": "module_76mm_gun_2",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_radar_slot": "module_radar_4",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_engine_slot": "module_light_surface_jet_turbine_power3",
+      "front_1_custom_slot": "module_ram_3",
+      "rear_1_custom_slot": "module_light_helipad_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "RMK Marine LPD",
+     "eras": [2010],
+     "design": "helicopter_operator_hull_2",
+     "basis": "adapted:TCG Anadolu",
+     "status": "Lost contest",
+     "service": "Lost to the TCG Anadolu design in 2013",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_jet_turbine_power",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_radar_slot": "module_radar_3",
+      "fixed_ship_auxillary_slot_3": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_auxillary_slot": "module_ciws_3",
+      "fixed_ship_battery_slot": "module_light_flight_deck_2",
+      "front_1_custom_slot": "module_ciws_3",
+      "mid_1_custom_slot": "module_helipads_2",
+      "rear_1_custom_slot": "module_helipads_2",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_3"
+     },
+     "note": ""
     }
    ]
   },

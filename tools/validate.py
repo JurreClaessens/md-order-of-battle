@@ -10,6 +10,7 @@ FIELDED = STATUSES | {"Retired"}
 TRIALS = {"Experimental", "Cancelled", "Planned"}
 SHELVED = {"Cancelled", "Prototype", "Export only", "Planned", "Concept", "Lost contest"}
 IMAGINED = {"Fictional"}
+UNUSED = {"Retired before 2000", "Not in service", "Fictional"}
 BASIS = ("built", "mod", "fixed", "adapted:")
 NATION = {"id": str, "tag": str, "name": str, "summary": str, "divisions": list, "equipment": list, "prototypes": list, "sources": list}
 DIVISION = {"id": str, "type": str, "era": int, "name": str, "designation": str, "role": str, "status": str, "targetWidth": (int, float), "columns": list, "support": list, "note": str}
@@ -96,6 +97,26 @@ def check_nation(rules, folder, nation_id, key):
     return errors, warnings, (len(nation["divisions"]), sum(len(l["variants"]) for l in nation["equipment"]), sum(len(l["variants"]) for l in nation["prototypes"]))
 
 
+def check_other(rules, nation):
+    path = ROOT / "data" / "others" / f"{nation['id']}.js"
+    if path.exists() != bool(nation.get("other")):
+        return [f"{nation['id']}: data/others and the other field in data/nations.js do not match"], 0
+    if not path.exists():
+        return [], 0
+    text = path.read_text(encoding="utf-8")
+    head = f'Archive.addOther("{nation["id"]}", '
+    if not text.startswith(head):
+        return [f"{path.name} does not start with {head}"], 0
+    try:
+        lines = json.loads(text[len(head):text.rindex(")")])
+    except ValueError as error:
+        return [f"{path.name} is not valid JSON: {error}"], 0
+    errors = [e for line in lines for e in check_line(rules, line, UNUSED)[0]]
+    ids = [line.get("id") for line in lines]
+    errors += [f"duplicate id {i}" for i in sorted({i for i in ids if ids.count(i) > 1})]
+    return errors, sum(len(line["variants"]) for line in lines)
+
+
 def listing():
     text = (ROOT / "data" / "nations.js").read_text(encoding="utf-8")
     nations, formables = [json.loads(m) for m in re.findall(r"Archive\.set\w+\((\[.*?\])\);", text, re.S)]
@@ -130,7 +151,7 @@ def check_game():
     art = unwrap(path)
     files, names = [item["file"] for item in art["files"]], art["names"]
     stored = {p.name for p in (ROOT / "assets" / "game").iterdir()}
-    errors = [f"game picture of {name} points to nothing" for name, i in names.items() if not 0 <= i < len(files)]
+    errors = [f"game picture of {name} points to nothing" for name, found in names.items() if not found and found != 0 or any(not 0 <= i < len(files) for i in (found if isinstance(found, list) else [found]))]
     errors += [f"game picture {name} is missing" for name in sorted(set(files) - stored)]
     return errors + [f"game picture {name} is not used" for name in sorted(stored - set(files))]
 
@@ -148,6 +169,19 @@ def main():
         if "--game-years" in sys.argv:
             for line in warnings:
                 print(f"  game year  {line}")
+    nations = json.loads(re.search(r"Archive\.setNations\((\[.*?\])\);", (ROOT / "data" / "nations.js").read_text(encoding="utf-8"), re.S)[1])
+    for nation in nations:
+        errors, count = check_other(rules, nation)
+        failures += len(errors)
+        if count or errors:
+            print(f"{nation['id']}: {count} other designs, {len(errors)} errors")
+        for line in errors:
+            print(f"  error    {line}")
+    known = {nation["id"] for nation in nations}
+    for path in sorted((ROOT / "data" / "others").glob("*.js")):
+        if path.stem not in known:
+            failures += 1
+            print(f"error: data/others/{path.name} is not listed in data/nations.js")
     listed = {(folder, nation_id) for folder, nation_id, _ in jobs}
     for folder in ("nations", "alternates", "formables"):
         for path in sorted((ROOT / "data" / folder).glob("*.js")):

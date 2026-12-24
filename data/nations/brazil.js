@@ -2244,6 +2244,23 @@ Archive.addNation({
       "special_slot_type_3": "spec_redundant_2"
      },
      "note": ""
+    },
+    {
+     "name": "E-99 (EMB-145)",
+     "eras": [2010, 2020, 2030],
+     "design": "large_plane_awacs_airframe_2",
+     "basis": "adapted:EMB 145 AEWC",
+     "status": "In service",
+     "service": "In service from the early 2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_awacs_1",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": ""
     }
    ]
   },

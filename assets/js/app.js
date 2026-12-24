@@ -5,7 +5,8 @@ const App = {
   nation: null,
   focus: "",
   home: "usa",
-  views: { divisions: "Divisions", equipment: "Equipment", prototypes: "Prototypes", playset: "Playset" },
+  views: { home: "Home", divisions: "Divisions", equipment: "Equipment", prototypes: "Prototypes", other: "Other", playset: "Playset", suggestions: "Suggestions" },
+  general: { home: () => Home.render(), playset: () => PlaysetView.render(), suggestions: () => Suggestions.render() },
 
   read() {
     const [key, era, view, design] = location.hash.slice(1).split("/");
@@ -15,7 +16,7 @@ const App = {
       nation,
       alt: key === `${nation}-alt` && Boolean(Archive.index.get(nation).alt),
       era: era === "all" || Archive.eras.includes(Number(era)) ? era : "2000",
-      view: Object.hasOwn(this.views, view) ? view : "divisions",
+      view: Object.hasOwn(this.views, view) ? view : key ? "divisions" : "home",
       design: /^[\w.-]+$/.test(design || "") ? design : "",
     };
   },
@@ -28,9 +29,9 @@ const App = {
   },
 
   segment(label, items, current, key) {
-    return `<nav aria-label="${label}" class="flex">${items.map(([value, text]) => {
+    return `<nav aria-label="${label}" class="flex flex-wrap gap-y-1 pl-px">${items.map(([value, text]) => {
       const active = value === current;
-      return `<a href="${this.link({ [key]: value })}" ${active ? 'aria-current="true"' : ""} class="border border-l-0 border-seam px-3 py-1.5 font-sign text-lg leading-tight first:border-l ${active ? "bg-brass text-hull" : "bg-deck text-paper hover:bg-plate"}">${text}</a>`;
+      return `<a href="${this.link({ [key]: value })}" ${active ? 'aria-current="true"' : ""} class="-ml-px border border-seam px-3 py-1.5 font-sign text-lg leading-tight ${active ? "bg-brass text-hull" : "bg-deck text-paper hover:bg-plate"}">${text}</a>`;
     }).join("")}</nav>`;
   },
 
@@ -42,8 +43,9 @@ const App = {
 
   nations() {
     const e = Archive.escape;
-    const view = this.state.view === "playset" ? "divisions" : this.state.view;
-    const picked = (item) => item.id === this.state.nation && this.state.view !== "playset";
+    const general = this.state.view in this.general;
+    const view = general ? "divisions" : this.state.view;
+    const picked = (item) => item.id === this.state.nation && !general;
     const options = this.groups().map(([group, items]) => `<optgroup label="${group}">${items.map((item) => `<option value="${this.link({ nation: item.id, view })}" ${item.id === this.state.nation ? "selected" : ""}>${e(item.name)}</option>`).join("")}</optgroup>`).join("");
     const list = this.groups().map(([group, items]) => `<section data-group class="mb-3"><h2 class="px-4 py-1 font-sign text-base text-dust">${group}</h2><ul>${items.map((item) => `<li data-name="${e(`${item.name} ${item.tag}`.toLowerCase())}"><a href="${this.link({ nation: item.id, view })}" ${picked(item) ? 'aria-current="page"' : ""} class="flex items-baseline justify-between gap-3 border-l-4 px-3 py-1.5 leading-tight ${picked(item) ? "border-brass bg-plate" : "border-transparent hover:bg-plate"}"><span>${e(item.name)}</span><span class="font-sign text-sm text-dust">${e(item.tag)}</span></a></li>`).join("")}</ul></section>`).join("");
     return `<label class="block px-4 pb-3 lg:hidden"><span class="mb-1 block text-sm text-dust">Nation</span><select data-nation class="min-h-11 w-full border border-seam bg-hull px-3">${options}</select></label><div class="hidden lg:block">${list}</div>`;
@@ -60,7 +62,7 @@ const App = {
 
   filters() {
     const eras = [...Archive.eras.map((era) => [String(era), era]), ["all", "All"]];
-    const years = this.state.view === "playset" ? "<span></span>" : this.segment("Era", eras, this.state.era, "era");
+    const years = this.state.view in this.general ? "" : this.segment("Era", eras, this.state.era, "era");
     return years + this.segment("Category", Object.entries(this.views), this.state.view, "view");
   },
 
@@ -76,11 +78,12 @@ const App = {
   },
 
   body() {
-    if (this.state.view === "playset") return PlaysetView.render();
+    const general = this.general[this.state.view];
+    if (general) return general();
     const { nation } = this;
     const e = Archive.escape;
     const eras = this.state.era === "all" ? Archive.eras : [Number(this.state.era)];
-    const view = { divisions: Divisions, equipment: Equipment, prototypes: Prototypes }[this.state.view];
+    const view = { divisions: Divisions, equipment: Equipment, prototypes: Prototypes, other: Others }[this.state.view];
     const warning = nation.fiction ? `<p class="mt-3 max-w-prose border-l-4 border-brass bg-deck px-3 py-2 text-sm leading-relaxed"><b class="font-semibold text-brass">Fictional.</b> ${e(nation.fiction)}</p>` : "";
     const known = !nation.eras || eras.some((era) => nation.eras.includes(era));
     const page = known ? view.render(nation, eras) : `<p class="max-w-prose">This timeline starts in ${nation.eras[0]}. <a class="text-line underline underline-offset-2" href="${this.link({ era: nation.eras[0] })}">Show ${nation.eras[0]}</a></p>`;
@@ -90,7 +93,7 @@ const App = {
   async render() {
     this.read();
     const wanted = `${this.state.nation}${this.state.alt}`;
-    const nation = await Archive.open(this.state.nation, this.state.alt);
+    const [nation] = await Promise.all([Archive.open(this.state.nation, this.state.alt), this.state.view === "other" ? Archive.openOther(this.state.nation) : null]);
     if (wanted !== `${this.state.nation}${this.state.alt}`) return false;
     this.nation = nation;
     const search = document.getElementById("find");
@@ -151,7 +154,11 @@ const App = {
       });
       const main = document.getElementById("main");
       Pictures.listen(main);
+      Suggestions.listen(main);
+      Home.listen(main);
       main.addEventListener("click", (event) => {
+        const turn = event.target.closest("[data-turn]");
+        if (turn) return Equipment.turn(turn);
         const jump = event.target.closest("[data-jump]");
         if (jump) {
           const target = document.getElementById(jump.dataset.jump);

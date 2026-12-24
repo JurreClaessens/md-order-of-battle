@@ -1846,6 +1846,29 @@ Archive.addNation({
       "ammunition_load_slot": "mixed_main_ammo_4"
      },
      "note": "Sensor fusion, helmet display and all-round cameras."
+    },
+    {
+     "name": "Magach 7A",
+     "eras": [2000],
+     "design": "medium_tank_chassis_0",
+     "basis": "adapted:Magach 7C",
+     "status": "In service",
+     "service": "Upgraded M60, 1980s",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "anti_armor_main_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "spaced_armor_gen2"
+     },
+     "note": ""
     }
    ]
   },
@@ -1981,6 +2004,27 @@ Archive.addNation({
       "special_type_slot_3": "afv_atgm_gen4"
      },
      "note": "Namer with an uncrewed 30 mm turret and Spike missiles."
+    },
+    {
+     "name": "Nagmasho't",
+     "eras": [2000, 2010],
+     "design": "medium_tank_amphibious_chassis_0",
+     "basis": "adapted:Nagmachon",
+     "status": "In service",
+     "service": "Troop carrier on a Centurion hull",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "secondary_armament_slot": "additional_mg",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
     }
    ]
   },

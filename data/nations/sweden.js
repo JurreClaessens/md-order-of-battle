@@ -959,6 +959,25 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_2"
      },
      "note": ""
+    },
+    {
+     "name": "Grkpbv 90 Mjölner",
+     "eras": [2020, 2030],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "adapted:Archer",
+     "status": "In service",
+     "service": "Twin 120 mm mortar, from 2019",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_3": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
     }
    ]
   },
@@ -1092,6 +1111,44 @@ Archive.addNation({
       "special_type_slot_4": "spaa_off_vehicle_radar_gen3"
      },
      "note": ""
+    },
+    {
+     "name": "Lvkv 9040C",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_2",
+     "basis": "adapted:MEADS / TLVS",
+     "status": "In service",
+     "service": "40 mm anti-aircraft CV90",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "RBS 23 BAMSE",
+     "eras": [2010, 2020],
+     "design": "medium_tank_aa_chassis_2",
+     "basis": "adapted:BAMSE 2",
+     "status": "Limited service",
+     "service": "Small number, from the 2000s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine_2",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen4",
+      "ammunition_load_slot": "spaa_medium_range_missiles_4"
+     },
+     "note": ""
     }
    ]
   },
@@ -1205,6 +1262,25 @@ Archive.addNation({
       "helicopter_body_mount_2": "helicopter_multiple_atgm_gen1"
      },
      "note": ""
+    },
+    {
+     "name": "Hkp 9A",
+     "eras": [2000],
+     "design": "heavy_tank_chassis_0",
+     "basis": "adapted:Bell 206",
+     "status": "Retired",
+     "service": "Bo 105, in service from the 1980s",
+     "modules": {
+      "chassis_type_slot": "helicopter_light_chassis",
+      "helicopter_body_layout": "light_gunship_layout",
+      "helicopter_body_mount_1": "helicopter_rocket_pod_gen2",
+      "nose_gun_type_slot": "helicopter_light_nose_gun_gen1",
+      "engine_type_slot": "helicopter_turbine_engine_gen1",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_1",
+      "helicopter_body_mount_2": "helicopter_multiple_atgm_gen1"
+     },
+     "note": ""
     }
    ]
   },
@@ -1275,6 +1351,25 @@ Archive.addNation({
       "defence_type_slot": "flare_launchers",
       "helicopter_body_mount_1": "defensive_light_machinegun",
       "helicopter_body_mount_2": "defensive_light_machinegun",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Hkp 15",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "adapted:UH-60M Black Hawk",
+     "status": "In service",
+     "service": "AW109, in service from the 2000s",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_minigun",
+      "helicopter_body_mount_2": "defensive_minigun",
       "defence_type_slot_2": "em_lock_detection_system_gen2"
      },
      "note": ""
@@ -1504,6 +1599,23 @@ Archive.addNation({
       "special_slot_type_1": "spec_countermeasures_3",
       "special_slot_type_2": "spec_redundant_2",
       "special_slot_type_3": "spec_recon_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "S 102B Korpen",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "large_plane_awacs_airframe_2",
+     "basis": "adapted:ZDK-03 Karakoram Eagle",
+     "status": "In service",
+     "service": "Signals aircraft, in service from the 1990s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_awacs_1",
+      "engine_type_slot": "engine_jet_quad_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_1"
      },
      "note": ""
     }
@@ -1892,6 +2004,34 @@ Archive.addNation({
      "note": ""
     }
    ]
+  },
+  {
+   "id": "cavalry",
+   "name": "Cavalry and light armour",
+   "class": "Reconnaissance vehicle",
+   "variants": [
+    {
+     "name": "Ikv 91",
+     "eras": [2000],
+     "design": "medium_tank_destroyer_chassis_1",
+     "basis": "adapted:RBY Mk 1",
+     "status": "In service",
+     "service": "Retired in the early 2000s",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_3": "afv_atgm_gen1",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
+    }
+   ]
   }
  ],
  "prototypes": [
@@ -1941,6 +2081,26 @@ Archive.addNation({
       "special_slot_type_3": "spec_stealthmats_1"
      },
      "note": "Small Saab stealth drones."
+    },
+    {
+     "name": "Sea Gripen",
+     "eras": [2010, 2020],
+     "design": "cv_small_plane_airframe_2",
+     "basis": "adapted:Sea Harrier F(A).2",
+     "status": "Concept",
+     "service": "Carrier version offered to Brazil and India",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_thrust_vector_1",
+      "special_slot_type_3": "spec_tgp_1"
+     },
+     "note": ""
     }
    ]
   },
@@ -1972,6 +2132,218 @@ Archive.addNation({
       "ammunition_load_slot": "mixed_autocannon_ammo_4"
      },
      "note": "CV90 with a 120 mm gun."
+    },
+    {
+     "name": "ASRAD-R",
+     "eras": [2000],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:MIM-104 Patriot PAC-3 MSE",
+     "status": "Prototype",
+     "service": "Bolide missiles, shown in the 2000s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_2": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen4",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "CV90105",
+     "eras": [2000],
+     "design": "medium_tank_destroyer_chassis_2",
+     "basis": "adapted:Vextra 105",
+     "status": "Prototype",
+     "service": "Shown in the 1990s",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "mixed_main_ammo_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "CV90120",
+     "eras": [2000, 2010],
+     "design": "medium_tank_destroyer_chassis_2",
+     "basis": "adapted:PL-01",
+     "status": "Prototype",
+     "service": "Shown 1998",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "mixed_main_ammo_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "CV9035 Mk III",
+     "eras": [2010],
+     "design": "medium_tank_flame_chassis_2",
+     "basis": "adapted:CV9030N Mk IIIb",
+     "status": "Export only",
+     "service": "Exported to Denmark and the Netherlands",
+     "modules": {
+      "main_armament_slot": "big_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_autocannon_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_reverse_doors",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_6": "spaced_armor_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "CV90 Armadillo",
+     "eras": [2010],
+     "design": "medium_tank_amphibious_chassis_2",
+     "basis": "adapted:Patgb 360 (AMV)",
+     "status": "Prototype",
+     "service": "Shown 2010",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_4",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_mine_protection",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_5": "afv_troop_capacity"
+     },
+     "note": ""
+    },
+    {
+     "name": "Ikv 91-105",
+     "eras": [2000],
+     "design": "medium_tank_destroyer_chassis_1",
+     "basis": "adapted:FV101 Scorpion",
+     "status": "Prototype",
+     "service": "Export prototype, 1980s",
+     "modules": {
+      "main_armament_slot": "afv_assault_gun",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "UDES 19",
+     "eras": [2000],
+     "design": "medium_tank_destroyer_chassis_1",
+     "basis": "adapted:Panhard ERC 90",
+     "status": "Cancelled",
+     "service": "Turretless tank study, 1970s and 1980s",
+     "modules": {
+      "main_armament_slot": "tank_small_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_3": "tank_longer_gun",
+      "special_type_slot_4": "tank_battlestation_2_thermal"
+     },
+     "note": ""
+    },
+    {
+     "name": "UDES XX 20",
+     "eras": [2000],
+     "design": "medium_tank_destroyer_chassis_1",
+     "basis": "adapted:Panhard ERC 90",
+     "status": "Cancelled",
+     "service": "Articulated light tank, tested in the 1980s",
+     "modules": {
+      "main_armament_slot": "tank_small_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_3": "tank_longer_gun",
+      "special_type_slot_4": "tank_battlestation_2_thermal"
+     },
+     "note": ""
+    },
+    {
+     "name": "Tridon Mk2",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:BAMSE 2",
+     "status": "Prototype",
+     "service": "40 mm gun on a truck, shown 2024",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine_2",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen4",
+      "ammunition_load_slot": "spaa_medium_range_missiles_4"
+     },
+     "note": ""
+    },
+    {
+     "name": "VEAK 40",
+     "eras": [2000],
+     "design": "medium_tank_aa_chassis_0",
+     "basis": "adapted:LVRB 701",
+     "status": "Cancelled",
+     "service": "Prototype, 1960s",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "eight_missile_pack",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "ammunition_load_slot": "spaa_short_range_missiles_2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "special_type_slot_3": "tank_aux_engine",
+      "special_type_slot_4": "spaa_radar_gen1"
+     },
+     "note": ""
     }
    ]
   }

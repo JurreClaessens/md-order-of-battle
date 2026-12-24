@@ -1966,6 +1966,25 @@ Archive.addNation({
       "sc_cockpit_slot": "sc_cockpit_single"
      },
      "note": ""
+    },
+    {
+     "name": "F-16D",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:F-16V Viper",
+     "status": "In service",
+     "service": "In service from 1989",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_2"
+     },
+     "note": ""
     }
    ]
   },
@@ -2313,6 +2332,46 @@ Archive.addNation({
       "fixed_ship_engine_slot": "module_light_surface_jet_turbine_power3"
      },
      "note": ""
+    },
+    {
+     "name": "Epirus class (Knox)",
+     "eras": [2000],
+     "design": "frigate_hull_1",
+     "basis": "adapted:Tepe class (Knox)",
+     "status": "Retired",
+     "service": "Retired in the early 2000s",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_sonar_1",
+      "fixed_ship_auxillary_slot_2": "module_anti_submarine_mortar",
+      "fixed_ship_auxillary_slot_1": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot": "module_fuel_tank",
+      "fixed_ship_battery_slot": "module_76mm_battery",
+      "front_1_custom_slot": "module_torpedoes_1",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Combattante III (Laskos class)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "corvette_hull_1",
+     "basis": "adapted:Bayandor class",
+     "status": "In service",
+     "service": "In service from 1977",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "front_1_custom_slot": "module_torpedoes_1",
+      "rear_1_custom_slot": "module_chain_gun",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_1"
+     },
+     "note": ""
     }
    ]
   },
@@ -2509,6 +2568,34 @@ Archive.addNation({
       "engine_type_slot": "sc_cm_pr_turbojet",
       "avionics_type_slot": "sc_cm_gd_radar",
       "wingform_type_slot": "sc_cm_af_skim"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "carriers",
+   "name": "Carriers and amphibious ships",
+   "class": "Warship",
+   "variants": [
+    {
+     "name": "Jason class",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "helicopter_operator_hull_1",
+     "basis": "adapted:Austin class",
+     "status": "In service",
+     "service": "Landing ships from the 1990s",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_ciws_1",
+      "fixed_ship_auxillary_slot": "module_ciws_1",
+      "fixed_ship_battery_slot": "module_light_flight_deck_1",
+      "front_1_custom_slot": "module_helipads_1",
+      "mid_1_custom_slot": "module_fuel_tank",
+      "rear_1_custom_slot": "module_helipads_1"
      },
      "note": ""
     }

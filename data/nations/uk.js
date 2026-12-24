@@ -885,6 +885,30 @@ Archive.addNation({
       "ammunition_load_slot": "mixed_autocannon_ammo_4"
      },
      "note": ""
+    },
+    {
+     "name": "FV107 Sabre",
+     "eras": [2000],
+     "design": "medium_tank_flame_chassis_1",
+     "basis": "adapted:FV510 Warrior",
+     "status": "Retired",
+     "service": "In service 1990s, retired 2004",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_atgm_gen2",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "spaced_armor_gen1"
+     },
+     "note": ""
     }
    ]
   },
@@ -1019,6 +1043,50 @@ Archive.addNation({
       "special_type_slot_1": "afv_gun_ports",
       "special_type_slot_2": "smoke_launchers_2",
       "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Ares",
+     "eras": [2030],
+     "design": "medium_tank_amphibious_chassis_3",
+     "basis": "adapted:Eitan",
+     "status": "In service",
+     "service": "Troop carrier of the Ajax family",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_4",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "hardkill_system_gen1",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "machine_gun_ammo_4"
+     },
+     "note": ""
+    },
+    {
+     "name": "FV103 Spartan",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "adapted:FV103 Spartan",
+     "status": "In service",
+     "service": "In service from 1978",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "afv_troop_capacity",
+      "special_type_slot_2": "smoke_launchers_2",
+      "special_type_slot_3": "afv_reverse_doors",
       "special_type_slot_4": "tank_battlestation_1"
      },
      "note": ""
@@ -1492,6 +1560,57 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen2"
      },
      "note": ""
+    },
+    {
+     "name": "Chinook HC4",
+     "eras": [2010, 2020],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "adapted:CH-47 Chinook",
+     "status": "In service",
+     "service": "Upgraded HC2 from 2010",
+     "modules": {
+      "chassis_type_slot": "helicopter_heavy_chassis",
+      "helicopter_body_layout": "heavy_unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Chinook HC5",
+     "eras": [2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "adapted:CH-47 Chinook",
+     "status": "In service",
+     "service": "Upgraded HC3",
+     "modules": {
+      "chassis_type_slot": "helicopter_heavy_chassis",
+      "helicopter_body_layout": "heavy_unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Chinook HC6",
+     "eras": [2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "adapted:CH-47 Chinook",
+     "status": "In service",
+     "service": "In service from 2015",
+     "modules": {
+      "chassis_type_slot": "helicopter_heavy_chassis",
+      "helicopter_body_layout": "heavy_unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": ""
     }
    ]
   },
@@ -1749,6 +1868,44 @@ Archive.addNation({
       "special_slot_type_4": "spec_recon_3",
       "special_slot_type_5": "spec_refuel_2",
       "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": ""
+    },
+    {
+     "name": "F-35A Lightning II",
+     "eras": [2030],
+     "design": "small_plane_airframe_3",
+     "basis": "adapted:Atlas Cheetah C",
+     "status": "Planned",
+     "service": "Twelve announced in 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Harrier GR9",
+     "eras": [2010],
+     "design": "cv_small_plane_airframe_2",
+     "basis": "adapted:Sea Harrier F(A).2",
+     "status": "Retired",
+     "service": "In service 2006, retired 2010–2011",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_thrust_vector_1",
+      "special_slot_type_3": "spec_tgp_1"
      },
      "note": ""
     }
@@ -2203,6 +2360,27 @@ Archive.addNation({
       "fixed_ship_radar_slot": "module_radar_3",
       "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
       "fixed_ship_engine_slot": "module_surface_diesel_power_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "RFA Argus",
+     "eras": [2000, 2010, 2020],
+     "design": "helicopter_operator_hull_2",
+     "basis": "adapted:Ocean class",
+     "status": "In service",
+     "service": "In service from 1988",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_jet_turbine_power",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_radar_slot": "module_radar_3",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_ciws_3",
+      "fixed_ship_auxillary_slot": "module_chain_gun",
+      "fixed_ship_battery_slot": "module_light_flight_deck_1",
+      "front_1_custom_slot": "module_helipads_1",
+      "mid_1_custom_slot": "module_76mm_gun_2",
+      "rear_1_custom_slot": "module_helipads_1"
      },
      "note": ""
     }
@@ -2972,6 +3150,130 @@ Archive.addNation({
       "special_type_slot_6": "spaced_armor_gen1"
      },
      "note": "Scout vehicle developed with the United States."
+    },
+    {
+     "name": "AS-90 Braveheart",
+     "eras": [2000],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "adapted:Braveheart AS-90L52",
+     "status": "Cancelled",
+     "service": "52-calibre upgrade, cancelled in the 2000s",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "cluster_ammo_2",
+      "special_type_slot_2": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "artillery_medium_ammo_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Boxer with 30 mm turret",
+     "eras": [2030],
+     "design": "medium_tank_flame_chassis_3",
+     "basis": "adapted:FRES SV Scout",
+     "status": "Concept",
+     "service": "Offered, not ordered",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen6",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "hardkill_system_gen1",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_atgm_gen4",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_6": "spaced_armor_gen3",
+      "ammunition_load_slot": "mixed_autocannon_ammo_4"
+     },
+     "note": ""
+    },
+    {
+     "name": "Desert Warrior",
+     "eras": [2000],
+     "design": "medium_tank_flame_chassis_1",
+     "basis": "adapted:Warrior CSP",
+     "status": "Export only",
+     "service": "Built for Kuwait in the 1990s",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_atgm_gen2",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "spaced_armor_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Marksman",
+     "eras": [2000],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:Starstreak SP HVM",
+     "status": "Prototype",
+     "service": "Twin 35 mm turret, bought by Finland",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "spaa_short_range_missiles_2",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "turret_type_slot": "tank_no_turret",
+      "special_type_slot_4": "spaa_optical_guidance_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Raven",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:Sky Sabre",
+     "status": "Export only",
+     "service": "ASRAAM on a truck, built for Ukraine",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine_2",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen4",
+      "ammunition_load_slot": "spaa_medium_range_missiles_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Terrahawk Paladin",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:Land Ceptor ER",
+     "status": "Export only",
+     "service": "Built for Ukraine, from 2023",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine_2",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen4",
+      "ammunition_load_slot": "spaa_medium_range_missiles_4"
+     },
+     "note": ""
     }
    ]
   },
@@ -3056,6 +3358,63 @@ Archive.addNation({
       "special_slot_type_1": "spec_countermeasures_2"
      },
      "note": "Large armed drone by BAE."
+    },
+    {
+     "name": "Mojave",
+     "eras": [2030],
+     "design": "cv_small_plane_suicide_airframe_2",
+     "basis": "adapted:MQ-9A Reaper",
+     "status": "Prototype",
+     "service": "Flew from HMS Prince of Wales in 2023",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "fixed_gun_slot": "spec_recon_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight"
+     },
+     "note": ""
+    },
+    {
+     "name": "Naval Typhoon",
+     "eras": [2010, 2020],
+     "design": "cv_medium_plane_airframe_2",
+     "basis": "adapted:F/A-18A/B Hornet",
+     "status": "Concept",
+     "service": "Carrier version studied by BAE Systems, offered to India in 2011",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "BAE Replica",
+     "eras": [2000],
+     "design": "medium_plane_airframe_3",
+     "basis": "adapted:Harrier III",
+     "status": "Cancelled",
+     "service": "Stealth study, 1994–1999",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_mp_med_hardpoint_3",
+      "engine_type_slot": "engine_jet_double_4",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_diamond",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_2",
+      "special_slot_type_3": "spec_stealthmats_2",
+      "special_slot_type_4": "spec_recon_3",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": ""
     }
    ]
   },
@@ -3089,6 +3448,65 @@ Archive.addNation({
       "fixed_ship_engine_slot": "module_surface_mod_reactor_power"
      },
      "note": "Queen Elizabeth class with F-35Cs, dropped over cost."
+    },
+    {
+     "name": "Multi Role Support Ship",
+     "eras": [2030],
+     "design": "helicopter_operator_hull_3",
+     "basis": "adapted:Bay class",
+     "status": "Planned",
+     "service": "Planned for the 2030s",
+     "modules": {
+      "front_1_custom_slot": "module_fuel_tank",
+      "mid_1_custom_slot": "module_fuel_tank",
+      "rear_1_custom_slot": "module_helipads_1",
+      "fixed_ship_battery_slot": "module_light_flight_deck_1",
+      "fixed_ship_auxillary_slot": "module_chain_gun",
+      "fixed_ship_auxillary_slot_2": "module_chain_gun",
+      "fixed_ship_radar_slot": "module_radar_3",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_engine_slot": "module_surface_diesel_power_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Type 32 class",
+     "eras": [2030],
+     "design": "frigate_hull_5",
+     "basis": "adapted:Type 26 class",
+     "status": "Planned",
+     "service": "Announced 2020",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_4",
+      "front_1_custom_slot": "module_torpedoes_4",
+      "rear_1_custom_slot": "module_light_helipad_2",
+      "fixed_ship_battery_slot": "module_76mm_gun_3",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_16",
+      "fixed_ship_auxillary_slot_1": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_2": "module_ram_4",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Vosper corvette",
+     "eras": [2000],
+     "design": "corvette_hull_1",
+     "basis": "adapted:Petya class",
+     "status": "Export only",
+     "service": "Built for export",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_sonar_1",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_8",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "front_1_custom_slot": "module_76mm_gun_1",
+      "rear_1_custom_slot": "module_torpedoes_1"
+     },
+     "note": ""
     }
    ]
   }

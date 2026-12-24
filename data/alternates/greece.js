@@ -736,6 +736,27 @@ Archive.addNation({
       "sc_cockpit_slot": "sc_cockpit_single"
      },
      "note": ""
+    },
+    {
+     "name": "F-15 Eagle (Greece)",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_plane_fighter_airframe_2",
+     "basis": "adapted:F-15C Eagle",
+     "status": "Fictional",
+     "service": "Real design, imagined user",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_1",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": ""
     }
    ]
   },

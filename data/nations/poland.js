@@ -2326,6 +2326,30 @@ Archive.addNation({
       "ammunition_load_slot": "anti_armor_main_ammo_4"
      },
      "note": "Adds active protection and extra side armour to the K2. The contract covers 180 tanks, of which about 60 are K2PL."
+    },
+    {
+     "name": "M1A2 SEP v2 Abrams",
+     "eras": [2030],
+     "design": "medium_tank_chassis_2",
+     "basis": "adapted:M1A2 SEP v2 Abrams",
+     "status": "Limited service",
+     "service": "Loaned for training from 2022",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen3",
+      "engine_type_slot": "tank_gas_turbine_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "crows_mg",
+      "special_type_slot_3": "wet_ammo_storage",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "tank_aux_engine_2",
+      "ammunition_load_slot": "anti_armor_main_ammo_3"
+     },
+     "note": ""
     }
    ]
   },
@@ -2647,6 +2671,26 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_3"
      },
      "note": "Automatic 120 mm mortar on the Rosomak."
+    },
+    {
+     "name": "K9PL Thunder",
+     "eras": [2030],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "adapted:K9A1 Thunder",
+     "status": "Contracted",
+     "service": "Ordered 2023",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_3": "laser_guided_ammo_1",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "multiple_rounds_medium_gen1"
+     },
+     "note": ""
     }
    ]
   },
@@ -2889,6 +2933,44 @@ Archive.addNation({
       "ammunition_load_slot": "proximity_fuze_autocannon_ammo_4"
      },
      "note": "Anti-drone batteries with guns, rockets and interceptor drones."
+    },
+    {
+     "name": "AG-35 (Noteć)",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:SAN",
+     "status": "Contracted",
+     "service": "35 mm gun by PIT-RADWAR",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_4",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_4": "spaa_radar_gen3",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_4"
+     },
+     "note": ""
+    },
+    {
+     "name": "Hibneryt",
+     "eras": [2010, 2020],
+     "design": "medium_tank_aa_chassis_2",
+     "basis": "adapted:MEADS (Poland)",
+     "status": "In service",
+     "service": "23 mm guns on a truck",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
     }
    ]
   },
@@ -2985,6 +3067,29 @@ Archive.addNation({
       "sensor_and_avionics_slot": "sensors_and_avionics_gen_4",
       "helicopter_body_mount_2": "helicopter_rocket_pod_gen4",
       "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Mi-2URP-G",
+     "eras": [2000, 2010],
+     "design": "heavy_tank_chassis_0",
+     "basis": "adapted:Mi-24D",
+     "status": "In service",
+     "service": "Anti-tank version",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_layout",
+      "nose_gun_type_slot": "helicopter_light_nose_gun_gen1",
+      "armor_type_slot": "helicopter_armor_gen2",
+      "engine_type_slot": "helicopter_turbine_engine_gen1",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_1",
+      "helicopter_body_mount_1": "helicopter_rocket_pod_gen1",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen1",
+      "helicopter_wing_mount_1": "helicopter_atgm_gen1",
+      "helicopter_wing_mount_2": "helicopter_atgm_gen1",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
      },
      "note": ""
     }
@@ -3121,6 +3226,22 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen2"
      },
      "note": "Four for the navy, for submarine hunting and rescue."
+    },
+    {
+     "name": "Mi-2",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_tank_amphibious_chassis_0",
+     "basis": "adapted:Mi-8 / Mi-17",
+     "status": "In service",
+     "service": "Built in Poland from 1965",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen1",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_1",
+      "defence_type_slot": "flare_launchers"
+     },
+     "note": ""
     }
    ]
   },
@@ -3284,6 +3405,80 @@ Archive.addNation({
       "special_slot_type_2": "spec_tgp_1"
      },
      "note": "FA-50 with a phased-array radar and AMRAAM."
+    },
+    {
+     "name": "F-16D Block 52+ Jastrząb",
+     "eras": [2010, 2020, 2030],
+     "design": "small_plane_airframe_2",
+     "basis": "adapted:Mirage 2000-5 Mk 2 (Poland)",
+     "status": "In service",
+     "service": "In service from 2006",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_1",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": ""
+    },
+    {
+     "name": "MiG-21MF",
+     "eras": [2000],
+     "design": "small_plane_airframe_1",
+     "basis": "adapted:Mirage F1",
+     "status": "In service",
+     "service": "Retired in the early 2000s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_1",
+      "engine_type_slot": "engine_light_single_1",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_tgp_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "MiG-21UM",
+     "eras": [2000],
+     "design": "small_plane_airframe_1",
+     "basis": "adapted:Mirage F1",
+     "status": "In service",
+     "service": "Two-seat trainer, retired by 2003",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_1",
+      "engine_type_slot": "engine_light_single_1",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_tgp_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Su-22UM3K",
+     "eras": [2000, 2010, 2020],
+     "design": "small_plane_cas_airframe_1",
+     "basis": "adapted:Su-22M4",
+     "status": "In service",
+     "service": "Two-seat Su-22",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_1",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_variable",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_tgp_1"
+     },
+     "note": ""
     }
    ]
   },
@@ -4357,6 +4552,250 @@ Archive.addNation({
       "ammunition_load_slot": "spaa_long_range_missiles_3"
      },
      "note": "Dropped from the Wisła contest that the Patriot won."
+    },
+    {
+     "name": "BWP-1 with new turret",
+     "eras": [2010],
+     "design": "medium_tank_flame_chassis_0",
+     "basis": "adapted:BWP-1",
+     "status": "Prototype",
+     "service": "Upgrades tested, none ordered",
+     "modules": {
+      "main_armament_slot": "afv_assault_gun",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_atgm_gen1",
+      "special_type_slot_4": "tank_battlestation_1",
+      "ammunition_load_slot": "anti_infantry_main_ammo_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BWP-1M Puma",
+     "eras": [2010],
+     "design": "medium_tank_flame_chassis_0",
+     "basis": "adapted:BWP-1",
+     "status": "Prototype",
+     "service": "Shown in the 2000s, not ordered",
+     "modules": {
+      "main_armament_slot": "afv_assault_gun",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_atgm_gen1",
+      "special_type_slot_4": "tank_battlestation_1",
+      "ammunition_load_slot": "anti_infantry_main_ammo_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BWP-2000",
+     "eras": [2000],
+     "design": "medium_tank_flame_chassis_1",
+     "basis": "adapted:BMP-2",
+     "status": "Prototype",
+     "service": "Shown around 2000",
+     "modules": {
+      "main_armament_slot": "small_autocannon",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_autocannon_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "afv_atgm_gen2",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BWP-40",
+     "eras": [2000],
+     "design": "medium_tank_flame_chassis_1",
+     "basis": "adapted:BMPT-64",
+     "status": "Prototype",
+     "service": "BWP-1 with CV90 turret, early 1990s",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "turret_type_slot": "tank_unmanned_turret",
+      "reload_type_slot": "automatic_loading",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "special_type_slot_1": "front_mounted_engine",
+      "special_type_slot_2": "smoke_launchers_2",
+      "special_type_slot_3": "afv_atgm_gen3",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "mixed_autocannon_ammo_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "special_type_slot_5": "afv_troop_capacity",
+      "special_type_slot_6": "reactive_armor_gen4"
+     },
+     "note": ""
+    },
+    {
+     "name": "BWP-95",
+     "eras": [2000],
+     "design": "medium_tank_flame_chassis_0",
+     "basis": "adapted:BWP-1",
+     "status": "Prototype",
+     "service": "Shown in the 1990s",
+     "modules": {
+      "main_armament_slot": "afv_assault_gun",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_atgm_gen1",
+      "special_type_slot_4": "tank_battlestation_1",
+      "ammunition_load_slot": "anti_infantry_main_ammo_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Hipopotam",
+     "eras": [2010],
+     "design": "medium_tank_amphibious_chassis_2",
+     "basis": "adapted:Piranha IIIC (Poland)",
+     "status": "Prototype",
+     "service": "Amphibious carrier prototype",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_3",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_mine_protection",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_5": "afv_troop_capacity"
+     },
+     "note": ""
+    },
+    {
+     "name": "PT-16",
+     "eras": [2020],
+     "design": "medium_tank_chassis_1",
+     "basis": "adapted:T-72M1",
+     "status": "Prototype",
+     "service": "Shown 2016",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "PT-17",
+     "eras": [2020],
+     "design": "medium_tank_chassis_1",
+     "basis": "adapted:T-72M1",
+     "status": "Prototype",
+     "service": "Shown 2017",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Wilk (Rosomak fire support)",
+     "eras": [2010],
+     "design": "medium_tank_destroyer_chassis_2",
+     "basis": "adapted:WPB Anders",
+     "status": "Prototype",
+     "service": "105 and 120 mm turrets, shown 2008–2014",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "mixed_main_ammo_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Ryś",
+     "eras": [2010],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "adapted:OT-64 SKOT",
+     "status": "Prototype",
+     "service": "Rebuilt SKOT, 2000s",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "SA-35",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:SAN",
+     "status": "Prototype",
+     "service": "Truck-mounted 35 mm gun",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_4",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_4": "spaa_radar_gen3",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_4"
+     },
+     "note": ""
     }
    ]
   },
@@ -4523,6 +4962,49 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen2"
      },
      "note": "Lost the Kruk contest to the AH-64E."
+    },
+    {
+     "name": "F-15EX Eagle II (Poland)",
+     "eras": [2030],
+     "design": "medium_plane_airframe_2",
+     "basis": "adapted:F-15EX Eagle II",
+     "status": "Lost contest",
+     "service": "Offered in the 2020s, not chosen",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_3",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_med_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_redundant_2",
+      "special_slot_type_3": "spec_tgp_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Eurofighter Typhoon (Poland)",
+     "eras": [2020, 2030],
+     "design": "medium_plane_airframe_2",
+     "basis": "adapted:Eurofighter Typhoon (Japan)",
+     "status": "Lost contest",
+     "service": "Offered, not ordered",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_redundant_2",
+      "special_slot_type_3": "spec_tgp_2",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": ""
     }
    ]
   },
