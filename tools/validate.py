@@ -104,6 +104,25 @@ def listing():
     return jobs + [("formables", n["id"], n["id"]) for n in formables]
 
 
+def check_photos():
+    path = ROOT / "data" / "photos.js"
+    if not path.exists():
+        return []
+    photos = unwrap(path)
+    files, names = photos["files"], photos["names"]
+    folder = ROOT / "assets" / "photos"
+    stored = {p.name for p in folder.iterdir()}
+    errors = [f"photo of {name} points to nothing" for name, i in names.items() if not 0 <= i < len(files)]
+    for item in files:
+        errors += [f"photo {item.get('file')} has no {key}" for key in ("file", "author", "page", "licence") if not item.get(key)]
+        if item.get("licence", "").startswith("CC BY") and not item.get("terms"):
+            errors.append(f"photo {item['file']} has no licence link")
+        if item.get("file") not in stored:
+            errors.append(f"photo {item.get('file')} is missing")
+    errors += [f"photo {name} is not used" for name in sorted(stored - {item.get("file") for item in files})]
+    return errors
+
+
 def main():
     rules = Rules(unwrap(ROOT / "data" / "playset.js"))
     jobs = listing()
@@ -123,6 +142,9 @@ def main():
             if (folder, path.stem) not in listed:
                 failures += 1
                 print(f"error: data/{folder}/{path.name} is not listed in data/nations.js")
+    for line in check_photos():
+        failures += 1
+        print(f"error: {line}")
     print("All checks passed." if not failures else f"{failures} errors.")
     return 1 if failures else 0
 

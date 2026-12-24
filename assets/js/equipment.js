@@ -139,7 +139,7 @@ const Equipment = {
     }
     const licence = photo.terms ? `<a href="${e(photo.terms)}" rel="license noopener" target="_blank" class="text-line underline">${e(photo.licence)}</a>` : e(photo.licence);
     return `<figure class="mt-4"><img src="assets/photos/${e(photo.file)}" alt="${e(photo.shows || variant.name)}" decoding="async" class="max-h-96 w-full bg-well object-contain">
-<figcaption class="mt-1 text-xs leading-relaxed text-dust">${photo.shows ? `<b class="font-semibold text-paper">${e(photo.shows)}</b> ` : ""}Photo by ${e(photo.author)}, <a href="${e(photo.page)}" rel="noopener" target="_blank" class="text-line underline">source</a>, ${licence}. Resized.</figcaption></figure>`;
+<figcaption class="mt-1 text-xs leading-relaxed text-dust">${photo.shows ? `<b class="font-semibold text-paper">${e(photo.shows)}.</b> ` : ""}${/artwork|drawing/i.test(photo.shows || "") ? "Image" : "Photo"} by ${e(photo.author)}, <a href="${e(photo.page)}" rel="noopener" target="_blank" class="text-line underline">source</a>, ${licence}. Resized.</figcaption></figure>`;
   },
 
   thumb(variant) {
