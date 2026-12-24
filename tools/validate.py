@@ -1,3 +1,5 @@
+import json
+import re
 import sys
 
 from rules import ROOT, Rules, unwrap
@@ -6,7 +8,8 @@ ERAS = (2000, 2010, 2020, 2030)
 STATUSES = {"In service", "Limited service", "Contracted", "Planned", "Projected", "Reserve"}
 FIELDED = STATUSES | {"Retired"}
 TRIALS = {"Experimental", "Cancelled", "Planned"}
-SHELVED = {"Cancelled", "Prototype", "Export only"}
+SHELVED = {"Cancelled", "Prototype", "Export only", "Planned", "Concept", "Lost contest"}
+IMAGINED = {"Fictional"}
 BASIS = ("built", "mod", "fixed", "adapted:")
 NATION = {"id": str, "tag": str, "name": str, "summary": str, "divisions": list, "equipment": list, "prototypes": list, "sources": list}
 DIVISION = {"id": str, "type": str, "era": int, "name": str, "designation": str, "role": str, "status": str, "targetWidth": (int, float), "columns": list, "support": list, "note": str}
@@ -18,7 +21,7 @@ def shape(item, fields, where):
     return [f"{where}: field {key} is missing or has the wrong type" for key, kind in fields.items() if not isinstance(item.get(key), kind)]
 
 
-def check_division(rules, division):
+def check_division(rules, division, fiction):
     where = f"{division.get('era')} {division.get('name')}"
     errors = shape(division, DIVISION, where)
     if errors:
@@ -26,7 +29,7 @@ def check_division(rules, division):
     errors = [f"{where}: {e}" for e in rules.division(division)]
     if division["era"] not in ERAS:
         errors.append(f"{where}: unknown era")
-    if division["status"] not in (TRIALS if division["type"] == "Experimental" else STATUSES):
+    if division["status"] not in (IMAGINED if fiction else TRIALS if division["type"] == "Experimental" else STATUSES):
         errors.append(f"{where}: unknown status {division['status']}")
     width = rules.width(division)
     if width != division["targetWidth"]:
@@ -62,8 +65,8 @@ def check_line(rules, line, statuses):
     return errors, warnings
 
 
-def check_nation(rules, nation_id):
-    path = ROOT / "data" / "nations" / f"{nation_id}.js"
+def check_nation(rules, folder, nation_id, key):
+    path = ROOT / "data" / folder / f"{nation_id}.js"
     if not path.exists():
         return [f"{path.name} is listed in data/nations.js but does not exist"], [], (0, 0, 0)
     try:
@@ -73,16 +76,19 @@ def check_nation(rules, nation_id):
     errors, warnings = shape(nation, NATION, nation_id), []
     if errors:
         return errors, warnings, (0, 0, 0)
-    if nation["id"] != nation_id:
-        errors.append(f"id is {nation['id']}, file is {nation_id}.js")
+    if nation["id"] != key:
+        errors.append(f"id is {nation['id']}, expected {key}")
+    if (folder != "nations") != bool(nation.get("fiction")):
+        errors.append("only alternates and formables carry the fiction text, and they must have it")
     for division in nation["divisions"]:
-        errors += check_division(rules, division)
+        errors += check_division(rules, division, folder != "nations")
     for key, statuses in (("equipment", FIELDED), ("prototypes", SHELVED)):
         for line in nation[key]:
-            found, late = check_line(rules, line, statuses)
+            found, late = check_line(rules, line, statuses if folder == "nations" else IMAGINED)
             errors += found
             warnings += late
-    missing = [e for e in ERAS if e not in {d.get("era") for d in nation["divisions"]}]
+    wanted = ERAS if folder == "nations" else nation.get("eras", ERAS)
+    missing = [e for e in wanted if e not in {d.get("era") for d in nation["divisions"]}]
     if missing:
         errors.append(f"no division for {missing}")
     ids = [item.get("id") for item in nation["divisions"] + nation["equipment"] + nation["prototypes"]]
@@ -90,23 +96,33 @@ def check_nation(rules, nation_id):
     return errors, warnings, (len(nation["divisions"]), sum(len(l["variants"]) for l in nation["equipment"]), sum(len(l["variants"]) for l in nation["prototypes"]))
 
 
+def listing():
+    text = (ROOT / "data" / "nations.js").read_text(encoding="utf-8")
+    nations, formables = [json.loads(m) for m in re.findall(r"Archive\.set\w+\((\[.*?\])\);", text, re.S)]
+    jobs = [("nations", n["id"], n["id"]) for n in nations]
+    jobs += [("alternates", n["id"], f"{n['id']}-alt") for n in nations if n.get("alt")]
+    return jobs + [("formables", n["id"], n["id"]) for n in formables]
+
+
 def main():
     rules = Rules(unwrap(ROOT / "data" / "playset.js"))
-    listed = unwrap(ROOT / "data" / "nations.js")
+    jobs = listing()
     failures = 0
-    for nation_id in listed:
-        errors, warnings, (divisions, designs, shelved) = check_nation(rules, nation_id)
+    for folder, nation_id, key in jobs:
+        errors, warnings, (divisions, designs, shelved) = check_nation(rules, folder, nation_id, key)
         failures += len(errors)
-        print(f"{nation_id}: {divisions} divisions, {designs} designs, {shelved} prototypes, {len(errors)} errors")
+        print(f"{key}: {divisions} divisions, {designs} designs, {shelved} prototypes, {len(errors)} errors")
         for line in errors:
             print(f"  error    {line}")
         if "--game-years" in sys.argv:
             for line in warnings:
                 print(f"  game year  {line}")
-    unlisted = {p.stem for p in (ROOT / "data" / "nations").glob("*.js")} - set(listed)
-    for name in sorted(unlisted):
-        failures += 1
-        print(f"error: data/nations/{name}.js is not listed in data/nations.js")
+    listed = {(folder, nation_id) for folder, nation_id, _ in jobs}
+    for folder in ("nations", "alternates", "formables"):
+        for path in sorted((ROOT / "data" / folder).glob("*.js")):
+            if (folder, path.stem) not in listed:
+                failures += 1
+                print(f"error: data/{folder}/{path.name} is not listed in data/nations.js")
     print("All checks passed." if not failures else f"{failures} errors.")
     return 1 if failures else 0
 

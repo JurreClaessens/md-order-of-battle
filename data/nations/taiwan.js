@@ -1913,6 +1913,25 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen1"
      },
      "note": "Air Force rescue and Navy versions."
+    },
+    {
+     "name": "S-70C(M) Thunderhawk",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 1990",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "helicopter_wing_mount_1": "helicopter_heavy_atgm_gen2",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2"
+     },
+     "note": "Navy anti-submarine helicopter."
     }
    ]
   },
@@ -2166,6 +2185,22 @@ Archive.addNation({
       "special_slot_type_2": "spec_redundant_1"
      },
      "note": ""
+    },
+    {
+     "name": "E-2D Advanced Hawkeye",
+     "eras": [2030],
+     "design": "cv_medium_plane_scout_airframe_2",
+     "basis": "adapted:E-2 Hawkeye",
+     "status": "Planned",
+     "service": "Request reported, no contract",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_awacs_2",
+      "engine_type_slot": "engine_prop_double_2",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": "Would replace the older E-2K aircraft."
     }
    ]
   },
@@ -2205,6 +2240,22 @@ Archive.addNation({
       "wingform_type_slot": "wing_straight"
      },
      "note": ""
+    },
+    {
+     "name": "Albatross (Rui Yuan)",
+     "eras": [2010, 2020, 2030],
+     "design": "small_plane_suicide_airframe_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from about 2012",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "fixed_gun_slot": "spec_recon_1",
+      "engine_type_slot": "engine_prop_single_1",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight"
+     },
+     "note": "Navy reconnaissance drone."
     }
    ]
   },
@@ -2325,6 +2376,69 @@ Archive.addNation({
       "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2"
      },
      "note": ""
+    },
+    {
+     "name": "Light frigate (air defence version)",
+     "eras": [2030],
+     "design": "frigate_hull_4",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "First ship launched 2025, delivery planned 2026 to 2027",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_4",
+      "front_1_custom_slot": "module_torpedoes_4",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_battery_slot": "module_76mm_gun_3",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_32",
+      "fixed_ship_auxillary_slot_1": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_2": "module_ram_4",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_3"
+     },
+     "note": "2,500 tonnes with 32 Sea Sword II missiles."
+    },
+    {
+     "name": "Light frigate (anti-submarine version)",
+     "eras": [2030],
+     "design": "frigate_hull_4",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Launched 2025 to 2026, delivery planned 2026 to 2027",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_asw_4",
+      "front_1_custom_slot": "module_torpedoes_4",
+      "rear_1_custom_slot": "module_light_helipad_2",
+      "fixed_ship_battery_slot": "module_76mm_gun_3",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_16",
+      "fixed_ship_auxillary_slot_1": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_2": "module_ram_4",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_3"
+     },
+     "note": "2,500 tonnes with towed sonar and torpedoes."
+    },
+    {
+     "name": "Next-generation frigate (6,000 tonnes)",
+     "eras": [2030],
+     "design": "frigate_hull_5",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Design work until 2028",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_5",
+      "front_1_custom_slot": "module_torpedoes_4",
+      "rear_1_custom_slot": "module_light_helipad_2",
+      "fixed_ship_battery_slot": "module_127mm_guns_3",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_32",
+      "fixed_ship_auxillary_slot_1": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_2": "module_ram_4",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_3"
+     },
+     "note": "Area air defence ship to replace the Kee Lung and Cheng Kung classes."
     }
    ]
   },
@@ -2900,6 +3014,37 @@ Archive.addNation({
       "wingform_type_slot": "sc_cm_af_super"
      },
      "note": "Long-range missile that Taiwan rarely discusses."
+    },
+    {
+     "name": "Hsiung Sheng",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "In production from about 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_cluster",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_tercom",
+      "wingform_type_slot": "sc_cm_af_std"
+     },
+     "note": "Longer-range Hsiung Feng IIE, up to about 1,200 km."
+    },
+    {
+     "name": "Barracuda-500",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_5",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Local production agreed September 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_ins",
+      "wingform_type_slot": "sc_cm_af_compact",
+      "special_slot_type_2": "sc_mis_sp_cheap"
+     },
+     "note": "Low-cost Anduril missile built with NCSIST."
     }
    ]
   },
@@ -2992,6 +3137,28 @@ Archive.addNation({
      "note": ""
     }
    ]
+  },
+  {
+   "id": "missiles-hm",
+   "name": "Hypersonic missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Ching Tien",
+     "eras": [2030],
+     "design": "sc_hypersonic_missile_frame_4",
+     "basis": "built",
+     "status": "Planned",
+     "service": "In development, reported range about 2,000 km",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_hm_wh_kinetic",
+      "engine_type_slot": "sc_hm_pr_scram",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_hm_af_thermal"
+     },
+     "note": "Fast land-attack cruise missile that follows the Yun Feng."
+    }
+   ]
   }
  ],
  "prototypes": [
@@ -3041,6 +3208,49 @@ Archive.addNation({
       "ammunition_load_slot": "anti_armor_main_ammo_2"
      },
      "note": "Proposal to keep the M60A3 in front-line use."
+    },
+    {
+     "name": "CM-31",
+     "eras": [2000],
+     "design": "medium_tank_amphibious_chassis_2",
+     "basis": "adapted:M1126 Stryker Combat Vehicle",
+     "status": "Prototype",
+     "service": "Shown 2002",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "tank_aux_engine_2",
+      "special_type_slot_4": "tank_battlestation_3"
+     },
+     "note": "Six-wheel carrier that led to the CM-32."
+    },
+    {
+     "name": "M109A6 Paladin",
+     "eras": [2020],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "adapted:M109A6 Paladin",
+     "status": "Cancelled",
+     "service": "Approved August 2021, delayed and replaced 2022 to 2024",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "cluster_ammo_1",
+      "special_type_slot_2": "laser_guided_ammo_1",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "artillery_medium_ammo_2"
+     },
+     "note": "Dropped after a production delay. Taiwan now gets the M109A7."
     }
    ]
   },
@@ -3081,6 +3291,127 @@ Archive.addNation({
       "special_slot_type_1": "spec_countermeasures_1"
      },
      "note": "Planned next-generation Taiwanese fighter."
+    },
+    {
+     "name": "M-346 (T-100)",
+     "eras": [2010],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:Yak-130",
+     "status": "Lost contest",
+     "service": "Agreement 2014, dropped 2017",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_1"
+     },
+     "note": "Italian trainer passed over for the home-built T-5."
+    },
+    {
+     "name": "T-50A Golden Eagle",
+     "eras": [2010],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:F-16A Blk 20",
+     "status": "Lost contest",
+     "service": "Studied, dropped 2017",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_1",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_1"
+     },
+     "note": "Korean-American trainer passed over for the home-built T-5."
+    },
+    {
+     "name": "AH-1Z Viper (Taiwan)",
+     "eras": [2010],
+     "design": "heavy_tank_chassis_2",
+     "basis": "adapted:AH-1W SuperCobra",
+     "status": "Lost contest",
+     "service": "Lost 2007 to 2008",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_layout",
+      "nose_gun_type_slot": "helicopter_medium_nose_gun_gen2",
+      "armor_type_slot": "helicopter_armor_gen2",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Lost the attack helicopter contest to the AH-64E."
+    },
+    {
+     "name": "UH-1Y Venom (Taiwan)",
+     "eras": [2010],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "adapted:UH-1Y Venom",
+     "status": "Lost contest",
+     "service": "Lost 2007 to 2008",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_light_machinegun",
+      "helicopter_body_mount_2": "defensive_light_machinegun",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Lost the utility helicopter contest to the UH-60M."
+    },
+    {
+     "name": "MH-60R Seahawk",
+     "eras": [2020],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "adapted:MH-60R Seahawk",
+     "status": "Cancelled",
+     "service": "Request cancelled May 2022",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "helicopter_wing_mount_1": "helicopter_heavy_atgm_gen3",
+      "helicopter_wing_mount_2": "helicopter_atgm_gen3",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Dropped because of the price."
+    }
+   ]
+  },
+  {
+   "id": "proto-sea",
+   "name": "Warships",
+   "class": "Cancelled or prototype",
+   "variants": [
+    {
+     "name": "Ulsan class",
+     "eras": [2000],
+     "design": "frigate_hull_2",
+     "basis": "built",
+     "status": "Lost contest",
+     "service": "Chosen first in 1989, then dropped",
+     "modules": {
+      "front_1_custom_slot": "module_torpedoes_1",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_1": "module_chain_gun",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1"
+     },
+     "note": "Korean frigate passed over for the French La Fayette, built as the Kang Ding class."
     }
    ]
   }

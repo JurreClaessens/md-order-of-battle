@@ -215,4 +215,9 @@ Object.assign(Silhouette, {
     [/Silent Hawk/, heli(transport(15, { detail: [[[2.6, -2.75], [3.4, -3.2], [8.0, -3.2], [9.2, -2.7]], fin(14.2, -4.0, -2.0, 0.9)], tail: [["fan", 15.0, -3.9, 1.0]], wheels: [] }))],
     [/Hawk|S-70|T-70|Yanshuf|Z-20/, heli(transport(15, { detail: [[[2.8, -2.75], [3.4, -3.15], [7.8, -3.15], [9.0, -2.7]], fin(14.2, -4.0, -2.0, 0.9)] }))],
   ]);
+
+  Silhouette.spare(/^heavy_tank|helicopter/, (v) => {
+    const armed = Object.values(v.modules || {}).some((id) => /^(light_)?gunship_layout/.test(id));
+    return heli(armed ? { ...attack, detail: [[[3.6, -2.85], [4.0, -3.2], [6.4, -3.2], [7.2, -2.5]], fin(12.6, -3.4, -1.8, 0.8)] } : transport(15, { detail: [[[2.8, -2.75], [3.4, -3.15], [7.8, -3.15], [9.0, -2.7]], fin(14.2, -4.0, -2.0, 0.9)] }));
+  });
 })();

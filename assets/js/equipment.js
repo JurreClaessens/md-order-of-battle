@@ -131,6 +131,22 @@ const Equipment = {
     return `<details class="mt-5"><summary class="cursor-pointer text-sm text-line">Game IDs</summary><dl class="mt-2 grid gap-x-6 gap-y-1 text-xs sm:grid-cols-2">${rows.map(([label, id]) => `<div class="min-w-0"><dt class="inline text-dust">${e(label)}</dt> <dd class="inline"><code class="break-all">${e(id)}</code></dd></div>`).join("")}</dl></details>`;
   },
 
+  picture(variant) {
+    const e = Archive.escape;
+    const photo = Archive.photo(variant.name);
+    if (!photo) {
+      return `<figure class="mt-4"><div class="blueprint h-40 p-4 sm:h-52">${Silhouette.draw(variant)}</div><figcaption class="mt-1 text-xs text-dust">${App.nation.fiction ? "Drawing. This design is fictional." : Archive.photos.files.length ? "Drawing. No free photo found." : "Drawing."}</figcaption></figure>`;
+    }
+    const licence = photo.terms ? `<a href="${e(photo.terms)}" rel="license noopener" target="_blank" class="text-line underline">${e(photo.licence)}</a>` : e(photo.licence);
+    return `<figure class="mt-4"><img src="assets/photos/${e(photo.file)}" alt="${e(photo.shows || variant.name)}" decoding="async" class="max-h-96 w-full bg-well object-contain">
+<figcaption class="mt-1 text-xs leading-relaxed text-dust">${photo.shows ? `<b class="font-semibold text-paper">${e(photo.shows)}</b> ` : ""}Photo by ${e(photo.author)}, <a href="${e(photo.page)}" rel="noopener" target="_blank" class="text-line underline">source</a>, ${licence}. Resized.</figcaption></figure>`;
+  },
+
+  thumb(variant) {
+    const photo = Archive.photo(variant.name);
+    return photo ? `<img src="assets/photos/${Archive.escape(photo.file)}" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover">` : Silhouette.draw(variant);
+  },
+
   sheet(entries, entry, id) {
     const e = Archive.escape;
     const { line, variant } = entry;
@@ -142,7 +158,7 @@ const Equipment = {
 <p class="text-sm text-dust">${e(this.type(line, variant))}. ${e(variant.service)}.</p>
 <p class="mt-3">${Object.keys(variant.modules).length ? "Start from" : "Produce"}: <b class="font-semibold text-brass">${e(Archive.hull(variant.design).name)}</b></p>
 ${variant.note ? `<p class="mt-2 max-w-prose leading-relaxed">${e(variant.note)}</p>` : ""}
-<div class="mt-4 h-36 bg-well p-3 sm:h-44">${Silhouette.draw(variant)}</div>
+${this.picture(variant)}
 ${Object.keys(variant.modules).length ? this.loadout(variant) : ""}
 <h4 class="mb-2 mt-6 font-sign text-lg text-line">What you should see</h4>
 <dl class="grid grid-cols-[repeat(auto-fill,minmax(8.25rem,1fr))] gap-x-4 gap-y-3">${Design.sheet(variant).map(([label, value]) => `<div class="border-t border-seam pt-1"><dt class="text-xs text-dust">${label}</dt><dd class="font-sign text-xl leading-tight">${value}</dd></div>`).join("")}</dl>
@@ -170,7 +186,7 @@ ${this.ids(variant)}
     const groups = this.groups(entries);
     const list = groups.map(([line, items]) => `<li><h4 class="sticky top-0 z-[1] bg-hull px-3 py-1.5 font-sign text-base text-dust">${e(line.name)}</h4><ul>${items.map((item) => {
       const active = item === current;
-      return `<li><a href="${App.link({ design: item.slug })}" data-pick ${active ? 'aria-current="true"' : ""} class="flex min-h-12 items-center gap-3 border-l-4 px-3 py-1.5 ${active ? "border-brass bg-plate" : "border-transparent hover:bg-deck"}"><span class="h-7 w-14 shrink-0">${Silhouette.draw(item.variant)}</span><span class="min-w-0 flex-1"><span class="block text-sm leading-snug">${e(item.variant.name)}</span><span class="block text-xs leading-snug text-dust">${e(this.type(line, item.variant))}</span></span>${marks[prefix + item.slug] ? '<span class="text-xs text-support">Done</span>' : ""}</a></li>`;
+      return `<li><a href="${App.link({ design: item.slug })}" data-pick ${active ? 'aria-current="true"' : ""} class="flex min-h-12 items-center gap-3 border-l-4 px-3 py-1.5 ${active ? "border-brass bg-plate" : "border-transparent hover:bg-deck"}"><span class="h-10 w-16 shrink-0">${this.thumb(item.variant)}</span><span class="min-w-0 flex-1"><span class="block text-sm leading-snug">${e(item.variant.name)}</span><span class="block text-xs leading-snug text-dust">${e(this.type(line, item.variant))}</span></span>${marks[prefix + item.slug] ? '<span class="text-xs text-support">Done</span>' : ""}</a></li>`;
     }).join("")}</ul></li>`).join("");
     const options = groups.map(([line, items]) => `<optgroup label="${e(line.name)}">${items.map((item) => `<option value="${item.slug}" ${item === current ? "selected" : ""}>${e(item.variant.name)}${marks[prefix + item.slug] ? " (done)" : ""}</option>`).join("")}</optgroup>`).join("");
     return `<div class="min-w-0"><label class="lg:hidden"><span class="mb-1 block text-sm text-dust">Design</span><select data-choose class="mb-4 min-h-11 w-full border border-seam bg-deck px-3">${options}</select></label>
@@ -191,7 +207,7 @@ ${this.ids(variant)}
     if (!entries.length) return '<p class="text-dust">Nothing recorded for this year. Pick another year above.</p>';
     const current = this.choose(entries, App.state.design);
     const shown = entries.filter((entry) => entry.domain === current.domain);
-    const prefix = `${App.state.nation}/${App.state.view}/`;
+    const prefix = `${App.nation.id}/${App.state.view}/`;
     return `${this.tabs(entries, current)}<div class="mb-8 grid items-start gap-x-6 lg:grid-cols-[17rem_minmax(0,1fr)]">${this.picker(shown, current, prefix)}${this.sheet(shown, current, prefix + current.slug)}</div>`;
   },
 
@@ -202,6 +218,7 @@ ${this.ids(variant)}
 
 const Prototypes = {
   render(nation, eras) {
+    if (nation.fiction) return '<p class="text-dust">Everything in this timeline is under Equipment.</p>';
     if (!nation.prototypes?.length) return '<p class="text-dust">No cancelled or prototype designs recorded for this nation.</p>';
     return `<p class="mb-5 max-w-prose text-sm leading-relaxed">These never entered normal service with this nation. They are here for players who want to put them into production. Each sits in the years when that was a realistic choice. The expected stats leave out national bonuses, upgrades and doctrine.</p>${Equipment.list(nation.prototypes, eras)}`;
   },

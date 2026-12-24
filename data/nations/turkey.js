@@ -1868,6 +1868,31 @@ Archive.addNation({
       "ammunition_load_slot": "anti_armor_main_ammo_4"
      },
      "note": "South Korean powerpack and Akkor active protection. A Turkish powerpack follows with the T2."
+    },
+    {
+     "name": "Altay T2",
+     "eras": [2030],
+     "design": "medium_tank_chassis_3",
+     "basis": "adapted:Altay T1",
+     "status": "Planned",
+     "service": "Planned after 85 T1 tanks",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_4",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen6",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "hardkill_system_gen1",
+      "special_type_slot_2": "crows_mg",
+      "special_type_slot_3": "tank_drones",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_5": "wet_ammo_storage",
+      "special_type_slot_6": "reactive_armor_gen4",
+      "ammunition_load_slot": "anti_armor_main_ammo_4"
+     },
+     "note": "Altay with the Turkish BATU engine and better protection."
     }
    ]
   },
@@ -2046,6 +2071,29 @@ Archive.addNation({
       "ammunition_load_slot": "machine_gun_ammo_1"
      },
      "note": "Marine assault vehicle."
+    },
+    {
+     "name": "Pars Alpha 8x8",
+     "eras": [2030],
+     "design": "medium_tank_amphibious_chassis_2",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Shown 2023",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_4",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_mine_protection",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_5": "afv_troop_capacity"
+     },
+     "note": "FNSS eight-wheel vehicle offered for the new wheeled programme."
     }
    ]
   },
@@ -2393,6 +2441,26 @@ Archive.addNation({
       "ammunition_load_slot": "spaa_long_range_missiles_3"
      },
      "note": ""
+    },
+    {
+     "name": "GÜRZ",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Shown 2024",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_4": "spaa_radar_gen3",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_4"
+     },
+     "note": "Wheeled 35 mm gun with two kinds of missiles."
     }
    ]
   },
@@ -2598,6 +2666,44 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen1"
      },
      "note": "Used by the Gendarmerie."
+    },
+    {
+     "name": "S-70B-28 Seahawk",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 2002",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "helicopter_wing_mount_1": "helicopter_heavy_atgm_gen2",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2"
+     },
+     "note": "Navy anti-submarine helicopter."
+    },
+    {
+     "name": "T625 Gökbey",
+     "eras": [2030],
+     "design": "heavy_tank_amphibious_chassis_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "First delivery 2024",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen4",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_4",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_minigun",
+      "helicopter_body_mount_2": "defensive_minigun",
+      "defence_type_slot_2": "em_lock_detection_system_gen3"
+     },
+     "note": "Home-built light transport helicopter."
     }
    ]
   },
@@ -2784,6 +2890,26 @@ Archive.addNation({
       "special_slot_type_2": "spec_tgp_2"
      },
      "note": "Forty new aircraft are planned. Deliveries are not expected before 2027."
+    },
+    {
+     "name": "TAI Hürkuş-C / Hürkuş II",
+     "eras": [2020, 2030],
+     "design": "small_plane_cas_airframe_2",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Armed version tested from 2017",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_2",
+      "sc_cockpit_slot": "sc_cockpit_tandem"
+     },
+     "note": "Turboprop trainer and light attack aircraft."
     }
    ]
   },
@@ -2980,6 +3106,63 @@ Archive.addNation({
       "special_slot_type_2": "spec_recon_1"
      },
      "note": "Jet-powered combat drone."
+    },
+    {
+     "name": "TAI Anka-3",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_3",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "80 ordered November 2026, first delivery by end 2027",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_3",
+      "fixed_gun_slot": "spec_recon_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_ag_cas_hardpoint_3",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_flyingwing",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_2",
+      "special_slot_type_3": "spec_stealthmats_2"
+     },
+     "note": "Stealth flying-wing combat drone."
+    },
+    {
+     "name": "Bayraktar TB3",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Ship landings from November 2024",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": "Folding-wing TB2 follow-on for the TCG Anadolu."
+    },
+    {
+     "name": "TAI Aksungur",
+     "eras": [2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from October 2021",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_2",
+      "engine_type_slot": "engine_prop_double_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": "Twin-engine long-endurance drone."
     }
    ]
   },
@@ -3048,6 +3231,32 @@ Archive.addNation({
       "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_1"
      },
      "note": ""
+    },
+    {
+     "name": "MUGEM class",
+     "eras": [2030],
+     "design": "carrier_hull_4",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Work began January 2025",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_4",
+      "front_1_custom_slot": "module_ram_4",
+      "front_2_custom_slot": "module_naval_vls_cells_16",
+      "mid_1_custom_slot": "module_helipads_3",
+      "mid_2_custom_slot": "module_helipads_3",
+      "mid_3_custom_slot": "module_ciws_4",
+      "rear_1_custom_slot": "module_ram_4",
+      "rear_2_custom_slot": "module_ciws_4",
+      "fixed_ship_flight_deck": "module_flight_deck_4",
+      "fixed_ship_auxillary_slot": "module_esm_2",
+      "fixed_ship_auxillary_slot_1": "module_ciws_4",
+      "fixed_ship_auxillary_slot_2": "module_naval_radar_jammer_3",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_surface_jet_turbine_power3"
+     },
+     "note": "Home-built 60,000-tonne carrier with a ski jump for fighters and drones."
     }
    ]
   },
@@ -3362,6 +3571,25 @@ Archive.addNation({
       "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_anti_ship_3"
      },
      "note": ""
+    },
+    {
+     "name": "MILDEN class (Atılay)",
+     "eras": [2030],
+     "design": "attack_submarine_hull_5",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Work began January 2025, service planned for about 2032",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_anti_ship_4",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_4",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_4",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_4",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power4"
+     },
+     "note": "First home-designed submarine, about 2,700 tonnes."
     }
    ]
   },
@@ -3685,6 +3913,21 @@ Archive.addNation({
       "wingform_type_slot": "sc_sam_af_tvc"
      },
      "note": ""
+    },
+    {
+     "name": "SİPER Block 2",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_5",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Tested from 2023",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_arh",
+      "wingform_type_slot": "sc_sam_af_tvc"
+     },
+     "note": "Longer range of about 150 km."
     }
    ]
   },
@@ -3864,6 +4107,21 @@ Archive.addNation({
       "wingform_type_slot": "sc_bm_re_quasi"
      },
      "note": ""
+    },
+    {
+     "name": "Tayfun Block 4",
+     "eras": [2030],
+     "design": "sc_ballistic_missile_frame_5",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Shown July 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_two",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_marv"
+     },
+     "note": "Heavier long-range Tayfun."
     }
    ]
   },
@@ -4010,6 +4268,160 @@ Archive.addNation({
       "ammunition_load_slot": "mixed_autocannon_ammo_1"
      },
      "note": "Stretched ACV with more room and armour."
+    },
+    {
+     "name": "M1A2 Abrams (Turkey)",
+     "eras": [2000],
+     "design": "medium_tank_chassis_2",
+     "basis": "adapted:M1A2 Abrams",
+     "status": "Lost contest",
+     "service": "Tested 2000, contest cancelled 2004",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen2",
+      "engine_type_slot": "tank_gas_turbine_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "crows_mg",
+      "special_type_slot_3": "wet_ammo_storage",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "anti_armor_main_ammo_2"
+     },
+     "note": "Offered for 1,000 tanks. Turkey bought used Leopard 2A4s and started the Altay."
+    },
+    {
+     "name": "Leclerc (Turkey)",
+     "eras": [2000],
+     "design": "medium_tank_chassis_2",
+     "basis": "adapted:Leclerc Series 2",
+     "status": "Lost contest",
+     "service": "Tested 2000, contest cancelled 2004",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "nera_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "revolver_magazine",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "wet_ammo_storage",
+      "special_type_slot_3": "spaced_armor_gen2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_5": "tank_aux_engine_2",
+      "ammunition_load_slot": "anti_armor_main_ammo_2"
+     },
+     "note": "Offered for 1,000 tanks."
+    },
+    {
+     "name": "T-84-120 Yatagan (Turkey)",
+     "eras": [2000],
+     "design": "medium_tank_chassis_2",
+     "basis": "adapted:T-84-120 Yatahan",
+     "status": "Lost contest",
+     "service": "Tested 2000, contest cancelled 2004",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "revolver_magazine",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "reactive_armor_gen3"
+     },
+     "note": "Ukrainian tank with a 120 mm gun made for this contest."
+    },
+    {
+     "name": "FD-2000 (HQ-9)",
+     "eras": [2010],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:S-300V",
+     "status": "Cancelled",
+     "service": "Chosen September 2013, cancelled November 2015",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_long_range_missiles_2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen2"
+     },
+     "note": "Chinese system that beat the Patriot, SAMP/T and Antey-2500 before the deal fell through."
+    },
+    {
+     "name": "SAMP/T (Turkey)",
+     "eras": [2010],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:MIM-104 Patriot PAC-3",
+     "status": "Lost contest",
+     "service": "Lost September 2013",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_2": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": "Offered by Eurosam in the T-LORAMIDS contest."
+    },
+    {
+     "name": "Otokar Arma 8x8",
+     "eras": [2010, 2020],
+     "design": "medium_tank_amphibious_chassis_2",
+     "basis": "built",
+     "status": "Export only",
+     "service": "Shown 2010",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_3",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_mine_protection",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "afv_troop_capacity"
+     },
+     "note": "Wheeled carrier sold abroad."
+    },
+    {
+     "name": "Otokar Akrep II",
+     "eras": [2020, 2030],
+     "design": "medium_tank_destroyer_chassis_2",
+     "basis": "adapted:B1 Centauro",
+     "status": "Prototype",
+     "service": "Shown May 2019",
+     "modules": {
+      "main_armament_slot": "big_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_electric_engine_gen1",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "mixed_autocannon_ammo_3"
+     },
+     "note": "Low armoured scout with an electric or diesel drive."
     }
    ]
   },
@@ -4037,6 +4449,128 @@ Archive.addNation({
       "fixed_auxiliary_weapon_slot_1": "weap_int_a2a_hardpoint_1"
      },
      "note": "About 100 were planned. Turkey was removed after buying the S-400."
+    },
+    {
+     "name": "KAAN (carrier version)",
+     "eras": [2030],
+     "design": "cv_medium_plane_airframe_3",
+     "basis": "adapted:F-22A Raptor",
+     "status": "Concept",
+     "service": "Considered for the MUGEM carrier",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_a2a_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_a2a_hardpoint_1",
+      "fixed_auxiliary_weapon_slot_2": "weap_int_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_diamond",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_stealthmats_1",
+      "special_slot_type_3": "spec_stealthshape_1"
+     },
+     "note": "Navy version of the KAAN."
+    },
+    {
+     "name": "Hürjet (carrier version)",
+     "eras": [2030],
+     "design": "cv_small_plane_strike_airframe_2",
+     "basis": "adapted:F-16A Blk 20",
+     "status": "Concept",
+     "service": "Planned for the TCG Anadolu and MUGEM",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_1",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_1"
+     },
+     "note": "Navy version of the Hürjet."
+    },
+    {
+     "name": "AH-1Z King Cobra",
+     "eras": [2000],
+     "design": "heavy_tank_chassis_2",
+     "basis": "adapted:AH-1W SuperCobra",
+     "status": "Cancelled",
+     "service": "Chosen July 2000, dropped 2004",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_layout",
+      "nose_gun_type_slot": "helicopter_medium_nose_gun_gen2",
+      "armor_type_slot": "helicopter_armor_gen2",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Won the attack helicopter contest, but talks over technology failed."
+    },
+    {
+     "name": "Ka-50-2 Erdoğan",
+     "eras": [2000, 2010],
+     "design": "heavy_tank_chassis_1",
+     "basis": "adapted:Ka-50",
+     "status": "Lost contest",
+     "service": "Offered from 1997, lost 2000",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_layout",
+      "nose_gun_type_slot": "helicopter_medium_nose_gun_gen2",
+      "armor_type_slot": "helicopter_armor_gen2",
+      "engine_type_slot": "helicopter_coaxial_engine_gen2",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "helicopter_body_mount_1": "helicopter_rocket_pod_gen2",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen2",
+      "helicopter_wing_mount_1": "helicopter_multiple_atgm_gen2",
+      "helicopter_wing_mount_2": "helicopter_multiple_atgm_gen2",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Two-seat Ka-50 with Israeli electronics."
+    },
+    {
+     "name": "Rooivalk (Denel)",
+     "eras": [2010],
+     "design": "heavy_tank_chassis_1",
+     "basis": "adapted:A-129 Mangusta",
+     "status": "Lost contest",
+     "service": "Lost March 2007",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_layout",
+      "helicopter_body_mount_1": "helicopter_multiple_atgm_gen2",
+      "nose_gun_type_slot": "helicopter_medium_nose_gun_gen1",
+      "armor_type_slot": "helicopter_armor_gen1",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen2",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "South African helicopter that lost to the design that became the T129."
+    },
+    {
+     "name": "AW149 (Turkey)",
+     "eras": [2010],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "adapted:AW149",
+     "status": "Lost contest",
+     "service": "Lost April 2011",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_light_machinegun",
+      "helicopter_body_mount_2": "defensive_light_machinegun",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Lost the utility helicopter contest to the S-70i, built as the T-70."
     }
    ]
   },
@@ -4065,6 +4599,24 @@ Archive.addNation({
       "fixed_ship_engine_slot": "module_surface_jet_turbine_power"
      },
      "note": "Planned air-defence destroyer."
+    },
+    {
+     "name": "Scorpène (Turkey)",
+     "eras": [2010],
+     "design": "attack_submarine_hull_3",
+     "basis": "adapted:Type 212 Class",
+     "status": "Lost contest",
+     "service": "Lost July 2008",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power2",
+      "fixed_ship_radar_slot": "module_sonar_4",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_1",
+      "fixed_ship_auxillary_slot_1": "module_minelaying",
+      "fixed_ship_auxillary_slot": "module_torpedoes_2",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_2"
+     },
+     "note": "Lost the submarine contest to the Type 214."
     }
    ]
   },

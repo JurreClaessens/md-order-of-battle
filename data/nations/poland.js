@@ -2450,6 +2450,53 @@ Archive.addNation({
       "ammunition_load_slot": "mixed_autocannon_ammo_4"
      },
      "note": "Amphibious tracked vehicle with the ZSSW-30 remote turret and Spike missiles."
+    },
+    {
+     "name": "KTO Rosomak with ZSSW-30",
+     "eras": [2030],
+     "design": "medium_tank_flame_chassis_3",
+     "basis": "adapted:KTO Rosomak",
+     "status": "Contracted",
+     "service": "Delivered from 2025",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_atgm_gen3",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "mixed_autocannon_ammo_4"
+     },
+     "note": "Rosomak with an uncrewed 30 mm turret and Spike missiles."
+    },
+    {
+     "name": "CBWP Ratel",
+     "eras": [2030],
+     "design": "medium_tank_flame_chassis_3",
+     "basis": "adapted:Borsuk",
+     "status": "Planned",
+     "service": "Shown September 2026, production from about 2029",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen6",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "hardkill_system_gen1",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_atgm_gen3",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "mixed_autocannon_ammo_4",
+      "special_type_slot_6": "spaced_armor_gen3"
+     },
+     "note": "40-tonne tracked vehicle with the ZSSW-30 turret."
     }
    ]
   },
@@ -2580,6 +2627,26 @@ Archive.addNation({
       "special_type_slot_5": "multiple_rounds_medium_gen1"
      },
      "note": ""
+    },
+    {
+     "name": "M120 Rak",
+     "eras": [2020, 2030],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "adapted:GTK Boxer",
+     "status": "In service",
+     "service": "Delivered from June 2017",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_1": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_3"
+     },
+     "note": "Automatic 120 mm mortar on the Rosomak."
     }
    ]
   },
@@ -2803,6 +2870,25 @@ Archive.addNation({
       "ammunition_load_slot": "spaa_long_range_missiles_3"
      },
      "note": ""
+    },
+    {
+     "name": "SAN",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Ordered January 2026",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_4",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_4": "spaa_radar_gen3",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_4"
+     },
+     "note": "Anti-drone batteries with guns, rockets and interceptor drones."
     }
    ]
   },
@@ -2978,6 +3064,63 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen2"
      },
      "note": ""
+    },
+    {
+     "name": "Mi-14PŁ",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "built",
+     "status": "Retired",
+     "service": "In service from 1981, retired by 2023",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "helicopter_wing_mount_1": "helicopter_heavy_atgm_gen2",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2"
+     },
+     "note": "Navy anti-submarine helicopter."
+    },
+    {
+     "name": "SH-2G Seasprite",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_tank_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from 2002",
+     "modules": {
+      "chassis_type_slot": "helicopter_light_chassis",
+      "helicopter_body_layout": "light_gunship_layout",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "helicopter_atgm_gen2"
+     },
+     "note": "Ship-based anti-submarine helicopter."
+    },
+    {
+     "name": "AW101",
+     "eras": [2030],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from 2023",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "helicopter_wing_mount_1": "helicopter_heavy_atgm_gen3",
+      "helicopter_wing_mount_2": "helicopter_atgm_gen3",
+      "engine_type_slot": "helicopter_twin_engine_gen4",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Four for the navy, for submarine hunting and rescue."
     }
    ]
   },
@@ -3122,6 +3265,25 @@ Archive.addNation({
       "special_slot_type_2": "spec_tgp_2"
      },
      "note": "Upgrade of all 48 Polish F-16s."
+    },
+    {
+     "name": "FA-50PL",
+     "eras": [2030],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:F-16A Blk 20",
+     "status": "Contracted",
+     "service": "36 ordered September 2022, first delivery July 2027",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_3",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_1"
+     },
+     "note": "FA-50 with a phased-array radar and AMRAAM."
     }
    ]
   },
@@ -4054,6 +4216,121 @@ Archive.addNation({
       "ammunition_load_slot": "proximity_fuze_autocannon_ammo_1"
      },
      "note": "Twin 35 mm anti-aircraft tank on a PT-91 chassis."
+    },
+    {
+     "name": "Ottokar-Brzoza",
+     "eras": [2030],
+     "design": "Heavy_Anti_tank_3",
+     "basis": "adapted:9P157-2 Khrizantema-S",
+     "status": "Planned",
+     "service": "Launcher work ordered 2022",
+     "modules": {},
+     "note": "Tank destroyer with Brimstone missiles."
+    },
+    {
+     "name": "Kryl",
+     "eras": [2010, 2020],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "adapted:M109A6 Paladin",
+     "status": "Cancelled",
+     "service": "Shown 2014",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "cluster_ammo_1",
+      "special_type_slot_2": "laser_guided_ammo_1",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "artillery_medium_ammo_2"
+     },
+     "note": "155 mm gun on a Jelcz truck. The army did not order it."
+    },
+    {
+     "name": "Piranha IIIC (Poland)",
+     "eras": [2000],
+     "design": "medium_tank_amphibious_chassis_2",
+     "basis": "built",
+     "status": "Lost contest",
+     "service": "Lost December 2002",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_3",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_mine_protection",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_5": "afv_troop_capacity"
+     },
+     "note": "Lost the wheeled carrier contest to the Patria AMV, built as the Rosomak."
+    },
+    {
+     "name": "Pandur II (Poland)",
+     "eras": [2000],
+     "design": "medium_tank_amphibious_chassis_2",
+     "basis": "built",
+     "status": "Lost contest",
+     "service": "Lost December 2002",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_3",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_mine_protection",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_5": "afv_troop_capacity"
+     },
+     "note": "Lost the wheeled carrier contest to the Patria AMV, built as the Rosomak."
+    },
+    {
+     "name": "SAMP/T (Poland)",
+     "eras": [2010],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:MIM-104 Patriot PAC-3",
+     "status": "Lost contest",
+     "service": "Lost April 2015",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_2": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": "Lost the Wisła contest to the Patriot."
+    },
+    {
+     "name": "MEADS (Poland)",
+     "eras": [2010],
+     "design": "medium_tank_aa_chassis_2",
+     "basis": "adapted:MEADS / TLVS",
+     "status": "Lost contest",
+     "service": "Dropped June 2014",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": "Dropped from the Wisła contest that the Patriot won."
     }
    ]
   },
@@ -4098,6 +4375,128 @@ Archive.addNation({
       "special_slot_type_1": "spec_countermeasures_2"
      },
      "note": "Jet trainer and light attack aircraft built in small numbers."
+    },
+    {
+     "name": "JAS 39 Gripen (Poland)",
+     "eras": [2000],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:JAS 39E Gripen",
+     "status": "Lost contest",
+     "service": "Lost December 2002",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_1",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Lost the fighter contest to the F-16C Block 52+."
+    },
+    {
+     "name": "Mirage 2000-5 Mk 2 (Poland)",
+     "eras": [2000],
+     "design": "small_plane_airframe_2",
+     "basis": "adapted:Mirage 2000-5F",
+     "status": "Lost contest",
+     "service": "Lost December 2002",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_1",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Lost the fighter contest to the F-16C Block 52+."
+    },
+    {
+     "name": "H225M Caracal",
+     "eras": [2010, 2020],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "adapted:EC725 Caracal",
+     "status": "Cancelled",
+     "service": "Chosen April 2015, talks ended October 2016",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_light_machinegun",
+      "helicopter_body_mount_2": "defensive_light_machinegun",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Beat the S-70i and AW149, which Poland bought later."
+    },
+    {
+     "name": "AH-1Z Viper (Poland)",
+     "eras": [2020],
+     "design": "heavy_tank_chassis_3",
+     "basis": "adapted:AH-1W SuperCobra",
+     "status": "Lost contest",
+     "service": "Lost September 2022",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_layout",
+      "helicopter_wing_mount_1": "helicopter_rocket_pod_gen1",
+      "nose_gun_type_slot": "helicopter_medium_nose_gun_gen2",
+      "armor_type_slot": "helicopter_armor_gen2",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "helicopter_wing_mount_2": "helicopter_multiple_atgm_gen2",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Lost the Kruk contest to the AH-64E."
+    },
+    {
+     "name": "Tiger HAD (Poland)",
+     "eras": [2010, 2020],
+     "design": "heavy_tank_chassis_2",
+     "basis": "adapted:Eurocopter Tiger",
+     "status": "Lost contest",
+     "service": "Offered from 2014, lost September 2022",
+     "modules": {
+      "nose_gun_type_slot": "helicopter_heavy_nose_gun_gen2",
+      "helicopter_body_layout": "gunship_layout",
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "armor_type_slot": "helicopter_armor_gen3",
+      "helicopter_body_mount_1": "helicopter_rocket_pod_gen2",
+      "helicopter_body_mount_2": "helicopter_multiple_atgm_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": "Lost the Kruk contest to the AH-64E."
+    },
+    {
+     "name": "T129 ATAK (Poland)",
+     "eras": [2020],
+     "design": "heavy_tank_chassis_1",
+     "basis": "adapted:A-129 Mangusta",
+     "status": "Lost contest",
+     "service": "Offered from 2014, lost September 2022",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_layout",
+      "helicopter_body_mount_1": "helicopter_multiple_atgm_gen2",
+      "nose_gun_type_slot": "helicopter_medium_nose_gun_gen1",
+      "armor_type_slot": "helicopter_armor_gen1",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen2",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Lost the Kruk contest to the AH-64E."
     }
    ]
   },
@@ -4124,6 +4523,105 @@ Archive.addNation({
       "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_2"
      },
      "note": "Multi-role MEKO A-100 corvette. One hull became the patrol ship ORP Ślązak."
+    },
+    {
+     "name": "MEKO A300 (Miecznik)",
+     "eras": [2020],
+     "design": "frigate_hull_4",
+     "basis": "built",
+     "status": "Lost contest",
+     "service": "Lost March 2022",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_4",
+      "front_1_custom_slot": "module_torpedoes_4",
+      "rear_1_custom_slot": "module_light_helipad_2",
+      "fixed_ship_battery_slot": "module_76mm_gun_3",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_32",
+      "fixed_ship_auxillary_slot_1": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_2": "module_ram_4",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_3"
+     },
+     "note": "Lost the frigate contest to the Arrowhead 140."
+    },
+    {
+     "name": "F100 (Miecznik)",
+     "eras": [2020],
+     "design": "frigate_hull_4",
+     "basis": "adapted:F100 frigate (Bath and Navantia)",
+     "status": "Lost contest",
+     "service": "Dropped early 2022",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_4",
+      "front_1_custom_slot": "module_torpedoes_4",
+      "rear_1_custom_slot": "module_light_helipad_2",
+      "fixed_ship_battery_slot": "module_127mm_guns_2",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_32",
+      "fixed_ship_auxillary_slot_1": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_2": "module_ram_4",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_3"
+     },
+     "note": "Spanish design that lost the frigate contest to the Arrowhead 140."
+    },
+    {
+     "name": "S-80 Plus (Orka)",
+     "eras": [2030],
+     "design": "attack_submarine_hull_4",
+     "basis": "built",
+     "status": "Lost contest",
+     "service": "Lost November 2025",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_anti_ship_4",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_3",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_3",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_3",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power4"
+     },
+     "note": "Lost the submarine contest to the Swedish A26."
+    },
+    {
+     "name": "KSS-III (Orka)",
+     "eras": [2030],
+     "design": "attack_submarine_hull_5",
+     "basis": "built",
+     "status": "Lost contest",
+     "service": "Lost November 2025",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_land_attack_3",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_4",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_4",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_4",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power4"
+     },
+     "note": "South Korean submarine with ballistic missile tubes that lost to the Swedish A26."
+    },
+    {
+     "name": "Type 212CD (Orka)",
+     "eras": [2030],
+     "design": "attack_submarine_hull_4",
+     "basis": "adapted:Type 214 Class",
+     "status": "Lost contest",
+     "service": "Lost November 2025",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power3",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_2",
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_anti_ship_3"
+     },
+     "note": "Lost the submarine contest to the Swedish A26."
     }
    ]
   }

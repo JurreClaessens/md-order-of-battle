@@ -3,6 +3,7 @@
 const Divisions = {
   rows: 5,
   columns: 5,
+  imagined: '<p class="mb-6 max-w-prose text-sm leading-relaxed">Each template is a whole division or brigade. A column is one regiment or battalion, and each tile is one block of the game’s designer.</p>',
   scale: '<p class="mb-6 max-w-prose text-sm leading-relaxed">Each template is one brigade or regiment, and the note says how many copies make a full division. A column is one real battalion, or a battalion-sized regiment. Each tile in it is one real company, squadron or battery. The game calls these units battalions, but gives them only 120 to 200 men, the size of a company.</p><p class="mb-6 max-w-prose text-sm leading-relaxed">Motorized Infantry rides in trucks and unprotected utility vehicles. Heavy Motorized Infantry rides in IMVs and MRAPs, and its counter has two wheels at the bottom. Infantry in larger armoured carriers is mechanised. Some countries have ordinary trucks in the game’s IMV / MRAP line, or IMVs in the utility line, so the choice also follows each country’s research tree. Airborne and marine infantry have no heavy version.</p>',
 
   tile(id, kind) {
@@ -114,7 +115,7 @@ ${this.recipe(division)}
       const cards = (items) => items.map((d) => this.card(d)).join("");
       const jumps = Archive.jumps(`Jump to a formation, ${era}`, listed.map((d) => [d.id, `${d.type}: ${d.name}`]));
       const extra = trials.length ? `<h3 class="font-sign text-2xl text-brass">Experimental formations, ${era}</h3><p class="mb-6 mt-1 max-w-prose text-sm leading-relaxed">Real formations that armies tested or planned. They were not standard units in this year.</p>${cards(trials)}` : "";
-      return `<section><h2 class="mb-3 font-sign text-3xl text-brass">${era}</h2>${this.scale}${jumps}${cards(fielded) || '<p class="mb-8 text-dust">No division template recorded for this year.</p>'}${extra}</section>`;
+      return `<section><h2 class="mb-3 font-sign text-3xl text-brass">${era}</h2>${App.nation.fiction ? this.imagined : this.scale}${jumps}${cards(fielded) || '<p class="mb-8 text-dust">No division template recorded for this year.</p>'}${extra}</section>`;
     }).join("");
   },
 };

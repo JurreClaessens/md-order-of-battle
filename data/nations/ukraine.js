@@ -2394,6 +2394,29 @@ Archive.addNation({
       "special_type_slot_6": "spaced_armor_gen2"
      },
      "note": ""
+    },
+    {
+     "name": "KF41 Lynx",
+     "eras": [2030],
+     "design": "medium_tank_flame_chassis_3",
+     "basis": "adapted:Puma",
+     "status": "Contracted",
+     "service": "First five ordered December 2025",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "secondary_armament_slot": "afv_atgm_gen2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_mine_protection",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1"
+     },
+     "note": "Paid for by Germany, production in Ukraine is planned."
     }
    ]
   },
@@ -2972,6 +2995,16 @@ Archive.addNation({
      "service": "Delivered from April 2022",
      "modules": {},
      "note": ""
+    },
+    {
+     "name": "2P22 Bohdana-BG",
+     "eras": [2030],
+     "design": "artillery_3",
+     "basis": "adapted:M777",
+     "status": "In service",
+     "service": "Shown late 2024",
+     "modules": {},
+     "note": "Towed version of the Bohdana gun."
     }
    ]
   },
@@ -3394,6 +3427,65 @@ Archive.addNation({
       "special_type_slot_4": "spaa_optical_guidance_gen1"
      },
      "note": "Airborne vehicle with a 23 mm twin gun."
+    },
+    {
+     "name": "SAMP/T",
+     "eras": [2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:MIM-104 Patriot PAC-3",
+     "status": "In service",
+     "service": "Delivered from May 2023",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_2": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": "Franco-Italian system with Aster 30 missiles."
+    },
+    {
+     "name": "MIM-23 HAWK",
+     "eras": [2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:NASAM 1",
+     "status": "In service",
+     "service": "Delivered from December 2022",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_medium_range_missiles_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "special_type_slot_2": "tank_aux_engine",
+      "special_type_slot_3": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen2"
+     },
+     "note": "Given by Spain, Sweden and the USA."
+    },
+    {
+     "name": "Skynex",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from late 2023",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_4": "spaa_radar_gen3",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_4"
+     },
+     "note": "Rheinmetall 35 mm guns against drones and cruise missiles."
     }
    ]
   },
@@ -3487,6 +3579,44 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen1"
      },
      "note": ""
+    },
+    {
+     "name": "Mi-14",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Soviet stock",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "helicopter_wing_mount_1": "helicopter_heavy_atgm_gen2",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2"
+     },
+     "note": "Navy anti-submarine helicopter."
+    },
+    {
+     "name": "Sea King HU5 / Mk 41",
+     "eras": [2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from 2022",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "helicopter_wing_mount_1": "helicopter_heavy_atgm_gen2",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2"
+     },
+     "note": "Given by the UK and Germany."
     }
    ]
   },
@@ -3724,6 +3854,28 @@ Archive.addNation({
       "special_slot_type_2": "spec_redundant_1"
      },
      "note": "Jet trainer that can carry light weapons."
+    },
+    {
+     "name": "Rafale F4",
+     "eras": [2030],
+     "design": "medium_plane_airframe_2",
+     "basis": "adapted:Rafale F4",
+     "status": "Planned",
+     "service": "16 agreed July 2026, contract not signed",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_3",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_3",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_redundant_2",
+      "special_slot_type_3": "spec_tgp_3",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Up to 100 named in a declaration from November 2025."
     }
    ]
   },
@@ -4128,6 +4280,36 @@ Archive.addNation({
      "service": "Supplied from 2022",
      "modules": {},
      "note": "Australian protected vehicle. The closest match in the game is the “Kozak-001” in the IMV / MRAP line."
+    },
+    {
+     "name": "Bars-8",
+     "eras": [2020, 2030],
+     "design": "util_vehicle_7",
+     "basis": "adapted:Novator",
+     "status": "In service",
+     "service": "In service from 2017",
+     "modules": {},
+     "note": "Built by Bohdan Motors on a Dodge truck."
+    },
+    {
+     "name": "KrAZ Spartan",
+     "eras": [2010, 2020],
+     "design": "util_vehicle_7",
+     "basis": "adapted:Novator",
+     "status": "Limited service",
+     "service": "Small numbers from 2014",
+     "modules": {},
+     "note": "Streit armoured car on a Ford truck."
+    },
+    {
+     "name": "Dozor-B",
+     "eras": [2020, 2030],
+     "design": "util_vehicle_7",
+     "basis": "adapted:Novator",
+     "status": "Limited service",
+     "service": "Ten delivered in 2016",
+     "modules": {},
+     "note": "Armoured car from the Kharkiv Morozov design bureau."
     }
    ]
   },
@@ -4506,6 +4688,22 @@ Archive.addNation({
       "special_slot_type_2": "sc_mis_sp_fuel"
      },
      "note": "Large ground-launched missile with a claimed range of 3,000 km."
+    },
+    {
+     "name": "ERAM",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_4",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Sale approved August 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_ins",
+      "wingform_type_slot": "sc_cm_af_compact",
+      "special_slot_type_2": "sc_mis_sp_cheap"
+     },
+     "note": "Low-cost US missile with a range of up to 450 km."
     }
    ]
   },
@@ -4874,6 +5072,55 @@ Archive.addNation({
       "special_type_slot_6": "reactive_armor_gen3"
      },
      "note": "Tank support vehicle on a T-64 hull."
+    },
+    {
+     "name": "Azovets",
+     "eras": [2020],
+     "design": "medium_tank_flame_chassis_1",
+     "basis": "adapted:BMPT-64",
+     "status": "Prototype",
+     "service": "Shown 2015",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "turret_type_slot": "tank_unmanned_turret",
+      "reload_type_slot": "automatic_loading",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "special_type_slot_1": "front_mounted_engine",
+      "special_type_slot_2": "smoke_launchers_2",
+      "special_type_slot_3": "afv_atgm_gen3",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "mixed_autocannon_ammo_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "special_type_slot_5": "afv_troop_capacity",
+      "special_type_slot_6": "reactive_armor_gen4"
+     },
+     "note": "Urban combat vehicle on a T-64 hull with four 23 mm barrels."
+    },
+    {
+     "name": "Kevlar-E",
+     "eras": [2020],
+     "design": "medium_tank_flame_chassis_0",
+     "basis": "adapted:BMP-1U Shkval",
+     "status": "Prototype",
+     "service": "Shown October 2018",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "reload_type_slot": "automatic_loading",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "afv_atgm_gen2",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_3": "afv_gun_ports",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "mixed_autocannon_ammo_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "special_type_slot_5": "afv_troop_capacity"
+     },
+     "note": "Infantry fighting vehicle on a 2S1 hull."
     }
    ]
   },
@@ -4898,6 +5145,61 @@ Archive.addNation({
       "special_slot_type_1": "spec_countermeasures_1"
      },
      "note": "Propfan transport able to use short unpaved runways."
+    },
+    {
+     "name": "Sokil-300",
+     "eras": [2020],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Shown November 2020",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": "Armed drone by the Luch design bureau."
+    },
+    {
+     "name": "ACE ONE",
+     "eras": [2020],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Shown 2021",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_ag_cas_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_flyingwing",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_stealthshape_1",
+      "special_slot_type_3": "spec_stealthmats_1"
+     },
+     "note": "Stealth combat drone concept."
+    },
+    {
+     "name": "An-178",
+     "eras": [2020],
+     "design": "large_plane_air_transport_airframe_2",
+     "basis": "adapted:Airbus C-295",
+     "status": "Prototype",
+     "service": "First flight May 2015",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": "Twin-jet transport."
     }
    ]
   },
@@ -4971,6 +5273,38 @@ Archive.addNation({
       "wingform_type_slot": "sc_bm_re_quasi"
      },
      "note": "Early version of the Sapsan, slowed by lack of money."
+    },
+    {
+     "name": "FP-7",
+     "eras": [2030],
+     "design": "sc_ballistic_missile_frame_4",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "First test reported early 2026",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_single",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_std",
+      "special_slot_type_2": "sc_mis_sp_cheap"
+     },
+     "note": "Ballistic missile by Fire Point with a range of about 200 km."
+    },
+    {
+     "name": "FP-9",
+     "eras": [2030],
+     "design": "sc_ballistic_missile_frame_4",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "In development",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_two",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_std",
+      "special_slot_type_2": "sc_mis_sp_cheap"
+     },
+     "note": "Larger Fire Point ballistic missile with a planned range of about 850 km."
     }
    ]
   }

@@ -246,4 +246,36 @@
     [/VT4|G-Class|VP4|Storm|Storme/, car({ l: 4.5, h: 1.95, nose: 1.15, belt: 1.15, wheels: [0.8, 3.6], tyre: 0.42, windows: 3, slope: 0.25 })],
     [/HMMWV|Humvee|EQ2050|CSK-131|KLTV|Tigr|JLTV|Joint Light|Iveco|Typhoon-VDV|CSK-181|Novator|Akhmat|Enok|Caracal/, car({ l: 4.9, h: 1.9, nose: 1.4, belt: 1.2, wheels: [0.85, 4.0], tyre: 0.48, windows: 2, slope: 0.55 })],
   ]);
+
+  const holds = (variant, pattern) => Object.values(variant.modules || {}).some((id) => pattern.test(id));
+  const mark = (variant) => Number(/_(\d+)$/.exec(variant.design)?.[1] || 0);
+  const wheeled = (variant) => holds(variant, /wheeled/);
+
+  Silhouette.spare(/^medium_tank_chassis/, (v) => {
+    if (wheeled(v)) return eight("flat", 4.2, { h: 1.8 });
+    if (mark(v) >= 4) return tank("unmanned", 5.2, { ...west });
+    if (mark(v) >= 2) return tank("flat", 5.0, { ...west, l: 7.4, n: 6 });
+    return mark(v) ? tank("cast", 4.6, { ...west, skirt: 0, n: 6, l: 7.0 }) : tank("cast", 4.0, t55);
+  });
+  Silhouette.spare(/destroyer_chassis/, (v) => (wheeled(v) ? six("dome", 2.6) : tank("dome", 3.6, { ...soviet, l: 5.8, n: 5 })));
+  Silhouette.spare(/flame/, (v) => {
+    if (wheeled(v)) return eight("ifv", 1.9);
+    return mark(v) >= 2 ? carrier("ifvLarge", 2.4, { l: 6.7, h: 1.9, n: 6, skirt: 0.45, at: 3.5 }) : carrier("ifv", 1.7);
+  });
+  Silhouette.spare(/amphibious/, (v) => {
+    if (!wheeled(v)) return carrier("station", 0.7);
+    return mark(v) >= 2 ? eight("station", 0.7, { h: 2.2 }) : six("small", 0.6);
+  });
+  Silhouette.spare(/artillery_chassis/, (v) => (wheeled(v) ? truck([["box", 2.4, 1.0, 1.1, "c"], ["gun", 6.6, 6.8, 10, 0.26, 0.6]], { l: 9.0, wheels: [1.3, 5.8, 7.3], tyre: 0.6 }) : howitzer(mark(v) >= 2 ? "howitzer" : "howitzerRound", mark(v) >= 2 ? 6.2 : 4.4)));
+  Silhouette.spare(/rocket/, (v) => (mark(v) >= 2 ? truck([["tubes", 9.4, 4.8, 1.3, 24, 2]], long) : truck([["tubes", 7.2, 3.3, 1.0, 26, 5]], { l: 7.4, cab: "nose", cabL: 1.7, cabH: 2.6, wheels: [1.0, 4.6, 6.0], tyre: 0.55 })));
+  Silhouette.spare(/aa_chassis/, (v) => {
+    if (holds(v, /missile/)) return truck([["cans", 6.8, 0.6, 4.6, 3, 0.2]], long);
+    return wheeled(v) ? truck([["turret", "howitzerRound", 5.6, { len: 2.2, bore: 0.12, sleeve: 0, up: 22 }]], { l: 7.6, wheels: [1.2, 4.9, 6.3] }) : ["armour", { ...west, l: 6.8, n: 6, h: 1.35, turret: "howitzer", guns: [{ len: 2.6, bore: 0.13, sleeve: 0, up: 20 }] }];
+  });
+  Silhouette.spare(/^Heavy_Anti|^land_drone/, () => car({ l: 4.9, h: 1.9, nose: 1.4, belt: 1.2, wheels: [0.85, 4.0], tyre: 0.48, slope: 0.55, load: [["pod", 2.9, 0.4, 1.5, 0.3, 4]] }));
+  Silhouette.spare(/^Anti_Air/, () => ["shoulder", { tube: 1.65, d: 0.09, nose: 1 }]);
+  Silhouette.spare(/^Anti_tank/, () => ["tripod", { tube: 1.3, d: 0.17 }]);
+  Silhouette.spare(/^artillery/, () => ["howitzer", { barrel: 4.6, bore: 0.21, brake: 0.45, trail: 4.2, shield: 0.25 }]);
+  Silhouette.spare(/^heavy_util/, () => mrap());
+  Silhouette.spare(/util/, () => car());
 })();

@@ -245,4 +245,7 @@ Object.assign(Silhouette, {
     [/Type 037|Cyclone/, ship(58, { bow: 5.6, deck: 3.6 }, [["gun", 0.18, 0.7], ["blk", 0.32, 15, 4.6, 0, 0.8], ["win", 0.34, 9, 3.6, 0.7], ["mast", 0.44, 8, 4.6, 2], ["fun", 0.52, 3.4, 3, 1], ["gun", 0.82, 0.7, 1]])],
     [/./, missileBoat(58)],
   ]);
+
+  Silhouette.spare(/battleship|arsenal/, () => ship(252, { bow: 15, deck: 10, stern: 7.5, step: 0.72 }, [["vls", 0.1, 16], ["gun", 0.2, 1.6], ["blk", 0.33, 60, 10, 0, 1], ["win", 0.36, 16, 15, 1.2], ["mast", 0.42, 26, 12, 4], ["vls", 0.66, 18], ["helo", 0.86]]));
+  Silhouette.spare(/hull|ship/, () => ship(118, { bow: 9, deck: 6, stern: 5 }, [["gun", 0.14, 1], ["blk", 0.3, 34, 8, 0, 0.8], ["win", 0.32, 14, 7, 1], ["mast", 0.42, 14, 10, 3], ["fun", 0.54, 7, 7, 2], ["helo", 0.82]]));
 })();

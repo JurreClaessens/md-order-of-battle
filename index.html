@@ -10,12 +10,13 @@
 <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-20 focus:bg-brass focus:px-3 focus:py-2 focus:text-hull">Skip to content</a>
 <div class="mx-auto max-w-[92rem] lg:grid lg:min-h-screen lg:grid-cols-[13.5rem_minmax(0,1fr)]">
 <header class="border-b border-seam bg-deck lg:border-b-0 lg:border-r">
-<div class="lg:sticky lg:top-0 lg:max-h-screen lg:overflow-y-auto">
+<div data-pane class="scroller lg:sticky lg:top-0 lg:max-h-screen lg:overflow-y-auto">
 <div class="px-4 pb-3 pt-4 lg:pb-5 lg:pt-6">
 <h1 class="font-sign text-2xl leading-none lg:text-3xl">Order of Battle</h1>
-<p class="mt-1.5 text-sm text-dust">Real formations and equipment for Millennium Dawn, 2000–2030</p>
+<p class="mt-1.5 text-sm text-dust">Divisions and equipment for Millennium Dawn, 2000–2030</p>
 </div>
-<nav id="nations" aria-label="Nation" class="flex gap-1 overflow-x-auto px-3 pb-3 lg:flex-col lg:gap-0 lg:px-0"></nav>
+<label class="hidden px-4 pb-4 lg:block"><span class="mb-1 block text-sm text-dust">Find a nation</span><input id="find" type="search" autocomplete="off" class="min-h-10 w-full border border-seam bg-hull px-3"></label>
+<nav id="nations" aria-label="Nation" class="lg:pb-6"></nav>
 </div>
 </header>
 <div class="min-w-0">

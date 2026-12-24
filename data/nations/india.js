@@ -2320,6 +2320,29 @@ Archive.addNation({
       "ammunition_load_slot": "mixed_autocannon_ammo_2"
      },
      "note": "Still the standard mechanised infantry vehicle. No contracted replacement was found."
+    },
+    {
+     "name": "TATA Kestrel (WhAP)",
+     "eras": [2020, 2030],
+     "design": "medium_tank_flame_chassis_2",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Small numbers from 2022",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_autocannon_ammo_3",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_mine_protection",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "afv_troop_capacity"
+     },
+     "note": "Eight-wheel carrier built by Tata and DRDO."
     }
    ]
   },
@@ -2712,6 +2735,44 @@ Archive.addNation({
       "ammunition_load_slot": "spaa_long_range_missiles_3"
      },
      "note": ""
+    },
+    {
+     "name": "QRSAM",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Approved July 2025",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine_2",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen4",
+      "ammunition_load_slot": "spaa_medium_range_missiles_4"
+     },
+     "note": "Fast-moving short-range system for armoured units."
+    },
+    {
+     "name": "Project Kusha (XRSAM)",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Service planned from 2028 to 2030",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine_2",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen4",
+      "ammunition_load_slot": "spaa_long_range_missiles_4"
+     },
+     "note": "Long-range system similar to the S-400."
     }
    ]
   },
@@ -2898,6 +2959,97 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen2"
      },
      "note": ""
+    },
+    {
+     "name": "HAL Chetak / Cheetah",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_tank_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1960s and 1970s",
+     "modules": {
+      "chassis_type_slot": "helicopter_light_chassis",
+      "helicopter_body_layout": "light_gunship_layout",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_1",
+      "defence_type_slot": "flare_launchers"
+     },
+     "note": "Light helicopters for mountain posts and ships."
+    },
+    {
+     "name": "HAL Light Utility Helicopter",
+     "eras": [2030],
+     "design": "heavy_tank_chassis_3",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "First flight September 2016, orders planned",
+     "modules": {
+      "chassis_type_slot": "helicopter_light_chassis",
+      "helicopter_body_layout": "light_gunship_layout",
+      "engine_type_slot": "helicopter_turbine_engine_gen4",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_4",
+      "defence_type_slot": "flare_launchers"
+     },
+     "note": "Replaces the Chetak and Cheetah."
+    },
+    {
+     "name": "Sea King Mk 42B",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 1988",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "helicopter_wing_mount_1": "helicopter_heavy_atgm_gen2",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2"
+     },
+     "note": "Navy anti-submarine helicopter."
+    },
+    {
+     "name": "Ka-28",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "adapted:Ka-27",
+     "status": "In service",
+     "service": "In service from the 1980s",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "helicopter_wing_mount_1": "helicopter_heavy_atgm_gen2",
+      "engine_type_slot": "helicopter_coaxial_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2"
+     },
+     "note": "Navy anti-submarine helicopter."
+    },
+    {
+     "name": "MH-60R Seahawk",
+     "eras": [2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "adapted:MH-60R Seahawk",
+     "status": "In service",
+     "service": "Delivered from 2021",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "helicopter_wing_mount_1": "helicopter_heavy_atgm_gen3",
+      "helicopter_wing_mount_2": "helicopter_atgm_gen3",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "24 ordered for the navy."
     }
    ]
   },
@@ -3120,6 +3272,49 @@ Archive.addNation({
       "sc_cockpit_slot": "sc_cockpit_single"
      },
      "note": ""
+    },
+    {
+     "name": "Tejas Mk 2",
+     "eras": [2030],
+     "design": "small_plane_strike_airframe_3",
+     "basis": "adapted:Tejas Mk 1A",
+     "status": "Planned",
+     "service": "First flight expected 2027, service planned from about 2030",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_3",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_3",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_refuel_2",
+      "special_slot_type_3": "spec_tgp_3",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Larger Tejas with canards and the F414 engine."
+    },
+    {
+     "name": "AMCA",
+     "eras": [2030],
+     "design": "medium_plane_airframe_3",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Prototype builder chosen December 2026, service planned for the mid-2030s",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_mp_med_hardpoint_3",
+      "engine_type_slot": "engine_jet_double_4",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_diamond",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_2",
+      "special_slot_type_3": "spec_stealthmats_2",
+      "special_slot_type_4": "spec_recon_3",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Twin-engine stealth fighter."
     }
    ]
   },
@@ -3472,6 +3667,24 @@ Archive.addNation({
       "wingform_type_slot": "wing_straight"
      },
      "note": ""
+    },
+    {
+     "name": "Hermes 900 Drishti-10",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from January 2024",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": "Built by Adani with Elbit for the navy and army."
     }
    ]
   },
@@ -3688,6 +3901,28 @@ Archive.addNation({
       "fixed_ship_engine_slot": "module_surface_jet_turbine_power2"
      },
      "note": "Refined Kolkata with a stealthier layout. The fourth ship, INS Surat, was commissioned in January 2025."
+    },
+    {
+     "name": "Next Generation Destroyer (Project 18)",
+     "eras": [2030],
+     "design": "stealth_destroyer_hull_2",
+     "basis": "built",
+     "status": "Planned",
+     "service": "In-principle approval October 2026, service expected from about 2035",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_5",
+      "front_1_custom_slot": "module_naval_vls_cells_64",
+      "mid_1_custom_slot": "module_naval_vls_cells_32",
+      "mid_2_custom_slot": "module_naval_vls_cells_32",
+      "rear_1_custom_slot": "module_light_helipad_2",
+      "fixed_ship_battery_slot": "module_127mm_guns_3",
+      "fixed_ship_auxillary_slot": "module_esm_2",
+      "fixed_ship_auxillary_slot_2": "module_ciws_4",
+      "fixed_ship_radar_slot": "module_radar_6",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_surface_jet_turbine_power3"
+     },
+     "note": "Around 13,000 tonnes with up to 144 missile cells."
     }
    ]
   },
@@ -3942,6 +4177,43 @@ Archive.addNation({
       "rear_1_custom_slot": "module_ciws_1"
      },
      "note": ""
+    },
+    {
+     "name": "Next Generation Missile Vessel",
+     "eras": [2030],
+     "design": "corvette_hull_5",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Six ordered March 2023, delivery from 2027",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_4",
+      "fixed_ship_battery_slot": "module_76mm_gun_3",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_8",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_3",
+      "front_1_custom_slot": "module_ram_4"
+     },
+     "note": "Fast missile ship with BrahMos."
+    },
+    {
+     "name": "Next Generation Corvette",
+     "eras": [2030],
+     "design": "corvette_hull_5",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Orders planned to follow the Kora and Khukri classes",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_4",
+      "fixed_ship_battery_slot": "module_76mm_gun_3",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_3",
+      "front_1_custom_slot": "module_ram_4",
+      "rear_1_custom_slot": "module_light_helipad_2"
+     },
+     "note": "Multi-role corvette."
     }
    ]
   },
@@ -4059,6 +4331,64 @@ Archive.addNation({
       "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_land_attack_2"
      },
      "note": ""
+    },
+    {
+     "name": "P-75I class",
+     "eras": [2030],
+     "design": "attack_submarine_hull_5",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Six boats, contract awaiting approval",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_anti_ship_4",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_4",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_4",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_4",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power4"
+     },
+     "note": "TKMS design with air-independent propulsion, built at Mazagon Dock."
+    },
+    {
+     "name": "S5 class",
+     "eras": [2030],
+     "design": "missile_submarine_hull_5",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Service planned for the mid-2030s",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_land_attack_3",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_4",
+      "front_1_custom_slot": "module_torpedoes_4",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_auxillary_slot_1": "module_naval_sub_vls_cells_8",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_4",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_engine_slot": "module_sub_mod_reactor_power"
+     },
+     "note": "Large ballistic missile submarine to follow the Arihant."
+    },
+    {
+     "name": "Project 77 class",
+     "eras": [2030],
+     "design": "attack_submarine_hull_5",
+     "basis": "built",
+     "status": "Planned",
+     "service": "First two approved October 2024, service planned for 2036",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_land_attack_3",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_4",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_16",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_4",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_4",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_engine_slot": "module_sub_mod_reactor_power"
+     },
+     "note": "Nuclear attack submarine."
     }
    ]
   },
@@ -4359,6 +4689,36 @@ Archive.addNation({
       "special_slot_type_2": "sc_mis_sp_cold"
      },
      "note": ""
+    },
+    {
+     "name": "Akash-NG",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "User trials finished December 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_dual",
+      "avionics_type_slot": "sc_sam_gd_arh",
+      "wingform_type_slot": "sc_sam_af_tail"
+     },
+     "note": "Lighter, longer-range Akash."
+    },
+    {
+     "name": "VSHORADS",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Tested from 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_frag",
+      "engine_type_slot": "sc_sam_mo_dual",
+      "avionics_type_slot": "sc_sam_gd_ir",
+      "wingform_type_slot": "sc_sam_af_canard"
+     },
+     "note": "Shoulder-launched missile to replace the Igla."
     }
    ]
   },
@@ -4516,6 +4876,21 @@ Archive.addNation({
       "wingform_type_slot": "sc_cm_af_lo"
      },
      "note": ""
+    },
+    {
+     "name": "BrahMos-NG",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_5",
+     "basis": "built",
+     "status": "Planned",
+     "service": "First test expected 2026 or later",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_ramjet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_super"
+     },
+     "note": "Smaller BrahMos for the Tejas and submarines."
     }
    ]
   },
@@ -4650,6 +5025,21 @@ Archive.addNation({
       "wingform_type_slot": "sc_bm_re_std"
      },
      "note": ""
+    },
+    {
+     "name": "K-5",
+     "eras": [2030],
+     "design": "sc_nirbm_missile_frame_5",
+     "basis": "built",
+     "status": "Planned",
+     "service": "In development",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_mirv3",
+      "engine_type_slot": "sc_bm_mo_three",
+      "avionics_type_slot": "sc_nm_gd_stellar",
+      "wingform_type_slot": "sc_nm_re_penaid"
+     },
+     "note": "Submarine missile with a range of about 5,000 km."
     }
    ]
   },
@@ -4859,6 +5249,125 @@ Archive.addNation({
       "ammunition_load_slot": "mixed_autocannon_ammo_2"
      },
      "note": "Test vehicle with a 40 mm gun."
+    },
+    {
+     "name": "FRCV (Project Ranjeet)",
+     "eras": [2030],
+     "design": "medium_tank_chassis_3",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Approved September 2024, prototype still to come",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen6",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "hardkill_system_gen1",
+      "special_type_slot_2": "crows_mg",
+      "special_type_slot_3": "tank_drones",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_5": "wet_ammo_storage",
+      "special_type_slot_6": "reactive_armor_gen4",
+      "ammunition_load_slot": "anti_armor_main_ammo_4"
+     },
+     "note": "Future tank to replace the T-72 from the 2030s."
+    },
+    {
+     "name": "FICV",
+     "eras": [2030],
+     "design": "medium_tank_flame_chassis_3",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Company prototypes shown April 2026",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen6",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "hardkill_system_gen1",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "afv_atgm_gen4",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_6": "spaced_armor_gen3",
+      "ammunition_load_slot": "mixed_autocannon_ammo_4"
+     },
+     "note": "Tracked infantry fighting vehicle to replace the BMP-2."
+    },
+    {
+     "name": "Bhim",
+     "eras": [2000, 2010],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "adapted:PzH 2000",
+     "status": "Cancelled",
+     "service": "Tested from 1999, stopped after 2005",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "cluster_ammo_2",
+      "special_type_slot_2": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "artillery_medium_ammo_3"
+     },
+     "note": "Arjun hull with a South African 155 mm T6 turret."
+    },
+    {
+     "name": "2S19 Msta-S on T-72 hull",
+     "eras": [2010],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "adapted:2S19 Msta-S",
+     "status": "Lost contest",
+     "service": "Tested 2013 to 2014",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "cluster_ammo_1",
+      "special_type_slot_2": "laser_guided_ammo_1",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "artillery_medium_ammo_2"
+     },
+     "note": "Lost the tracked howitzer contest to the K9 Vajra-T."
+    },
+    {
+     "name": "K30 Biho (Hanwha)",
+     "eras": [2010, 2020],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:2K22M Tunguska-M",
+     "status": "Cancelled",
+     "service": "Chosen 2018, contest cancelled 2020",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "secondary_armament_slot": "spaa_light_autocannon2",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "spaa_short_range_missiles_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_radar_gen2"
+     },
+     "note": "Korean gun and missile vehicle that beat the Pantsir and Tunguska."
+    },
+    {
+     "name": "ATHOS 2052 (Elbit)",
+     "eras": [2020],
+     "design": "artillery_4",
+     "basis": "adapted:ATAGS",
+     "status": "Lost contest",
+     "service": "Lowest bidder 2019, not bought",
+     "modules": {},
+     "note": "Israeli towed 155 mm gun dropped in favour of the ATAGS."
     }
    ]
   },
@@ -4904,6 +5413,325 @@ Archive.addNation({
       "special_slot_type_2": "spec_redundant_1"
      },
      "note": "Jet trainer delayed by spin problems."
+    },
+    {
+     "name": "TEDBF",
+     "eras": [2030],
+     "design": "cv_medium_plane_airframe_3",
+     "basis": "adapted:Rafale M",
+     "status": "Planned",
+     "service": "Design frozen, waiting for approval",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_3",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_3": "spec_redundant_2",
+      "special_slot_type_4": "spec_tgp_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2"
+     },
+     "note": "Twin-engine carrier fighter to replace the MiG-29K."
+    },
+    {
+     "name": "FGFA",
+     "eras": [2010, 2020],
+     "design": "medium_plane_airframe_3",
+     "basis": "adapted:Su-57",
+     "status": "Cancelled",
+     "service": "Joint programme with Russia from 2010, left in 2018",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_a2a_hardpoint_1",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_diamond",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_1",
+      "special_slot_type_3": "spec_stealthmats_1",
+      "special_slot_type_4": "spec_thrust_vector_2",
+      "sc_cockpit_slot": "sc_cockpit_tandem"
+     },
+     "note": "Two-seat Indian version of the Su-57."
+    },
+    {
+     "name": "Su-57MKI offer",
+     "eras": [2030],
+     "design": "medium_plane_airframe_3",
+     "basis": "adapted:Su-57",
+     "status": "Concept",
+     "service": "Offered by Russia, no order",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_mp_med_hardpoint_3",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_a2a_hardpoint_1",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_diamond",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_1",
+      "special_slot_type_3": "spec_stealthmats_1",
+      "special_slot_type_4": "spec_thrust_vector_2",
+      "sc_cockpit_slot": "sc_cockpit_tandem"
+     },
+     "note": "Two-seat Su-57 for production in India."
+    },
+    {
+     "name": "Ghatak",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_3",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Approved March 2026, 60 planned",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_3",
+      "fixed_gun_slot": "spec_recon_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_ag_cas_hardpoint_3",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_flyingwing",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_2",
+      "special_slot_type_3": "spec_stealthmats_2"
+     },
+     "note": "Stealth flying-wing combat drone, tested as a small demonstrator from 2022."
+    },
+    {
+     "name": "CATS Warrior",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_3",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Engine ground run January 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_3",
+      "fixed_gun_slot": "spec_recon_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "fully_autonomous_computer_system_light",
+      "special_slot_type_3": "spec_stealthshape_1"
+     },
+     "note": "HAL wingman drone for the Tejas."
+    },
+    {
+     "name": "TAPAS-BH-201",
+     "eras": [2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "Cancelled",
+     "service": "First flight November 2016, dropped as a formal programme January 2024",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": "Drone that missed its altitude and endurance goals."
+    },
+    {
+     "name": "IMRH",
+     "eras": [2030],
+     "design": "heavy_tank_amphibious_chassis_3",
+     "basis": "built",
+     "status": "Planned",
+     "service": "In design, first flight expected around 2028",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen4",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_4",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_minigun",
+      "helicopter_body_mount_2": "defensive_minigun",
+      "defence_type_slot_2": "em_lock_detection_system_gen3"
+     },
+     "note": "HAL 13-tonne helicopter to replace the Mi-17."
+    },
+    {
+     "name": "Eurofighter Typhoon (MMRCA)",
+     "eras": [2010],
+     "design": "medium_plane_airframe_2",
+     "basis": "adapted:Eurofighter Tranche 3A",
+     "status": "Lost contest",
+     "service": "Tested 2009 to 2010, lost January 2012",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_redundant_2",
+      "special_slot_type_3": "spec_tgp_2",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Made the shortlist with the Rafale in April 2011. India chose the Rafale."
+    },
+    {
+     "name": "F/A-18IN Super Hornet",
+     "eras": [2010],
+     "design": "cv_medium_plane_airframe_2",
+     "basis": "adapted:F/A-18F Super Hornet",
+     "status": "Lost contest",
+     "service": "Tested 2009 to 2010, lost January 2012",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2"
+     },
+     "note": "Dropped April 2011. India chose the Rafale."
+    },
+    {
+     "name": "F-16IN Super Viper",
+     "eras": [2010],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:F-16C Blk 50/52",
+     "status": "Lost contest",
+     "service": "Tested 2009 to 2010, lost January 2012",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_2"
+     },
+     "note": "Dropped April 2011. India chose the Rafale."
+    },
+    {
+     "name": "MiG-35 (MMRCA)",
+     "eras": [2010],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:MiG-29M Fulcrum",
+     "status": "Lost contest",
+     "service": "Tested 2009 to 2010, lost January 2012",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_light_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_double_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": "Dropped April 2011. India chose the Rafale."
+    },
+    {
+     "name": "Gripen IN",
+     "eras": [2010],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:JAS 39E Gripen",
+     "status": "Lost contest",
+     "service": "Tested 2009 to 2010, lost January 2012",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_refuel_1",
+      "special_slot_type_3": "spec_tgp_2",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Dropped April 2011. India chose the Rafale."
+    },
+    {
+     "name": "F/A-18E Super Hornet (navy)",
+     "eras": [2020],
+     "design": "cv_medium_plane_fighter_airframe_2",
+     "basis": "adapted:F/A-18E Super Hornet",
+     "status": "Lost contest",
+     "service": "Tested in Goa 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_med_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2"
+     },
+     "note": "Lost the carrier fighter contest to the Rafale M."
+    },
+    {
+     "name": "Mi-28NE (India)",
+     "eras": [2010],
+     "design": "heavy_tank_chassis_1",
+     "basis": "adapted:Mi-28NE",
+     "status": "Lost contest",
+     "service": "Tested 2010 to 2011",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_layout",
+      "nose_gun_type_slot": "helicopter_medium_nose_gun_gen2",
+      "armor_type_slot": "helicopter_armor_gen2",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "helicopter_body_mount_1": "helicopter_rocket_pod_gen2",
+      "helicopter_body_mount_2": "helicopter_rocket_pod_gen2",
+      "helicopter_wing_mount_1": "helicopter_multiple_atgm_gen2",
+      "helicopter_wing_mount_2": "helicopter_multiple_atgm_gen2",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Lost the attack helicopter contest to the AH-64E."
+    },
+    {
+     "name": "Mi-26T2 (India)",
+     "eras": [2010],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "adapted:Mi-26",
+     "status": "Lost contest",
+     "service": "Lost 2012",
+     "modules": {
+      "chassis_type_slot": "helicopter_heavy_chassis",
+      "helicopter_body_layout": "heavy_unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": "Lost the heavy lift contest to the CH-47F."
+    },
+    {
+     "name": "Ka-226T",
+     "eras": [2020],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "adapted:Ka-226",
+     "status": "Cancelled",
+     "service": "Agreed 2015, never contracted",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_light_machinegun",
+      "helicopter_body_mount_2": "defensive_light_machinegun",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": "Light helicopter planned for production in India."
     }
    ]
   },
@@ -4963,6 +5791,90 @@ Archive.addNation({
       "wingform_type_slot": "sc_hm_af_wave"
      },
      "note": "Scramjet demonstrator."
+    },
+    {
+     "name": "ET-LDHCM",
+     "eras": [2030],
+     "design": "sc_hypersonic_missile_frame_4",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Scramjet ground test January 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_hm_wh_kinetic",
+      "engine_type_slot": "sc_hm_pr_scram",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_hm_af_cool"
+     },
+     "note": "Hypersonic cruise missile under Project Vishnu."
+    },
+    {
+     "name": "BrahMos-II",
+     "eras": [2030],
+     "design": "sc_hypersonic_missile_frame_5",
+     "basis": "built",
+     "status": "Concept",
+     "service": "Discussed with Russia since 2008",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_hm_wh_ship",
+      "engine_type_slot": "sc_hm_pr_scram",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_hm_af_wave"
+     },
+     "note": "Hypersonic follow-on to the BrahMos."
+    }
+   ]
+  },
+  {
+   "id": "proto-sea",
+   "name": "Warships",
+   "class": "Cancelled or prototype",
+   "variants": [
+    {
+     "name": "INS Vishal (IAC-2)",
+     "eras": [2030],
+     "design": "carrier_hull_4",
+     "basis": "adapted:Kuznetsov Class",
+     "status": "Concept",
+     "service": "Studied since 2012, no approval",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_4",
+      "front_1_custom_slot": "module_ram_4",
+      "front_2_custom_slot": "module_helipads_2",
+      "mid_1_custom_slot": "module_ciws_4",
+      "mid_2_custom_slot": "module_naval_vls_cells_64",
+      "mid_3_custom_slot": "module_ciws_4",
+      "rear_1_custom_slot": "module_ciws_4",
+      "rear_2_custom_slot": "module_ram_4",
+      "fixed_ship_flight_deck": "module_flight_deck_4",
+      "fixed_ship_auxillary_slot": "module_esm_2",
+      "fixed_ship_auxillary_slot_1": "module_naval_vls_cells_64",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_engine_slot": "module_surface_jet_turbine_power3"
+     },
+     "note": "Second home-built carrier."
+    }
+   ]
+  },
+  {
+   "id": "proto-missiles-nm",
+   "name": "Strategic nuclear missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Agni-VI",
+     "eras": [2030],
+     "design": "sc_nuclear_missile_frame_5",
+     "basis": "built",
+     "status": "Concept",
+     "service": "Not officially approved",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_mirv8",
+      "engine_type_slot": "sc_nm_bo_road",
+      "avionics_type_slot": "sc_nm_gd_astro",
+      "wingform_type_slot": "sc_nm_re_marv"
+     },
+     "note": "Intercontinental missile with several warheads."
     }
    ]
   }

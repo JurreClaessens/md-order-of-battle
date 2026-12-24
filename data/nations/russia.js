@@ -4082,6 +4082,46 @@ Archive.addNation({
       "ammunition_load_slot": "spaa_short_range_missiles_2"
      },
      "note": "Tigr vehicle with four Igla or Verba missiles."
+    },
+    {
+     "name": "S-500 Prometey",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "First regiment being formed 2025",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "two_missile_pack",
+      "special_type_slot_1": "tank_aux_engine_2",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen4",
+      "ammunition_load_slot": "spaa_long_range_missiles_4"
+     },
+     "note": "Defence against ballistic missiles and aircraft up to 600 km away."
+    },
+    {
+     "name": "Pantsir-SM",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:Kentavr",
+     "status": "Limited service",
+     "service": "Shown June 2019",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_3",
+      "secondary_armament_slot": "spaa_short_range_missiles_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "spaced_armor_gen1",
+      "special_type_slot_4": "spaa_radar_gen3",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_3"
+     },
+     "note": "Longer range Pantsir with small missiles against drones."
     }
    ]
   },
@@ -4471,6 +4511,25 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen2"
      },
      "note": "Larger successor to the Mi-8, bought only in tiny numbers."
+    },
+    {
+     "name": "Ka-27",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 1982",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "helicopter_wing_mount_1": "helicopter_heavy_atgm_gen2",
+      "engine_type_slot": "helicopter_coaxial_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2"
+     },
+     "note": "Navy anti-submarine helicopter."
     }
    ]
   },
@@ -4716,6 +4775,28 @@ Archive.addNation({
       "special_slot_type_1": "spec_countermeasures_2"
      },
      "note": "Only about six were ordered."
+    },
+    {
+     "name": "Su-57M1",
+     "eras": [2030],
+     "design": "medium_plane_airframe_3",
+     "basis": "built",
+     "status": "Planned",
+     "service": "In development",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_mp_med_hardpoint_3",
+      "engine_type_slot": "engine_jet_double_4",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_diamond",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_2",
+      "special_slot_type_3": "spec_stealthmats_2",
+      "special_slot_type_4": "spec_thrust_vector_2",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Su-57 with new engines and updated systems."
     }
    ]
   },
@@ -5005,6 +5086,25 @@ Archive.addNation({
       "fixed_auxiliary_weapon_slot_2": "weap_ag_cas_hardpoint_1"
      },
      "note": ""
+    },
+    {
+     "name": "Tu-160M",
+     "eras": [2030],
+     "design": "large_plane_airframe_2",
+     "basis": "adapted:Tu-160",
+     "status": "In service",
+     "service": "First new-build aircraft flew January 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_strat_3",
+      "engine_type_slot": "engine_jet_quad_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_variable",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_4": "spec_nuclear_consent",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_strat_3",
+      "fixed_auxiliary_weapon_slot_2": "weap_ag_cas_hardpoint_1"
+     },
+     "note": "Rebuilt and new Tu-160 with NK-32-02 engines and new electronics."
     }
    ]
   },
@@ -5235,6 +5335,25 @@ Archive.addNation({
      "service": "Accepted January 2019",
      "modules": {},
      "note": "Armed ground robot with a 30 mm gun and missiles."
+    },
+    {
+     "name": "Sirius (Inokhodets-RU)",
+     "eras": [2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Shown 2019, in testing",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_2",
+      "engine_type_slot": "engine_prop_double_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": "Larger twin-engine Orion."
     }
    ]
   },
@@ -5327,6 +5446,27 @@ Archive.addNation({
       "fixed_ship_engine_slot": "module_surface_diesel_power_1"
      },
      "note": ""
+    },
+    {
+     "name": "Ivan Rogov class (Project 23900)",
+     "eras": [2030],
+     "design": "helicopter_operator_hull_3",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Two laid down July 2020",
+     "modules": {
+      "front_1_custom_slot": "module_helipads_3",
+      "mid_1_custom_slot": "module_helipads_3",
+      "rear_1_custom_slot": "module_ciws_4",
+      "fixed_ship_battery_slot": "module_light_flight_deck_3",
+      "fixed_ship_auxillary_slot": "module_ram_4",
+      "fixed_ship_auxillary_slot_2": "module_ram_4",
+      "fixed_ship_auxillary_slot_3": "module_esm_2",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_engine_slot": "module_surface_jet_turbine_power3"
+     },
+     "note": "40,000-tonne helicopter assault ship."
     }
    ]
   },
@@ -5733,6 +5873,59 @@ Archive.addNation({
       "rear_1_custom_slot": "module_ciws_2"
      },
      "note": "Carries eight Kalibr or Oniks missiles."
+    },
+    {
+     "name": "Karakurt class (Project 22800)",
+     "eras": [2020, 2030],
+     "design": "corvette_hull_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from December 2018",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_4",
+      "fixed_ship_battery_slot": "module_76mm_gun_3",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_8",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_3",
+      "front_1_custom_slot": "module_ciws_4"
+     },
+     "note": "Small missile ship with eight Kalibr or Oniks."
+    },
+    {
+     "name": "Vasily Bykov class (Project 22160)",
+     "eras": [2020, 2030],
+     "design": "corvette_hull_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from December 2018",
+     "modules": {
+      "fixed_ship_battery_slot": "module_76mm_gun_3",
+      "fixed_ship_radar_slot": "module_radar_4",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_3",
+      "rear_1_custom_slot": "module_light_helipad_2"
+     },
+     "note": "Large patrol ship."
+    },
+    {
+     "name": "Gremyashchiy class (Project 20385)",
+     "eras": [2020, 2030],
+     "design": "corvette_hull_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from December 2020",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_4",
+      "fixed_ship_battery_slot": "module_76mm_gun_3",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_16",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_3",
+      "front_1_custom_slot": "module_ram_4",
+      "rear_1_custom_slot": "module_light_helipad_2"
+     },
+     "note": "Heavier Steregushchiy with Kalibr cells."
     }
    ]
   },
@@ -5944,6 +6137,98 @@ Archive.addNation({
       "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_land_attack_2"
      },
      "note": ""
+    },
+    {
+     "name": "Yasen-M class (Project 885M)",
+     "eras": [2020, 2030],
+     "design": "attack_submarine_hull_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from May 2021",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_anti_ship_4",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_3",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_32",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_3",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_3",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_engine_slot": "module_sub_mod_reactor_power"
+     },
+     "note": "Improved Yasen with Kalibr, Oniks and Zircon missiles."
+    },
+    {
+     "name": "Borei-A class (Project 955A)",
+     "eras": [2020, 2030],
+     "design": "missile_submarine_hull_4",
+     "basis": "adapted:Borei class",
+     "status": "In service",
+     "service": "In service from June 2020",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_mod_reactor_power",
+      "fixed_ship_radar_slot": "module_sonar_4",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_1",
+      "fixed_ship_auxillary_slot_1": "module_naval_sub_vls_cells_8",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_3",
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_land_attack_2"
+     },
+     "note": "Quieter Borei with 16 Bulava missiles."
+    },
+    {
+     "name": "Lada class (Project 677)",
+     "eras": [2010, 2020, 2030],
+     "design": "attack_submarine_hull_3",
+     "basis": "adapted:Improved Kilo class (Project 636.3)",
+     "status": "Limited service",
+     "service": "First boat May 2010, second January 2024",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power3",
+      "fixed_ship_radar_slot": "module_sonar_3",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_1": "module_minelaying",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_2",
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_anti_ship_1"
+     },
+     "note": "Diesel boat meant to replace the Kilo. Slowed by problems."
+    },
+    {
+     "name": "Belgorod (Project 09852)",
+     "eras": [2030],
+     "design": "missile_submarine_hull_4",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Handed over July 2022",
+     "modules": {
+      "fixed_ship_battery_slot": "module_naval_anti_ship_nuclear_torpedo_2",
+      "front_1_custom_slot": "module_naval_anti_ship_nuclear_torpedo_2",
+      "fixed_ship_auxillary_slot": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_4",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_engine_slot": "module_sub_mod_reactor_power"
+     },
+     "note": "Special-purpose submarine that carries Poseidon nuclear torpedoes."
+    },
+    {
+     "name": "Khabarovsk (Project 09851)",
+     "eras": [2030],
+     "design": "missile_submarine_hull_4",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Launched November 2025, sea trials 2026",
+     "modules": {
+      "fixed_ship_battery_slot": "module_naval_anti_ship_nuclear_torpedo_2",
+      "front_1_custom_slot": "module_naval_anti_ship_nuclear_torpedo_2",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_4",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_engine_slot": "module_sub_mod_reactor_power"
+     },
+     "note": "Smaller submarine built around the Poseidon nuclear torpedo."
     }
    ]
   },
@@ -6128,6 +6413,16 @@ Archive.addNation({
      "service": "Used in Ukraine from 2022",
      "modules": {},
      "note": "Simple mine-resistant vehicle on a KamAZ chassis. The closest match in the game is the “KamAZ-53949” in the utility vehicle line."
+    },
+    {
+     "name": "GAZ-39371 Vodnik",
+     "eras": [2000, 2010],
+     "design": "util_vehicle_5",
+     "basis": "adapted:GAZ Tigr",
+     "status": "Limited service",
+     "service": "Small numbers from 1997",
+     "modules": {},
+     "note": "Modular amphibious armoured vehicle."
     }
    ]
   },
@@ -6673,6 +6968,22 @@ Archive.addNation({
       "special_slot_type_2": "sc_mis_sp_fuel"
      },
      "note": "The missile that ended the INF Treaty in 2019."
+    },
+    {
+     "name": "S8000 Banderol",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "First seen early 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_ins",
+      "wingform_type_slot": "sc_cm_af_compact",
+      "special_slot_type_2": "sc_mis_sp_cheap"
+     },
+     "note": "Small, cheap cruise missile launched from drones and helicopters."
     }
    ]
   },
@@ -7076,6 +7387,21 @@ Archive.addNation({
       "wingform_type_slot": "sc_sd_af_multi"
      },
      "note": ""
+    },
+    {
+     "name": "Geran-5",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "First seen January 2026",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_microjet",
+      "avionics_type_slot": "sc_sd_gd_crpa",
+      "wingform_type_slot": "sc_sd_af_jet"
+     },
+     "note": "Jet-powered attack drone shaped like a small cruise missile."
     }
    ]
   }
@@ -7383,6 +7709,139 @@ Archive.addNation({
       "ammunition_load_slot": "artillery_heavy_ammo_2"
      },
      "note": "Lighter six-tube Smerch on a KamAZ truck."
+    },
+    {
+     "name": "Object 187",
+     "eras": [2000],
+     "design": "medium_tank_chassis_1",
+     "basis": "adapted:T-90 (Object 188)",
+     "status": "Lost contest",
+     "service": "Tested in the late 1980s",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen2",
+      "special_type_slot_4": "tank_battlestation_2",
+      "special_type_slot_6": "reactive_armor_gen2",
+      "ammunition_load_slot": "mixed_main_ammo_2"
+     },
+     "note": "T-72 development that lost to the Object 188, which became the T-90."
+    },
+    {
+     "name": "Object 292",
+     "eras": [2000],
+     "design": "medium_tank_chassis_1",
+     "basis": "adapted:T-80U",
+     "status": "Cancelled",
+     "service": "Tested 1991",
+     "modules": {
+      "main_armament_slot": "tank_large_cannon",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen1",
+      "engine_type_slot": "tank_gas_turbine_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen2",
+      "special_type_slot_4": "tank_battlestation_2",
+      "special_type_slot_6": "reactive_armor_gen2"
+     },
+     "note": "T-80 with a 152 mm gun."
+    },
+    {
+     "name": "2S42 Lotos",
+     "eras": [2020, 2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "adapted:2S9 Nona-S",
+     "status": "Cancelled",
+     "service": "Shown 2019, dropped in favour of the 2S44",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "heat_ammo_1",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "mortar_barrel_conversion",
+      "ammunition_load_slot": "artillery_light_ammo_2",
+      "armor_type_slot": "afv_alum_armor_gen2"
+     },
+     "note": "Airborne 120 mm self-propelled gun."
+    },
+    {
+     "name": "2S25M Sprut-SDM1",
+     "eras": [2020, 2030],
+     "design": "medium_tank_destroyer_chassis_0",
+     "basis": "adapted:Type-63A",
+     "status": "Prototype",
+     "service": "State trials finished 2022",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "mixed_main_ammo_2"
+     },
+     "note": "Improved airborne light tank."
+    },
+    {
+     "name": "B-19 / Manul",
+     "eras": [2020, 2030],
+     "design": "medium_tank_flame_chassis_3",
+     "basis": "adapted:BMP-3",
+     "status": "Prototype",
+     "service": "Shown 2021",
+     "modules": {
+      "main_armament_slot": "afv_assault_gun_2",
+      "secondary_armament_slot": "afv_coax_autocannon_2",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "smoothbore_atgm_gen2",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "anti_infantry_main_ammo_2"
+     },
+     "note": "BMP-3 with a front engine and an uncrewed turret."
+    },
+    {
+     "name": "Sosna",
+     "eras": [2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:9K35M Strela-10M",
+     "status": "Prototype",
+     "service": "Tested from 2013",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_short_range_missiles_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_radar_gen2"
+     },
+     "note": "Laser-guided missile vehicle meant to replace the Strela-10."
     }
    ]
   },
@@ -7529,6 +7988,228 @@ Archive.addNation({
       "special_slot_type_2": "spec_stealthshape_2"
      },
      "note": "Heavy stealth combat drone."
+    },
+    {
+     "name": "Su-57D (two-seat)",
+     "eras": [2030],
+     "design": "medium_plane_airframe_3",
+     "basis": "adapted:Su-57",
+     "status": "Prototype",
+     "service": "First flight reported May 2026",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_mp_med_hardpoint_3",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_a2a_hardpoint_1",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_diamond",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_1",
+      "special_slot_type_3": "spec_stealthmats_1",
+      "special_slot_type_4": "spec_thrust_vector_2",
+      "sc_cockpit_slot": "sc_cockpit_tandem"
+     },
+     "note": "Two-seat version meant to command drones."
+    },
+    {
+     "name": "PAK DA",
+     "eras": [2030],
+     "design": "large_plane_airframe_4",
+     "basis": "built",
+     "status": "Planned",
+     "service": "In development, not flown",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_ag_strat_2",
+      "fixed_gun_slot": "weap_int_ag_strat_2",
+      "fixed_auxiliary_weapon_slot_1": "sc_bay_alcm",
+      "fixed_auxiliary_weapon_slot_2": "weap_int_ag_strat_2",
+      "engine_type_slot": "engine_jet_quad_4",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_flyingwing",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_nuclear_consent",
+      "special_slot_type_3": "spec_stealthshape_2",
+      "special_slot_type_4": "spec_stealthmats_2",
+      "special_slot_type_5": "spec_refuel_2",
+      "sc_cockpit_slot": "sc_cockpit_side"
+     },
+     "note": "Subsonic flying-wing stealth bomber to replace the Tu-95 and Tu-160."
+    },
+    {
+     "name": "PAK DP (MiG-41)",
+     "eras": [2030],
+     "design": "medium_plane_fighter_airframe_4",
+     "basis": "built",
+     "status": "Concept",
+     "service": "Announced for the 2030s, no aircraft seen",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_int_mp_light_hardpoint_3",
+      "engine_type_slot": "engine_jet_double_4",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_2",
+      "special_slot_type_3": "spec_stealthmats_2",
+      "special_slot_type_4": "spec_recon_3",
+      "special_slot_type_5": "spec_refuel_2",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "High-speed interceptor meant to follow the MiG-31."
+    },
+    {
+     "name": "Tu-22M3M",
+     "eras": [2020, 2030],
+     "design": "large_plane_airframe_1",
+     "basis": "adapted:Tu-22M3",
+     "status": "Prototype",
+     "service": "First flight December 2018",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_strat_1",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_variable",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_1",
+      "special_slot_type_3": "spec_nuclear_consent",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_strat_1",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_heavy_hardpoint_1"
+     },
+     "note": "Modernised Backfire with new engines and electronics."
+    },
+    {
+     "name": "MiG Skat",
+     "eras": [2010],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "Lost contest",
+     "service": "Mock-up shown August 2007",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_ag_cas_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_flyingwing",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_stealthshape_1",
+      "special_slot_type_3": "spec_stealthmats_1"
+     },
+     "note": "Flying-wing combat drone that lost to the Sukhoi S-70 Okhotnik."
+    },
+    {
+     "name": "Altius",
+     "eras": [2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "First flight 2016, improved version 2019",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_2",
+      "engine_type_slot": "engine_prop_double_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": "Heavy twin-engine drone."
+    },
+    {
+     "name": "Grom",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_3",
+     "basis": "built",
+     "status": "Concept",
+     "service": "Shown August 2020",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_3",
+      "fixed_gun_slot": "spec_recon_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "fully_autonomous_computer_system_light",
+      "special_slot_type_3": "spec_stealthshape_1"
+     },
+     "note": "Kronshtadt wingman drone concept."
+    },
+    {
+     "name": "A-100 Premier",
+     "eras": [2020, 2030],
+     "design": "large_plane_awacs_airframe_3",
+     "basis": "adapted:A-50",
+     "status": "Prototype",
+     "service": "First flight November 2017",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_awacs_2",
+      "engine_type_slot": "engine_jet_quad_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_1"
+     },
+     "note": "Radar aircraft on the Il-76MD-90A, meant to replace the A-50."
+    },
+    {
+     "name": "MiG-AT",
+     "eras": [2000, 2010],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:Yak-130",
+     "status": "Lost contest",
+     "service": "First flight March 1996, lost 2002",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_1"
+     },
+     "note": "Lost the trainer contest to the Yak-130."
+    },
+    {
+     "name": "Yak-141",
+     "eras": [2000],
+     "design": "cv_small_plane_strike_airframe_2",
+     "basis": "adapted:AV-8B Harrier II",
+     "status": "Cancelled",
+     "service": "First flight March 1987, ended 1991",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_light_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_thrust_vector_1"
+     },
+     "note": "Supersonic vertical take-off fighter."
+    },
+    {
+     "name": "Su-25TM (Su-39)",
+     "eras": [2000, 2010],
+     "design": "small_plane_cas_airframe_2",
+     "basis": "adapted:Su-25T",
+     "status": "Cancelled",
+     "service": "First flight 1995, about four built",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_protection_1",
+      "special_slot_type_3": "spec_redundant_2"
+     },
+     "note": "Radar-equipped tank hunter version of the Su-25."
     }
    ]
   },
@@ -7583,6 +8264,137 @@ Archive.addNation({
       "fixed_ship_engine_slot": "module_surface_jet_turbine_power3"
      },
      "note": "Large nuclear-powered destroyer."
+    },
+    {
+     "name": "Project 22350M frigate",
+     "eras": [2030],
+     "design": "destroyer_hull_4",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Design finished, construction not started",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_5",
+      "front_1_custom_slot": "module_naval_vls_cells_32",
+      "mid_1_custom_slot": "module_naval_vls_cells_32",
+      "mid_2_custom_slot": "module_naval_missile_mount_quad",
+      "rear_1_custom_slot": "module_light_helipad_2",
+      "fixed_ship_battery_slot": "module_127mm_guns_3",
+      "fixed_ship_auxillary_slot": "module_esm_2",
+      "fixed_ship_auxillary_slot_2": "module_ciws_4",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_capital_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_surface_jet_turbine_power3"
+     },
+     "note": "Enlarged Gorshkov with up to 48 or 64 missile cells."
+    },
+    {
+     "name": "Derzky (Project 20386)",
+     "eras": [2030],
+     "design": "stealth_corvette_hull_2",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Laid down 2016, still unfinished",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_4",
+      "fixed_ship_battery_slot": "module_76mm_gun_3",
+      "fixed_ship_auxillary_slot": "module_naval_vls_cells_16",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_3",
+      "front_1_custom_slot": "module_ram_4"
+     },
+     "note": "Stealthy large corvette."
+    },
+    {
+     "name": "Laika class (Project 545)",
+     "eras": [2030],
+     "design": "attack_submarine_hull_5",
+     "basis": "built",
+     "status": "Concept",
+     "service": "Design study",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_anti_ship_4",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_4",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_16",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_4",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_4",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_engine_slot": "module_sub_mod_reactor_power"
+     },
+     "note": "Attack submarine to follow the Yasen-M."
+    },
+    {
+     "name": "Arcturus",
+     "eras": [2030],
+     "design": "missile_submarine_hull_6",
+     "basis": "built",
+     "status": "Concept",
+     "service": "Shown August 2022",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_land_attack_3",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_4",
+      "front_1_custom_slot": "module_torpedoes_4",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_auxillary_slot_1": "module_naval_sub_vls_cells_8",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_4",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_engine_slot": "module_sub_mod_reactor_power"
+     },
+     "note": "Rubin concept for a smaller ballistic missile submarine with drones."
+    },
+    {
+     "name": "Project 23000E Shtorm",
+     "eras": [2020, 2030],
+     "design": "carrier_hull_4",
+     "basis": "built",
+     "status": "Concept",
+     "service": "Model shown 2015",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_4",
+      "front_1_custom_slot": "module_ram_4",
+      "front_2_custom_slot": "module_naval_vls_cells_16",
+      "mid_1_custom_slot": "module_helipads_3",
+      "mid_2_custom_slot": "module_helipads_3",
+      "mid_3_custom_slot": "module_ciws_4",
+      "rear_1_custom_slot": "module_ram_4",
+      "rear_2_custom_slot": "module_ciws_4",
+      "fixed_ship_flight_deck": "module_flight_deck_6",
+      "fixed_ship_auxillary_slot": "module_esm_2",
+      "fixed_ship_auxillary_slot_1": "module_ciws_4",
+      "fixed_ship_auxillary_slot_2": "module_naval_radar_jammer_3",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_surface_mod_reactor_power"
+     },
+     "note": "Nuclear carrier of about 100,000 tonnes. No order."
+    },
+    {
+     "name": "Lamantin",
+     "eras": [2030],
+     "design": "carrier_hull_4",
+     "basis": "built",
+     "status": "Concept",
+     "service": "Model shown July 2019",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_4",
+      "front_1_custom_slot": "module_ram_4",
+      "front_2_custom_slot": "module_naval_vls_cells_16",
+      "mid_1_custom_slot": "module_helipads_3",
+      "mid_2_custom_slot": "module_helipads_3",
+      "mid_3_custom_slot": "module_ciws_4",
+      "rear_1_custom_slot": "module_ram_4",
+      "rear_2_custom_slot": "module_ciws_4",
+      "fixed_ship_flight_deck": "module_flight_deck_5",
+      "fixed_ship_auxillary_slot": "module_esm_2",
+      "fixed_ship_auxillary_slot_1": "module_ciws_4",
+      "fixed_ship_auxillary_slot_2": "module_naval_radar_jammer_3",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_surface_mod_reactor_power"
+     },
+     "note": "Nuclear carrier of 80,000 to 90,000 tonnes. No order."
     }
    ]
   },
@@ -7606,6 +8418,21 @@ Archive.addNation({
       "special_slot_type_2": "sc_mis_sp_fuel"
      },
      "note": "Nuclear-powered in reality. The mod has no such engine."
+    },
+    {
+     "name": "S-71K Kovyor",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_4",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Seen 2025 to 2026",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_blast",
+      "engine_type_slot": "sc_cm_pr_turbojet",
+      "avionics_type_slot": "sc_cm_gd_ins",
+      "wingform_type_slot": "sc_cm_af_lo"
+     },
+     "note": "Air-launched missile for the Su-57 and S-70."
     }
    ]
   },
@@ -7628,6 +8455,21 @@ Archive.addNation({
       "wingform_type_slot": "sc_nm_re_penaid"
      },
      "note": ""
+    },
+    {
+     "name": "Kedr",
+     "eras": [2030],
+     "design": "sc_nuclear_missile_frame_5",
+     "basis": "built",
+     "status": "Concept",
+     "service": "Research work started by 2021",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_mirv3",
+      "engine_type_slot": "sc_nm_bo_road",
+      "avionics_type_slot": "sc_nm_gd_astro",
+      "wingform_type_slot": "sc_nm_re_hgv"
+     },
+     "note": "Solid-fuel missile to follow the Yars around 2030."
     }
    ]
   }

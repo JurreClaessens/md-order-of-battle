@@ -2854,6 +2854,44 @@ Archive.addNation({
       "ammunition_load_slot": "spaa_long_range_missiles_3"
      },
      "note": ""
+    },
+    {
+     "name": "15th Khordad",
+     "eras": [2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:9K37M Buk-M1-2",
+     "status": "In service",
+     "service": "Shown June 2019",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_medium_range_missiles_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_radar_gen2"
+     },
+     "note": "Medium-range system with Sayyad-3 missiles."
+    },
+    {
+     "name": "Arman",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown February 2024",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine_2",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": "Truck system that also engages ballistic missiles."
     }
    ]
   },
@@ -2924,6 +2962,23 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen2"
      },
      "note": "Delivery numbers are not confirmed."
+    },
+    {
+     "name": "Shahed 285",
+     "eras": [2010, 2020],
+     "design": "heavy_tank_chassis_1",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Shown May 2009",
+     "modules": {
+      "chassis_type_slot": "helicopter_light_chassis",
+      "helicopter_body_layout": "light_gunship_layout",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "helicopter_atgm_gen2"
+     },
+     "note": "Single-seat light attack helicopter."
     }
    ]
   },
@@ -3001,6 +3056,25 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen1"
      },
      "note": ""
+    },
+    {
+     "name": "SH-3D Sea King",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered before 1979",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "helicopter_wing_mount_1": "helicopter_heavy_atgm_gen2",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2"
+     },
+     "note": "Navy anti-submarine helicopter."
     }
    ]
   },
@@ -3230,6 +3304,23 @@ Archive.addNation({
       "sc_cockpit_slot": "sc_cockpit_single"
      },
      "note": "Iran says deliveries will follow the war. One August 2026 report claimed first aircraft had already arrived, so treat this as unsettled."
+    },
+    {
+     "name": "HESA Kowsar",
+     "eras": [2020, 2030],
+     "design": "small_plane_airframe_1",
+     "basis": "adapted:F-5E Tiger II",
+     "status": "Limited service",
+     "service": "Shown August 2018",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": "F-5F rebuilt with new electronics."
     }
    ]
   },
@@ -3344,6 +3435,94 @@ Archive.addNation({
       "special_slot_type_2": "spec_recon_2"
      },
      "note": ""
+    },
+    {
+     "name": "Shahed-149 Gaza",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Shown May 2021, seen in use 2025 to 2026",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": "Large turboprop drone similar to the MQ-9."
+    },
+    {
+     "name": "Mohajer-10",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown August 2023",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": "Larger Mohajer with a claimed range of 2,000 km."
+    },
+    {
+     "name": "Ababil-3",
+     "eras": [2010, 2020],
+     "design": "small_plane_suicide_airframe_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from about 2006",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "fixed_gun_slot": "spec_recon_1",
+      "engine_type_slot": "engine_prop_single_1",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight"
+     },
+     "note": "Reconnaissance drone."
+    },
+    {
+     "name": "Karrar",
+     "eras": [2010, 2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown August 2010",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "engine_type_slot": "engine_light_single_1",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_1"
+     },
+     "note": "Jet-powered bomber drone."
+    },
+    {
+     "name": "Shahed-191 Saeqeh",
+     "eras": [2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Used in Syria October 2018",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_ag_cas_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_flyingwing",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_stealthshape_1",
+      "special_slot_type_3": "spec_stealthmats_1"
+     },
+     "note": "Small jet flying wing based on the captured RQ-170."
     }
    ]
   },
@@ -3432,6 +3611,45 @@ Archive.addNation({
       "fixed_ship_engine_slot": "module_light_surface_diesel_power_2"
      },
      "note": "Listed among the ships lost in 2026."
+    },
+    {
+     "name": "Shahid Soleimani class",
+     "eras": [2020],
+     "design": "stealth_corvette_hull_1",
+     "basis": "built",
+     "status": "Retired",
+     "service": "In service from September 2022, destroyed March 2026",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_3",
+      "fixed_ship_battery_slot": "module_chain_gun",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_radar_slot": "module_radar_3",
+      "fixed_ship_fire_control_system_slot": "module_digital_integrated_fire_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_3",
+      "front_1_custom_slot": "module_ciws_3"
+     },
+     "note": "Catamaran missile corvette of the Revolutionary Guard."
+    },
+    {
+     "name": "Shahid Bagheri",
+     "eras": [2020],
+     "design": "helicopter_operator_hull_1",
+     "basis": "built",
+     "status": "Retired",
+     "service": "In service from February 2025, destroyed March 2026",
+     "modules": {
+      "front_1_custom_slot": "module_helipads_1",
+      "mid_1_custom_slot": "module_helipads_1",
+      "rear_1_custom_slot": "module_ciws_2",
+      "fixed_ship_battery_slot": "module_light_flight_deck_1",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_auxillary_slot_2": "module_ciws_2",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_engine_slot": "module_surface_diesel_power_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_2"
+     },
+     "note": "Drone carrier rebuilt from a container ship."
     }
    ]
   },
@@ -4164,6 +4382,36 @@ Archive.addNation({
       "wingform_type_slot": "sc_bm_re_marv"
      },
      "note": ""
+    },
+    {
+     "name": "Etemad",
+     "eras": [2030],
+     "design": "sc_ballistic_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown February 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_liquid",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_marv"
+     },
+     "note": "Liquid-fuel missile with a claimed range of 1,700 km."
+    },
+    {
+     "name": "Qassem Basir",
+     "eras": [2030],
+     "design": "sc_ballistic_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown May 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_bm_mo_two",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_bm_re_marv"
+     },
+     "note": "Solid-fuel missile with an optical seeker."
     }
    ]
   },
@@ -4186,6 +4434,21 @@ Archive.addNation({
       "wingform_type_slot": "sc_bm_re_marv"
      },
      "note": "Iran calls it hypersonic. It is a ballistic missile with a manoeuvring warhead."
+    },
+    {
+     "name": "Fattah-2",
+     "eras": [2030],
+     "design": "sc_hypersonic_missile_frame_4",
+     "basis": "built",
+     "status": "Limited service",
+     "service": "Shown November 2023, Iran reports use in March 2026",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bm_wh_he",
+      "engine_type_slot": "sc_hm_pr_glide",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_hm_af_wave"
+     },
+     "note": "Glide vehicle version of the Fattah."
     }
    ]
   },
@@ -4340,6 +4603,51 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_3"
      },
      "note": "Eight-wheeled vehicle with a 90 mm gun."
+    },
+    {
+     "name": "Shir 2 (FV4030/3)",
+     "eras": [2000],
+     "design": "medium_tank_chassis_0",
+     "basis": "adapted:Chieftain Mk 5",
+     "status": "Cancelled",
+     "service": "1,225 ordered 1974, cancelled 1979",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": "British tank with Chobham armour that became the Challenger 1."
+    },
+    {
+     "name": "Tiam",
+     "eras": [2020],
+     "design": "medium_tank_chassis_1",
+     "basis": "adapted:T-72S",
+     "status": "Prototype",
+     "service": "Shown April 2016",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "smoothbore_atgm_gen2",
+      "special_type_slot_4": "tank_battlestation_1",
+      "special_type_slot_6": "reactive_armor_gen1",
+      "ammunition_load_slot": "mixed_main_ammo_2"
+     },
+     "note": "M47 hull with a Type 59 turret and reactive armour."
     }
    ]
   },
@@ -4383,6 +4691,126 @@ Archive.addNation({
       "special_slot_type_2": "spec_tgp_1"
      },
      "note": "Claimed stealth fighter widely judged unable to fly as shown."
+    },
+    {
+     "name": "Kaman-22",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Shown February 2021",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": "Large armed drone similar to the MQ-9."
+    },
+    {
+     "name": "Fotros",
+     "eras": [2020],
+     "design": "small_plane_suicide_airframe_1",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Shown November 2013",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_1",
+      "fixed_gun_slot": "spec_recon_1",
+      "engine_type_slot": "engine_prop_single_1",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight"
+     },
+     "note": "Large armed drone."
+    },
+    {
+     "name": "F-15A Eagle (Iran)",
+     "eras": [2000],
+     "design": "medium_plane_fighter_airframe_2",
+     "basis": "adapted:F-15A Baz",
+     "status": "Lost contest",
+     "service": "Lost January 1974",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_3": "spec_redundant_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_1",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2"
+     },
+     "note": "The Shah chose the F-14A after a flying display."
+    },
+    {
+     "name": "F-16A Fighting Falcon (Iran)",
+     "eras": [2000],
+     "design": "small_plane_strike_airframe_2",
+     "basis": "adapted:F-16A Netz",
+     "status": "Cancelled",
+     "service": "160 ordered 1976, cancelled 1979",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_1",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_1"
+     },
+     "note": "Cancelled after the revolution. Many went to Israel."
+    }
+   ]
+  },
+  {
+   "id": "proto-sea",
+   "name": "Warships",
+   "class": "Cancelled or prototype",
+   "variants": [
+    {
+     "name": "Kidd class (Kourosh)",
+     "eras": [2000],
+     "design": "destroyer_hull_2",
+     "basis": "adapted:Kee Lung class",
+     "status": "Cancelled",
+     "service": "Four ordered 1974, cancelled 1979",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_2",
+      "front_1_custom_slot": "module_torpedoes_2",
+      "mid_1_custom_slot": "module_naval_missile_mount_quad",
+      "mid_2_custom_slot": "module_naval_missile_mount_twin",
+      "rear_1_custom_slot": "module_light_helipad_1",
+      "fixed_ship_battery_slot": "module_127mm_battery",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_twin",
+      "fixed_ship_auxillary_slot_2": "module_ciws_2",
+      "fixed_ship_radar_slot": "module_radar_3",
+      "fixed_ship_fire_control_system_slot": "module_capital_digital_integrated_fire_control",
+      "fixed_ship_engine_slot": "module_surface_jet_turbine_power"
+     },
+     "note": "The US Navy took them over and later sold them to Taiwan."
+    },
+    {
+     "name": "Besat class submarine",
+     "eras": [2020, 2030],
+     "design": "attack_submarine_hull_2",
+     "basis": "built",
+     "status": "Concept",
+     "service": "Announced since 2008",
+     "modules": {
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_2",
+      "fixed_ship_auxillary_slot": "module_minelaying",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_2",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_1",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_2",
+      "fixed_ship_radar_slot": "module_sonar_2",
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power2"
+     },
+     "note": "1,200-tonne submarine. No boat has been shown."
     }
    ]
   }

@@ -2,12 +2,17 @@
 
 const Archive = {
   eras: [2000, 2010, 2020, 2030],
-  order: [],
+  index: new Map(),
   nations: new Map(),
   playset: null,
+  photos: { names: {}, files: [] },
 
-  setNations(ids) {
-    this.order = ids;
+  setNations(nations) {
+    nations.forEach((item) => this.index.set(item.id, { group: "Nations", ...item }));
+  },
+
+  setFormables(formables) {
+    formables.forEach((item) => this.index.set(item.id, { group: "Formables", fiction: true, ...item }));
   },
 
   addNation(nation) {
@@ -16,6 +21,14 @@ const Archive = {
 
   setPlayset(playset) {
     this.playset = playset;
+  },
+
+  setPhotos(photos) {
+    this.photos = photos;
+  },
+
+  photo(name) {
+    return this.photos.files[this.photos.names[name]] || null;
   },
 
   load(path) {
@@ -30,10 +43,19 @@ const Archive = {
 
   async start() {
     await Promise.all([this.load("data/nations.js"), this.load("data/playset.js")]);
-    const results = await Promise.allSettled(this.order.map((id) => this.load(`data/nations/${id}.js`)));
-    const failed = this.order.filter((id, i) => results[i].status === "rejected" || !this.nations.has(id));
-    this.order = this.order.filter((id) => this.nations.has(id));
-    return failed;
+    await this.load("data/photos.js").catch(() => null);
+  },
+
+  file(id, alt) {
+    if (alt) return `data/alternates/${id}.js`;
+    return `data/${this.index.get(id).group === "Formables" ? "formables" : "nations"}/${id}.js`;
+  },
+
+  async open(id, alt) {
+    const key = alt ? `${id}-alt` : id;
+    if (!this.nations.has(key)) await this.load(this.file(id, alt));
+    if (!this.nations.has(key)) throw new Error(this.file(id, alt));
+    return this.nations.get(key);
   },
 
   unit(id) {

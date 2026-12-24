@@ -1959,6 +1959,28 @@ Archive.addNation({
       "ammunition_load_slot": "machine_gun_ammo_4"
      },
      "note": "8×8 with Trophy active protection, replacing the M113."
+    },
+    {
+     "name": "Namer 1500 with 30 mm turret",
+     "eras": [2030],
+     "design": "medium_tank_flame_chassis_3",
+     "basis": "adapted:Namer",
+     "status": "In service",
+     "service": "In service from the early 2020s",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "hardkill_system_gen1",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "mixed_autocannon_ammo_4",
+      "special_type_slot_3": "afv_atgm_gen4"
+     },
+     "note": "Namer with an uncrewed 30 mm turret and Spike missiles."
     }
    ]
   },
@@ -2414,6 +2436,44 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen3"
      },
      "note": ""
+    },
+    {
+     "name": "AS565 Atalef",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_tank_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 1996",
+     "modules": {
+      "chassis_type_slot": "helicopter_light_chassis",
+      "helicopter_body_layout": "light_gunship_layout",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "helicopter_atgm_gen2"
+     },
+     "note": "Navy ship-based helicopter."
+    },
+    {
+     "name": "SH-60F Seahawk",
+     "eras": [2030],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered from 2023",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "helicopter_wing_mount_1": "helicopter_heavy_atgm_gen3",
+      "helicopter_wing_mount_2": "helicopter_atgm_gen3",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Second-hand US helicopters for the Sa’ar 6 ships."
     }
    ]
   },
@@ -2697,6 +2757,40 @@ Archive.addNation({
       "special_slot_type_3": "spec_refuel_1"
      },
      "note": ""
+    },
+    {
+     "name": "G550 Nachshon Shavit",
+     "eras": [2010, 2020],
+     "design": "large_plane_awacs_airframe_2",
+     "basis": "adapted:EMB 145 AEWC",
+     "status": "In service",
+     "service": "In service from 2005",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_awacs_1",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": "Signals intelligence aircraft."
+    },
+    {
+     "name": "G550 Oron",
+     "eras": [2030],
+     "design": "large_plane_awacs_airframe_3",
+     "basis": "adapted:EMB 145 AEWC",
+     "status": "In service",
+     "service": "Delivered April 2021",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_awacs_3",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": "Radar and intelligence aircraft that tracks targets on the ground and at sea."
     }
    ]
   },
@@ -2751,6 +2845,24 @@ Archive.addNation({
       "wingform_type_slot": "wing_straight"
      },
      "note": ""
+    },
+    {
+     "name": "Hermes 900 Kochav",
+     "eras": [2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Used from 2014",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": "Larger Hermes for reconnaissance and strike."
     }
    ]
   },
@@ -2833,6 +2945,25 @@ Archive.addNation({
       "rear_1_custom_slot": "module_light_helipad_1"
      },
      "note": "Built to protect offshore gas fields, with C-Dome and Barak missiles."
+    },
+    {
+     "name": "Reshef class (Sa’ar 72)",
+     "eras": [2030],
+     "design": "corvette_hull_5",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Five ordered, first steel cut February 2025",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_4",
+      "fixed_ship_battery_slot": "module_76mm_gun_3",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_3",
+      "front_1_custom_slot": "module_ram_4",
+      "rear_1_custom_slot": "module_light_helipad_2"
+     },
+     "note": "Missile corvette that replaces the Sa’ar 4.5."
     }
    ]
   },
@@ -2877,6 +3008,25 @@ Archive.addNation({
       "fixed_ship_battery_slot": "module_anti_ship_torpedoes_2"
      },
      "note": "Lengthened with air-independent propulsion."
+    },
+    {
+     "name": "Dakar class",
+     "eras": [2030],
+     "design": "attack_submarine_hull_5",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Three ordered January 2022, first planned for 2031",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_anti_ship_4",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_4",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_4",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_4",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power4"
+     },
+     "note": "Larger submarine that replaces the oldest Dolphins."
     }
    ]
   },
@@ -2941,6 +3091,16 @@ Archive.addNation({
      "service": "In service from the mid-2000s",
      "modules": {},
      "note": "Armoured patrol vehicle on a Ford truck chassis. The game has no named vehicle for this level, only a generic one in the IMV / MRAP line."
+    },
+    {
+     "name": "JLTV",
+     "eras": [2030],
+     "design": "util_vehicle_6",
+     "basis": "adapted:Joint Light Tactical Vehicle (JLTV)",
+     "status": "In service",
+     "service": "Delivered from 2024",
+     "modules": {},
+     "note": "Replaces damaged Humvees."
     }
    ]
   },
@@ -3121,6 +3281,36 @@ Archive.addNation({
       "wingform_type_slot": "sc_sam_af_canard"
      },
      "note": ""
+    },
+    {
+     "name": "Arrow 4",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_5",
+     "basis": "built",
+     "status": "Planned",
+     "service": "First flight test December 2026, intercept tests planned 2027",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_htk",
+      "engine_type_slot": "sc_sam_mo_exo",
+      "avionics_type_slot": "sc_sam_gd_dual",
+      "wingform_type_slot": "sc_sam_af_dacs2"
+     },
+     "note": "Replaces the Arrow 2, for targets inside and outside the atmosphere."
+    },
+    {
+     "name": "Iron Beam (Or Eitan)",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_5",
+     "basis": "built",
+     "status": "In service",
+     "service": "Delivered December 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_laser",
+      "engine_type_slot": "sc_sam_mo_dual",
+      "avionics_type_slot": "sc_sam_gd_iir",
+      "wingform_type_slot": "sc_sam_af_agile"
+     },
+     "note": "100 kW laser that works with Iron Dome. Shown as a missile with the laser warhead part, the closest fit in the game."
     }
    ]
   },
@@ -3461,6 +3651,73 @@ Archive.addNation({
       "ammunition_load_slot": "mixed_autocannon_ammo_1"
      },
      "note": "Two-crew vehicle demonstrator with heavy automation."
+    },
+    {
+     "name": "Merkava successor",
+     "eras": [2030],
+     "design": "medium_tank_chassis_4",
+     "basis": "built",
+     "status": "Concept",
+     "service": "Redesign announced December 2026",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_electric_engine_gen1",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "hardkill_system_gen2",
+      "special_type_slot_2": "crows_mg",
+      "special_type_slot_3": "tank_drones",
+      "special_type_slot_4": "tank_battlestation_5",
+      "special_type_slot_5": "front_mounted_engine",
+      "special_type_slot_6": "reactive_armor_gen4",
+      "ammunition_load_slot": "anti_armor_main_ammo_5"
+     },
+     "note": "First new tank design in about 30 years. No details are public."
+    },
+    {
+     "name": "Stryker (IDF trial)",
+     "eras": [2010],
+     "design": "medium_tank_amphibious_chassis_2",
+     "basis": "adapted:M1126 Stryker Combat Vehicle",
+     "status": "Lost contest",
+     "service": "Tested 2004",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "tank_aux_engine_2",
+      "special_type_slot_4": "tank_battlestation_3"
+     },
+     "note": "Tried by the army and not bought. The Eitan came later."
+    },
+    {
+     "name": "ATMOS 2000",
+     "eras": [2010, 2020],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "adapted:M109A6 Paladin",
+     "status": "Export only",
+     "service": "Shown 2001",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "cluster_ammo_1",
+      "special_type_slot_2": "laser_guided_ammo_1",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "artillery_medium_ammo_2"
+     },
+     "note": "Elbit truck gun sold abroad. The army chose the Sigma."
     }
    ]
   },
@@ -3487,6 +3744,43 @@ Archive.addNation({
       "special_slot_type_2": "spec_tgp_2"
      },
      "note": "Canard-delta fighter stopped because of cost and American pressure."
+    },
+    {
+     "name": "F/A-18D Hornet (Israel)",
+     "eras": [2000],
+     "design": "cv_medium_plane_cas_airframe_2",
+     "basis": "adapted:F/A-18D Hornet",
+     "status": "Lost contest",
+     "service": "Lost January 1994",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_mp_med_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2"
+     },
+     "note": "Lost the long-range strike contest to the F-15I."
+    },
+    {
+     "name": "CH-47F Chinook (Israel)",
+     "eras": [2020],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "adapted:CH-47D/F Chinook",
+     "status": "Lost contest",
+     "service": "Lost February 2021",
+     "modules": {
+      "chassis_type_slot": "helicopter_heavy_chassis",
+      "helicopter_body_layout": "heavy_unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": "Lost the heavy helicopter contest to the CH-53K."
     }
    ]
   },
@@ -3509,6 +3803,28 @@ Archive.addNation({
       "wingform_type_slot": "sc_bm_re_quasi"
      },
      "note": "Sold to Azerbaijan."
+    }
+   ]
+  },
+  {
+   "id": "proto-missiles-sam",
+   "name": "Surface-to-air missiles",
+   "class": "Missile",
+   "variants": [
+    {
+     "name": "Sky Sonic",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_5",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Shown June 2023",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_htk",
+      "engine_type_slot": "sc_sam_mo_bsus",
+      "avionics_type_slot": "sc_sam_gd_fusion",
+      "wingform_type_slot": "sc_sam_af_dacs2"
+     },
+     "note": "Rafael interceptor against hypersonic missiles."
     }
    ]
   }

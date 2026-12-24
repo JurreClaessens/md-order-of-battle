@@ -1,13 +1,16 @@
 # Order of Battle: Millennium Dawn 2000–2030
 
-A static catalogue of real divisions and equipment, mapped to the units and designer modules in your "MD TESTBED" playset. Open `index.html` in a browser. It needs no server and no internet connection.
+A static catalogue of real divisions and equipment, plus clearly marked fictional timelines, mapped to the units and designer modules in your "MD TESTBED" playset. Open `index.html` in a browser. It needs no server and no internet connection.
 
 ## Folders
 
 | Path | Contents |
 | --- | --- |
-| `data/nations.js` | List of nations, in menu order |
-| `data/nations/<id>.js` | One nation: JSON inside `Archive.addNation(...)` |
+| `data/nations.js` | Lists of nations and formables, in menu order |
+| `data/nations/<id>.js` | One real nation: JSON inside `Archive.addNation(...)` |
+| `data/alternates/<id>.js` | Alt-history version of that nation, fictional |
+| `data/formables/<id>.js` | A nation that can be formed in Millennium Dawn, fictional |
+| `data/photos.js`, `assets/photos/` | Free photos with their credits. Optional |
 | `data/playset.js` | Units, modules and hulls read from your mods. Generated, do not edit |
 | `data/playset-modules.txt` | The same modules as a readable list, for looking up IDs |
 | `assets/js/` | Interface code |
@@ -19,11 +22,20 @@ A static catalogue of real divisions and equipment, mapped to the units and desi
 
 1. Copy an existing file in `data/nations/`, for example `poland.js`, to `data/nations/<id>.js`.
 2. Set `id` to the same text as the file name, then replace the content. Keep it valid JSON: double quotes, no trailing commas.
-3. Add `"<id>"` to the list in `data/nations.js`.
+3. Add `{"id": "<id>", "tag": "<game tag>", "name": "<name>"}` to the first list in `data/nations.js`.
 4. Run `python tools/validate.py` and fix any errors.
 5. Reload `index.html`.
 
 No interface code changes are needed.
+
+## Fictional timelines
+
+Real history and fiction never share a file.
+
+- **Alt-history:** put the file in `data/alternates/` under the same file name as the nation, set `id` to `<id>-alt`, and add `"alt": true` to the nation's entry in `data/nations.js`. The page then shows the switch.
+- **Formables:** put the file in `data/formables/` and add it to the second list in `data/nations.js`. Every formable on the list exists in Millennium Dawn's files.
+
+Both use the nation schema with two more fields: `fiction`, the warning shown at the top of the page, and `eras`, the years the timeline covers. Every division and design in them has the status `Fictional`. A real design keeps its real name and loadout, and only its user is imagined.
 
 ## Nation schema
 
@@ -110,7 +122,7 @@ One entry per type of equipment, with every main model inside it. Models that se
 
 ### Prototypes
 
-`prototypes` uses the same format as `equipment`, with statuses `Cancelled`, `Prototype` or `Export only`. `eras` are the years in which production would have been a realistic choice. Start each `id` with `proto-` so it stays unique. Never put anything here that was in normal service with the nation.
+`prototypes` uses the same format as `equipment`, with the statuses listed for prototypes below. `eras` are the years in which production would have been a realistic choice. Start each `id` with `proto-` so it stays unique. Never put anything here that was in normal service with the nation.
 
 ### Design page
 
@@ -120,9 +132,13 @@ Each vehicle has its own page address, `#nation/year/equipment/<line id>.<vehicl
 - "What you should see" adds the hull and module stats from `data/playset.js`. It leaves out national bonuses, upgrades and doctrine.
 - "Done" marks are saved in the visitor's own browser.
 
+### Photos
+
+`data/photos.js` holds `Archive.setPhotos({"names": {...}, "files": [...]})`. `names` maps a design name to a position in `files`. Each file has `file`, `author`, `page`, `licence`, `terms` and, when the picture is not exactly that model, `shows`. Use only public domain or Creative Commons pictures that allow changes and reuse, and never a picture of a different vehicle. A design without a photo gets its icon as a blueprint, labelled as a drawing.
+
 ### Icons
 
-Icons are simplified drawings made in code, picked by vehicle name. Close relatives share one. To give a vehicle its own icon, add a row above the general ones in the matching `silhouettes-*.js` file: a name pattern, then a drawing with its measurements. A vehicle without its own row gets the general icon of its type.
+Icons are simplified drawings made in code, picked by vehicle name. Close relatives share one. To give a vehicle its own icon, add a row above the general ones in the matching `silhouettes-*.js` file: a name pattern, then a drawing with its measurements. A vehicle without its own row gets the icon of the design it is adapted from, or a general one that follows its hull and modules.
 
 ### Not covered
 
@@ -166,7 +182,8 @@ Small arms, engineering and recovery vehicles, minehunters, support ships and un
 | `Contracted` | Ordered or being delivered, not yet fully in service |
 | `Planned` | Announced programme without a confirmed production order |
 | `Projected` | Forecast of a real formation's future structure |
-| `Cancelled`, `Prototype`, `Export only` | Only for `prototypes` |
+| `Cancelled`, `Prototype`, `Export only`, `Concept`, `Lost contest` | Only for `prototypes`. `Planned` may be used there too |
+| `Fictional` | The only value in `data/alternates/` and `data/formables/` |
 | `Experimental`, `Cancelled`, `Planned` | The only values for divisions with the type `Experimental` |
 
 ## Mapping rules

@@ -2580,6 +2580,30 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_1"
      },
      "note": ""
+    },
+    {
+     "name": "ZBD-100 (Type 100 support vehicle)",
+     "eras": [2030],
+     "design": "medium_tank_flame_chassis_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown September 2025",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen6",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "hardkill_system_gen1",
+      "special_type_slot_2": "afv_troop_capacity",
+      "special_type_slot_3": "tank_drones",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_6": "spaced_armor_gen3",
+      "ammunition_load_slot": "mixed_autocannon_ammo_4"
+     },
+     "note": "Fights next to the ZTZ-100 tank with a 30 mm gun, sensors and drones."
     }
    ]
   },
@@ -2791,6 +2815,27 @@ Archive.addNation({
       "special_type_slot_5": "multiple_rounds_medium_gen1"
      },
      "note": "Truck-mounted 155 mm howitzer."
+    },
+    {
+     "name": "PCL-161",
+     "eras": [2020, 2030],
+     "design": "medium_tank_artillery_chassis_2",
+     "basis": "adapted:CAESAR",
+     "status": "In service",
+     "service": "In service from about 2018",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_3",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "afv_gasoline_engine_gen3",
+      "special_type_slot_1": "cluster_ammo_2",
+      "special_type_slot_2": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_5": "multiple_rounds_medium_gen1"
+     },
+     "note": "122 mm gun on an armoured truck."
     }
    ]
   },
@@ -3158,6 +3203,45 @@ Archive.addNation({
       "ammunition_load_slot": "spaa_long_range_missiles_3"
      },
      "note": "Two regiments bought from Russia."
+    },
+    {
+     "name": "HQ-22",
+     "eras": [2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:S-300V",
+     "status": "In service",
+     "service": "In service from about 2017",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_long_range_missiles_2",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen2"
+     },
+     "note": "Long-range system that replaces the HQ-2."
+    },
+    {
+     "name": "PGZ-625E",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown 2021",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_4": "spaa_radar_gen3",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_4"
+     },
+     "note": "Eight-wheel 25 mm gun and missile vehicle."
     }
    ]
   },
@@ -3299,6 +3383,84 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen1"
      },
      "note": "American helicopters used in Tibet until the Z-20 arrived."
+    },
+    {
+     "name": "Z-9C",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_tank_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the 1990s",
+     "modules": {
+      "chassis_type_slot": "helicopter_light_chassis",
+      "helicopter_body_layout": "light_gunship_layout",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "helicopter_atgm_gen2"
+     },
+     "note": "Ship-based anti-submarine helicopter."
+    },
+    {
+     "name": "Ka-28",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "adapted:Ka-27",
+     "status": "In service",
+     "service": "Delivered from 1999",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "helicopter_wing_mount_1": "helicopter_heavy_atgm_gen2",
+      "engine_type_slot": "helicopter_coaxial_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2"
+     },
+     "note": "Navy anti-submarine helicopter."
+    },
+    {
+     "name": "Z-18 / Z-18F",
+     "eras": [2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from about 2014",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "helicopter_wing_mount_1": "helicopter_heavy_atgm_gen3",
+      "helicopter_wing_mount_2": "helicopter_atgm_gen3",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Medium transport, also used by the navy against submarines."
+    },
+    {
+     "name": "Z-20F",
+     "eras": [2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from the early 2020s",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "helicopter_wing_mount_1": "helicopter_heavy_atgm_gen3",
+      "helicopter_wing_mount_2": "helicopter_atgm_gen3",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Navy version of the Z-20."
     }
    ]
   },
@@ -3574,6 +3736,64 @@ Archive.addNation({
       "special_slot_type_2": "spec_refuel_1"
      },
      "note": "Bought from Russia and later built in China as the J-11."
+    },
+    {
+     "name": "J-10B",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_plane_fighter_airframe_2",
+     "basis": "adapted:J-10C",
+     "status": "In service",
+     "service": "In service from about 2014",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_a2a_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_jet_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": "J-10 with a new intake and phased-array radar."
+    },
+    {
+     "name": "J-16D",
+     "eras": [2020, 2030],
+     "design": "medium_plane_airframe_2",
+     "basis": "adapted:J-16",
+     "status": "In service",
+     "service": "In service from November 2021",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_a2a_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_recon_2"
+     },
+     "note": "Electronic attack version of the J-16."
+    },
+    {
+     "name": "J-20S",
+     "eras": [2030],
+     "design": "medium_plane_fighter_airframe_3",
+     "basis": "adapted:J-20A",
+     "status": "In service",
+     "service": "In service from 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_mp_light_hardpoint_3",
+      "engine_type_slot": "engine_jet_double_4",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_2",
+      "special_slot_type_3": "spec_stealthmats_2",
+      "sc_cockpit_slot": "sc_cockpit_tandem",
+      "special_slot_type_4": "spec_recon_3"
+     },
+     "note": "Two-seat J-20 that can command drones."
     }
    ]
   },
@@ -3618,6 +3838,47 @@ Archive.addNation({
       "special_slot_type_1": "spec_countermeasures_1"
      },
      "note": ""
+    },
+    {
+     "name": "J-15T",
+     "eras": [2030],
+     "design": "cv_medium_plane_airframe_2",
+     "basis": "adapted:J-15",
+     "status": "In service",
+     "service": "Carrier trials 2024 to 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_3",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_3": "spec_redundant_2",
+      "special_slot_type_4": "spec_tgp_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_2": "weap_as_hardpoint_2"
+     },
+     "note": "Catapult-launched J-15 with new radar and engines."
+    },
+    {
+     "name": "J-15D",
+     "eras": [2030],
+     "design": "cv_medium_plane_airframe_2",
+     "basis": "adapted:J-15",
+     "status": "In service",
+     "service": "Seen on carriers from 2024",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_3",
+      "fixed_gun_slot": "weap_multi_gun_3",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_3": "spec_redundant_2",
+      "special_slot_type_4": "spec_recon_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2"
+     },
+     "note": "Electronic attack version of the J-15."
     }
    ]
   },
@@ -3722,6 +3983,67 @@ Archive.addNation({
       "special_slot_type_2": "spec_refuel_2"
      },
      "note": ""
+    },
+    {
+     "name": "H-6N",
+     "eras": [2020, 2030],
+     "design": "large_plane_airframe_1",
+     "basis": "adapted:H-6K",
+     "status": "In service",
+     "service": "Shown October 2019",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_bay_hyper",
+      "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_as_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_2": "spec_refuel_2",
+      "special_slot_type_3": "spec_nuclear_consent"
+     },
+     "note": "Refuelled in flight, carries a large ballistic missile under the body."
+    },
+    {
+     "name": "H-6J",
+     "eras": [2020, 2030],
+     "design": "large_plane_airframe_1",
+     "basis": "adapted:H-6K",
+     "status": "In service",
+     "service": "In service from about 2018",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_as_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_as_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_2": "spec_refuel_2"
+     },
+     "note": "Navy version with YJ-12 anti-ship missiles."
+    },
+    {
+     "name": "H-20",
+     "eras": [2030],
+     "design": "large_plane_airframe_4",
+     "basis": "built",
+     "status": "Planned",
+     "service": "In development, not shown",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_ag_strat_2",
+      "fixed_gun_slot": "weap_int_ag_strat_2",
+      "fixed_auxiliary_weapon_slot_1": "sc_bay_alcm",
+      "fixed_auxiliary_weapon_slot_2": "weap_int_ag_strat_2",
+      "engine_type_slot": "engine_jet_quad_4",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_flyingwing",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_nuclear_consent",
+      "special_slot_type_3": "spec_stealthshape_2",
+      "special_slot_type_4": "spec_stealthmats_2",
+      "special_slot_type_5": "spec_refuel_2",
+      "sc_cockpit_slot": "sc_cockpit_side"
+     },
+     "note": "Stealth flying-wing bomber. The loadout is an estimate."
     }
    ]
   },
@@ -3866,6 +4188,57 @@ Archive.addNation({
       "fixed_auxiliary_weapon_slot_2": "weap_as_hardpoint_2"
      },
      "note": "Maritime patrol aircraft."
+    },
+    {
+     "name": "KJ-600",
+     "eras": [2030],
+     "design": "cv_medium_plane_scout_airframe_2",
+     "basis": "adapted:E-2 Hawkeye",
+     "status": "In service",
+     "service": "On the Fujian from 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_awacs_3",
+      "engine_type_slot": "engine_prop_double_2",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": "Carrier radar aircraft similar to the E-2D."
+    },
+    {
+     "name": "KJ-200",
+     "eras": [2010, 2020],
+     "design": "large_plane_awacs_airframe_2",
+     "basis": "adapted:Beriev A-50",
+     "status": "In service",
+     "service": "In service from about 2009",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_awacs_1",
+      "engine_type_slot": "engine_jet_quad_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_1"
+     },
+     "note": "Radar aircraft with a beam antenna on a Y-8 body."
+    },
+    {
+     "name": "KJ-3000",
+     "eras": [2030],
+     "design": "large_plane_awacs_airframe_3",
+     "basis": "built",
+     "status": "Planned",
+     "service": "First flight seen December 2024",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_awacs_3",
+      "engine_type_slot": "engine_jet_quad_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_redundant_2",
+      "special_slot_type_3": "spec_recon_3"
+     },
+     "note": "New radar aircraft on the Y-20B."
     }
    ]
   },
@@ -3905,6 +4278,94 @@ Archive.addNation({
       "wingform_type_slot": "wing_straight"
      },
      "note": ""
+    },
+    {
+     "name": "GJ-11 Sharp Sword",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_3",
+     "basis": "built",
+     "status": "In service",
+     "service": "Service announced November 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_3",
+      "fixed_gun_slot": "spec_recon_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_ag_cas_hardpoint_3",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_flyingwing",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_2",
+      "special_slot_type_3": "spec_stealthmats_2"
+     },
+     "note": "Stealth flying-wing combat drone."
+    },
+    {
+     "name": "WZ-7 Soaring Dragon",
+     "eras": [2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from about 2018",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": "High-altitude reconnaissance drone with a joined wing."
+    },
+    {
+     "name": "WZ-8",
+     "eras": [2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown October 2019",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "engine_type_slot": "air_module_hypersonic_engine_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta"
+     },
+     "note": "Rocket-powered reconnaissance drone dropped by an H-6."
+    },
+    {
+     "name": "BZK-005",
+     "eras": [2010, 2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from about 2009",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_1",
+      "engine_type_slot": "engine_prop_single_1",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight"
+     },
+     "note": "Long-endurance reconnaissance drone."
+    },
+    {
+     "name": "TB-001 Scorpion",
+     "eras": [2020, 2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Seen on patrol from 2021",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_2",
+      "engine_type_slot": "engine_prop_double_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": "Twin-boom armed drone."
     }
    ]
   },
@@ -3987,6 +4448,32 @@ Archive.addNation({
       "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_1"
      },
      "note": ""
+    },
+    {
+     "name": "Type 004",
+     "eras": [2030],
+     "design": "carrier_hull_4",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Under construction at Dalian",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_4",
+      "front_1_custom_slot": "module_ram_4",
+      "front_2_custom_slot": "module_naval_vls_cells_16",
+      "mid_1_custom_slot": "module_helipads_3",
+      "mid_2_custom_slot": "module_helipads_3",
+      "mid_3_custom_slot": "module_ciws_4",
+      "rear_1_custom_slot": "module_ram_4",
+      "rear_2_custom_slot": "module_ciws_4",
+      "fixed_ship_flight_deck": "module_flight_deck_6",
+      "fixed_ship_auxillary_slot": "module_esm_2",
+      "fixed_ship_auxillary_slot_1": "module_ciws_4",
+      "fixed_ship_auxillary_slot_2": "module_naval_radar_jammer_3",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_surface_mod_reactor_power"
+     },
+     "note": "Expected to be China’s first nuclear carrier. Not officially confirmed."
     }
    ]
   },
@@ -4629,6 +5116,64 @@ Archive.addNation({
       "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_land_attack_2"
      },
      "note": ""
+    },
+    {
+     "name": "Type 093B class",
+     "eras": [2030],
+     "design": "attack_submarine_hull_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Launched from 2022",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_anti_ship_4",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_3",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_16",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_3",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_3",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_engine_slot": "module_sub_mod_reactor_power"
+     },
+     "note": "Improved Type 093 with vertical missile tubes."
+    },
+    {
+     "name": "Type 095 class",
+     "eras": [2030],
+     "design": "attack_submarine_hull_5",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Expected in the late 2020s to 2030s",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_land_attack_3",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_4",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_16",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_4",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_4",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_engine_slot": "module_sub_mod_reactor_power"
+     },
+     "note": "Next attack submarine with cruise missiles. Details are estimates."
+    },
+    {
+     "name": "Type 096 class",
+     "eras": [2030],
+     "design": "missile_submarine_hull_5",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Expected in the late 2020s to 2030s",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_land_attack_3",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_4",
+      "front_1_custom_slot": "module_torpedoes_4",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_16",
+      "fixed_ship_auxillary_slot_1": "module_naval_sub_vls_cells_8",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_4",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_engine_slot": "module_sub_mod_reactor_power"
+     },
+     "note": "Next ballistic missile submarine with the JL-4. Details are estimates."
     }
    ]
   },
@@ -4897,6 +5442,36 @@ Archive.addNation({
       "wingform_type_slot": "sc_sam_af_dacs"
      },
      "note": "Missile defence interceptor."
+    },
+    {
+     "name": "HQ-29",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_5",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown September 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_kkv",
+      "engine_type_slot": "sc_sam_mo_exo2",
+      "avionics_type_slot": "sc_sam_gd_dual",
+      "wingform_type_slot": "sc_sam_af_dacs2"
+     },
+     "note": "Interceptor for targets outside the atmosphere."
+    },
+    {
+     "name": "HQ-20",
+     "eras": [2030],
+     "design": "sc_sam_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown September 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sam_wh_htk",
+      "engine_type_slot": "sc_sam_mo_dual",
+      "avionics_type_slot": "sc_sam_gd_arh",
+      "wingform_type_slot": "sc_sam_af_tvc"
+     },
+     "note": "Newer medium to long-range missile."
     }
    ]
   },
@@ -5055,6 +5630,36 @@ Archive.addNation({
       "wingform_type_slot": "sc_cm_af_super"
      },
      "note": ""
+    },
+    {
+     "name": "YJ-15",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown September 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_ramjet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_super"
+     },
+     "note": "Supersonic anti-ship missile."
+    },
+    {
+     "name": "CJ-1000",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_5",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown September 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_pen",
+      "engine_type_slot": "sc_cm_pr_scramjet",
+      "avionics_type_slot": "sc_cm_gd_tercom",
+      "wingform_type_slot": "sc_cm_af_super"
+     },
+     "note": "Truck-launched long-range missile thought to use a scramjet."
     }
    ]
   },
@@ -5189,6 +5794,66 @@ Archive.addNation({
       "wingform_type_slot": "sc_bm_re_marv"
      },
      "note": ""
+    },
+    {
+     "name": "YJ-17",
+     "eras": [2030],
+     "design": "sc_hypersonic_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown September 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_hm_wh_ship",
+      "engine_type_slot": "sc_hm_pr_glide",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_hm_af_wave"
+     },
+     "note": "Hypersonic glide anti-ship missile."
+    },
+    {
+     "name": "YJ-19",
+     "eras": [2030],
+     "design": "sc_hypersonic_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown September 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_hm_wh_ship",
+      "engine_type_slot": "sc_hm_pr_scram",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_hm_af_wave"
+     },
+     "note": "Scramjet anti-ship missile that can be fired by submarines."
+    },
+    {
+     "name": "YJ-20",
+     "eras": [2030],
+     "design": "sc_hypersonic_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown September 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_hm_wh_ship",
+      "engine_type_slot": "sc_bm_mo_two",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_bm_re_marv"
+     },
+     "note": "Hypersonic anti-ship missile for large warships."
+    },
+    {
+     "name": "DF-27",
+     "eras": [2030],
+     "design": "sc_hypersonic_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service according to the Pentagon",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_hm_wh_kinetic",
+      "engine_type_slot": "sc_hm_pr_glide",
+      "avionics_type_slot": "sc_bm_gd_gps",
+      "wingform_type_slot": "sc_hm_af_wave"
+     },
+     "note": "Glide missile with a range of 5,000 to 8,000 km."
     }
    ]
   },
@@ -5241,6 +5906,21 @@ Archive.addNation({
       "wingform_type_slot": "sc_bm_re_marv"
      },
      "note": ""
+    },
+    {
+     "name": "JL-1 (air-launched)",
+     "eras": [2030],
+     "design": "sc_nirbm_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown September 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_single",
+      "engine_type_slot": "sc_bm_mo_air",
+      "avionics_type_slot": "sc_nm_gd_stellar",
+      "wingform_type_slot": "sc_nm_re_marv"
+     },
+     "note": "Nuclear ballistic missile carried by the H-6N."
     }
    ]
   },
@@ -5398,6 +6078,21 @@ Archive.addNation({
       "wingform_type_slot": "sc_nm_re_penaid"
      },
      "note": "Little is known about it."
+    },
+    {
+     "name": "DF-5C",
+     "eras": [2030],
+     "design": "sc_nuclear_missile_frame_4",
+     "basis": "built",
+     "status": "In service",
+     "service": "Shown September 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_nm_wh_mirv8",
+      "engine_type_slot": "sc_nm_bo_heavy",
+      "avionics_type_slot": "sc_nm_gd_stellar",
+      "wingform_type_slot": "sc_nm_re_penaid"
+     },
+     "note": "Liquid-fuel silo missile with a very long range."
     }
    ]
   },
@@ -5529,6 +6224,30 @@ Archive.addNation({
       "ammunition_load_slot": "anti_armor_main_ammo_3"
      },
      "note": "Export light tank bought by Bangladesh."
+    },
+    {
+     "name": "Type 90-II (MBT-2000)",
+     "eras": [2000, 2010],
+     "design": "medium_tank_chassis_1",
+     "basis": "adapted:ZTZ-96",
+     "status": "Export only",
+     "service": "Shown 1991, built in Pakistan as the Al-Khalid",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "nera_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_3": "spaced_armor_gen1",
+      "special_type_slot_4": "tank_battlestation_3",
+      "special_type_slot_6": "reactive_armor_gen2",
+      "ammunition_load_slot": "mixed_main_ammo_2"
+     },
+     "note": "Export tank with a 125 mm gun."
     }
    ]
   },
@@ -5594,6 +6313,190 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen2"
      },
      "note": "Heavy attack helicopter in testing."
+    },
+    {
+     "name": "J-36",
+     "eras": [2030],
+     "design": "medium_plane_fighter_airframe_4",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "First seen flying December 2024",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_ag_cas_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_2": "weap_int_mp_light_hardpoint_3",
+      "engine_type_slot": "engine_jet_double_4",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_flyingwing",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_2",
+      "special_slot_type_3": "spec_stealthmats_2",
+      "special_slot_type_4": "spec_recon_3",
+      "special_slot_type_5": "spec_refuel_2",
+      "sc_cockpit_slot": "sc_cockpit_side"
+     },
+     "note": "Large three-engine tailless Chengdu jet for the sixth generation. The name is unofficial."
+    },
+    {
+     "name": "J-50 (J-XDS)",
+     "eras": [2030],
+     "design": "medium_plane_fighter_airframe_4",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "First seen flying December 2024",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_mp_med_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_2": "weap_int_mp_light_hardpoint_3",
+      "engine_type_slot": "engine_jet_double_4",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_blended",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_2",
+      "special_slot_type_3": "spec_stealthmats_2",
+      "special_slot_type_4": "spec_recon_3",
+      "special_slot_type_5": "spec_thrust_vector_3",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Twin-engine tailless Shenyang jet for the sixth generation. The name is unofficial."
+    },
+    {
+     "name": "GJ-21",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_3",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Seen flying November 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_3",
+      "fixed_gun_slot": "spec_recon_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_ag_cas_hardpoint_3",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_flyingwing",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_2",
+      "special_slot_type_3": "spec_stealthmats_2"
+     },
+     "note": "Carrier version of the GJ-11."
+    },
+    {
+     "name": "CH-7",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_3",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Shown 2018, first flight December 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_3",
+      "fixed_gun_slot": "spec_recon_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_ag_cas_hardpoint_3",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_flyingwing",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_2",
+      "special_slot_type_3": "spec_stealthmats_2"
+     },
+     "note": "Large flying-wing reconnaissance and strike drone."
+    },
+    {
+     "name": "FH-97A",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_3",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Shown November 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_3",
+      "fixed_gun_slot": "spec_recon_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "fully_autonomous_computer_system_light",
+      "special_slot_type_3": "spec_stealthshape_1"
+     },
+     "note": "Wingman drone similar to the XQ-58A."
+    },
+    {
+     "name": "Jiu Tian",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_3",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "First flight December 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_3",
+      "fixed_gun_slot": "spec_recon_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_3",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": "Large jet drone that carries smaller drones."
+    },
+    {
+     "name": "JH-XX",
+     "eras": [2030],
+     "design": "medium_plane_airframe_4",
+     "basis": "built",
+     "status": "Concept",
+     "service": "Known from model and magazine images",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_mp_med_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_ag_cas_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_2": "weap_int_mp_light_hardpoint_3",
+      "engine_type_slot": "engine_jet_double_4",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_blended",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_2",
+      "special_slot_type_3": "spec_stealthmats_2",
+      "special_slot_type_4": "spec_recon_3",
+      "special_slot_type_5": "spec_refuel_2",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Stealth regional bomber. No confirmed prototype."
+    },
+    {
+     "name": "FC-31 Gyrfalcon",
+     "eras": [2010, 2020],
+     "design": "medium_plane_airframe_3",
+     "basis": "adapted:J-35",
+     "status": "Prototype",
+     "service": "First flight October 2012",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_a2a_hardpoint_1",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_diamond",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": "Private Shenyang stealth jet that led to the J-35."
+    },
+    {
+     "name": "Shenyang J-XX (Snow Owl)",
+     "eras": [2010],
+     "design": "medium_plane_fighter_airframe_3",
+     "basis": "adapted:J-20",
+     "status": "Lost contest",
+     "service": "Lost around 2008",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_a2a_hardpoint_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_mp_light_hardpoint_2",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_1",
+      "special_slot_type_3": "spec_stealthmats_1",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Three-surface stealth fighter design that lost to the Chengdu J-20."
     }
    ]
   },
@@ -5622,6 +6525,25 @@ Archive.addNation({
       "fixed_ship_engine_slot": "module_surface_jet_turbine_power3"
      },
      "note": "Assault ship with a catapult for drones. Not yet confirmed in service."
+    },
+    {
+     "name": "Type 041 Zhou class",
+     "eras": [2030],
+     "design": "attack_submarine_hull_5",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "First boat sank at the pier in 2024",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_anti_ship_4",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_4",
+      "fixed_ship_auxillary_slot": "module_naval_sub_vls_cells_8",
+      "fixed_ship_auxillary_slot_1": "module_torpedoes_4",
+      "fixed_ship_auxillary_slot_2": "module_sub_esm_2",
+      "fixed_ship_auxillary_slot_3": "module_torpedoes_4",
+      "fixed_ship_radar_slot": "module_sonar_5",
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power4"
+     },
+     "note": "Diesel boat thought to have a small auxiliary nuclear reactor."
     }
    ]
   }

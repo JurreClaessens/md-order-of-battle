@@ -87,18 +87,35 @@ class Pen {
 
 const Silhouette = {
   sections: [],
+  spares: [],
 
   add(scope, rows) {
     this.sections.push([scope, rows]);
   },
 
-  find(variant) {
-    const role = variant.design.replace(/_\d+$/, "");
+  spare(scope, build) {
+    this.spares.push([scope, build]);
+  },
+
+  match(role, name) {
     for (const [scope, rows] of this.sections) {
-      const row = scope.test(role) && rows.find(([pattern]) => pattern.test(variant.name));
+      const row = scope.test(role) && rows.find(([pattern]) => pattern.source !== "." && pattern.test(name));
       if (row) return row[1];
     }
     return null;
+  },
+
+  find(variant) {
+    const role = variant.design.replace(/_\d+$/, "");
+    const base = /^adapted:(.+)$/.exec(variant.basis)?.[1];
+    const named = this.match(role, variant.name) || (base && this.match(role, base));
+    if (named) return named;
+    for (const [scope, rows] of this.sections) {
+      const row = scope.test(role) && rows.find(([pattern]) => pattern.source === ".");
+      if (row) return row[1];
+    }
+    const spare = this.spares.find(([scope]) => scope.test(role));
+    return spare ? spare[1](variant) : null;
   },
 
   draw(variant) {

@@ -1,14 +1,18 @@
 "use strict";
 
 const App = {
-  state: { nation: "", era: "2000", view: "divisions", design: "" },
+  state: { nation: "", alt: false, era: "2000", view: "divisions", design: "" },
+  nation: null,
   focus: "",
   views: { divisions: "Divisions", equipment: "Equipment", prototypes: "Prototypes", playset: "Playset" },
 
   read() {
-    const [nation, era, view, design] = location.hash.slice(1).split("/");
+    const [key, era, view, design] = location.hash.slice(1).split("/");
+    const id = (key || "").replace(/-alt$/, "");
+    const nation = Archive.index.has(id) ? id : [...Archive.index.keys()][0];
     this.state = {
-      nation: Archive.nations.has(nation) ? nation : Archive.order[0],
+      nation,
+      alt: key === `${nation}-alt` && Boolean(Archive.index.get(nation).alt),
       era: era === "all" || Archive.eras.includes(Number(era)) ? era : "2000",
       view: Object.hasOwn(this.views, view) ? view : "divisions",
       design: /^[\w.-]+$/.test(design || "") ? design : "",
@@ -16,9 +20,10 @@ const App = {
   },
 
   link(change) {
-    const kept = "nation" in change || "view" in change ? { design: "" } : {};
+    const kept = "nation" in change || "view" in change || "alt" in change ? { design: "" } : {};
     const next = { ...this.state, ...kept, ...change };
-    return `#${next.nation}/${next.era}/${next.view}${next.design ? `/${next.design}` : ""}`;
+    const alt = next.alt && Archive.index.get(next.nation)?.alt;
+    return `#${next.nation}${alt ? "-alt" : ""}/${next.era}/${next.view}${next.design ? `/${next.design}` : ""}`;
   },
 
   segment(label, items, current, key) {
@@ -28,12 +33,28 @@ const App = {
     }).join("")}</nav>`;
   },
 
+  groups() {
+    const groups = new Map();
+    Archive.index.forEach((item) => groups.set(item.group, [...(groups.get(item.group) || []), item]));
+    return [...groups];
+  },
+
   nations() {
-    return Archive.order.map((id) => {
-      const active = id === this.state.nation && this.state.view !== "playset";
-      const view = this.state.view === "playset" ? "divisions" : this.state.view;
-      return `<a href="${this.link({ nation: id, view })}" ${active ? 'aria-current="page"' : ""} class="flex shrink-0 items-baseline justify-between gap-3 whitespace-nowrap border-b-4 px-3 py-1.5 lg:border-b-0 lg:border-l-4 lg:px-4 lg:py-2 ${active ? "border-brass bg-plate" : "border-transparent hover:bg-plate"}"><span>${Archive.escape(Archive.nations.get(id).name)}</span><span class="hidden font-sign text-sm text-dust lg:inline">${Archive.escape(Archive.nations.get(id).tag)}</span></a>`;
-    }).join("");
+    const e = Archive.escape;
+    const view = this.state.view === "playset" ? "divisions" : this.state.view;
+    const picked = (item) => item.id === this.state.nation && this.state.view !== "playset";
+    const options = this.groups().map(([group, items]) => `<optgroup label="${group}">${items.map((item) => `<option value="${this.link({ nation: item.id, view })}" ${item.id === this.state.nation ? "selected" : ""}>${e(item.name)}</option>`).join("")}</optgroup>`).join("");
+    const list = this.groups().map(([group, items]) => `<section data-group class="mb-3"><h2 class="px-4 py-1 font-sign text-base text-dust">${group}</h2><ul>${items.map((item) => `<li data-name="${e(`${item.name} ${item.tag}`.toLowerCase())}"><a href="${this.link({ nation: item.id, view })}" ${picked(item) ? 'aria-current="page"' : ""} class="flex items-baseline justify-between gap-3 border-l-4 px-3 py-1.5 leading-tight ${picked(item) ? "border-brass bg-plate" : "border-transparent hover:bg-plate"}"><span>${e(item.name)}</span><span class="font-sign text-sm text-dust">${e(item.tag)}</span></a></li>`).join("")}</ul></section>`).join("");
+    return `<label class="block px-4 pb-3 lg:hidden"><span class="mb-1 block text-sm text-dust">Nation</span><select data-nation class="min-h-11 w-full border border-seam bg-hull px-3">${options}</select></label><div class="hidden lg:block">${list}</div>`;
+  },
+
+  find(text) {
+    const wanted = text.trim().toLowerCase();
+    document.querySelectorAll("#nations [data-group]").forEach((group) => {
+      const items = [...group.querySelectorAll("[data-name]")];
+      items.forEach((item) => { item.hidden = !item.dataset.name.includes(wanted); });
+      group.hidden = items.every((item) => item.hidden);
+    });
   },
 
   filters() {
@@ -47,23 +68,46 @@ const App = {
     return `<footer class="border-t border-seam pt-4 text-sm"><h2 class="font-sign text-xl">Recent sources</h2><ul class="mt-2 space-y-1">${nation.sources.map((s) => `<li><a class="text-line underline underline-offset-2" href="${Archive.escape(s.url)}" target="_blank" rel="noopener noreferrer">${Archive.escape(s.title)}</a></li>`).join("")}</ul></footer>`;
   },
 
-  body() {
-    if (this.state.view === "playset") return PlaysetView.render();
-    const nation = Archive.nations.get(this.state.nation);
-    const eras = this.state.era === "all" ? Archive.eras : [Number(this.state.era)];
-    const view = { divisions: Divisions, equipment: Equipment, prototypes: Prototypes }[this.state.view];
-    return `<div class="mb-6"><h2 class="font-sign text-4xl leading-none">${Archive.escape(nation.name)}</h2><p class="mt-2 max-w-prose text-dust">${Archive.escape(nation.summary)}</p></div>${view.render(nation, eras)}${this.sources(nation)}`;
+  history() {
+    const item = Archive.index.get(this.state.nation);
+    if (!item.alt) return "";
+    return `<div class="mt-4">${this.segment("History", [[false, "Real history"], [true, "Alt-history"]], this.state.alt, "alt")}</div>`;
   },
 
-  render() {
+  body() {
+    if (this.state.view === "playset") return PlaysetView.render();
+    const { nation } = this;
+    const e = Archive.escape;
+    const eras = this.state.era === "all" ? Archive.eras : [Number(this.state.era)];
+    const view = { divisions: Divisions, equipment: Equipment, prototypes: Prototypes }[this.state.view];
+    const warning = nation.fiction ? `<p class="mt-3 max-w-prose border-l-4 border-brass bg-deck px-3 py-2 text-sm leading-relaxed"><b class="font-semibold text-brass">Fictional.</b> ${e(nation.fiction)}</p>` : "";
+    const known = !nation.eras || eras.some((era) => nation.eras.includes(era));
+    const page = known ? view.render(nation, eras) : `<p class="max-w-prose">This timeline starts in ${nation.eras[0]}. <a class="text-line underline underline-offset-2" href="${this.link({ era: nation.eras[0] })}">Show ${nation.eras[0]}</a></p>`;
+    return `<div class="mb-6"><h2 class="font-sign text-4xl leading-none">${e(nation.name)}</h2><p class="mt-2 max-w-prose text-dust">${e(nation.summary)}</p>${this.history()}${warning}</div>${page}${this.sources(nation)}`;
+  },
+
+  async render() {
     this.read();
-    document.getElementById("nations").innerHTML = this.nations();
+    const wanted = `${this.state.nation}${this.state.alt}`;
+    const nation = await Archive.open(this.state.nation, this.state.alt);
+    if (wanted !== `${this.state.nation}${this.state.alt}`) return false;
+    this.nation = nation;
+    const search = document.getElementById("find");
+    const nations = document.getElementById("nations");
+    nations.innerHTML = this.nations();
+    this.find(search.value);
     document.getElementById("filters").innerHTML = this.filters();
     document.getElementById("main").innerHTML = this.body();
-    document.querySelector("#nations [aria-current]")?.scrollIntoView({ block: "nearest", inline: "nearest" });
+    const active = nations.querySelector("[aria-current]");
+    const pane = nations.closest("[data-pane]");
+    if (active && pane.scrollHeight > pane.clientHeight) {
+      const top = active.getBoundingClientRect().top - pane.getBoundingClientRect().top;
+      if (top < 60 || top > pane.clientHeight - 60) pane.scrollTop += top - pane.clientHeight / 2;
+    }
     const list = document.getElementById("designs");
     const current = list?.querySelector("[aria-current]");
     if (current) list.scrollTop = current.offsetTop - list.clientHeight / 3;
+    return true;
   },
 
   open(design, focus = "sheet") {
@@ -71,12 +115,12 @@ const App = {
     location.hash = this.link({ design });
   },
 
-  move() {
+  async move() {
     const before = this.state;
     const { focus } = this;
     this.focus = "";
-    this.render();
-    const same = ["nation", "era", "view"].every((key) => before[key] === this.state[key]);
+    if (!(await this.render())) return;
+    const same = ["nation", "alt", "era", "view"].every((key) => before[key] === this.state[key]);
     const sheet = document.getElementById("design");
     if (!same || !sheet) return scrollTo(0, 0);
     if (focus === "list") document.querySelector("#designs [aria-current]")?.focus({ preventScroll: true });
@@ -91,15 +135,15 @@ const App = {
 
   async start() {
     try {
-      const failed = await Archive.start();
-      if (!Archive.order.length) return this.fail("No nation files loaded. Check the list in data/nations.js.");
-      this.render();
-      if (failed.length) {
-        document.getElementById("main").insertAdjacentHTML("afterbegin", `<p class="mb-6 text-alert">Could not load ${failed.map(Archive.escape).join(", ")}. Check that each file exists in data/nations and is valid JSON inside Archive.addNation().</p>`);
-      }
+      await Archive.start();
+      await this.render();
       addEventListener("hashchange", () => {
         if (location.hash === "#main") return;
-        this.move();
+        this.move().catch((error) => this.fail(`Could not load ${error.message}. Pick another nation, or reload the page.`));
+      });
+      document.getElementById("find").addEventListener("input", (event) => this.find(event.target.value));
+      document.getElementById("nations").addEventListener("change", (event) => {
+        if (event.target.matches("[data-nation]")) location.hash = event.target.value;
       });
       const main = document.getElementById("main");
       main.addEventListener("click", (event) => {
@@ -118,8 +162,7 @@ const App = {
           Equipment.mark(done.dataset.done, marked);
           const next = main.querySelector("[data-open]:last-of-type");
           if (marked && !next.disabled) return this.open(next.dataset.open);
-          this.render();
-          main.querySelector("[data-done]").focus({ preventScroll: true });
+          this.render().then(() => main.querySelector("[data-done]").focus({ preventScroll: true }));
           return;
         }
         const open = event.target.closest("[data-open]");

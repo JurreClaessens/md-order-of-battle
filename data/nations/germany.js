@@ -1599,6 +1599,29 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_1"
      },
      "note": "Armoured tracked carrier of mountain infantry battalions 232 and 233."
+    },
+    {
+     "name": "CAVS 6x6 (Fuchs successor)",
+     "eras": [2030],
+     "design": "medium_tank_amphibious_chassis_2",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Ordered December 2025",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_4",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_mine_protection",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_5": "afv_troop_capacity"
+     },
+     "note": "Patria six-wheel carrier that replaces the TPz Fuchs."
     }
    ]
   },
@@ -1914,6 +1937,45 @@ Archive.addNation({
       "ammunition_load_slot": "proximity_fuze_autocannon_ammo_3"
      },
      "note": "30 mm air-defence turret on a Boxer."
+    },
+    {
+     "name": "MANTIS",
+     "eras": [2010, 2020],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:Kentavr",
+     "status": "Retired",
+     "service": "In service from 2011, given to Slovakia from 2023",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_3",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_4": "spaa_radar_gen2",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_3"
+     },
+     "note": "Six automatic 35 mm guns that protect a base against rockets and drones."
+    },
+    {
+     "name": "LVS NNbS (IRIS-T SLS)",
+     "eras": [2030],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Ordered January 2024",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine_2",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen4",
+      "ammunition_load_slot": "spaa_short_range_missiles_3",
+      "armor_type_slot": "afv_composite_armor_gen2"
+     },
+     "note": "Short-range IRIS-T launcher on a vehicle for moving army units."
     }
    ]
   },
@@ -2075,6 +2137,44 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen3"
      },
      "note": ""
+    },
+    {
+     "name": "Sea Lynx Mk 88A",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_tank_chassis_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 1981",
+     "modules": {
+      "chassis_type_slot": "helicopter_light_chassis",
+      "helicopter_body_layout": "light_gunship_layout",
+      "engine_type_slot": "helicopter_turbine_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "helicopter_atgm_gen2"
+     },
+     "note": "Ship-based anti-submarine helicopter."
+    },
+    {
+     "name": "NH90 Sea Lion / Sea Tiger",
+     "eras": [2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "Sea Lion from 2020, Sea Tiger from about 2025",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "helicopter_wing_mount_1": "helicopter_heavy_atgm_gen3",
+      "helicopter_wing_mount_2": "helicopter_atgm_gen3",
+      "engine_type_slot": "helicopter_twin_engine_gen3",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": "Navy versions of the NH90."
     }
    ]
   },
@@ -2265,6 +2365,50 @@ Archive.addNation({
       "sc_cockpit_slot": "sc_cockpit_single"
      },
      "note": "Replaces the Tornado in the nuclear-sharing role."
+    },
+    {
+     "name": "Eurofighter EK",
+     "eras": [2030],
+     "design": "medium_plane_airframe_2",
+     "basis": "adapted:Eurofighter Typhoon Tranche 4",
+     "status": "Contracted",
+     "service": "15 aircraft to be converted, service planned around 2030",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_3",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_3",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_redundant_2",
+      "sc_cockpit_slot": "sc_cockpit_single",
+      "special_slot_type_4": "spec_recon_3"
+     },
+     "note": "Electronic combat version with the Saab Arexis jammer and AARGM missiles, replaces the Tornado ECR."
+    },
+    {
+     "name": "Eurofighter Tranche 5",
+     "eras": [2030],
+     "design": "medium_plane_airframe_2",
+     "basis": "adapted:Eurofighter Typhoon Tranche 4",
+     "status": "Contracted",
+     "service": "20 ordered October 2025, delivery 2031 to 2034",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_3",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_3",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_delta_canard",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_redundant_2",
+      "special_slot_type_3": "spec_tgp_3",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": ""
     }
    ]
   },
@@ -2406,6 +2550,43 @@ Archive.addNation({
       "wingform_type_slot": "wing_straight"
      },
      "note": ""
+    },
+    {
+     "name": "Eurodrone",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_3",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Development contract February 2022, service planned after 2030",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_3",
+      "fixed_gun_slot": "spec_recon_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_3",
+      "engine_type_slot": "engine_prop_double_2",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": "Twin-engine armed reconnaissance drone built with Italy and Spain."
+    },
+    {
+     "name": "MQ-9B SeaGuardian",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Eight ordered, delivery from 2028",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_cas_hardpoint_2",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": "Maritime patrol drone that works with the P-8A."
     }
    ]
   },
@@ -2539,6 +2720,28 @@ Archive.addNation({
       "fixed_ship_engine_slot": "module_light_surface_diesel_power_1"
      },
      "note": "Chosen after the F126 programme was cancelled in June 2026."
+    },
+    {
+     "name": "F127 class",
+     "eras": [2030],
+     "design": "stealth_destroyer_hull_2",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Up to eight planned, first ship in the mid-2030s",
+     "modules": {
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_air_defense_5",
+      "front_1_custom_slot": "module_naval_vls_cells_64",
+      "mid_1_custom_slot": "module_naval_vls_cells_32",
+      "mid_2_custom_slot": "module_naval_missile_mount_quad",
+      "rear_1_custom_slot": "module_light_helipad_2",
+      "fixed_ship_battery_slot": "module_127mm_guns_3",
+      "fixed_ship_auxillary_slot": "module_esm_2",
+      "fixed_ship_auxillary_slot_2": "module_ciws_4",
+      "fixed_ship_radar_slot": "module_radar_6",
+      "fixed_ship_fire_control_system_slot": "module_advanced_integrated_missile_radar_control",
+      "fixed_ship_engine_slot": "module_surface_jet_turbine_power3"
+     },
+     "note": "Air and missile defence ship with Aegis and SPY-6, replaces the Sachsen class."
     }
    ]
   },
@@ -3114,6 +3317,36 @@ Archive.addNation({
       "wingform_type_slot": "sc_cm_af_lo"
      },
      "note": ""
+    },
+    {
+     "name": "Joint Strike Missile",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_4",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Ordered 2025 for the F-35A",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_turbofan",
+      "avionics_type_slot": "sc_cm_gd_iir",
+      "wingform_type_slot": "sc_cm_af_lo"
+     },
+     "note": "Fits inside the F-35 weapon bay."
+    },
+    {
+     "name": "Tyrfing (3SM)",
+     "eras": [2030],
+     "design": "sc_cruise_missile_frame_5",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Development with Norway, service planned for 2035",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_cm_wh_sap",
+      "engine_type_slot": "sc_cm_pr_ramjet",
+      "avionics_type_slot": "sc_cm_gd_radar",
+      "wingform_type_slot": "sc_cm_af_super"
+     },
+     "note": "Supersonic anti-ship missile."
     }
    ]
   },
@@ -3275,6 +3508,199 @@ Archive.addNation({
       "ammunition_load_slot": "mixed_autocannon_ammo_1"
      },
      "note": "Offered for export and not ordered by the Bundeswehr."
+    },
+    {
+     "name": "Leopard 3 (interim tank)",
+     "eras": [2030],
+     "design": "medium_tank_chassis_3",
+     "basis": "built",
+     "status": "Planned",
+     "service": "Studies by KNDS and Rheinmetall until the end of 2026",
+     "modules": {
+      "main_armament_slot": "tank_large_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen6",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "hardkill_system_gen1",
+      "special_type_slot_2": "crows_mg",
+      "special_type_slot_3": "tank_drones",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_5": "wet_ammo_storage",
+      "special_type_slot_6": "reactive_armor_gen4",
+      "ammunition_load_slot": "anti_armor_main_ammo_4"
+     },
+     "note": "Bridge between the Leopard 2A8 and MGCS, planned with the 130 mm gun and an autoloader. The name is unofficial."
+    },
+    {
+     "name": "Leopard 2 A-RC 3.0",
+     "eras": [2030],
+     "design": "medium_tank_chassis_3",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Shown June 2024, updated June 2026",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_3",
+      "secondary_armament_slot": "afv_coax_machine_gun_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen6",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "hardkill_system_gen1",
+      "special_type_slot_2": "crows_mg",
+      "special_type_slot_3": "tank_drones",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_5": "wet_ammo_storage",
+      "special_type_slot_6": "reactive_armor_gen4",
+      "ammunition_load_slot": "anti_armor_main_ammo_4"
+     },
+     "note": "KNDS study with an uncrewed turret and three crew."
+    },
+    {
+     "name": "MGCS",
+     "eras": [2030],
+     "design": "medium_tank_chassis_4",
+     "basis": "built",
+     "status": "Concept",
+     "service": "Started 2017 with France, service now expected around 2045",
+     "modules": {
+      "main_armament_slot": "tank_large_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "nera_armor_gen2",
+      "engine_type_slot": "tank_electric_engine_gen1",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "hardkill_system_gen2",
+      "special_type_slot_2": "crows_mg",
+      "special_type_slot_3": "tank_drones",
+      "special_type_slot_4": "tank_battlestation_5",
+      "special_type_slot_5": "wet_ammo_storage",
+      "special_type_slot_6": "reactive_armor_gen4",
+      "ammunition_load_slot": "anti_armor_main_ammo_5"
+     },
+     "note": "Franco-German family of vehicles to replace the Leopard 2 and Leclerc."
+    },
+    {
+     "name": "Donar (Artillery Gun Module)",
+     "eras": [2010],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "adapted:PzH 2000",
+     "status": "Prototype",
+     "service": "Shown June 2008",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen3",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "artillery_heavy_ammo_2"
+     },
+     "note": "PzH 2000 gun in an uncrewed turret on an ASCOD hull. It led to the RCH 155."
+    },
+    {
+     "name": "HX3 10x10 howitzer",
+     "eras": [2030],
+     "design": "medium_tank_artillery_chassis_3",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Shown 2021",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen4",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "laser_guided_ammo_2",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "artillery_medium_ammo_3"
+     },
+     "note": "Rheinmetall truck gun, a rival of the RCH 155 in several countries."
+    },
+    {
+     "name": "GMARS",
+     "eras": [2030],
+     "design": "medium_tank_rocket_chassis_3",
+     "basis": "built",
+     "status": "Lost contest",
+     "service": "Shown June 2024",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen4",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "sixteen_missile_pack",
+      "special_type_slot_1": "laser_guided_ammo_3",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "artillery_heavy_ammo_4"
+     },
+     "note": "Rheinmetall and Lockheed Martin launcher. Germany bought the EuroPULS instead."
+    },
+    {
+     "name": "MEADS / TLVS",
+     "eras": [2010, 2020],
+     "design": "medium_tank_aa_chassis_2",
+     "basis": "built",
+     "status": "Cancelled",
+     "service": "Chosen June 2015, dropped 2021",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": "Mobile successor to the Patriot built with the USA and Italy."
+    },
+    {
+     "name": "LuWa (Wiesel successor)",
+     "eras": [2030],
+     "design": "medium_tank_flame_chassis_2",
+     "basis": "adapted:Wiesel 1A1 MK",
+     "status": "Planned",
+     "service": "Studied since 2016, demonstrator shown",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "afv_alum_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "afv_troop_capacity",
+      "special_type_slot_3": "smoke_launchers_2",
+      "special_type_slot_4": "tank_battlestation_4"
+     },
+     "note": "Small air-transportable weapon carrier for paratroopers."
+    },
+    {
+     "name": "MBT-70 / KPz 70",
+     "eras": [2000],
+     "design": "medium_tank_chassis_0",
+     "basis": "adapted:M60A1",
+     "status": "Cancelled",
+     "service": "Prototypes 1967, Germany left in 1969",
+     "modules": {
+      "main_armament_slot": "tank_large_cannon",
+      "ammunition_load_slot": "anti_armor_main_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": "Joint tank with the USA that led to the Leopard 2."
     }
    ]
   },
@@ -3336,6 +3762,213 @@ Archive.addNation({
       "special_slot_type_2": "spec_recon_1"
      },
      "note": "Global Hawk version for signals intelligence, stopped over certification problems. One prototype was built."
+    },
+    {
+     "name": "FCAS New Generation Fighter",
+     "eras": [2030],
+     "design": "medium_plane_fighter_airframe_4",
+     "basis": "built",
+     "status": "Cancelled",
+     "service": "Joint programme with France and Spain from 2017, abandoned June 2026",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_mp_med_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_2": "weap_int_mp_light_hardpoint_3",
+      "engine_type_slot": "engine_jet_double_4",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_2",
+      "special_slot_type_3": "spec_stealthmats_2",
+      "special_slot_type_4": "spec_recon_3",
+      "special_slot_type_5": "spec_refuel_2",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Stopped after Airbus and Dassault could not agree on the work split."
+    },
+    {
+     "name": "Tempest (GCAP option)",
+     "eras": [2030],
+     "design": "medium_plane_fighter_airframe_4",
+     "basis": "built",
+     "status": "Concept",
+     "service": "A decision is expected by March 2027",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_mp_med_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_2": "weap_int_mp_light_hardpoint_3",
+      "engine_type_slot": "engine_jet_double_4",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_2",
+      "special_slot_type_3": "spec_stealthmats_2",
+      "special_slot_type_4": "spec_recon_3",
+      "special_slot_type_5": "spec_refuel_2",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "Fighter built by the UK, Italy and Japan for service in 2035. Joining it is one of the choices Germany is weighing."
+    },
+    {
+     "name": "Team Gen 6 fighter",
+     "eras": [2030],
+     "design": "medium_plane_fighter_airframe_4",
+     "basis": "built",
+     "status": "Concept",
+     "service": "Proposed by Airbus after the split in 2026",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_int_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_mp_med_hardpoint_3",
+      "fixed_auxiliary_weapon_slot_2": "weap_int_mp_light_hardpoint_3",
+      "engine_type_slot": "engine_jet_double_4",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_diamond",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_stealthshape_2",
+      "special_slot_type_3": "spec_stealthmats_2",
+      "special_slot_type_4": "spec_recon_3",
+      "special_slot_type_5": "spec_refuel_2",
+      "sc_cockpit_slot": "sc_cockpit_single"
+     },
+     "note": "German-led fighter that could be built with Saab."
+    },
+    {
+     "name": "F/A-18F Super Hornet",
+     "eras": [2020],
+     "design": "cv_medium_plane_airframe_2",
+     "basis": "adapted:F/A-18F Super Hornet",
+     "status": "Lost contest",
+     "service": "Favoured April 2020, dropped March 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_2",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_tgp_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2"
+     },
+     "note": "Lost the Tornado replacement to the F-35A."
+    },
+    {
+     "name": "EA-18G Growler",
+     "eras": [2020],
+     "design": "cv_medium_plane_airframe_2",
+     "basis": "adapted:F/A-18F Super Hornet",
+     "status": "Lost contest",
+     "service": "Favoured April 2020, dropped March 2022",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_cas_hardpoint_3",
+      "engine_type_slot": "engine_jet_double_3",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_delta",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "spec_recon_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_a2a_hardpoint_2",
+      "fixed_auxiliary_weapon_slot_2": "weap_mp_light_hardpoint_2"
+     },
+     "note": "Dropped in favour of the Eurofighter EK."
+    },
+    {
+     "name": "CH-53K King Stallion",
+     "eras": [2020],
+     "design": "heavy_tank_amphibious_chassis_3",
+     "basis": "adapted:CH-53K Pere",
+     "status": "Lost contest",
+     "service": "Lost June 2022",
+     "modules": {
+      "chassis_type_slot": "helicopter_heavy_chassis",
+      "helicopter_body_layout": "heavy_armed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen4",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_4",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "defence_type_slot_2": "em_lock_detection_system_gen3"
+     },
+     "note": "Lost the heavy transport helicopter contest to the CH-47F."
+    },
+    {
+     "name": "Barracuda",
+     "eras": [2010],
+     "design": "small_plane_suicide_airframe_2",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "First flight April 2006",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_2",
+      "fixed_gun_slot": "spec_recon_2",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_ag_cas_hardpoint_2",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_3",
+      "wingform_type_slot": "wing_flyingwing",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_stealthshape_1",
+      "special_slot_type_3": "spec_stealthmats_1"
+     },
+     "note": "EADS stealth drone demonstrator."
+    },
+    {
+     "name": "U740 Valkyrie (Airbus)",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_3",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Flown in Germany 2026, offered for 2029",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_3",
+      "fixed_gun_slot": "spec_recon_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "fully_autonomous_computer_system_light",
+      "special_slot_type_3": "spec_stealthshape_1"
+     },
+     "note": "European version of the XQ-58A for the German wingman contest."
+    },
+    {
+     "name": "CA-1 Europa (Helsing)",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_3",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Shown September 2025, offered for 2029",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_3",
+      "fixed_gun_slot": "spec_recon_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "fully_autonomous_computer_system_light",
+      "special_slot_type_3": "spec_stealthshape_1"
+     },
+     "note": "Uncrewed fighter for the German wingman contest."
+    },
+    {
+     "name": "Fury (Rheinmetall and Anduril)",
+     "eras": [2030],
+     "design": "small_plane_suicide_airframe_3",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Offered since 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "avionics_drone_3",
+      "fixed_gun_slot": "spec_recon_3",
+      "fixed_auxiliary_weapon_slot_1": "weap_int_a2a_hardpoint_2",
+      "engine_type_slot": "engine_light_single_3",
+      "avionics_type_slot": "avionics_manned_4",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_3",
+      "special_slot_type_2": "fully_autonomous_computer_system_light",
+      "special_slot_type_3": "spec_stealthshape_1"
+     },
+     "note": "European version of the FQ-44A for the German wingman contest."
     }
    ]
   },
@@ -3427,6 +4060,21 @@ Archive.addNation({
       "wingform_type_slot": "sc_sd_af_delta"
      },
      "note": "Searching attack drone of the Tucan family."
+    },
+    {
+     "name": "FV-014 (Rheinmetall)",
+     "eras": [2030],
+     "design": "sc_suicide_drone_frame_3",
+     "basis": "built",
+     "status": "Prototype",
+     "service": "Shown September 2025",
+     "modules": {
+      "fixed_main_weapon_slot": "sc_sd_wh_frag",
+      "engine_type_slot": "sc_sd_pr_electric",
+      "avionics_type_slot": "sc_sd_gd_ai",
+      "wingform_type_slot": "sc_sd_af_xwing"
+     },
+     "note": "Loitering munition with a range of about 100 km."
     }
    ]
   }
