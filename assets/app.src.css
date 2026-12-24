@@ -68,3 +68,7 @@
   .tone-d { fill: #b4baa9; }
   .tone-k { fill: var(--color-well); }
 }
+
+figcaption {
+  overflow-wrap: anywhere;
+}
