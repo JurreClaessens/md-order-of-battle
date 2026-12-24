@@ -160,7 +160,7 @@ const Equipment = {
     if (own) return `<figure class="mt-4"><img src="${own}" alt="${e(variant.name)}" class="max-h-96 w-full bg-well object-contain"><figcaption class="mt-1 text-xs text-dust">Your own picture.</figcaption></figure>`;
     const slides = this.slides(variant);
     if (!slides.length) {
-      return `<figure class="mt-4"><div class="blueprint h-40 p-4 sm:h-52">${Silhouette.draw(variant)}</div><figcaption class="mt-1 text-xs text-dust">${App.nation.fiction || variant.status === "Fictional" ? "Drawing. This design is fictional." : Archive.photos.files.length ? "Drawing. No free photo found." : "Drawing."}</figcaption></figure>`;
+      return `<figure class="mt-4"><div class="blueprint h-40 p-4 sm:h-52">${Silhouette.draw(variant)}</div><figcaption class="mt-1 text-xs text-dust">${variant.status === "Fictional" ? "Drawing. This design is fictional." : Archive.photos.files.length ? "Drawing. No free photo found." : "Drawing."}</figcaption></figure>`;
     }
     const many = slides.length > 1;
     const height = Archive.games(variant).length ? (many ? "h-48 sm:h-72" : "h-40 sm:h-52") : "h-64 sm:h-96";
@@ -196,11 +196,11 @@ const Equipment = {
     const button = "min-h-11 cursor-pointer border border-seam px-4 py-2 font-sign text-lg leading-tight disabled:cursor-default disabled:opacity-40";
     return `<article id="design" tabindex="-1" class="min-w-0 scroll-mt-20 border border-seam bg-deck p-4 outline-none lg:p-6">
 <div class="flex flex-wrap items-baseline justify-between gap-x-6"><h3 class="font-sign text-3xl leading-tight">${e(variant.name)}</h3><p>${Archive.status(variant.status)}</p></div>
-<p class="text-sm text-dust">${e(this.type(line, variant))}. ${e(variant.service)}.</p>
+<p class="text-sm text-dust">${e(this.type(line, variant))}. ${variant.from?.length > 1 ? `${e(Archive.index.get(variant.from[0]).name)}: ` : ""}${e(variant.service)}.</p>${Members.origin(variant)}
 <p class="mt-3">${Object.keys(variant.modules).length ? "Start from" : "Produce"}: <b class="font-semibold text-brass">${e(Archive.hull(variant.design).name)}</b></p>
 ${variant.note ? `<p class="mt-2 max-w-prose leading-relaxed">${e(variant.note)}</p>` : ""}
 ${this.picture(variant)}
-${Pictures.controls(variant, this.type(line, variant), App.nation.fiction)}
+${Pictures.controls(variant, this.type(line, variant), App.nation.fiction && !variant.from)}
 ${Object.keys(variant.modules).length ? this.loadout(variant) : ""}
 <h4 class="mb-2 mt-6 font-sign text-lg text-line">What you should see</h4>
 <dl class="grid grid-cols-[repeat(auto-fill,minmax(8.25rem,1fr))] gap-x-4 gap-y-3">${Design.sheet(variant).map(([label, value]) => `<div class="border-t border-seam pt-1"><dt class="text-xs text-dust">${label}</dt><dd class="font-sign text-xl leading-tight">${value}</dd></div>`).join("")}</dl>
@@ -254,12 +254,14 @@ ${this.ids(variant)}
   },
 
   render(nation, eras) {
+    if (nation.members) return `<p class="mb-5 max-w-prose text-sm leading-relaxed">This state keeps the equipment of its members, each with its real loadout. Designs marked Fictional are new ones made up for it. The expected stats leave out national bonuses, upgrades and doctrine.</p>${Members.render(nation, "equipment", eras)}`;
     return `<p class="mb-5 max-w-prose text-sm leading-relaxed">Copy each design into the game's designer slot by slot. The expected stats leave out national bonuses, upgrades and doctrine.</p>${this.list(nation.equipment, eras)}`;
   },
 };
 
 const Prototypes = {
   render(nation, eras) {
+    if (nation.members) return `<p class="mb-5 max-w-prose text-sm leading-relaxed">Cancelled, planned and competing designs from the member nations. A larger state could pay to finish them. The expected stats leave out national bonuses, upgrades and doctrine.</p>${Members.render(nation, "prototypes", eras)}`;
     if (nation.fiction) return '<p class="text-dust">Everything in this timeline is under Equipment.</p>';
     if (!nation.prototypes?.length) return '<p class="text-dust">No cancelled or prototype designs recorded for this nation.</p>';
     return `<p class="mb-5 max-w-prose text-sm leading-relaxed">These never entered normal service with this nation. They are here for players who want to put them into production. Each sits in the years when that was a realistic choice. The expected stats leave out national bonuses, upgrades and doctrine.</p>${Equipment.list(nation.prototypes, eras)}`;

@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "Vietnam, Laos and Cambodia as one state.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["vietnam", "cambodia", "laos"],
  "divisions": [
   {
    "id": "1st-red-river-armoured-division-2020",

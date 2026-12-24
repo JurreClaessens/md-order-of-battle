@@ -88,6 +88,11 @@ def check_nation(rules, folder, nation_id, key):
             found, late = check_line(rules, line, statuses if folder == "nations" else IMAGINED)
             errors += found
             warnings += late
+    members = nation.get("members", [])
+    if folder == "formables" and not members:
+        errors.append("a formable needs a list of members")
+    errors += [f"member {m} has no file in data/nations" for m in members if not (ROOT / "data" / "nations" / f"{m}.js").exists()]
+    errors += [f"member {m} is listed twice" for m in sorted({m for m in members if members.count(m) > 1})]
     wanted = ERAS if folder == "nations" else nation.get("eras", ERAS)
     missing = [e for e in wanted if e not in {d.get("era") for d in nation["divisions"]}]
     if missing:

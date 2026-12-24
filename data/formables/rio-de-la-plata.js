@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "Argentina, Chile, Uruguay, Paraguay and Bolivia as one state.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["argentina", "chile", "uruguay", "paraguay", "bolivia"],
  "divisions": [
   {
    "id": "1st-pampas-armoured-division-2020",

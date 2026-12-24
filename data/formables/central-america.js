@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "Seven small states joined in the old federal republic.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["guatemala", "honduras", "el-salvador", "nicaragua", "costa-rica", "panama", "belize"],
  "divisions": [
   {
    "id": "1st-morazan-division-2020",

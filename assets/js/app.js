@@ -95,6 +95,11 @@ const App = {
     const wanted = `${this.state.nation}${this.state.alt}`;
     const [nation] = await Promise.all([Archive.open(this.state.nation, this.state.alt), this.state.view === "other" ? Archive.openOther(this.state.nation) : null]);
     if (wanted !== `${this.state.nation}${this.state.alt}`) return false;
+    if (["equipment", "prototypes"].includes(this.state.view) && nation.members?.some((id) => !Archive.nations.has(id))) {
+      document.getElementById("main").innerHTML = `<p class="text-dust">Loading the equipment of ${nation.members.length} members.</p>`;
+      await Archive.openMembers(nation.id);
+      if (wanted !== `${this.state.nation}${this.state.alt}`) return false;
+    }
     this.nation = nation;
     const search = document.getElementById("find");
     const nations = document.getElementById("nations");
@@ -182,6 +187,7 @@ const App = {
       });
       main.addEventListener("change", (event) => {
         if (event.target.matches("[data-choose]")) this.open(event.target.value, "select");
+        if (event.target.matches("[data-member]")) Members.choose(event.target.value).then(() => main.querySelector("[data-member]").focus({ preventScroll: true }));
       });
     } catch (error) {
       this.fail(`Could not load ${error.message}. Run tools/extract_playset.py if data/playset.js is missing.`);

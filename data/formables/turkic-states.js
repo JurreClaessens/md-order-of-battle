@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "Turkey and the Central Asian republics as one state.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["turkey", "kazakhstan", "uzbekistan", "turkmenistan", "kyrgyzstan"],
  "divisions": [
   {
    "id": "1st-bozkurt-armoured-division-2020",

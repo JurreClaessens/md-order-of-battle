@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "The southern Slavs united again, with a large home arms industry.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["serbia", "croatia", "slovenia", "bosnia", "north-macedonia", "montenegro", "kosovo"],
  "divisions": [
   {
    "id": "1st-guards-armoured-division-2020",

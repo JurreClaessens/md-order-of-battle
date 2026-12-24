@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "Estonia, Latvia and Lithuania as one state with total defence.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["lithuania", "estonia", "latvia"],
  "divisions": [
   {
    "id": "iron-wolf-brigade-2020",

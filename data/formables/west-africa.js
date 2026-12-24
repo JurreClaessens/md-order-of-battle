@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "Ghana, Guinea and Mali joined, as Nkrumah planned in 1961.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["ghana", "mali", "guinea"],
  "divisions": [
   {
    "id": "1st-union-mechanised-brigade-2020",

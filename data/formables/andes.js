@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "Colombia, Peru and Bolivia as one mountain state.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["colombia", "peru", "bolivia"],
  "divisions": [
   {
    "id": "3rd-altiplano-armoured-brigade-2020",

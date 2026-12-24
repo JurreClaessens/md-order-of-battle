@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "The African Union turned into one federal state.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["egypt", "algeria", "south-africa", "nigeria", "ethiopia", "morocco", "kenya", "angola", "sudan", "uganda", "tanzania", "libya", "tunisia", "ivory-coast", "ghana", "senegal", "cameroon", "congo-kinshasa", "chad", "mali", "niger", "burkina-faso", "south-sudan", "zambia", "zimbabwe", "mozambique", "namibia", "botswana", "rwanda", "burundi", "congo-brazzaville", "gabon", "equatorial-guinea", "eritrea", "somalia", "djibouti", "mauritania", "benin", "togo", "guinea", "guinea-bissau", "sierra-leone", "liberia", "gambia", "central-african-republic", "madagascar", "malawi", "lesotho", "eswatini", "cape-verde", "seychelles", "mauritius", "comoros", "sao-tome", "sahrawi"],
  "divisions": [
   {
    "id": "1st-african-armoured-division-2020",

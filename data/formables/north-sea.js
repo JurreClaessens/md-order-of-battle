@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "Britain, Denmark, Norway and Sweden under one crown.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["uk", "sweden", "norway", "denmark", "greenland", "faroe-islands"],
  "divisions": [
   {
    "id": "household-armoured-division-2020",

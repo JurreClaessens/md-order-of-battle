@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "The confederation of 1836 restored.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["peru", "bolivia"],
  "divisions": [
   {
    "id": "1st-confederate-division-2020",

@@ -2,9 +2,10 @@ Archive.addNation({
  "id": "arab-republic",
  "tag": "UAR",
  "name": "United Arab Republic",
- "summary": "Egypt, Syria and Libya joined again in one Arab state.",
+ "summary": "Egypt, Syria and Libya joined again, and the other Arab states with them.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["egypt", "syria", "libya", "saudi-arabia", "uae", "iraq", "algeria", "morocco", "jordan", "kuwait", "qatar", "oman", "yemen", "bahrain", "sudan", "tunisia", "lebanon", "palestine", "mauritania", "sahrawi"],
  "divisions": [
   {
    "id": "4th-armoured-division-2020",

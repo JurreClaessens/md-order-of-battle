@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "The United States, Canada and Mexico as one state with one army.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["usa", "canada", "mexico"],
  "divisions": [
   {
    "id": "1st-continental-armored-division-2020",

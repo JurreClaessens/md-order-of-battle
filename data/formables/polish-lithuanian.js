@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "Poland and Lithuania joined again, from the Oder to the Neman.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["poland", "lithuania"],
  "divisions": [
   {
    "id": "1st-crown-armoured-division-2020",

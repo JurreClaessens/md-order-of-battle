@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "The union restored, with one army from Brest to Vladivostok.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["russia", "ukraine", "belarus", "kazakhstan", "azerbaijan", "armenia", "uzbekistan", "georgia", "turkmenistan", "moldova", "lithuania", "latvia", "estonia", "kyrgyzstan", "tajikistan"],
  "divisions": [
   {
    "id": "1st-guards-tank-division-2020",

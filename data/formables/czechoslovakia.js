@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "The two republics joined again, with their old arms industry.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["czechia", "slovakia"],
  "divisions": [
   {
    "id": "1st-czechoslovak-armoured-brigade-2020",

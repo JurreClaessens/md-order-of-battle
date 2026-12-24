@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "Australia and New Zealand as one Pacific state.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["australia", "new-zealand"],
  "divisions": [
   {
    "id": "1st-anzac-armoured-brigade-2020",

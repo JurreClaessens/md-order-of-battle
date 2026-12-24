@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "A Central Asian union led by Tajikistan’s reformers.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["tajikistan", "kazakhstan", "uzbekistan", "turkmenistan", "kyrgyzstan", "afghanistan-republic"],
  "divisions": [
   {
    "id": "1st-steppe-mechanised-division-2020",

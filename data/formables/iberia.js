@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "Spain and Portugal as one state with a strong Atlantic fleet.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["spain", "portugal"],
  "divisions": [
   {
    "id": "1st-iberian-division-brunete-2020",

@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "Britain, Canada, Australia and New Zealand as one state across three oceans.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["uk", "australia", "canada", "new-zealand"],
  "divisions": [
   {
    "id": "1st-commonwealth-armoured-division-2020",

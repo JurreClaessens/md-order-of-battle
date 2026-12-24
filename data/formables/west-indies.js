@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "The English-speaking Caribbean, as planned in 1958.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["jamaica", "trinidad-tobago", "barbados", "antigua", "dominica", "grenada", "saint-kitts-nevis", "saint-lucia", "saint-vincent"],
  "divisions": [
   {
    "id": "west-india-regiment-2020",

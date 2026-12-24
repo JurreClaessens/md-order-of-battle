@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "Britain, France and Ireland as one state, with two nuclear forces and four carriers.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["uk", "france", "ireland"],
  "divisions": [
   {
    "id": "1st-franco-british-armoured-division-2020",

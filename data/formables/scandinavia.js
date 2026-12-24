@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "The Nordic countries as one state, built for winter war.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["sweden", "norway", "finland", "denmark", "iceland", "greenland", "faroe-islands"],
  "divisions": [
   {
    "id": "1st-nordic-armoured-brigade-2020",

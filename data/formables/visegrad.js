@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "Poland, Czechia, Slovakia and Hungary as one eastern shield.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["poland", "czechia", "hungary", "slovakia"],
  "divisions": [
   {
    "id": "1st-visegrad-armoured-division-2020",

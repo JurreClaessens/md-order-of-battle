@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "The whole continent as one state led from Brasília.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["brazil", "argentina", "chile", "colombia", "peru", "venezuela", "ecuador", "uruguay", "bolivia", "paraguay", "suriname", "guyana", "trinidad-tobago"],
  "divisions": [
   {
    "id": "5th-armoured-cavalry-division-2020",

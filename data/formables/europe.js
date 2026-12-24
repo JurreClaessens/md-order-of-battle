@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "One European army with a common tank, fighter and carrier programme.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["germany", "france", "italy", "poland", "spain", "sweden", "netherlands", "greece", "romania", "finland", "belgium", "portugal", "denmark", "czechia", "hungary", "austria", "bulgaria", "croatia", "slovakia", "lithuania", "ireland", "slovenia", "estonia", "latvia", "cyprus", "luxembourg", "malta"],
  "divisions": [
   {
    "id": "1st-european-armoured-division-2020",

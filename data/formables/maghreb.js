@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "Morocco, Algeria, Tunisia, Libya and Mauritania as one state.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["algeria", "morocco", "libya", "tunisia", "mauritania", "sahrawi"],
  "divisions": [
   {
    "id": "1st-maghreb-armoured-division-2020",

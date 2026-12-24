@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "Colombia, Venezuela and Ecuador joined again.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["colombia", "venezuela", "ecuador"],
  "divisions": [
   {
    "id": "1st-bolivar-armoured-brigade-2020",

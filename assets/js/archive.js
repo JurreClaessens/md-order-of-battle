@@ -41,20 +41,26 @@ const Archive = {
     return `https://steamcommunity.com/sharedfiles/filedetails/?id=${id}`;
   },
 
-  owned({ name, design }) {
-    return `${App.nation.id.replace(/-alt$/, "")}/${name}|${design}`;
+  owners({ name, design, from }) {
+    return (from || [App.nation.id.replace(/-alt$/, "")]).map((id) => `${id}/${name}|${design}`);
+  },
+
+  owned(variant) {
+    return this.owners(variant)[0];
   },
 
   games(variant) {
     const { names, files } = this.art;
-    const found = names[this.owned(variant)] ?? names[`${variant.name}|${variant.design}`] ?? [];
-    return [found].flat().map((i) => files[i]);
+    const own = this.owners(variant).flatMap((key) => names[key] ?? []);
+    const found = own.length ? own : [names[`${variant.name}|${variant.design}`] ?? []].flat();
+    return [...new Set(found)].map((i) => files[i]);
   },
 
   photo(variant) {
     const { names, files } = this.photos;
     const { name, design } = variant;
-    return files[names[this.owned(variant)] ?? names[`${name}|${design}`] ?? names[name]] || null;
+    const own = this.owners(variant).find((key) => key in names);
+    return files[names[own] ?? names[`${name}|${design}`] ?? names[name]] || null;
   },
 
   load(path) {
@@ -82,6 +88,11 @@ const Archive = {
     if (!this.nations.has(key)) await this.load(this.file(id, alt));
     if (!this.nations.has(key)) throw new Error(this.file(id, alt));
     return this.nations.get(key);
+  },
+
+  async openMembers(id) {
+    const members = this.nations.get(id).members || [];
+    await Promise.all(members.map((member) => this.open(member)));
   },
 
   async openOther(id) {

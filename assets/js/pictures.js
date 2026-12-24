@@ -7,8 +7,8 @@ const Pictures = {
   note: "",
 
   key(variant) {
-    const own = Archive.owned(variant);
-    return !this.saved.has(own) && this.saved.has(variant.name) ? variant.name : own;
+    const own = Archive.owners(variant);
+    return own.find((key) => this.saved.has(key)) || (this.saved.has(variant.name) ? variant.name : own[0]);
   },
 
   url(variant) {

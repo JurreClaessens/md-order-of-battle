@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "The Danube monarchy restored, from the Alps to Galicia.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["austria", "hungary", "czechia", "slovakia", "croatia", "slovenia", "bosnia"],
  "divisions": [
   {
    "id": "1st-imperial-armoured-division-2020",

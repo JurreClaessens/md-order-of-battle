@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "The Netherlands, Belgium and Luxembourg as one state.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["netherlands", "belgium", "luxembourg"],
  "divisions": [
   {
    "id": "7th-december-division-2020",

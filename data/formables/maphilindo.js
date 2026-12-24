@@ -5,6 +5,7 @@ Archive.addNation({
  "summary": "Indonesia, Malaysia, the Philippines, Singapore and Brunei as one island state.",
  "fiction": "A formable from Millennium Dawn. None of these formations exist, and new designs are invented.",
  "eras": [2020, 2030],
+ "members": ["indonesia", "singapore", "malaysia", "philippines", "brunei"],
  "divisions": [
   {
    "id": "1st-kostrad-division-2020",
