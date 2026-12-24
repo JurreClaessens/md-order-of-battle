@@ -1117,6 +1117,16 @@ Archive.addNation({
      "service": "In service in 2000, retired by 2005",
      "modules": {},
      "note": ""
+    },
+    {
+     "name": "Land Rover WMIK with MILAN",
+     "eras": [2000, 2010],
+     "design": "Heavy_Anti_tank_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Replaced by the Jackal",
+     "modules": {},
+     "note": ""
     }
    ]
   },

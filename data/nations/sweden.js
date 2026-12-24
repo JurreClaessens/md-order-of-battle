@@ -1945,6 +1945,16 @@ Archive.addNation({
      "service": "In service in 2000",
      "modules": {},
      "note": ""
+    },
+    {
+     "name": "Terrängbil 15",
+     "eras": [2020, 2030],
+     "design": "util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Six-wheeled G-Class",
+     "modules": {},
+     "note": ""
     }
    ]
   },

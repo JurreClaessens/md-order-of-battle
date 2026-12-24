@@ -1831,6 +1831,16 @@ Archive.addNation({
      "service": "Trial batch",
      "modules": {},
      "note": ""
+    },
+    {
+     "name": "GAZ-66",
+     "eras": [2000, 2010],
+     "design": "heavy_util_vehicle_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Soviet truck",
+     "modules": {},
+     "note": ""
     }
    ]
   }

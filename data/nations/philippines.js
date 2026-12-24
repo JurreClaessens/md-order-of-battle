@@ -681,6 +681,27 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_2"
      },
      "note": ""
+    },
+    {
+     "name": "M113A2 FSV",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_destroyer_chassis_1",
+     "basis": "adapted:FV101 Scorpion",
+     "status": "In service",
+     "service": "76 mm turret from the Scorpion",
+     "modules": {
+      "main_armament_slot": "afv_assault_gun",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
     }
    ]
   },

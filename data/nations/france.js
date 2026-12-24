@@ -4079,6 +4079,25 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_2_thermal"
      },
      "note": ""
+    },
+    {
+     "name": "FLP-T",
+     "eras": [2020, 2030],
+     "design": "medium_tank_rocket_chassis_3",
+     "basis": "adapted:FLP-T 150 (ArianeGroup and Thales)",
+     "status": "Planned",
+     "service": "Planned replacement for the LRU",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen4",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "laser_guided_ammo_3",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "artillery_heavy_ammo_4"
+     },
+     "note": ""
     }
    ]
   },

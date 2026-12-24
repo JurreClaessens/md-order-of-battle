@@ -1034,6 +1034,24 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_2"
      },
      "note": ""
+    },
+    {
+     "name": "Truck with 122 mm D-30",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_artillery_chassis_0",
+     "basis": "adapted:BTR-60 with 100 mm gun",
+     "status": "Limited service",
+     "service": "Local conversion",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen1",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_light_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
     }
    ]
   },

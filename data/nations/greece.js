@@ -1475,6 +1475,26 @@ Archive.addNation({
       "special_type_slot_4": "spaa_optical_guidance_gen2"
      },
      "note": ""
+    },
+    {
+     "name": "BMP-1 with ZU-23-2",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:MIM-104 Patriot PAC-3",
+     "status": "In service",
+     "service": "Island garrisons",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "four_missile_pack",
+      "special_type_slot_1": "tank_aux_engine",
+      "special_type_slot_2": "tank_aux_engine",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen3",
+      "ammunition_load_slot": "spaa_long_range_missiles_3"
+     },
+     "note": ""
     }
    ]
   },

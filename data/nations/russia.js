@@ -6961,6 +6961,16 @@ Archive.addNation({
      "service": "Mustang truck family",
      "modules": {},
      "note": ""
+    },
+    {
+     "name": "UAZ Hunter",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Successor of the UAZ-469",
+     "modules": {},
+     "note": ""
     }
    ]
   },

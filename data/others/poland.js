@@ -103,7 +103,8 @@ Archive.addOther("poland", [
  {"name": "PZL-210", "eras": [2030], "design": "heavy_tank_amphibious_chassis_4", "basis": "adapted:W-3PL Głuszec 2", "status": "Fictional", "service": "No real vehicle matches this picture", "modules": {"chassis_type_slot": "helicopter_medium_chassis", "helicopter_body_layout": "armed_transport_layout", "engine_type_slot": "helicopter_twin_engine_gen4", "sensor_and_avionics_slot": "sensors_and_avionics_gen_4", "defence_type_slot": "flare_launchers", "helicopter_body_mount_1": "defensive_minigun", "helicopter_body_mount_2": "defensive_minigun", "defence_type_slot_2": "em_lock_detection_system_gen3"}, "note": ""}
 ]},
 {"id": "other-vehicles", "name": "Utility vehicles and trucks", "class": "Utility vehicle", "variants": [
- {"name": "GAZ-69", "eras": [2000], "design": "util_vehicle_1", "basis": "fixed", "status": "Retired before 2000", "service": "Replaced by the UAZ-469", "modules": {}, "note": ""}
+ {"name": "GAZ-69", "eras": [2000], "design": "util_vehicle_1", "basis": "fixed", "status": "Retired before 2000", "service": "Replaced by the UAZ-469", "modules": {}, "note": ""},
+ {"name": "Future scout car", "eras": [2020, 2030], "design": "util_vehicle_6", "basis": "fixed", "status": "Fictional", "service": "Unnamed in the game files", "modules": {}, "note": ""}
 ]},
 {"id": "other-imv", "name": "IMVs and MRAPs", "class": "IMV / MRAP", "variants": [
  {"name": "Heron", "eras": [2030], "design": "heavy_util_vehicle_7", "basis": "fixed", "status": "Fictional", "service": "Named in the game, no real vehicle found", "modules": {}, "note": ""},
@@ -111,5 +112,8 @@ Archive.addOther("poland", [
 ]},
 {"id": "other-atgmcarriers", "name": "Missile carriers", "class": "Anti-tank missile carrier", "variants": [
  {"name": "Ottokar-Brzoza NG", "eras": [2010, 2020, 2030], "design": "Heavy_Anti_tank_3", "basis": "fixed", "status": "Fictional", "service": "Named in the game, no real vehicle found", "modules": {}, "note": ""}
+]},
+{"id": "other-drones", "name": "Armed and surveillance drones", "class": "Drone", "variants": [
+ {"name": "Future strike drone", "eras": [2000, 2010, 2020, 2030], "design": "small_plane_suicide_airframe_2", "basis": "adapted:MQ-9A Reaper", "status": "Fictional", "service": "Unnamed in the game files", "modules": {"fixed_main_weapon_slot": "avionics_drone_1", "fixed_gun_slot": "spec_recon_2", "engine_type_slot": "engine_prop_single_2", "avionics_type_slot": "avionics_manned_3", "wingform_type_slot": "wing_straight"}, "note": ""}
 ]}
 ]);

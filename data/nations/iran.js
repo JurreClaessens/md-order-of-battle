@@ -4109,6 +4109,16 @@ Archive.addNation({
      "service": "In service from the 1990s and 2000s",
      "modules": {},
      "note": ""
+    },
+    {
+     "name": "Boragh with Toophan",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Heavy_Anti_tank_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Missile carrier",
+     "modules": {},
+     "note": ""
     }
    ]
   },
@@ -5068,6 +5078,39 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_2",
       "special_type_slot_6": "reactive_armor_gen1"
      },
+     "note": ""
+    },
+    {
+     "name": "Heidar-7",
+     "eras": [2020],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "adapted:Makran",
+     "status": "Prototype",
+     "service": "BTR-60 rebuilt with a 23 mm gun",
+     "modules": {
+      "main_armament_slot": "small_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_gun_ports",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "mixed_autocannon_ammo_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Cobra BMT-2",
+     "eras": [2000],
+     "design": "heavy_util_vehicle_4",
+     "basis": "fixed",
+     "status": "Prototype",
+     "service": "Shown in the 1990s",
+     "modules": {},
      "note": ""
     }
    ]

@@ -1230,7 +1230,37 @@ Archive.addNation({
    ]
   }
  ],
- "prototypes": [],
+ "prototypes": [
+  {
+   "id": "proto-land",
+   "name": "Land vehicles",
+   "class": "Cancelled or prototype",
+   "variants": [
+    {
+     "name": "Chaimite V-400",
+     "eras": [2000],
+     "design": "medium_tank_destroyer_chassis_1",
+     "basis": "adapted:V150 Cadillac Commando",
+     "status": "Prototype",
+     "service": "90 mm gun version",
+     "modules": {
+      "main_armament_slot": "tank_small_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_3": "tank_longer_gun",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
+    }
+   ]
+  }
+ ],
  "sources": [
   {
    "title": "Millennium Dawn: starting forces in 2000 (game files)",

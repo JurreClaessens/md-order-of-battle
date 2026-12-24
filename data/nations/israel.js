@@ -2518,6 +2518,24 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen2"
      },
      "note": "Second-hand US helicopters for the Sa’ar 6 ships."
+    },
+    {
+     "name": "UH-1D",
+     "eras": [2000],
+     "design": "heavy_tank_amphibious_chassis_0",
+     "basis": "adapted:UH-1D",
+     "status": "In service",
+     "service": "Retired in 2002",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "armed_transport_layout",
+      "engine_type_slot": "helicopter_turbine_engine_gen1",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_1",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_light_machinegun",
+      "helicopter_body_mount_2": "defensive_light_machinegun"
+     },
+     "note": ""
     }
    ]
   },

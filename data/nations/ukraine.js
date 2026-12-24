@@ -4679,6 +4679,36 @@ Archive.addNation({
      "service": "Heavy truck",
      "modules": {},
      "note": ""
+    },
+    {
+     "name": "Land Rover Defender",
+     "eras": [2030],
+     "design": "util_vehicle_3",
+     "basis": "fixed",
+     "status": "Limited service",
+     "service": "Donated",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "UAZ-452",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Van and ambulance",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Pickup truck",
+     "eras": [2020, 2030],
+     "design": "util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Bought and donated",
+     "modules": {},
+     "note": ""
     }
    ]
   },

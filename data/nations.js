@@ -146,7 +146,7 @@ Archive.setNations([
   {"id": "chile", "tag": "CHL", "name": "Chile", "group": "Americas", "other": true},
   {"id": "colombia", "tag": "COL", "name": "Colombia", "group": "Americas"},
   {"id": "costa-rica", "tag": "COS", "name": "Costa Rica", "group": "Americas"},
-  {"id": "cuba", "tag": "CUB", "name": "Cuba", "group": "Americas", "alt": true},
+  {"id": "cuba", "tag": "CUB", "name": "Cuba", "group": "Americas", "alt": true, "other": true},
   {"id": "dominica", "tag": "DMI", "name": "Dominica", "group": "Americas"},
   {"id": "dominican-republic", "tag": "DOM", "name": "Dominican Republic", "group": "Americas"},
   {"id": "ecuador", "tag": "ECU", "name": "Ecuador", "group": "Americas"},

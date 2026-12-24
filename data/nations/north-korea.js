@@ -1682,6 +1682,24 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_2"
      },
      "note": ""
+    },
+    {
+     "name": "M-1985 howitzer",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "adapted:M-1978 Kok'San",
+     "status": "In service",
+     "service": "122 mm gun on a tracked hull",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen1",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
     }
    ]
   },
@@ -1821,6 +1839,24 @@ Archive.addNation({
       "suspension_type_slot": "tank_wheeled_suspension_medium",
       "engine_type_slot": "afv_gasoline_engine_gen2",
       "special_type_slot_1": "fire_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Luna-M",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_rocket_chassis_0",
+     "basis": "adapted:M-1978",
+     "status": "In service",
+     "service": "FROG-7 rocket launcher",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "reload_type_slot": "eight_missile_pack",
+      "ammunition_load_slot": "artillery_medium_ammo_1",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "afv_gasoline_engine_gen2",
       "special_type_slot_4": "tank_battlestation_1"
      },
      "note": ""
@@ -2068,6 +2104,25 @@ Archive.addNation({
       "engine_type_slot": "tank_diesel_engine_gen1",
       "armor_type_slot": "tank_steel_armor_gen1",
       "special_type_slot_4": "spaa_radar_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "S-125 Pechora",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_1",
+     "basis": "adapted:P'ongae-3",
+     "status": "In service",
+     "service": "Older missile system",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "four_missile_pack",
+      "ammunition_load_slot": "spaa_short_range_missiles_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_optical_guidance_gen2"
      },
      "note": ""
     }

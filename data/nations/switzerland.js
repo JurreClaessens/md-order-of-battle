@@ -1151,6 +1151,27 @@ Archive.addNation({
       "special_type_slot_4": "spaa_radar_gen1"
      },
      "note": ""
+    },
+    {
+     "name": "MOWAG Piranha with 90 mm gun",
+     "eras": [2000],
+     "design": "medium_tank_destroyer_chassis_1",
+     "basis": "adapted:MOWAG Piranha I FSV",
+     "status": "Export only",
+     "service": "Built for export",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_3": "smoke_launchers_2",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
     }
    ]
   }
