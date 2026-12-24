@@ -218,14 +218,6 @@ python tools/validate.py
 
 The first command reads the active launcher playset again, and the slot names from Hearts of Iron IV itself. If the game is not in the default Steam folder, add `--game-dir "<folder>"`. The second shows which templates the change broke.
 
-## Private hosting
-
-`worker/index.js` puts the whole site behind one password on Cloudflare Workers. Every request goes through it, including photos and data files. `wrangler.jsonc` holds the hosting settings and `.assetsignore` limits the upload to `index.html`, `assets/` and `data/`.
-
-The password is a Cloudflare secret named `SITE_PASSWORD`, at least 14 characters long. It is never stored in this repository. Without it the site stays locked. Changing it signs everyone out. A sign-in lasts 90 days.
-
-Opening `index.html` from a folder needs no password.
-
 ## Restyle
 
 `assets/app.css` is compiled Tailwind CSS. Rebuild it only if you add new classes in `index.html` or `assets/js/`:
