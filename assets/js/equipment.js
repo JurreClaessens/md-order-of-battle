@@ -2,6 +2,7 @@
 
 const Equipment = {
   key: "order-of-battle-done",
+  branch: "",
 
   domains: { land: "Land", sea: "Sea", air: "Air", missile: "Missiles and drones" },
 
@@ -73,7 +74,7 @@ const Equipment = {
 
   choose(entries, slug) {
     const line = slug?.split(".")[0];
-    return entries.find((e) => e.slug === slug) || entries.find((e) => e.line.id === line) || entries[0];
+    return entries.find((e) => e.slug === slug) || entries.find((e) => e.line.id === line) || entries.find((e) => e.domain === this.branch) || entries[0];
   },
 
   slots(variant) {
@@ -194,7 +195,7 @@ const Equipment = {
     const at = entries.indexOf(entry);
     const done = Boolean(this.marks()[id]);
     const button = "min-h-11 cursor-pointer border border-seam px-4 py-2 font-sign text-lg leading-tight disabled:cursor-default disabled:opacity-40";
-    return `<article id="design" tabindex="-1" class="min-w-0 scroll-mt-20 border border-seam bg-deck p-4 outline-none lg:p-6">
+    return `<article id="design" data-generation="${e(Generations.of(variant))}" tabindex="-1" class="min-w-0 scroll-mt-20 border border-seam bg-deck p-4 outline-none lg:p-6">
 <div class="flex flex-wrap items-baseline justify-between gap-x-6"><h3 class="font-sign text-3xl leading-tight">${e(variant.name)}</h3><p>${Archive.status(variant.status)}</p></div>
 <p class="text-sm text-dust">${e(this.type(line, variant))}. ${variant.from?.length > 1 ? `${e(Archive.index.get(variant.from[0]).name)}: ` : ""}${e(variant.service)}.</p>${Members.origin(variant)}
 <p class="mt-3">${Object.keys(variant.modules).length ? "Start from" : "Produce"}: <b class="font-semibold text-brass">${e(Archive.hull(variant.design).name)}</b></p>
@@ -235,22 +236,28 @@ ${this.ids(variant)}
 <nav aria-label="Designs" class="hidden lg:block"><ul id="designs" class="scroller sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto overscroll-contain">${list}</ul></nav></div>`;
   },
 
-  tabs(entries, current) {
+  tabs(entries, open) {
     return `<nav aria-label="Branch" class="mb-4 flex flex-wrap gap-2">${Object.entries(this.domains).map(([domain, label]) => {
       const items = entries.filter((entry) => entry.domain === domain);
       if (!items.length) return "";
-      const active = domain === current.domain;
-      return `<a href="${App.link({ design: active ? current.slug : items[0].slug })}" ${active ? 'aria-current="true"' : ""} class="border px-3 py-1.5 font-sign text-lg leading-tight ${active ? "border-brass bg-plate" : "border-seam bg-deck hover:bg-plate"}">${label} <span class="text-brass">${items.length}</span></a>`;
+      const active = domain === open;
+      return `<a href="${App.link({ design: active ? App.state.design : (Generations.cut(items, domain)[0] || items[0]).slug })}" ${active ? 'aria-current="true"' : ""} class="border px-3 py-1.5 font-sign text-lg leading-tight ${active ? "border-brass bg-plate" : "border-seam bg-deck hover:bg-plate"}">${label} <span class="text-brass">${items.length}</span></a>`;
     }).join("")}</nav>`;
   },
 
   list(lines, eras) {
     const entries = this.entries(lines, eras);
     if (!entries.length) return '<p class="text-dust">Nothing recorded for this year. Pick another year above.</p>';
-    const current = this.choose(entries, App.state.design);
-    const shown = entries.filter((entry) => entry.domain === current.domain);
+    const near = this.choose(entries, App.state.design);
+    const { domain } = near;
+    this.branch = domain;
+    if (near.slug === App.state.design && !Generations.cut([near], domain).length) Generations.chosen[domain] = "";
+    const shown = Generations.cut(entries, domain);
+    const controls = `${this.tabs(entries, domain)}${Generations.controls(entries, domain)}`;
+    if (!shown.length) return `${controls}${Generations.empty(domain)}`;
+    const current = shown.includes(near) ? near : shown.find((entry) => entry.line === near.line) || shown[0];
     const prefix = `${App.nation.id}/${App.state.view}/`;
-    return `${this.tabs(entries, current)}<div class="mb-8 grid items-start gap-x-6 lg:grid-cols-[17rem_minmax(0,1fr)]">${this.picker(shown, current, prefix)}${this.sheet(shown, current, prefix + current.slug)}</div>`;
+    return `${controls}<div class="mb-8 grid items-start gap-x-6 lg:grid-cols-[17rem_minmax(0,1fr)]">${this.picker(shown, current, prefix)}${this.sheet(shown, current, prefix + current.slug)}</div>`;
   },
 
   render(nation, eras) {

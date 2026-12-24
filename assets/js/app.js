@@ -161,6 +161,7 @@ const App = {
       Pictures.listen(main);
       Suggestions.listen(main);
       Home.listen(main);
+      Generations.listen(main);
       main.addEventListener("click", (event) => {
         const turn = event.target.closest("[data-turn]");
         if (turn) return Equipment.turn(turn);
