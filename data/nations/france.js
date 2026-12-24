@@ -3992,6 +3992,26 @@ Archive.addNation({
       "ammunition_load_slot": "artillery_heavy_ammo_4"
      },
      "note": "Guided rocket system that lost to THUNDART."
+    },
+    {
+     "name": "AMX M4",
+     "eras": [2000],
+     "design": "medium_tank_chassis_0",
+     "basis": "adapted:AMX-30B2",
+     "status": "Cancelled",
+     "service": "Never built, late 1940s design",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_autocannon",
+      "ammunition_load_slot": "mixed_main_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_4": "tank_battlestation_2_thermal"
+     },
+     "note": ""
     }
    ]
   },

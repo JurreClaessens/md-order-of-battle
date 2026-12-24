@@ -9677,6 +9677,24 @@ Archive.addNation({
       "fixed_ship_missile_ammo_slot": "module_naval_ammo_balanced_2"
      },
      "note": ""
+    },
+    {
+     "name": "Sovetsky Soyuz class",
+     "eras": [2000],
+     "design": "battleship_hull_1",
+     "basis": "mod",
+     "status": "Cancelled",
+     "service": "Never finished, stopped in 1941",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_oil_power",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot_3": "module_127mm_guns_1",
+      "fixed_ship_battery_slot": "module_152mm_battery",
+      "front_1_custom_slot": "module_heavy_guns_1",
+      "front_2_custom_slot": "module_heavy_guns_1"
+     },
+     "note": ""
     }
    ]
   },

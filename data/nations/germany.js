@@ -4126,6 +4126,48 @@ Archive.addNation({
       "ammunition_load_slot": "spaa_short_range_missiles_2"
      },
      "note": ""
+    },
+    {
+     "name": "E-50 Standardpanzer",
+     "eras": [2000],
+     "design": "medium_tank_chassis_0",
+     "basis": "adapted:Leopard 1A5",
+     "status": "Cancelled",
+     "service": "Never built, 1945 design",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "anti_armor_main_ammo_2",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_3": "smoke_launchers_2",
+      "special_type_slot_4": "tank_battlestation_2_thermal",
+      "special_type_slot_6": "spaced_armor_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "VK 16.02 Leopard",
+     "eras": [2000],
+     "design": "medium_tank_destroyer_chassis_0",
+     "basis": "adapted:V-150 (upgraded)",
+     "status": "Cancelled",
+     "service": "Cancelled in 1943",
+     "modules": {
+      "main_armament_slot": "tank_small_cannon",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "armor_type_slot": "afv_alum_armor_gen1",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_3": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
     }
    ]
   },

@@ -3131,6 +3131,27 @@ Archive.addNation({
       "special_type_slot_5": "afv_troop_capacity"
      },
      "note": ""
+    },
+    {
+     "name": "Type 4 Chi-To",
+     "eras": [2000],
+     "design": "medium_tank_chassis_0",
+     "basis": "adapted:Type 74E",
+     "status": "Cancelled",
+     "service": "Only prototypes, 1945",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
     }
    ]
   }
