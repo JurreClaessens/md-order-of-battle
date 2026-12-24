@@ -16,7 +16,7 @@ const Equipment = {
     [/^heavy_tank_amphibious/, "Transport helicopter"], [/^heavy_tank/, "Attack helicopter"],
     [/air_transport/, "Transport aircraft"], [/awacs/, "Early warning aircraft"], [/maritime_patrol/, "Maritime patrol aircraft"], [/scout/, "Reconnaissance aircraft"],
     [/suicide_airframe/, "Unmanned aircraft"], [/cas_airframe/, "Ground-attack aircraft"], [/airframe/, "Fighter"],
-    [/^carrier/, "Aircraft carrier"], [/^helicopter_operator/, "Amphibious ship"], [/cruiser/, "Cruiser"], [/destroyer/, "Destroyer"], [/frigate/, "Frigate"], [/corvette/, "Corvette"], [/submarine/, "Submarine"],
+    [/^carrier/, "Aircraft carrier"], [/^helicopter_operator/, "Amphibious ship"], [/cruiser/, "Cruiser"], [/destroyer/, "Destroyer"], [/frigate/, "Frigate"], [/corvette/, "Corvette"], [/submarine/, "Submarine"], [/^support_ship/, "Supply ship"], [/^repair_ship/, "Repair ship"],
   ],
 
   type(line, variant) {

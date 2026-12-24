@@ -6233,6 +6233,62 @@ Archive.addNation({
    ]
   },
   {
+   "id": "support-ships",
+   "name": "Supply and repair ships",
+   "class": "Warship",
+   "variants": [
+    {
+     "name": "Boris Chilikin class",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "support_ship_mtg_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service in 2000",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_1",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_battery_slot": "module_chain_gun",
+      "mid_1_custom_slot": "module_fuel_tank"
+     },
+     "note": ""
+    },
+    {
+     "name": "Akademik Pashin",
+     "eras": [2020, 2030],
+     "design": "support_ship_mtg_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 2020",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_3",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_battery_slot": "module_chain_gun",
+      "mid_1_custom_slot": "module_fuel_tank"
+     },
+     "note": "Medium sea tanker."
+    },
+    {
+     "name": "Amur class (Project 304)",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "repair_ship_mtg_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service in 2000",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_1",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_battery_slot": "module_chain_gun"
+     },
+     "note": "Floating workshop."
+    }
+   ]
+  },
+  {
    "id": "missiles",
    "name": "Infantry missiles",
    "class": "Portable missile",

@@ -59,7 +59,7 @@ const Design = {
 
   domain(design) {
     if (/^sc_/.test(design)) return "missile";
-    if (/_hull_\d+$/.test(design)) return "sea";
+    if (/_(hull|ship_mtg)_\d+$/.test(design)) return "sea";
     if (/airframe/.test(design)) return "air";
     return "land";
   },

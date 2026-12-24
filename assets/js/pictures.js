@@ -6,9 +6,9 @@ const Pictures = {
   limit: 1000,
   note: "",
 
-  key({ name, design }) {
-    const exact = `${name}|${design}`;
-    return Object.hasOwn(Archive.photos.names, exact) ? exact : name;
+  key(variant) {
+    const own = Archive.owned(variant);
+    return !this.saved.has(own) && this.saved.has(variant.name) ? variant.name : own;
   },
 
   url(variant) {
@@ -134,8 +134,14 @@ const Pictures = {
   },
 
   search(variant, type) {
-    const words = `${variant.name.replace(/[()/]/g, " ")} ${type}`.replace(/\s+/g, " ").trim();
+    const words = `${variant.name.replace(/[()/]/g, " ")} ${App.nation.name.replace(/\(.*?\)/g, " ")} ${type}`.replace(/\s+/g, " ").trim();
     return `https://www.google.com/search?udm=2&q=${encodeURIComponent(words)}`;
+  },
+
+  encyclopedia(variant) {
+    if (!/^(medium_tank|light_tank|artillery_chassis|heavy_util|util_vehicle|Heavy_Anti|IFV|APC|Rec_tank)/i.test(variant.design)) return "";
+    const words = variant.name.replace(/\(.*?\)/g, " ").split(" / ")[0].trim();
+    return `https://tanks-encyclopedia.com/?s=${encodeURIComponent(words)}`;
   },
 
   controls(variant, type, fiction) {
@@ -144,12 +150,13 @@ const Pictures = {
     const own = this.saved.has(this.key(variant));
     const button = "cursor-pointer border border-seam bg-deck px-3 py-1 text-sm hover:bg-plate";
     const count = this.saved.size;
+    const link = (url, label) => url ? `<a href="${e(url)}" target="_blank" rel="noopener noreferrer" class="px-3 py-1 text-sm text-line underline">${label}</a>` : "";
     const text = this.note;
     this.note = "";
     return `<div data-picture="${e(this.key(variant))}" class="mt-2">
 <div class="flex flex-wrap items-center gap-2"><button type="button" data-add class="${button}">${own ? "Change my picture" : "Add my own picture"}</button>
 ${own ? `<button type="button" data-remove class="${button}">Remove my picture</button>` : ""}
-${fiction ? "" : `<a href="${e(this.search(variant, type))}" target="_blank" rel="noopener noreferrer" class="px-3 py-1 text-sm text-line underline">Find photos</a>`}</div>
+${fiction ? "" : link(this.search(variant, type), "Find photos") + link(this.encyclopedia(variant), "Tank Encyclopedia")}</div>
 <p class="mt-1 text-xs leading-relaxed text-dust">Or copy a picture anywhere and paste it here with Ctrl+V. It stays in this browser and is not uploaded.</p>
 <p role="status" class="text-sm text-brass">${e(text)}</p>
 <details class="mt-1"><summary class="cursor-pointer text-sm text-line">Back up my pictures (${count})</summary><p class="mt-2 max-w-prose text-xs leading-relaxed text-dust">Pictures are lost if you clear this browser's data. A backup file keeps them safe and moves them to another browser or device.</p><div class="mt-2 flex flex-wrap gap-2">${count ? `<button type="button" data-backup class="${button}">Download backup</button>` : ""}<button type="button" data-restore class="${button}">Load backup</button></div></details>

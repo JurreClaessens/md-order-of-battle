@@ -4393,6 +4393,86 @@ Archive.addNation({
    ]
   },
   {
+   "id": "support-ships",
+   "name": "Supply and repair ships",
+   "class": "Warship",
+   "variants": [
+    {
+     "name": "INS Jyoti",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "support_ship_mtg_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service in 2000",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_2",
+      "fixed_ship_radar_slot": "module_radar_3",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_battery_slot": "module_chain_gun",
+      "mid_1_custom_slot": "module_fuel_tank",
+      "rear_1_custom_slot": "module_light_helipad_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "INS Aditya",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "support_ship_mtg_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service in 2000",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_2",
+      "fixed_ship_radar_slot": "module_radar_3",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_battery_slot": "module_chain_gun",
+      "mid_1_custom_slot": "module_fuel_tank",
+      "rear_1_custom_slot": "module_light_helipad_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Deepak class",
+     "eras": [2020, 2030],
+     "design": "support_ship_mtg_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 2011",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_2",
+      "fixed_ship_radar_slot": "module_radar_4",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_battery_slot": "module_chain_gun",
+      "mid_1_custom_slot": "module_fuel_tank",
+      "rear_1_custom_slot": "module_light_helipad_2"
+     },
+     "note": "Built in Italy."
+    },
+    {
+     "name": "Fleet Support Ship",
+     "eras": [2030],
+     "design": "support_ship_mtg_2",
+     "basis": "built",
+     "status": "Contracted",
+     "service": "Deliveries planned from the late 2020s",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_3",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_auxillary_slot": "module_ciws_2",
+      "fixed_ship_battery_slot": "module_chain_gun",
+      "mid_1_custom_slot": "module_fuel_tank",
+      "rear_1_custom_slot": "module_light_helipad_2"
+     },
+     "note": "Five ships ordered from Hindustan Shipyard in 2023."
+    }
+   ]
+  },
+  {
    "id": "missiles",
    "name": "Infantry missiles",
    "class": "Portable missile",

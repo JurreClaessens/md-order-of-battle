@@ -5632,6 +5632,119 @@ Archive.addNation({
    ]
   },
   {
+   "id": "support-ships",
+   "name": "Supply and repair ships",
+   "class": "Warship",
+   "variants": [
+    {
+     "name": "Supply class",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "support_ship_mtg_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service in 2000",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_jet_turbine_power2",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_auxillary_slot": "module_ciws_2",
+      "fixed_ship_battery_slot": "module_ciws_2",
+      "mid_1_custom_slot": "module_fuel_tank",
+      "rear_1_custom_slot": "module_light_helipad_1"
+     },
+     "note": "Fast combat support ship that keeps up with a carrier group. Carries fuel, ammunition and stores."
+    },
+    {
+     "name": "Sacramento class",
+     "eras": [2000],
+     "design": "support_ship_mtg_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service in 2000, retired by 2005",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_oil_power",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_auxillary_slot": "module_ram_1",
+      "fixed_ship_battery_slot": "module_ciws_2",
+      "mid_1_custom_slot": "module_fuel_tank",
+      "rear_1_custom_slot": "module_light_helipad_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Henry J. Kaiser class",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "support_ship_mtg_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service in 2000",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_1",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_battery_slot": "module_chain_gun",
+      "mid_1_custom_slot": "module_fuel_tank"
+     },
+     "note": "Fleet oiler, replaced step by step by the John Lewis class."
+    },
+    {
+     "name": "Lewis and Clark class",
+     "eras": [2010, 2020, 2030],
+     "design": "support_ship_mtg_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 2006",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_2",
+      "fixed_ship_radar_slot": "module_radar_4",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_battery_slot": "module_chain_gun",
+      "mid_1_custom_slot": "module_fuel_tank",
+      "rear_1_custom_slot": "module_light_helipad_2"
+     },
+     "note": "Dry cargo and ammunition ship."
+    },
+    {
+     "name": "John Lewis class",
+     "eras": [2030],
+     "design": "support_ship_mtg_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 2022",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_3",
+      "fixed_ship_radar_slot": "module_radar_5",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_battery_slot": "module_chain_gun",
+      "mid_1_custom_slot": "module_fuel_tank"
+     },
+     "note": "Double-hulled fleet oiler."
+    },
+    {
+     "name": "Emory S. Land class",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "repair_ship_mtg_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service in 2000",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_1",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_battery_slot": "module_chain_gun"
+     },
+     "note": "Submarine tender. USS Frank Cable is the second ship."
+    }
+   ]
+  },
+  {
    "id": "missiles",
    "name": "Infantry missiles",
    "class": "Portable missile",

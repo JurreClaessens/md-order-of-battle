@@ -1020,6 +1020,31 @@ Archive.addNation({
    ]
   },
   {
+   "id": "support-ships",
+   "name": "Supply and repair ships",
+   "class": "Warship",
+   "variants": [
+    {
+     "name": "Godetia",
+     "eras": [2000, 2010, 2020],
+     "design": "support_ship_mtg_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service in 2000, retired by 2021",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_1",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_battery_slot": "module_chain_gun",
+      "mid_1_custom_slot": "module_fuel_tank",
+      "rear_1_custom_slot": "module_light_helipad_1"
+     },
+     "note": "Command and support ship."
+    }
+   ]
+  },
+  {
    "id": "vehicles",
    "name": "Utility vehicles and trucks",
    "class": "Utility vehicle",

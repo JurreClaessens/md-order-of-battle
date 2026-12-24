@@ -3794,6 +3794,33 @@ Archive.addNation({
    ]
   },
   {
+   "id": "support-ships",
+   "name": "Supply and repair ships",
+   "class": "Warship",
+   "variants": [
+    {
+     "name": "Kharg",
+     "eras": [2000, 2010, 2020],
+     "design": "support_ship_mtg_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service in 2000, lost to fire in June 2021",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_oil_power",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_auxillary_slot": "module_chain_gun",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "mid_1_custom_slot": "module_fuel_tank",
+      "rear_1_custom_slot": "module_light_helipad_1"
+     },
+     "note": "Fleet supply ship built in Britain."
+    }
+   ]
+  },
+  {
    "id": "missiles",
    "name": "Infantry missiles",
    "class": "Portable missile",

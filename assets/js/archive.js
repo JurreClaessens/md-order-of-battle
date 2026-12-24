@@ -27,9 +27,14 @@ const Archive = {
     this.photos = photos;
   },
 
-  photo({ name, design }) {
+  owned({ name, design }) {
+    return `${App.nation.id.replace(/-alt$/, "")}/${name}|${design}`;
+  },
+
+  photo(variant) {
     const { names, files } = this.photos;
-    return files[names[`${name}|${design}`] ?? names[name]] || null;
+    const { name, design } = variant;
+    return files[names[this.owned(variant)] ?? names[`${name}|${design}`] ?? names[name]] || null;
   },
 
   load(path) {

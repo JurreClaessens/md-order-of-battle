@@ -2971,6 +2971,49 @@ Archive.addNation({
    ]
   },
   {
+   "id": "support-ships",
+   "name": "Supply and repair ships",
+   "class": "Warship",
+   "variants": [
+    {
+     "name": "Cheonji class",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "support_ship_mtg_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service in 2000",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_2",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_battery_slot": "module_ciws_2",
+      "mid_1_custom_slot": "module_fuel_tank",
+      "rear_1_custom_slot": "module_light_helipad_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "Soyang class",
+     "eras": [2020, 2030],
+     "design": "support_ship_mtg_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 2018",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_3",
+      "fixed_ship_radar_slot": "module_radar_4",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_battery_slot": "module_ciws_2",
+      "mid_1_custom_slot": "module_fuel_tank",
+      "rear_1_custom_slot": "module_light_helipad_2"
+     },
+     "note": ""
+    }
+   ]
+  },
+  {
    "id": "vehicles",
    "name": "Utility vehicles and trucks",
    "class": "Utility vehicle",

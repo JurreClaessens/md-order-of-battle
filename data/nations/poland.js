@@ -3658,6 +3658,32 @@ Archive.addNation({
    ]
   },
   {
+   "id": "support-ships",
+   "name": "Supply and repair ships",
+   "class": "Warship",
+   "variants": [
+    {
+     "name": "ORP Kontradmirał Xawery Czernicki",
+     "eras": [2010, 2020, 2030],
+     "design": "support_ship_mtg_2",
+     "basis": "built",
+     "status": "In service",
+     "service": "In service from 2001",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_diesel_power_2",
+      "fixed_ship_radar_slot": "module_radar_3",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_auxillary_slot": "module_ram_2",
+      "fixed_ship_battery_slot": "module_chain_gun",
+      "mid_1_custom_slot": "module_fuel_tank",
+      "rear_1_custom_slot": "module_light_helipad_1"
+     },
+     "note": "Logistics and command ship."
+    }
+   ]
+  },
+  {
    "id": "missiles",
    "name": "Infantry missiles",
    "class": "Portable missile",
