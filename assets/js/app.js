@@ -4,12 +4,13 @@ const App = {
   state: { nation: "", alt: false, era: "2000", view: "divisions", design: "" },
   nation: null,
   focus: "",
+  home: "usa",
   views: { divisions: "Divisions", equipment: "Equipment", prototypes: "Prototypes", playset: "Playset" },
 
   read() {
     const [key, era, view, design] = location.hash.slice(1).split("/");
     const id = (key || "").replace(/-alt$/, "");
-    const nation = Archive.index.has(id) ? id : [...Archive.index.keys()][0];
+    const nation = Archive.index.has(id) ? id : this.home;
     this.state = {
       nation,
       alt: key === `${nation}-alt` && Boolean(Archive.index.get(nation).alt),

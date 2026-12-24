@@ -22,11 +22,13 @@ A static catalogue of real divisions and equipment, plus clearly marked fictiona
 
 1. Copy an existing file in `data/nations/`, for example `poland.js`, to `data/nations/<id>.js`.
 2. Set `id` to the same text as the file name, then replace the content. Keep it valid JSON: double quotes, no trailing commas.
-3. Add `{"id": "<id>", "tag": "<game tag>", "name": "<name>"}` to the first list in `data/nations.js`.
+3. Add `{"id": "<id>", "tag": "<game tag>", "name": "<name>", "group": "<region>"}` to the first list in `data/nations.js`. The menu groups nations by `group`.
 4. Run `python tools/validate.py` and fix any errors.
 5. Reload `index.html`.
 
 No interface code changes are needed.
+
+For most nations, the equipment and formations of 2000 come from Millennium Dawn's own starting forces. Retirement years and everything after 2000 were added by hand from public sources, so years can be off by one or two. Later loadouts reuse the closest real design in the catalogue, and the page says which one.
 
 ## Fictional timelines
 
