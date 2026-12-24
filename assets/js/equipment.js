@@ -136,6 +136,8 @@ const Equipment = {
     const own = Pictures.url(variant);
     if (own) return `<figure class="mt-4"><img src="${own}" alt="${e(variant.name)}" class="max-h-96 w-full bg-well object-contain"><figcaption class="mt-1 text-xs text-dust">Your own picture.</figcaption></figure>`;
     const photo = Archive.photo(variant);
+    const game = photo ? "" : Pictures.game(variant);
+    if (game) return `<figure class="mt-4"><img src="${game}" alt="${e(variant.name)}" class="h-40 w-full bg-well object-contain p-4 sm:h-52"><figcaption class="mt-1 text-xs text-dust">Picture from the game, shown only in this browser. No free photo found.</figcaption></figure>`;
     if (!photo) {
       return `<figure class="mt-4"><div class="blueprint h-40 p-4 sm:h-52">${Silhouette.draw(variant)}</div><figcaption class="mt-1 text-xs text-dust">${App.nation.fiction ? "Drawing. This design is fictional." : Archive.photos.files.length ? "Drawing. No free photo found." : "Drawing."}</figcaption></figure>`;
     }
@@ -148,7 +150,9 @@ const Equipment = {
     const own = Pictures.url(variant);
     if (own) return `<img src="${own}" alt="" decoding="async" class="h-full w-full object-cover">`;
     const photo = Archive.photo(variant);
-    return photo ? `<img src="assets/photos/${Archive.escape(photo.file)}" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover">` : Silhouette.draw(variant);
+    if (photo) return `<img src="assets/photos/${Archive.escape(photo.file)}" alt="" loading="lazy" decoding="async" class="h-full w-full object-cover">`;
+    const game = Pictures.game(variant);
+    return game ? `<img src="${game}" alt="" decoding="async" class="h-full w-full object-contain">` : Silhouette.draw(variant);
   },
 
   sheet(entries, entry, id) {

@@ -140,7 +140,7 @@ Each vehicle has its own page address, `#nation/year/equipment/<line id>.<vehicl
 
 ### Your own pictures
 
-`assets/js/pictures.js` lets a visitor paste, drop or choose a picture for any design. It is shrunk to 1,000 pixels, stored in that browser with IndexedDB and shown instead of the site's photo or drawing. Nothing is uploaded or added to this repository. Each nation keeps its own picture of a design. Each address has its own storage, so a local copy and the online site do not share pictures. The backup file on each design page moves them.
+`assets/js/pictures.js` lets a visitor paste, drop or choose a picture for any design. It is shrunk to 1,000 pixels, stored in that browser with IndexedDB and shown instead of the site's photo or drawing. Nothing is uploaded or added to this repository. Each nation keeps its own picture of a design. Keys that start with `game:` in a backup file fill only the designs without a photo; the artwork of the mods is not in this repository. Each address has its own storage, so a local copy and the online site do not share pictures. The backup file on each design page moves them.
 
 ### Icons
 
