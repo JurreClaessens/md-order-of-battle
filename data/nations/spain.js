@@ -1050,6 +1050,28 @@ Archive.addNation({
       "special_type_slot_6": "spaced_armor_gen2"
      },
      "note": ""
+    },
+    {
+     "name": "AMX-30EM2",
+     "eras": [2000],
+     "design": "medium_tank_chassis_1",
+     "basis": "adapted:M60A3",
+     "status": "In service",
+     "service": "Replaced in the 2000s",
+     "modules": {
+      "main_armament_slot": "tank_small_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "additional_mg",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "anti_armor_main_ammo_2"
+     },
+     "note": ""
     }
    ]
   },
@@ -1607,6 +1629,25 @@ Archive.addNation({
       "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
       "defence_type_slot": "flare_launchers",
       "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "OH-58B Kiowa",
+     "eras": [2000, 2010],
+     "design": "heavy_tank_chassis_0",
+     "basis": "adapted:OH-58C Kiowa",
+     "status": "In service",
+     "service": "Training and scouting",
+     "modules": {
+      "chassis_type_slot": "helicopter_light_chassis",
+      "helicopter_body_layout": "light_gunship_layout",
+      "helicopter_body_mount_1": "helicopter_rocket_pod_gen2",
+      "nose_gun_type_slot": "helicopter_light_nose_gun_gen1",
+      "engine_type_slot": "helicopter_turbine_engine_gen1",
+      "defence_type_slot": "flare_launchers",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_1",
+      "helicopter_body_mount_2": "helicopter_multiple_atgm_gen1"
      },
      "note": ""
     }
@@ -2566,6 +2607,16 @@ Archive.addNation({
      "basis": "fixed",
      "status": "In service",
      "service": "In service from 2007",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Santana Aníbal",
+     "eras": [2010, 2020, 2030],
+     "design": "util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Light utility vehicle from 2005",
      "modules": {},
      "note": ""
     }

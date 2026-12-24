@@ -4026,6 +4026,66 @@ Archive.addNation({
      "service": "Bought in number from the mid-2010s",
      "modules": {},
      "note": "Current medium and heavy truck family. The closest match in the game is the “Star 1466” in the IMV / MRAP line."
+    },
+    {
+     "name": "Star 660",
+     "eras": [2000],
+     "design": "heavy_util_vehicle_1",
+     "basis": "fixed",
+     "status": "Reserve",
+     "service": "Built until 1983",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Star 944",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_util_vehicle_4",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Truck from the early 2000s",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Star 1466",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_util_vehicle_4",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Truck from the early 2000s",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "AMZ Żubr",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Radar and air defence carrier",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "AMZ Dzik",
+     "eras": [2010, 2020, 2030],
+     "design": "util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Patrol vehicle from the mid 2000s",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "LPU Wirus",
+     "eras": [2020, 2030],
+     "design": "util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Reconnaissance vehicle",
+     "modules": {},
+     "note": ""
     }
    ]
   },
@@ -4795,6 +4855,16 @@ Archive.addNation({
       "special_type_slot_4": "spaa_radar_gen3",
       "ammunition_load_slot": "proximity_fuze_autocannon_ammo_4"
      },
+     "note": ""
+    },
+    {
+     "name": "AMZ Tur V",
+     "eras": [2010],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "Prototype",
+     "service": "Prototype from the 2010s",
+     "modules": {},
      "note": ""
     }
    ]

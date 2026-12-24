@@ -2941,6 +2941,26 @@ Archive.addNation({
      "service": "In service 2009–2018",
      "modules": {},
      "note": ""
+    },
+    {
+     "name": "Land Rover Wolf",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_4",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "From 1998",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Jackal 3",
+     "eras": [2030],
+     "design": "util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Deliveries from 2024",
+     "modules": {},
+     "note": ""
     }
    ]
   },
@@ -2976,6 +2996,26 @@ Archive.addNation({
      "basis": "fixed",
      "status": "In service",
      "service": "In service from 2009",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Ridgback",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Four-wheeled Mastiff",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Wolfhound",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Six-wheeled support vehicle",
      "modules": {},
      "note": ""
     }

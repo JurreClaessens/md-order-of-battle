@@ -2337,6 +2337,23 @@ Archive.addNation({
       "special_slot_type_4": "spec_nuclear_consent"
      },
      "note": "Carries the ASN4G nuclear missile and controls a stealth combat drone."
+    },
+    {
+     "name": "Alpha Jet",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "small_plane_strike_airframe_1",
+     "basis": "adapted:Alpha Jet",
+     "status": "In service",
+     "service": "Trainer from 1979",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_light_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_1",
+      "engine_type_slot": "engine_light_double_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2"
+     },
+     "note": ""
     }
    ]
   },
@@ -3303,6 +3320,26 @@ Archive.addNation({
      "service": "Delivered from around 2009",
      "modules": {},
      "note": "Heavily protected vehicle for route clearance teams. The closest match in the game is the “Auverland PVP” in the IMV / MRAP line."
+    },
+    {
+     "name": "ACMAT VLRA",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Light truck",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "ACMAT TPK",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Light VLRA version",
+     "modules": {},
+     "note": ""
     }
    ]
   },
@@ -3340,6 +3377,36 @@ Archive.addNation({
      "service": "Delivered from the late 1990s",
      "modules": {},
      "note": "Rebuilt six-wheeled army truck. The closest match in the game is the “ACMAT VLRA TPK” in the IMV / MRAP line."
+    },
+    {
+     "name": "Land Rover Defender",
+     "eras": [2000, 2010, 2020],
+     "design": "util_vehicle_3",
+     "basis": "fixed",
+     "status": "Limited service",
+     "service": "Special forces",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Masstech T4",
+     "eras": [2020, 2030],
+     "design": "util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "From 2017",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "PLFS",
+     "eras": [2020, 2030],
+     "design": "util_vehicle_6",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Special forces patrol vehicle",
+     "modules": {},
+     "note": ""
     }
    ]
   },

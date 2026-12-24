@@ -3182,6 +3182,16 @@ Archive.addNation({
      "service": "In service from around 1990",
      "modules": {},
      "note": "Israeli-built jeep. The game has it as the “M-240 Storm” in the utility vehicle line."
+    },
+    {
+     "name": "AIL Abir",
+     "eras": [2000, 2010],
+     "design": "util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Replaced by the Humvee",
+     "modules": {},
+     "note": ""
     }
    ]
   },

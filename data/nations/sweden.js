@@ -1373,6 +1373,25 @@ Archive.addNation({
       "defence_type_slot_2": "em_lock_detection_system_gen2"
      },
      "note": ""
+    },
+    {
+     "name": "Hkp 4",
+     "eras": [2000, 2010],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "adapted:SH-60K / L",
+     "status": "In service",
+     "service": "CH-46, retired in 2011",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "helicopter_wing_mount_1": "helicopter_heavy_atgm_gen2",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2"
+     },
+     "note": ""
     }
    ]
   },
@@ -1941,6 +1960,36 @@ Archive.addNation({
      "basis": "fixed",
      "status": "In service",
      "service": "In service from 2005",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Terrängbil 11",
+     "eras": [2000, 2010],
+     "design": "heavy_util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Volvo C303",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Terrängbil 13",
+     "eras": [2000, 2010],
+     "design": "heavy_util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Volvo C304",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Scania P93",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_util_vehicle_4",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Truck",
      "modules": {},
      "note": ""
     }

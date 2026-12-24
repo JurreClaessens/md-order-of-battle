@@ -540,6 +540,29 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_1"
      },
      "note": ""
+    },
+    {
+     "name": "Tatrapan",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_2",
+     "basis": "adapted:Patria AMV",
+     "status": "In service",
+     "service": "Six-wheeled carrier",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_4",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_mine_protection",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_5": "afv_troop_capacity"
+     },
+     "note": ""
     }
    ]
   },

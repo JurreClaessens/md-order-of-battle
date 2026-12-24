@@ -1289,6 +1289,27 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_1"
      },
      "note": ""
+    },
+    {
+     "name": "KM900",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_0",
+     "basis": "adapted:OT-90",
+     "status": "In service",
+     "service": "Fiat 6614 built in Korea",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "afv_troop_capacity",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
     }
    ]
   },
@@ -1485,6 +1506,25 @@ Archive.addNation({
       "special_type_slot_1": "laser_guided_ammo_2",
       "special_type_slot_4": "tank_battlestation_4",
       "ammunition_load_slot": "artillery_medium_ammo_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "K136 Kooryong",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_tank_rocket_chassis_0",
+     "basis": "adapted:Tornado-G",
+     "status": "In service",
+     "service": "Replaced by the K239",
+     "modules": {
+      "main_armament_slot": "art_med_rocket_gen3",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "afv_gasoline_engine_gen2",
+      "reload_type_slot": "thirty_two_missile_pack",
+      "special_type_slot_1": "fire_ammo_1",
+      "special_type_slot_4": "tank_battlestation_1",
+      "ammunition_load_slot": "artillery_light_ammo_1"
      },
      "note": ""
     }

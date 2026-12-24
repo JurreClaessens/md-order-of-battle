@@ -4639,6 +4639,46 @@ Archive.addNation({
      "service": "Ten delivered in 2016",
      "modules": {},
      "note": "Armoured car from the Kharkiv Morozov design bureau."
+    },
+    {
+     "name": "Inguar-3",
+     "eras": [2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "Limited service",
+     "service": "Small numbers in the 2020s",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "KrAZ Cougar",
+     "eras": [2010, 2020],
+     "design": "util_vehicle_5",
+     "basis": "fixed",
+     "status": "Limited service",
+     "service": "National Guard",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "LuAZ-969M",
+     "eras": [2000, 2010],
+     "design": "util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Light 4x4",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "KrAZ-6322",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Heavy truck",
+     "modules": {},
+     "note": ""
     }
    ]
   },
@@ -6006,6 +6046,36 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_3",
       "ammunition_load_slot": "artillery_medium_ammo_3"
      },
+     "note": ""
+    },
+    {
+     "name": "KrAZ-01-1-11",
+     "eras": [2010],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "Prototype",
+     "service": "Prototype",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Dozor-A",
+     "eras": [2000],
+     "design": "util_vehicle_5",
+     "basis": "fixed",
+     "status": "Prototype",
+     "service": "Prototype from the 2000s",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "LuAZ-1901 Geolog",
+     "eras": [2000],
+     "design": "util_vehicle_3",
+     "basis": "fixed",
+     "status": "Prototype",
+     "service": "Amphibious prototype",
+     "modules": {},
      "note": ""
     }
    ]

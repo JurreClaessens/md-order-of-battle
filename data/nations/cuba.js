@@ -802,6 +802,29 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_1"
      },
      "note": ""
+    },
+    {
+     "name": "BTR-60 with BMP-1 turret",
+     "eras": [2000, 2010],
+     "design": "medium_tank_flame_chassis_0",
+     "basis": "adapted:BMP-1P",
+     "status": "In service",
+     "service": "Local conversion",
+     "modules": {
+      "main_armament_slot": "afv_assault_gun",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "mixed_main_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_1": "smoke_launchers",
+      "special_type_slot_2": "afv_atgm_gen2",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
     }
    ]
   },
@@ -1249,6 +1272,42 @@ Archive.addNation({
       "engine_type_slot": "tank_diesel_engine_gen2",
       "armor_type_slot": "tank_steel_armor_gen1",
       "special_type_slot_4": "spaa_radar_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "BTR-152 with anti-aircraft gun",
+     "eras": [2000, 2010],
+     "design": "medium_tank_aa_chassis_0",
+     "basis": "adapted:S-125 Pechora (T-55 chassis)",
+     "status": "Limited service",
+     "service": "Local conversion",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "two_missile_pack",
+      "turret_type_slot": "tank_no_turret",
+      "ammunition_load_slot": "spaa_medium_range_missiles_1",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BTR-60 with anti-aircraft gun",
+     "eras": [2000, 2010],
+     "design": "medium_tank_aa_chassis_0",
+     "basis": "adapted:S-125 Pechora (T-55 chassis)",
+     "status": "Limited service",
+     "service": "Local conversion",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "reload_type_slot": "two_missile_pack",
+      "turret_type_slot": "tank_no_turret",
+      "ammunition_load_slot": "spaa_medium_range_missiles_1",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen1"
      },
      "note": ""
     }

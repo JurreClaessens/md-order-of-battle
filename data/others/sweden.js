@@ -122,5 +122,16 @@ Archive.addOther("sweden", [
 {"id": "other-transporthelo", "name": "Transport helicopters", "class": "Transport helicopter", "variants": [
  {"name": "HKP-28", "eras": [2030], "design": "heavy_tank_amphibious_chassis_4", "basis": "adapted:CH-53K Pere", "status": "Fictional", "service": "No real vehicle matches this picture", "modules": {"chassis_type_slot": "helicopter_heavy_chassis", "helicopter_body_layout": "heavy_armed_transport_layout", "engine_type_slot": "helicopter_twin_engine_gen4", "sensor_and_avionics_slot": "sensors_and_avionics_gen_4", "defence_type_slot": "flare_launchers", "helicopter_body_mount_1": "defensive_heavy_machinegun", "helicopter_body_mount_2": "defensive_heavy_machinegun", "defence_type_slot_2": "em_lock_detection_system_gen3"}, "note": ""},
  {"name": "HKP-92", "eras": [2020, 2030], "design": "heavy_tank_amphibious_chassis_3", "basis": "adapted:CH-53K Pere", "status": "Fictional", "service": "No real vehicle matches this picture", "modules": {"chassis_type_slot": "helicopter_heavy_chassis", "helicopter_body_layout": "heavy_armed_transport_layout", "engine_type_slot": "helicopter_twin_engine_gen4", "sensor_and_avionics_slot": "sensors_and_avionics_gen_4", "defence_type_slot": "flare_launchers", "helicopter_body_mount_1": "defensive_heavy_machinegun", "helicopter_body_mount_2": "defensive_heavy_machinegun", "defence_type_slot_2": "em_lock_detection_system_gen3"}, "note": ""}
+]},
+{"id": "other-vehicles", "name": "Utility vehicles and trucks", "class": "Utility vehicle", "variants": [
+ {"name": "Volvo L3314 Laplander", "eras": [2000], "design": "util_vehicle_1", "basis": "fixed", "status": "Retired before 2000", "service": "Replaced by the Terrängbil 11", "modules": {}, "note": ""},
+ {"name": "Terrängbil 17C", "eras": [2020, 2030], "design": "util_vehicle_6", "basis": "fixed", "status": "Fictional", "service": "Named in the game, no real vehicle found", "modules": {}, "note": ""},
+ {"name": "Terrängbil 24", "eras": [2030], "design": "util_vehicle_7", "basis": "fixed", "status": "Fictional", "service": "Named in the game, no real vehicle found", "modules": {}, "note": ""}
+]},
+{"id": "other-imv", "name": "IMVs and MRAPs", "class": "IMV / MRAP", "variants": [
+ {"name": "Terrängbil 1C", "eras": [2000, 2010, 2020, 2030], "design": "heavy_util_vehicle_4", "basis": "fixed", "status": "Fictional", "service": "Named in the game, no real vehicle found", "modules": {}, "note": ""},
+ {"name": "Terrängbil 2C", "eras": [2010, 2020, 2030], "design": "heavy_util_vehicle_5", "basis": "fixed", "status": "Fictional", "service": "Named in the game, no real vehicle found", "modules": {}, "note": ""},
+ {"name": "Terrängbil 3C", "eras": [2020, 2030], "design": "heavy_util_vehicle_6", "basis": "fixed", "status": "Fictional", "service": "Named in the game, no real vehicle found", "modules": {}, "note": ""},
+ {"name": "Terrängbil 4C", "eras": [2030], "design": "heavy_util_vehicle_7", "basis": "fixed", "status": "Fictional", "service": "Named in the game, no real vehicle found", "modules": {}, "note": ""}
 ]}
 ]);

@@ -5466,6 +5466,16 @@ Archive.addNation({
      "service": "Lowest bidder 2019, not bought",
      "modules": {},
      "note": "Israeli towed 155 mm gun dropped in favour of the ATAGS."
+    },
+    {
+     "name": "Tata LAMV",
+     "eras": [2010],
+     "design": "util_vehicle_5",
+     "basis": "fixed",
+     "status": "Prototype",
+     "service": "Shown in the 2010s",
+     "modules": {},
+     "note": ""
     }
    ]
   },

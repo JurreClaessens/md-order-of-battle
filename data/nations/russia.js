@@ -5080,6 +5080,23 @@ Archive.addNation({
       "sc_cockpit_slot": "sc_cockpit_single"
      },
      "note": ""
+    },
+    {
+     "name": "L-39C Albatros",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "small_plane_strike_airframe_1",
+     "basis": "adapted:L-39 Albatros",
+     "status": "In service",
+     "service": "Jet trainer",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "engine_type_slot": "engine_light_single_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "special_slot_type_2": "spec_redundant_1"
+     },
+     "note": ""
     }
    ]
   },
@@ -5625,6 +5642,39 @@ Archive.addNation({
       "special_slot_type_3": "spec_refuel_1",
       "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_1",
       "fixed_auxiliary_weapon_slot_2": "weap_ag_strat_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "An-24",
+     "eras": [2000, 2010],
+     "design": "large_plane_air_transport_airframe_0",
+     "basis": "adapted:An-26",
+     "status": "In service",
+     "service": "Light transport",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_transport",
+      "engine_type_slot": "engine_prop_double_1",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_2": "spec_redundant_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "Il-20M",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "large_plane_awacs_airframe_0",
+     "basis": "adapted:EL/M-2075 Phalcon",
+     "status": "In service",
+     "service": "Signals intelligence aircraft",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_buff_awacs_1",
+      "engine_type_slot": "engine_jet_quad_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_1": "spec_countermeasures_2",
+      "special_slot_type_2": "spec_redundant_2"
      },
      "note": ""
     }
@@ -6891,6 +6941,26 @@ Archive.addNation({
      "service": "Small numbers from 1997",
      "modules": {},
      "note": "Modular amphibious armoured vehicle."
+    },
+    {
+     "name": "GAZ-66",
+     "eras": [2000, 2010],
+     "design": "heavy_util_vehicle_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Built until 1999",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "KamAZ-5350",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Mustang truck family",
+     "modules": {},
+     "note": ""
     }
    ]
   },

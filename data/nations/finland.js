@@ -1816,6 +1816,23 @@ Archive.addNation({
      "note": ""
     }
    ]
+  },
+  {
+   "id": "imv",
+   "name": "IMVs and MRAPs",
+   "class": "IMV / MRAP",
+   "variants": [
+    {
+     "name": "Sisu GTP",
+     "eras": [2020, 2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "Limited service",
+     "service": "Trial batch",
+     "modules": {},
+     "note": ""
+    }
+   ]
   }
  ],
  "prototypes": [],

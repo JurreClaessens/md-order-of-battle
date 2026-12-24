@@ -3648,6 +3648,24 @@ Archive.addNation({
       "sensor_and_avionics_slot": "sensors_and_avionics_gen_2"
      },
      "note": ""
+    },
+    {
+     "name": "Z-11",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_chassis_0",
+     "basis": "adapted:BK 117",
+     "status": "In service",
+     "service": "Light helicopter",
+     "modules": {
+      "chassis_type_slot": "helicopter_light_chassis",
+      "helicopter_body_layout": "light_gunship_layout",
+      "helicopter_body_mount_1": "helicopter_multiple_atgm_gen1",
+      "engine_type_slot": "helicopter_turbine_engine_gen1",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2"
+     },
+     "note": ""
     }
    ]
   },
@@ -5965,6 +5983,36 @@ Archive.addNation({
      "service": "In service from the 1990s",
      "modules": {},
      "note": "Dongfeng six-wheeled army truck. The game has it as the “Dongfeng EQ2102” in the IMV / MRAP line."
+    },
+    {
+     "name": "Dongfeng EQ240",
+     "eras": [2000],
+     "design": "heavy_util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Built from 1975",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Shaanxi SX2190",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_util_vehicle_4",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Heavy truck",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "FAW MV3",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Truck family from 2011",
+     "modules": {},
+     "note": ""
     }
    ]
   },
@@ -6826,6 +6874,23 @@ Archive.addNation({
       "avionics_type_slot": "sc_sd_gd_eo",
       "wingform_type_slot": "sc_sd_af_tube"
      },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "atgmcarriers",
+   "name": "Missile carriers",
+   "class": "Anti-tank missile carrier",
+   "variants": [
+    {
+     "name": "AFT-10",
+     "eras": [2010, 2020, 2030],
+     "design": "Heavy_Anti_tank_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Tracked missile carrier",
+     "modules": {},
      "note": ""
     }
    ]

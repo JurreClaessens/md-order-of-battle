@@ -1543,6 +1543,29 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_1"
      },
      "note": ""
+    },
+    {
+     "name": "M-2010 6x6",
+     "eras": [2010, 2020, 2030],
+     "design": "medium_tank_amphibious_chassis_2",
+     "basis": "adapted:Otokar Arma 6x6",
+     "status": "In service",
+     "service": "Six-wheeled troop carrier",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_4",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_unmanned_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_mine_protection",
+      "special_type_slot_4": "tank_battlestation_4",
+      "special_type_slot_5": "afv_troop_capacity"
+     },
+     "note": ""
     }
    ]
   },
@@ -2028,6 +2051,25 @@ Archive.addNation({
       "special_type_slot_4": "spaa_off_vehicle_radar_gen2"
      },
      "note": ""
+    },
+    {
+     "name": "ZSU-57-2",
+     "eras": [2000, 2010],
+     "design": "medium_tank_aa_chassis_0",
+     "basis": "adapted:ZSU-23-4 Shilka",
+     "status": "Limited service",
+     "service": "Older anti-aircraft tank",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_2",
+      "reload_type_slot": "automatic_loading",
+      "turret_type_slot": "tank_base_tank_turret",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_1",
+      "suspension_type_slot": "tank_torsion_bar_suspension_light",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "armor_type_slot": "tank_steel_armor_gen1",
+      "special_type_slot_4": "spaa_radar_gen1"
+     },
+     "note": ""
     }
    ]
   },
@@ -2359,6 +2401,23 @@ Archive.addNation({
      "status": "In service",
      "service": "In service in 2000, retired by 2010",
      "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Mi-26",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_1",
+     "basis": "adapted:Mi-26",
+     "status": "Limited service",
+     "service": "A few heavy lift helicopters",
+     "modules": {
+      "chassis_type_slot": "helicopter_heavy_chassis",
+      "helicopter_body_layout": "heavy_unarmed_transport_layout",
+      "engine_type_slot": "helicopter_twin_engine_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen1"
+     },
      "note": ""
     }
    ]
@@ -3345,6 +3404,23 @@ Archive.addNation({
       "wingform_type_slot": "sc_sd_af_xwing",
       "special_slot_type_2": "sc_sd_sp_cat"
      },
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "imv",
+   "name": "IMVs and MRAPs",
+   "class": "IMV / MRAP",
+   "variants": [
+    {
+     "name": "Taebaeksan 96",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Truck based on a KamAZ",
+     "modules": {},
      "note": ""
     }
    ]

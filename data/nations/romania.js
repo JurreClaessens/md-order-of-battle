@@ -2036,6 +2036,16 @@ Archive.addNation({
       "ammunition_load_slot": "machine_gun_ammo_3"
      },
      "note": ""
+    },
+    {
+     "name": "DAC 665",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Truck from the 1970s",
+     "modules": {},
+     "note": ""
     }
    ]
   },

@@ -538,6 +538,16 @@ Archive.addNation({
      "service": "In service in 2000, to be retired by 2030",
      "modules": {},
      "note": ""
+    },
+    {
+     "name": "Panzerjäger 90",
+     "eras": [2000, 2010],
+     "design": "Heavy_Anti_tank_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Piranha with TOW",
+     "modules": {},
+     "note": ""
     }
    ]
   },
@@ -1033,6 +1043,16 @@ Archive.addNation({
      "basis": "fixed",
      "status": "In service",
      "service": "In service from 2020",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Saurer 2DM",
+     "eras": [2000],
+     "design": "heavy_util_vehicle_1",
+     "basis": "fixed",
+     "status": "Reserve",
+     "service": "Truck from the 1960s",
      "modules": {},
      "note": ""
     }

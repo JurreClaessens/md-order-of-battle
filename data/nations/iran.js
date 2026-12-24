@@ -4136,6 +4136,36 @@ Archive.addNation({
      "service": "Unveiled in August 2019",
      "modules": {},
      "note": "Six-wheeled relative of the Toofan. Numbers are not public. The game has it as the “Raad 2” in the IMV / MRAP line."
+    },
+    {
+     "name": "BTR-152",
+     "eras": [2000],
+     "design": "heavy_util_vehicle_1",
+     "basis": "fixed",
+     "status": "Reserve",
+     "service": "Older troop carrier",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Unimog 416",
+     "eras": [2000, 2010],
+     "design": "heavy_util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Light truck",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Mercedes-Benz NG 2624",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Built in Iran",
+     "modules": {},
+     "note": ""
     }
    ]
   },
@@ -4163,6 +4193,36 @@ Archive.addNation({
      "service": "Long in use with the army and the Guard",
      "modules": {},
      "note": "Common light truck. The game has it as the “Land Cruiser J70” in the utility vehicle line."
+    },
+    {
+     "name": "Jeep Shahbaz",
+     "eras": [2000],
+     "design": "util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Built in Iran",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Land Cruiser J70",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Pickup and gun truck",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Aras",
+     "eras": [2020, 2030],
+     "design": "util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Built in Iran",
+     "modules": {},
+     "note": ""
     }
    ]
   },

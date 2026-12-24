@@ -1440,6 +1440,26 @@ Archive.addNation({
      "service": "In service from 1996",
      "modules": {},
      "note": ""
+    },
+    {
+     "name": "SAMIL 20",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Light truck from 1980",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "SAMIL 50",
+     "eras": [2000, 2010, 2020],
+     "design": "heavy_util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Medium truck from 1980",
+     "modules": {},
+     "note": ""
     }
    ]
   },

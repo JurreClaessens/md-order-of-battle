@@ -3532,6 +3532,33 @@ Archive.addNation({
      "note": ""
     }
    ]
+  },
+  {
+   "id": "atgmcarriers",
+   "name": "Missile carriers",
+   "class": "Anti-tank missile carrier",
+   "variants": [
+    {
+     "name": "Jaguar 1",
+     "eras": [2000],
+     "design": "Heavy_Anti_tank_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Retired in the 2000s",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Wiesel 1 TOW",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Heavy_Anti_tank_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Airborne missile carrier",
+     "modules": {},
+     "note": ""
+    }
+   ]
   }
  ],
  "prototypes": [

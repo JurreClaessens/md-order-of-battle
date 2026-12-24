@@ -1432,6 +1432,24 @@ Archive.addNation({
       "ammunition_load_slot": "proximity_fuze_autocannon_ammo_4"
      },
      "note": ""
+    },
+    {
+     "name": "BOV-3",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "medium_tank_aa_chassis_0",
+     "basis": "adapted:M53/59",
+     "status": "In service",
+     "service": "Triple 20 mm gun",
+     "modules": {
+      "main_armament_slot": "spaa_autocannon_1",
+      "reload_type_slot": "automatic_loading",
+      "turret_type_slot": "tank_base_tank_turret",
+      "ammunition_load_slot": "proximity_fuze_autocannon_ammo_1",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen1",
+      "special_type_slot_4": "spaa_optical_guidance_gen1"
+     },
+     "note": ""
     }
    ]
   },
@@ -1981,6 +1999,43 @@ Archive.addNation({
      "basis": "fixed",
      "status": "In service",
      "service": "In service from 2018",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "TAM 150",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Truck from 1980",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "FAP 2026",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Truck from the 1970s",
+     "modules": {},
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "atgmcarriers",
+   "name": "Missile carriers",
+   "class": "Anti-tank missile carrier",
+   "variants": [
+    {
+     "name": "BOV-1",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Heavy_Anti_tank_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Malyutka missile carrier",
      "modules": {},
      "note": ""
     }

@@ -1475,6 +1475,36 @@ Archive.addNation({
      "service": "In service from 2010",
      "modules": {},
      "note": ""
+    },
+    {
+     "name": "Tatra 815",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Truck family from 1983",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Tatra 815-7",
+     "eras": [2010, 2020, 2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Truck family from 2007",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "SVOS Perun",
+     "eras": [2020, 2030],
+     "design": "heavy_util_vehicle_6",
+     "basis": "fixed",
+     "status": "Limited service",
+     "service": "Special forces",
+     "modules": {},
+     "note": ""
     }
    ]
   }

@@ -3910,6 +3910,26 @@ Archive.addNation({
      "service": "Delivered from around 2021–2022",
      "modules": {},
      "note": ""
+    },
+    {
+     "name": "M113A2T2 TOW",
+     "eras": [2000, 2010],
+     "design": "Heavy_Anti_tank_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "TOW missile carrier",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "ACV-15 ZTA",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Heavy_Anti_tank_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "TOW missile carrier",
+     "modules": {},
+     "note": ""
     }
    ]
   },
@@ -3977,6 +3997,16 @@ Archive.addNation({
      "service": "In service from the mid-2010s",
      "modules": {},
      "note": "Mine-resistant vehicle used mainly by the gendarmerie and special units. The closest match in the game is the “BMC Kirpi II” in the IMV / MRAP line."
+    },
+    {
+     "name": "Otokar Akrep",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Light armoured scout",
+     "modules": {},
+     "note": ""
     }
    ]
   },
@@ -4004,6 +4034,26 @@ Archive.addNation({
      "service": "In service from the 1970s or 1980s",
      "modules": {},
      "note": "Light truck, also built in Turkey. The game has it as the “Unimog” in the IMV / MRAP line."
+    },
+    {
+     "name": "Tuzla Jeep",
+     "eras": [2000],
+     "design": "util_vehicle_1",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Built in Türkiye",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Land Rover Defender",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Built by Otokar",
+     "modules": {},
+     "note": ""
     }
    ]
   },
@@ -4995,6 +5045,50 @@ Archive.addNation({
       "special_type_slot_1": "laser_guided_ammo_2",
       "special_type_slot_4": "tank_battlestation_4",
       "ammunition_load_slot": "artillery_medium_ammo_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Otokar Arma II (105 mm turret)",
+     "eras": [2020, 2030],
+     "design": "medium_tank_destroyer_chassis_4",
+     "basis": "adapted:Otokar Akrep II",
+     "status": "Prototype",
+     "service": "Shown from 2022",
+     "modules": {
+      "main_armament_slot": "big_autocannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_alum_armor_gen2",
+      "engine_type_slot": "tank_electric_engine_gen1",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_3",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "mixed_autocannon_ammo_3"
+     },
+     "note": ""
+    },
+    {
+     "name": "Otokar Arma II (30 mm turret)",
+     "eras": [2020, 2030],
+     "design": "medium_tank_flame_chassis_4",
+     "basis": "adapted:Tulpar",
+     "status": "Prototype",
+     "service": "Shown from 2022",
+     "modules": {
+      "main_armament_slot": "small_autocannon_3",
+      "secondary_armament_slot": "afv_atgm_gen2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen4",
+      "reload_type_slot": "automatic_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "afv_mine_protection",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_4",
+      "ammunition_load_slot": "mixed_autocannon_ammo_1"
      },
      "note": ""
     }

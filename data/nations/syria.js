@@ -1446,6 +1446,51 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_1"
      },
      "note": ""
+    },
+    {
+     "name": "BTR-70",
+     "eras": [2000, 2010, 2020],
+     "design": "medium_tank_amphibious_chassis_1",
+     "basis": "adapted:BTR-80",
+     "status": "In service",
+     "service": "Troop carrier",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "reload_type_slot": "manual_loading",
+      "ammunition_load_slot": "machine_gun_ammo_1",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "tank_steel_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_1": "afv_gun_ports",
+      "special_type_slot_2": "smoke_launchers",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_1"
+     },
+     "note": ""
+    },
+    {
+     "name": "BTR-82A",
+     "eras": [2010, 2020],
+     "design": "medium_tank_amphibious_chassis_3",
+     "basis": "adapted:Eitan",
+     "status": "Limited service",
+     "service": "Small numbers from Russia",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun_4",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen3",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "hardkill_system_gen1",
+      "special_type_slot_2": "afv_reverse_doors",
+      "special_type_slot_3": "afv_troop_capacity",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "machine_gun_ammo_4"
+     },
+     "note": ""
     }
    ]
   },

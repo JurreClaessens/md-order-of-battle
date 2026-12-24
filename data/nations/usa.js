@@ -2288,6 +2288,29 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_2_thermal"
      },
      "note": ""
+    },
+    {
+     "name": "M1 / IPM1 Abrams",
+     "eras": [2000],
+     "design": "medium_tank_chassis_2",
+     "basis": "adapted:M1A2 Abrams",
+     "status": "Reserve",
+     "service": "105 mm gun, National Guard",
+     "modules": {
+      "main_armament_slot": "tank_medium_cannon_2",
+      "secondary_armament_slot": "afv_coax_machine_gun_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "tank_composite_armor_gen2",
+      "engine_type_slot": "tank_gas_turbine_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "smoke_launchers_2",
+      "special_type_slot_2": "crows_mg",
+      "special_type_slot_3": "wet_ammo_storage",
+      "special_type_slot_4": "tank_battlestation_3",
+      "ammunition_load_slot": "anti_armor_main_ammo_2"
+     },
+     "note": ""
     }
    ]
   },
@@ -4262,6 +4285,22 @@ Archive.addNation({
       "special_slot_type_1": "spec_countermeasures_3",
       "special_slot_type_2": "spec_redundant_2",
       "special_slot_type_3": "spec_tgp_2"
+     },
+     "note": ""
+    },
+    {
+     "name": "T-38C Talon",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "small_plane_strike_airframe_1",
+     "basis": "adapted:T-6C Texan II",
+     "status": "In service",
+     "service": "Trainer",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_1",
+      "engine_type_slot": "engine_prop_single_2",
+      "avionics_type_slot": "avionics_manned_2",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_2": "spec_redundant_1"
      },
      "note": ""
     }
@@ -6444,6 +6483,36 @@ Archive.addNation({
      "service": "Delivered from 2007",
      "modules": {},
      "note": "Six-wheel MRAP based on the FMTV truck."
+    },
+    {
+     "name": "M35 truck",
+     "eras": [2000],
+     "design": "heavy_util_vehicle_1",
+     "basis": "fixed",
+     "status": "Reserve",
+     "service": "Replaced by the LMTV",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "M809",
+     "eras": [2000],
+     "design": "heavy_util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "5-ton truck",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "M939 truck",
+     "eras": [2000, 2010],
+     "design": "heavy_util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "5-ton truck",
+     "modules": {},
+     "note": ""
     }
    ]
   },
@@ -6561,6 +6630,16 @@ Archive.addNation({
      "service": "Fielded from 2009",
      "modules": {},
      "note": "Marine Corps ten-wheeled heavy truck. The closest match in the game is the “M939” in the IMV / MRAP line."
+    },
+    {
+     "name": "M1151 HMMWV",
+     "eras": [2010, 2020, 2030],
+     "design": "util_vehicle_5",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Armoured Humvee",
+     "modules": {},
+     "note": ""
     }
    ]
   },

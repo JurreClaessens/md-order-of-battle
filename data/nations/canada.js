@@ -1774,6 +1774,16 @@ Archive.addNation({
      "service": "In service in 2000",
      "modules": {},
      "note": ""
+    },
+    {
+     "name": "G-Wagon LUVW",
+     "eras": [2010, 2020, 2030],
+     "design": "util_vehicle_4",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Bought from 2003",
+     "modules": {},
+     "note": ""
     }
    ]
   },
@@ -1905,6 +1915,27 @@ Archive.addNation({
       "ammunition_load_slot": "mixed_main_ammo_2"
      },
      "note": "Canada kept its Leopards after Afghanistan."
+    },
+    {
+     "name": "Bobcat APC",
+     "eras": [2000],
+     "design": "medium_tank_amphibious_chassis_0",
+     "basis": "adapted:BMO-T",
+     "status": "Cancelled",
+     "service": "Cancelled in the 1960s",
+     "modules": {
+      "main_armament_slot": "afv_machine_gun",
+      "turret_type_slot": "tank_soviet_turret",
+      "suspension_type_slot": "tank_torsion_bar_suspension_medium",
+      "armor_type_slot": "afv_composite_armor_gen2",
+      "engine_type_slot": "tank_diesel_engine_gen3",
+      "reload_type_slot": "manual_loading",
+      "special_type_slot_1": "afv_troop_capacity",
+      "special_type_slot_2": "reactive_armor_gen2",
+      "special_type_slot_4": "tank_battlestation_2",
+      "ammunition_load_slot": "machine_gun_ammo_1"
+     },
+     "note": ""
     }
    ]
   },

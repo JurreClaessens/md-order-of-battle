@@ -1169,6 +1169,16 @@ Archive.addNation({
      "service": "In service in 2000",
      "modules": {},
      "note": ""
+    },
+    {
+     "name": "HMMWV with Kornet",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "Heavy_Anti_tank_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Missile carrier",
+     "modules": {},
+     "note": ""
     }
    ]
   },
@@ -2506,6 +2516,26 @@ Archive.addNation({
      "service": "In service in 2000, retired by 2005",
      "modules": {},
      "note": ""
+    },
+    {
+     "name": "M1113GR HMMWV",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_4",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Built in Greece",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Mercedes-Benz 240 GD",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Built in Greece",
+     "modules": {},
+     "note": ""
     }
    ]
   },
@@ -2532,6 +2562,26 @@ Archive.addNation({
       "special_type_slot_4": "tank_battlestation_2",
       "ammunition_load_slot": "machine_gun_ammo_3"
      },
+     "note": ""
+    },
+    {
+     "name": "Steyr 680M",
+     "eras": [2000, 2010],
+     "design": "heavy_util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Built in Greece",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Steyr 680M3",
+     "eras": [2000, 2010],
+     "design": "heavy_util_vehicle_3",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Built in Greece",
+     "modules": {},
      "note": ""
     }
    ]

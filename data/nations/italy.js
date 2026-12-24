@@ -2330,6 +2330,23 @@ Archive.addNation({
       "sc_cockpit_slot": "sc_cockpit_single"
      },
      "note": ""
+    },
+    {
+     "name": "F-16A ADF",
+     "eras": [2010],
+     "design": "small_plane_strike_airframe_1",
+     "basis": "adapted:MB-326",
+     "status": "In service",
+     "service": "Leased from 2003 to 2012",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_mp_med_hardpoint_2",
+      "fixed_gun_slot": "weap_multi_gun_1",
+      "engine_type_slot": "engine_light_single_1",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "special_slot_type_1": "spec_countermeasures_1"
+     },
+     "note": ""
     }
    ]
   },
@@ -3255,6 +3272,25 @@ Archive.addNation({
       "ammunition_load_slot": "proximity_fuze_autocannon_ammo_4"
      },
      "note": "76 mm anti-aircraft gun on a tank hull."
+    },
+    {
+     "name": "Draco 76 mm",
+     "eras": [2010],
+     "design": "medium_tank_aa_chassis_3",
+     "basis": "adapted:SAMP/T NG",
+     "status": "Prototype",
+     "service": "Shown in 2010",
+     "modules": {
+      "main_armament_slot": "missile_launcher_system",
+      "turret_type_slot": "tank_no_turret",
+      "suspension_type_slot": "tank_wheeled_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen5",
+      "reload_type_slot": "eight_missile_pack",
+      "special_type_slot_1": "tank_aux_engine_2",
+      "special_type_slot_4": "spaa_off_vehicle_radar_gen4",
+      "ammunition_load_slot": "spaa_medium_range_missiles_4"
+     },
+     "note": ""
     }
    ]
   },

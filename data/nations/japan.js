@@ -1465,6 +1465,24 @@ Archive.addNation({
       "sensor_and_avionics_slot": "sensors_and_avionics_gen_2"
      },
      "note": ""
+    },
+    {
+     "name": "OH-6D",
+     "eras": [2000, 2010],
+     "design": "heavy_tank_chassis_0",
+     "basis": "adapted:OH-1 Ninja",
+     "status": "In service",
+     "service": "Scout helicopter",
+     "modules": {
+      "chassis_type_slot": "helicopter_light_chassis",
+      "helicopter_body_layout": "light_gunship_layout",
+      "helicopter_body_mount_1": "helicopter_multiple_atgm_gen1",
+      "engine_type_slot": "helicopter_turbine_engine_gen1",
+      "defence_type_slot": "flare_launchers",
+      "defence_type_slot_2": "em_lock_detection_system_gen2",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_2"
+     },
+     "note": ""
     }
    ]
   },
@@ -1590,6 +1608,27 @@ Archive.addNation({
      "basis": "adapted:AW101",
      "status": "In service",
      "service": "In service from 2006",
+     "modules": {
+      "chassis_type_slot": "helicopter_medium_chassis",
+      "helicopter_body_layout": "gunship_transport_layout",
+      "defence_type_slot": "flare_launchers",
+      "helicopter_body_mount_1": "defensive_heavy_machinegun",
+      "helicopter_body_mount_2": "defensive_heavy_machinegun",
+      "helicopter_wing_mount_1": "helicopter_heavy_atgm_gen3",
+      "helicopter_wing_mount_2": "helicopter_atgm_gen3",
+      "engine_type_slot": "helicopter_twin_engine_gen4",
+      "sensor_and_avionics_slot": "sensors_and_avionics_gen_3",
+      "defence_type_slot_2": "em_lock_detection_system_gen2"
+     },
+     "note": ""
+    },
+    {
+     "name": "UH-60JA",
+     "eras": [2000, 2010, 2020, 2030],
+     "design": "heavy_tank_amphibious_chassis_2",
+     "basis": "adapted:MCH-101",
+     "status": "In service",
+     "service": "Army Black Hawk",
      "modules": {
       "chassis_type_slot": "helicopter_medium_chassis",
       "helicopter_body_layout": "gunship_transport_layout",
@@ -2853,6 +2892,16 @@ Archive.addNation({
      "basis": "fixed",
      "status": "In service",
      "service": "In service in 2000",
+     "modules": {},
+     "note": ""
+    },
+    {
+     "name": "Nissan Patrol",
+     "eras": [2000, 2010],
+     "design": "util_vehicle_2",
+     "basis": "fixed",
+     "status": "In service",
+     "service": "Light utility vehicle",
      "modules": {},
      "note": ""
     }

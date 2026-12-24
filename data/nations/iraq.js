@@ -3653,7 +3653,33 @@ Archive.addNation({
    ]
   }
  ],
- "prototypes": [],
+ "prototypes": [
+  {
+   "id": "proto-land",
+   "name": "Land vehicles",
+   "class": "Cancelled or prototype",
+   "variants": [
+    {
+     "name": "Al-Fao",
+     "eras": [2000],
+     "design": "medium_tank_artillery_chassis_1",
+     "basis": "adapted:AMX-30 AuF1",
+     "status": "Prototype",
+     "service": "Two built, shown in 1989",
+     "modules": {
+      "main_armament_slot": "art_med_gun_gen2",
+      "reload_type_slot": "automatic_loading",
+      "ammunition_load_slot": "artillery_medium_ammo_2",
+      "turret_type_slot": "tank_base_tank_turret",
+      "suspension_type_slot": "tank_pneumatic_suspension_medium",
+      "engine_type_slot": "tank_diesel_engine_gen2",
+      "special_type_slot_4": "tank_battlestation_2"
+     },
+     "note": ""
+    }
+   ]
+  }
+ ],
  "sources": [
   {
    "title": "Millennium Dawn: starting forces in 2000 (game files)",
