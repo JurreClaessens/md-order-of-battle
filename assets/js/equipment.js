@@ -141,7 +141,7 @@ const Equipment = {
       const mod = Archive.playset.mods.find((item) => item.name === game.mod);
       const source = mod ? link(Archive.workshop(mod.id), e(mod.name)) : `${link("https://github.com/MillenniumDawn/Millennium-Dawn", "Millennium Dawn on GitHub")} (${link("https://millenniumdawn.github.io/Millennium-Dawn/", "website")})`;
       return `<figure class="mt-4"><div class="blueprint h-40 p-4 sm:h-52"><img src="assets/game/${e(game.file)}" alt="${e(variant.name)}" class="h-full w-full object-contain"></div>
-<figcaption class="mt-1 text-xs leading-relaxed text-dust">Game picture from ${source}, used with permission.</figcaption></figure>`;
+<figcaption class="mt-1 text-xs leading-relaxed text-dust">Game picture${game.shows ? ` of the ${e(game.shows)}` : ""} from ${source}, used with permission.</figcaption></figure>`;
     }
     const photo = Archive.photo(variant);
     if (!photo) {
