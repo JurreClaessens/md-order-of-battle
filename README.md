@@ -36,7 +36,7 @@ For most nations, the equipment and formations of 2000 come from Millennium Dawn
 Real history and fiction never share a file.
 
 - **Alt-history:** put the file in `data/alternates/` under the same file name as the nation, set `id` to `<id>-alt`, and add `"alt": true` to the nation's entry in `data/nations.js`. The page then shows the switch.
-- **Formables:** put the file in `data/formables/` and add it to the second list in `data/nations.js`. Every formable on the list exists in Millennium Dawn's files. `members` lists the nations it is made of, most important first, taken from the mod's own integrate decisions. The page then adds the equipment and prototypes of those nations by itself, so `equipment` only needs the new designs.
+- **Formables:** put the file in `data/formables/` and add it to the second list in `data/nations.js`. Every formable on the list exists in Millennium Dawn's files. `members` lists the nations it is made of, most important first, taken from the mod's own integrate decisions. The page then adds the equipment and prototypes of those nations by itself, so `equipment` only needs the new designs. These come first in each list and are marked New. `budget` is `very large`, `large`, `medium` or `small`: an estimate of what the members can spend together, which decides how many new designs the state gets and how advanced they are.
 
 Both use the nation schema with two more fields: `fiction`, the warning shown at the top of the page, and `eras`, the years the timeline covers. Every division and design in them has the status `Fictional`. A real design keeps its real name and loadout, and only its user is imagined.
 

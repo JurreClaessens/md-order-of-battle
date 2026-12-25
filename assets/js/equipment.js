@@ -229,9 +229,9 @@ ${this.ids(variant)}
     const groups = this.groups(entries);
     const list = groups.map(([line, items]) => `<li><h4 class="sticky top-0 z-[1] bg-hull px-3 py-1.5 font-sign text-base text-dust">${e(line.name)}</h4><ul>${items.map((item) => {
       const active = item === current;
-      return `<li><a href="${App.link({ design: item.slug })}" data-pick ${active ? 'aria-current="true"' : ""} class="flex min-h-12 items-center gap-3 border-l-4 px-3 py-1.5 ${active ? "border-brass bg-plate" : "border-transparent hover:bg-deck"}"><span class="h-10 w-16 shrink-0">${this.thumb(item.variant)}</span><span class="min-w-0 flex-1"><span class="block text-sm leading-snug">${e(item.variant.name)}</span><span class="block text-xs leading-snug text-dust">${e(this.type(line, item.variant))}</span></span>${marks[prefix + item.slug] ? '<span class="text-xs text-support">Done</span>' : ""}</a></li>`;
+      return `<li><a href="${App.link({ design: item.slug })}" data-pick ${active ? 'aria-current="true"' : ""} class="flex min-h-12 items-center gap-3 border-l-4 px-3 py-1.5 ${active ? "border-brass bg-plate" : "border-transparent hover:bg-deck"}"><span class="h-10 w-16 shrink-0">${this.thumb(item.variant)}</span><span class="min-w-0 flex-1"><span class="block text-sm leading-snug">${e(item.variant.name)}</span><span class="block text-xs leading-snug text-dust">${e(this.type(line, item.variant))}</span></span>${marks[prefix + item.slug] ? '<span class="text-xs text-support">Done</span>' : Members.isNew(item.variant) ? '<span class="text-xs text-brass">New</span>' : ""}</a></li>`;
     }).join("")}</ul></li>`).join("");
-    const options = groups.map(([line, items]) => `<optgroup label="${e(line.name)}">${items.map((item) => `<option value="${item.slug}" ${item === current ? "selected" : ""}>${e(item.variant.name)}${marks[prefix + item.slug] ? " (done)" : ""}</option>`).join("")}</optgroup>`).join("");
+    const options = groups.map(([line, items]) => `<optgroup label="${e(line.name)}">${items.map((item) => `<option value="${item.slug}" ${item === current ? "selected" : ""}>${e(item.variant.name)}${marks[prefix + item.slug] ? " (done)" : Members.isNew(item.variant) ? " (new)" : ""}</option>`).join("")}</optgroup>`).join("");
     return `<div class="min-w-0"><label class="lg:hidden"><span class="mb-1 block text-sm text-dust">Design</span><select data-choose class="mb-4 min-h-11 w-full border border-seam bg-deck px-3">${options}</select></label>
 <nav aria-label="Designs" class="hidden lg:block"><ul id="designs" class="scroller sticky top-20 max-h-[calc(100vh-6rem)] overflow-y-auto overscroll-contain">${list}</ul></nav></div>`;
   },
@@ -261,7 +261,7 @@ ${this.ids(variant)}
   },
 
   render(nation, eras) {
-    if (nation.members) return `<p class="mb-5 max-w-prose text-sm leading-relaxed">This state keeps the equipment of its members, each with its real loadout. Designs marked Fictional are new ones made up for it. The expected stats leave out national bonuses, upgrades and doctrine.</p>${Members.render(nation, "equipment", eras)}`;
+    if (nation.members) return `<p class="mb-5 max-w-prose text-sm leading-relaxed">This state keeps the equipment of its members, each with its real loadout. ${Members.budgets[nation.budget]} Those are marked New and are made up. The expected stats leave out national bonuses, upgrades and doctrine.</p>${Members.render(nation, "equipment", eras)}`;
     return `<p class="mb-5 max-w-prose text-sm leading-relaxed">Copy each design into the game's designer slot by slot. The expected stats leave out national bonuses, upgrades and doctrine.</p>${this.list(nation.equipment, eras)}`;
   },
 };

@@ -2820,6 +2820,23 @@ Archive.addNation({
    "class": "Corvette",
    "variants": [
     {
+     "name": "Tiger class (Type 148)",
+     "eras": [2000],
+     "design": "corvette_hull_1",
+     "basis": "adapted:Albatros class (143)",
+     "status": "In service",
+     "service": "In service 1972 to 2002",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_1"
+     },
+     "note": "Four Exocet missiles and a 76 mm gun."
+    },
+    {
      "name": "Albatros class (143)",
      "eras": [2000],
      "design": "corvette_hull_1",

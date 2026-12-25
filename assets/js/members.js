@@ -39,6 +39,13 @@ const Members = {
 
   ranks: ["In service", "Limited service", "Contracted", "Planned", "Projected", "Reserve"],
 
+  budgets: {
+    "very large": "Its members' combined defence budget is one of the largest in the world and pays for new designs in nearly every branch.",
+    large: "Its members' defence budgets together pay for new designs in most branches.",
+    medium: "Its members' defence budgets together pay for a fair number of new designs.",
+    small: "Its members' defence budgets are small even together, so its new designs are simpler or built with a partner.",
+  },
+
   place(line, variant) {
     if (Equipment.domain(variant.design) === "sea") return this.ships.find(([pattern]) => pattern.test(variant.design))[1];
     return this.same[line.id] || line.id;
@@ -80,7 +87,7 @@ const Members = {
     if (kind === "equipment") {
       nation.equipment.forEach((source) => {
         const own = source.variants.filter((variant) => !keys(line(source, variant), variant).some((name) => found.has(name)));
-        own.forEach((variant) => line(source, variant).variants.push(variant));
+        own.reverse().forEach((variant) => line(source, variant).variants.unshift(variant));
       });
     }
     const order = Object.keys(Equipment.domains);
@@ -88,6 +95,10 @@ const Members = {
     const result = [...lines.values()].filter((item) => item.variants.length).sort((a, b) => at(a) - at(b));
     this.joined.set(key, result);
     return result;
+  },
+
+  isNew(variant) {
+    return Boolean(App.nation.members) && !variant.from;
   },
 
   belongs(variant, member) {

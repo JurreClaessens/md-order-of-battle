@@ -91,6 +91,8 @@ def check_nation(rules, folder, nation_id, key):
     members = nation.get("members", [])
     if folder == "formables" and not members:
         errors.append("a formable needs a list of members")
+    if folder == "formables" and nation.get("budget") not in ("very large", "large", "medium", "small"):
+        errors.append("budget must be very large, large, medium or small")
     errors += [f"member {m} has no file in data/nations" for m in members if not (ROOT / "data" / "nations" / f"{m}.js").exists()]
     errors += [f"member {m} is listed twice" for m in sorted({m for m in members if members.count(m) > 1})]
     wanted = ERAS if folder == "nations" else nation.get("eras", ERAS)

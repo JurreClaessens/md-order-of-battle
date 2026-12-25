@@ -4062,6 +4062,26 @@ Archive.addNation({
       "rear_1_custom_slot": "module_light_helipad_1"
      },
      "note": "Fleet supply ship built in Britain."
+    },
+    {
+     "name": "IRINS Makran",
+     "eras": [2020, 2030],
+     "design": "support_ship_mtg_1",
+     "basis": "adapted:Kharg",
+     "status": "In service",
+     "service": "From 2021",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_oil_power",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_2",
+      "fixed_ship_auxillary_slot_3": "module_fuel_tank",
+      "fixed_ship_auxillary_slot_2": "module_fuel_tank",
+      "fixed_ship_auxillary_slot": "module_chain_gun",
+      "fixed_ship_battery_slot": "module_76mm_gun_1",
+      "mid_1_custom_slot": "module_fuel_tank",
+      "rear_1_custom_slot": "module_light_helipad_1"
+     },
+     "note": "Oil tanker rebuilt as a sea base for helicopters, drones and fast boats."
     }
    ]
   },
