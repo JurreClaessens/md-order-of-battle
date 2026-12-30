@@ -1160,6 +1160,24 @@ Archive.addNation({
       "fixed_ship_engine_slot": "module_light_surface_diesel_power_3"
      },
      "note": ""
+    },
+    {
+     "name": "Willemoes class",
+     "eras": [2000],
+     "design": "corvette_hull_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "From 1976, left service in 2000",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_battery_slot": "module_chain_gun",
+      "fixed_ship_auxillary_slot": "module_naval_missile_mount_quad",
+      "rear_1_custom_slot": "module_chain_gun",
+      "fixed_ship_missile_ammo_slot": "module_naval_ammo_anti_ship_1"
+     },
+     "note": ""
     }
    ]
   },

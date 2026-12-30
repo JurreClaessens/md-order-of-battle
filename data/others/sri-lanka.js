@@ -1,0 +1,13 @@
+Archive.addOther("sri-lanka", [
+{"id": "other-fighters", "name": "Combat and training aircraft", "class": "Fighter", "variants": [
+ {"name": "BAC Jet Provost", "eras": [2000], "design": "small_plane_strike_airframe_1", "basis": "built", "status": "Retired before 2000", "service": "Served from 1959 to the 1990s", "modules": {"fixed_main_weapon_slot": "weap_mp_light_hardpoint_1", "fixed_gun_slot": "weap_multi_gun_1", "engine_type_slot": "engine_light_single_1", "avionics_type_slot": "avionics_manned_1", "wingform_type_slot": "wing_straight"}, "note": ""},
+ {"name": "MiG-15UTI and MiG-17F", "eras": [2000], "design": "small_plane_strike_airframe_1", "basis": "built", "status": "Retired before 2000", "service": "Served 1971 to 1979", "modules": {"fixed_main_weapon_slot": "weap_mp_light_hardpoint_1", "fixed_gun_slot": "weap_multi_gun_1", "engine_type_slot": "engine_light_single_1", "avionics_type_slot": "avionics_manned_1", "wingform_type_slot": "wing_swept"}, "note": ""}
+]},
+{"id": "other-transporthelo", "name": "Transport helicopters", "class": "Transport helicopter", "variants": [
+ {"name": "Bell 47", "eras": [2000], "design": "transport_helicopter_1", "basis": "fixed", "status": "Retired before 2000", "service": "Served from the 1960s to the 1980s", "modules": {}, "note": ""}
+]},
+{"id": "other-cavalry", "name": "Cavalry and light armour", "class": "Reconnaissance vehicle", "variants": [
+ {"name": "Ferret", "eras": [2000], "design": "medium_tank_destroyer_chassis_0", "basis": "built", "status": "Retired before 2000", "service": "Served from 1960 to the 1990s", "modules": {"main_armament_slot": "afv_machine_gun", "reload_type_slot": "automatic_loading", "ammunition_load_slot": "machine_gun_ammo_1", "turret_type_slot": "tank_base_tank_turret", "suspension_type_slot": "tank_wheeled_suspension_light", "engine_type_slot": "tank_diesel_engine_gen1", "armor_type_slot": "afv_alum_armor_gen1", "special_type_slot_3": "smoke_launchers", "special_type_slot_4": "tank_battlestation_1"}, "note": ""},
+ {"name": "Daimler Armoured Car", "eras": [2000], "design": "medium_tank_destroyer_chassis_0", "basis": "built", "status": "Retired before 2000", "service": "Served from the 1950s to the 1960s", "modules": {"main_armament_slot": "tank_small_cannon", "secondary_armament_slot": "afv_coax_machine_gun", "reload_type_slot": "manual_loading", "ammunition_load_slot": "mixed_main_ammo_1", "turret_type_slot": "tank_base_tank_turret", "suspension_type_slot": "tank_wheeled_suspension_light", "armor_type_slot": "tank_steel_armor_gen1", "engine_type_slot": "afv_gasoline_engine_gen1", "special_type_slot_4": "tank_battlestation_1"}, "note": ""}
+]}
+]);

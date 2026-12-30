@@ -26,7 +26,7 @@ const Home = {
     ["divisions", "Real brigades and regiments, company by company, ready to copy into the 5x5 division designer."],
     ["equipment", "Every main vehicle, ship, aircraft and missile the nation used, with a loadout for the game's designer."],
     ["prototypes", "Cancelled, planned and competing designs that never entered service."],
-    ["other", "Vehicles the mods have pictures of that fit no other tab: retired before 2000, never used by the nation, or invented for the game."],
+    ["other", "Equipment that fits no other tab: retired before 2000, never used by the nation, or invented for the game."],
     ["playset", "The mods this site is built on, with links."],
     ["suggestions", "Ask for something that is missing, or report a mistake."],
   ],

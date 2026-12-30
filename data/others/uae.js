@@ -1,0 +1,16 @@
+Archive.addOther("uae", [
+{"id": "other-fighters", "name": "Combat and training aircraft", "class": "Fighter", "variants": [
+ {"name": "Hawker Hunter", "eras": [2000], "design": "small_plane_strike_airframe_1", "basis": "built", "status": "Retired before 2000", "service": "Served from 1970 to the 1980s", "modules": {"fixed_main_weapon_slot": "weap_mp_med_hardpoint_1", "fixed_gun_slot": "weap_multi_gun_2", "engine_type_slot": "engine_light_single_1", "avionics_type_slot": "avionics_manned_1", "wingform_type_slot": "wing_swept"}, "note": ""},
+ {"name": "Mirage 5AD, EAD and RAD", "eras": [2000], "design": "small_plane_strike_airframe_1", "basis": "built", "status": "Retired before 2000", "service": "Served from 1973 to the 1990s", "modules": {"fixed_main_weapon_slot": "weap_mp_med_hardpoint_1", "fixed_gun_slot": "weap_multi_gun_1", "engine_type_slot": "engine_light_single_1", "avionics_type_slot": "avionics_manned_2", "wingform_type_slot": "wing_delta", "special_slot_type_1": "spec_countermeasures_1"}, "note": ""}
+]},
+{"id": "other-transporthelo", "name": "Transport helicopters", "class": "Transport helicopter", "variants": [
+ {"name": "Alouette III", "eras": [2000], "design": "transport_helicopter_1", "basis": "fixed", "status": "Retired before 2000", "service": "Served from the 1970s to the 1980s", "modules": {}, "note": ""}
+]},
+{"id": "other-support", "name": "Patrol, early warning and transport aircraft", "class": "Support aircraft", "variants": [
+ {"name": "DHC-4 Caribou", "eras": [2000], "design": "large_plane_air_transport_airframe_1", "basis": "built", "status": "Retired before 2000", "service": "Served from the 1960s to the 1980s", "modules": {"fixed_main_weapon_slot": "weap_buff_transport", "engine_type_slot": "engine_prop_double_1", "avionics_type_slot": "avionics_manned_1", "wingform_type_slot": "wing_straight"}, "note": ""}
+]},
+{"id": "other-cavalry", "name": "Cavalry and light armour", "class": "Reconnaissance vehicle", "variants": [
+ {"name": "Alvis Saladin", "eras": [2000], "design": "medium_tank_destroyer_chassis_0", "basis": "built", "status": "Retired before 2000", "service": "Served from the 1970s to the 1990s", "modules": {"main_armament_slot": "afv_assault_gun", "secondary_armament_slot": "afv_coax_machine_gun_2", "ammunition_load_slot": "mixed_main_ammo_1", "turret_type_slot": "tank_base_tank_turret", "suspension_type_slot": "tank_wheeled_suspension_light", "engine_type_slot": "tank_diesel_engine_gen2", "armor_type_slot": "afv_alum_armor_gen1", "reload_type_slot": "automatic_loading", "special_type_slot_3": "smoke_launchers", "special_type_slot_4": "tank_battlestation_1"}, "note": ""},
+ {"name": "Ferret", "eras": [2000], "design": "medium_tank_destroyer_chassis_0", "basis": "built", "status": "Retired before 2000", "service": "Served from the 1970s to the 1990s", "modules": {"main_armament_slot": "afv_machine_gun", "reload_type_slot": "automatic_loading", "ammunition_load_slot": "machine_gun_ammo_1", "turret_type_slot": "tank_base_tank_turret", "suspension_type_slot": "tank_wheeled_suspension_light", "engine_type_slot": "tank_diesel_engine_gen1", "armor_type_slot": "afv_alum_armor_gen1", "special_type_slot_3": "smoke_launchers", "special_type_slot_4": "tank_battlestation_1"}, "note": ""}
+]}
+]);

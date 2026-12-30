@@ -2798,6 +2798,28 @@ Archive.addNation({
       "fixed_ship_engine_slot": "module_surface_jet_turbine_power3"
      },
      "note": ""
+    },
+    {
+     "name": "Taejon class (Gearing FRAM)",
+     "eras": [2000],
+     "design": "destroyer_hull_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "From 1972, left service around 2000",
+     "modules": {
+      "fixed_ship_engine_slot": "module_surface_oil_power",
+      "fixed_ship_fire_control_system_slot": "module_screen_analog_fire_control",
+      "fixed_ship_radar_slot": "module_radar_1",
+      "fixed_ship_battery_slot": "module_127mm_battery",
+      "fixed_ship_auxillary_slot": "module_torpedoes_1",
+      "fixed_ship_auxillary_slot_2": "module_chain_gun",
+      "fixed_ship_auxillary_slot_3": "module_anti_submarine_mortar",
+      "front_1_custom_slot": "module_127mm_guns_1",
+      "mid_1_custom_slot": "module_chain_gun",
+      "mid_2_custom_slot": "module_torpedoes_1",
+      "rear_1_custom_slot": "module_anti_submarine_mortar"
+     },
+     "note": ""
     }
    ]
   },

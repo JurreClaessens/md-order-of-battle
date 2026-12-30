@@ -1674,6 +1674,21 @@ Archive.addNation({
       "fixed_ship_missile_ammo_slot": "module_naval_sub_ammo_anti_ship_3"
      },
      "note": ""
+    },
+    {
+     "name": "Ojibwa class (Oberon)",
+     "eras": [2000],
+     "design": "attack_submarine_hull_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "From 1965, left service in 2000",
+     "modules": {
+      "fixed_ship_engine_slot": "module_sub_diesel_electric_power",
+      "fixed_ship_radar_slot": "module_sonar_1",
+      "fixed_ship_battery_slot": "module_anti_ship_torpedoes_1",
+      "fixed_ship_auxillary_slot": "module_torpedoes_1"
+     },
+     "note": ""
     }
    ]
   },

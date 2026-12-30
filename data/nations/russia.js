@@ -5648,7 +5648,7 @@ Archive.addNation({
     {
      "name": "An-24",
      "eras": [2000, 2010],
-     "design": "large_plane_air_transport_airframe_0",
+     "design": "large_plane_air_transport_airframe_1",
      "basis": "adapted:An-26",
      "status": "In service",
      "service": "Light transport",
@@ -5664,7 +5664,7 @@ Archive.addNation({
     {
      "name": "Il-20M",
      "eras": [2000, 2010, 2020, 2030],
-     "design": "large_plane_awacs_airframe_0",
+     "design": "large_plane_awacs_airframe_1",
      "basis": "adapted:EL/M-2075 Phalcon",
      "status": "In service",
      "service": "Signals intelligence aircraft",

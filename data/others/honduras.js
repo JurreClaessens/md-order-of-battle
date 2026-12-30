@@ -1,0 +1,14 @@
+Archive.addOther("honduras", [
+{"id": "other-naval", "name": "Carrier aircraft", "class": "Carrier fighter", "variants": [
+ {"name": "F4U Corsair", "eras": [2000], "design": "cv_small_plane_strike_airframe_1", "basis": "built", "status": "Retired before 2000", "service": "Served 1956 to 1981", "modules": {"fixed_main_weapon_slot": "weap_mp_light_hardpoint_1", "fixed_gun_slot": "weap_multi_gun_1", "engine_type_slot": "engine_prop_single_1", "avionics_type_slot": "avionics_manned_1", "wingform_type_slot": "wing_straight"}, "note": ""}
+]},
+{"id": "other-fighters", "name": "Combat and training aircraft", "class": "Fighter", "variants": [
+ {"name": "Super Mystère B.2", "eras": [2000], "design": "small_plane_airframe_1", "basis": "built", "status": "Retired before 2000", "service": "Served 1976 to 1996", "modules": {"fixed_main_weapon_slot": "weap_a2a_hardpoint_1", "fixed_gun_slot": "weap_multi_gun_1", "engine_type_slot": "engine_light_single_1", "avionics_type_slot": "avionics_manned_1", "wingform_type_slot": "wing_swept"}, "note": ""},
+ {"name": "F-86E and F-86K Sabre", "eras": [2000], "design": "small_plane_strike_airframe_1", "basis": "built", "status": "Retired before 2000", "service": "Served from 1976 to the 1980s", "modules": {"fixed_main_weapon_slot": "weap_mp_light_hardpoint_1", "fixed_gun_slot": "weap_multi_gun_1", "engine_type_slot": "engine_light_single_1", "avionics_type_slot": "avionics_manned_1", "wingform_type_slot": "wing_swept"}, "note": ""},
+ {"name": "T-6 Texan", "eras": [2000], "design": "small_plane_strike_airframe_1", "basis": "built", "status": "Retired before 2000", "service": "Served from the 1950s to the 1980s", "modules": {"fixed_main_weapon_slot": "weap_mp_light_hardpoint_1", "fixed_gun_slot": "weap_multi_gun_1", "engine_type_slot": "engine_prop_single_1", "avionics_type_slot": "avionics_manned_1", "wingform_type_slot": "wing_straight"}, "note": ""},
+ {"name": "T-33 Shooting Star", "eras": [2000], "design": "small_plane_strike_airframe_1", "basis": "built", "status": "Retired before 2000", "service": "Served from 1974 to the 1980s", "modules": {"fixed_main_weapon_slot": "weap_mp_light_hardpoint_1", "fixed_gun_slot": "weap_multi_gun_1", "engine_type_slot": "engine_light_single_1", "avionics_type_slot": "avionics_manned_1", "wingform_type_slot": "wing_straight"}, "note": ""}
+]},
+{"id": "other-bombers", "name": "Bombers", "class": "Strategic bomber", "variants": [
+ {"name": "B-26 Invader", "eras": [2000], "design": "medium_plane_cas_airframe_1", "basis": "built", "status": "Retired before 2000", "service": "Served 1969 to 1980", "modules": {"fixed_main_weapon_slot": "weap_ag_cas_hardpoint_1", "fixed_gun_slot": "weap_multi_gun_1", "engine_type_slot": "engine_prop_double_1", "avionics_type_slot": "avionics_manned_1", "wingform_type_slot": "wing_straight", "special_slot_type_1": "spec_countermeasures_1"}, "note": ""}
+]}
+]);

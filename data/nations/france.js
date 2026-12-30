@@ -2417,6 +2417,22 @@ Archive.addNation({
       "special_slot_type_1": "spec_countermeasures_2"
      },
      "note": ""
+    },
+    {
+     "name": "Breguet Alizé",
+     "eras": [2000],
+     "design": "cv_medium_plane_maritime_patrol_airframe_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "From 1959, retired in 2000",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_as_hardpoint_1",
+      "engine_type_slot": "engine_prop_double_1",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_straight",
+      "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_1"
+     },
+     "note": ""
     }
    ]
   },

@@ -127,7 +127,7 @@ One entry per type of equipment, with every main model inside it. Models that se
 
 `prototypes` uses the same format as `equipment`, with the statuses listed for prototypes below. `eras` are the years in which production would have been a realistic choice. Start each `id` with `proto-` so it stays unique. Never put anything here that was in normal service with the nation.
 
-`data/others/<id>.js` holds the Other tab: `Archive.addOther("id", [lines])`, with lines in the same format as `equipment`. It is for vehicles the mods have pictures of that fit no other tab: retired before 2000, never used by the nation, or with no real counterpart. Give the nation `"other": true` in `data/nations.js`, so the page knows the file exists. It is only loaded when someone opens the tab.
+`data/others/<id>.js` holds the Other tab: `Archive.addOther("id", [lines])`, with lines in the same format as `equipment`. It is for equipment that fits no other tab: retired before 2000, never used by the nation, or in the mods with no real counterpart. Equipment retired before 2000 has `eras` set to `[2000]` and its real years in `service`. Write a decade when the exact year is not confirmed. Give the nation `"other": true` in `data/nations.js`, so the page knows the file exists. It is only loaded when someone opens the tab.
 
 The Suggestions tab opens a filled-in issue on GitHub, using `.github/ISSUE_TEMPLATE/suggestion.yml`. If you copy this site, change `repository` in `assets/js/suggestions.js`.
 

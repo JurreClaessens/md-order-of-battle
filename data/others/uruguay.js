@@ -1,0 +1,26 @@
+Archive.addOther("uruguay", [
+{"id": "other-fighters", "name": "Combat and training aircraft", "class": "Fighter", "variants": [
+ {"name": "F-51D Mustang", "eras": [2000], "design": "small_plane_strike_airframe_1", "basis": "built", "status": "Retired before 2000", "service": "Served 1950 to 1960", "modules": {"fixed_main_weapon_slot": "weap_mp_light_hardpoint_1", "fixed_gun_slot": "weap_multi_gun_1", "engine_type_slot": "engine_prop_single_1", "avionics_type_slot": "avionics_manned_1", "wingform_type_slot": "wing_straight"}, "note": ""},
+ {"name": "F-80C Shooting Star", "eras": [2000], "design": "small_plane_strike_airframe_1", "basis": "built", "status": "Retired before 2000", "service": "Served 1958 to 1971", "modules": {"fixed_main_weapon_slot": "weap_mp_light_hardpoint_1", "fixed_gun_slot": "weap_multi_gun_1", "engine_type_slot": "engine_light_single_1", "avionics_type_slot": "avionics_manned_1", "wingform_type_slot": "wing_straight"}, "note": ""},
+ {"name": "T-33 Shooting Star", "eras": [2000], "design": "small_plane_strike_airframe_1", "basis": "built", "status": "Retired before 2000", "service": "Served from 1956 to the 1990s", "modules": {"fixed_main_weapon_slot": "weap_mp_light_hardpoint_1", "fixed_gun_slot": "weap_multi_gun_1", "engine_type_slot": "engine_light_single_1", "avionics_type_slot": "avionics_manned_1", "wingform_type_slot": "wing_straight"}, "note": ""},
+ {"name": "T-6 Texan", "eras": [2000], "design": "small_plane_strike_airframe_1", "basis": "built", "status": "Retired before 2000", "service": "Served from the 1940s to the 1980s", "modules": {"fixed_main_weapon_slot": "weap_mp_light_hardpoint_1", "fixed_gun_slot": "weap_multi_gun_1", "engine_type_slot": "engine_prop_single_1", "avionics_type_slot": "avionics_manned_1", "wingform_type_slot": "wing_straight"}, "note": ""}
+]},
+{"id": "other-bombers", "name": "Bombers", "class": "Strategic bomber", "variants": [
+ {"name": "B-25 Mitchell", "eras": [2000], "design": "medium_plane_cas_airframe_1", "basis": "built", "status": "Retired before 2000", "service": "Served from 1950 to the 1960s", "modules": {"fixed_main_weapon_slot": "weap_ag_cas_hardpoint_1", "fixed_gun_slot": "weap_multi_gun_1", "engine_type_slot": "engine_prop_double_1", "avionics_type_slot": "avionics_manned_1", "wingform_type_slot": "wing_straight"}, "note": ""}
+]},
+{"id": "other-naval", "name": "Carrier aircraft", "class": "Carrier fighter", "variants": [
+ {"name": "TBM Avenger", "eras": [2000], "design": "cv_medium_plane_maritime_patrol_airframe_1", "basis": "built", "status": "Retired before 2000", "service": "Served from 1949 to the 1960s", "modules": {"fixed_main_weapon_slot": "weap_as_hardpoint_1", "engine_type_slot": "engine_prop_double_1", "avionics_type_slot": "avionics_manned_1", "wingform_type_slot": "wing_straight", "fixed_auxiliary_weapon_slot_1": "weap_as_hardpoint_1"}, "note": ""}
+]},
+{"id": "other-support", "name": "Patrol, early warning and transport aircraft", "class": "Support aircraft", "variants": [
+ {"name": "C-47 Skytrain", "eras": [2000], "design": "large_plane_air_transport_airframe_1", "basis": "built", "status": "Retired before 2000", "service": "Served from 1947 to the 1980s", "modules": {"fixed_main_weapon_slot": "weap_buff_transport", "engine_type_slot": "engine_prop_double_1", "avionics_type_slot": "avionics_manned_1", "wingform_type_slot": "wing_straight"}, "note": ""}
+]},
+{"id": "other-transporthelo", "name": "Transport helicopters", "class": "Transport helicopter", "variants": [
+ {"name": "Bell 47", "eras": [2000], "design": "transport_helicopter_1", "basis": "fixed", "status": "Retired before 2000", "service": "Served from the 1950s to the 1980s", "modules": {}, "note": ""}
+]},
+{"id": "other-cavalry", "name": "Cavalry and light armour", "class": "Reconnaissance vehicle", "variants": [
+ {"name": "M3 and M5 Stuart", "eras": [2000], "design": "medium_tank_destroyer_chassis_0", "basis": "built", "status": "Retired before 2000", "service": "Served 1944 to 1999", "modules": {"main_armament_slot": "tank_small_cannon", "secondary_armament_slot": "afv_coax_machine_gun", "reload_type_slot": "manual_loading", "ammunition_load_slot": "mixed_main_ammo_1", "turret_type_slot": "tank_base_tank_turret", "suspension_type_slot": "tank_torsion_bar_suspension_light", "armor_type_slot": "tank_steel_armor_gen1", "engine_type_slot": "afv_gasoline_engine_gen1", "special_type_slot_4": "tank_battlestation_1"}, "note": ""}
+]},
+{"id": "other-frigates", "name": "Frigates and corvettes", "class": "Warship", "variants": [
+ {"name": "Uruguay and Artigas (Cannon class)", "eras": [2000], "design": "frigate_hull_1", "basis": "built", "status": "Retired before 2000", "service": "Served 1952 to 1990", "modules": {"fixed_ship_engine_slot": "module_light_surface_diesel_power_1", "fixed_ship_fire_control_system_slot": "module_analog_fire_control", "fixed_ship_radar_slot": "module_sonar_1", "fixed_ship_battery_slot": "module_76mm_battery", "fixed_ship_auxillary_slot": "module_anti_submarine_mortar", "fixed_ship_auxillary_slot_1": "module_chain_gun", "fixed_ship_auxillary_slot_2": "module_torpedoes_1", "front_1_custom_slot": "module_chain_gun", "rear_1_custom_slot": "module_anti_submarine_mortar"}, "note": ""}
+]}
+]);

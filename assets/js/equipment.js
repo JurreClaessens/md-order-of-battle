@@ -278,7 +278,7 @@ const Prototypes = {
 const Others = {
   render(nation, eras) {
     const lines = Archive.others.get(App.state.nation) || [];
-    if (!lines.length) return '<p class="text-dust">Nothing here for this nation yet. Everything the mods have a picture of is under Equipment, Prototypes or Alt-history.</p>';
-    return `<p class="mb-5 max-w-prose text-sm leading-relaxed">Vehicles the mods have pictures of that fit no other tab. "Retired before 2000" was real but gone by the start of the game. "Not in service" is a real vehicle this nation never used. "Fictional" has no real counterpart that we found, so its loadout is a best guess. The expected stats leave out national bonuses, upgrades and doctrine.</p>${Equipment.list(lines, eras)}`;
+    if (!lines.length) return '<p class="text-dust">Nothing here for this nation. No older equipment is recorded, and everything the mods have a picture of is under Equipment, Prototypes or Alt-history.</p>';
+    return `<p class="mb-5 max-w-prose text-sm leading-relaxed">Older equipment and vehicles that fit no other tab. "Retired before 2000" really served with this nation but was gone by the start of the game. A decade, such as the 1960s, means the exact year is not confirmed. "Not in service" is a real vehicle this nation never used. "Fictional" has no real counterpart that we found, so its loadout is a best guess. The expected stats leave out national bonuses, upgrades and doctrine.</p>${Equipment.list(lines, eras)}`;
   },
 };

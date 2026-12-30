@@ -2329,6 +2329,24 @@ Archive.addNation({
       "special_slot_type_1": "spec_countermeasures_2"
      },
      "note": ""
+    },
+    {
+     "name": "Tupolev Tu-16",
+     "eras": [2000],
+     "design": "large_plane_airframe_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "From the 1960s, retired in 2000",
+     "modules": {
+      "fixed_main_weapon_slot": "weap_ag_strat_1",
+      "engine_type_slot": "engine_jet_double_2",
+      "avionics_type_slot": "avionics_manned_1",
+      "wingform_type_slot": "wing_swept",
+      "special_slot_type_2": "spec_nuclear_consent",
+      "special_slot_type_1": "spec_countermeasures_1",
+      "fixed_auxiliary_weapon_slot_1": "weap_ag_strat_1"
+     },
+     "note": ""
     }
    ]
   },

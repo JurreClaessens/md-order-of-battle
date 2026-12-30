@@ -2642,6 +2642,26 @@ Archive.addNation({
       "fixed_ship_engine_slot": "module_light_surface_diesel_power_3"
      },
      "note": ""
+    },
+    {
+     "name": "Tachin and Prasae (Tacoma class)",
+     "eras": [2000],
+     "design": "frigate_hull_1",
+     "basis": "built",
+     "status": "In service",
+     "service": "From 1951, left service around 2000",
+     "modules": {
+      "fixed_ship_engine_slot": "module_light_surface_diesel_power_1",
+      "fixed_ship_fire_control_system_slot": "module_analog_fire_control",
+      "fixed_ship_radar_slot": "module_sonar_1",
+      "fixed_ship_battery_slot": "module_76mm_battery",
+      "fixed_ship_auxillary_slot": "module_anti_submarine_mortar",
+      "fixed_ship_auxillary_slot_1": "module_chain_gun",
+      "fixed_ship_auxillary_slot_2": "module_torpedoes_1",
+      "front_1_custom_slot": "module_chain_gun",
+      "rear_1_custom_slot": "module_anti_submarine_mortar"
+     },
+     "note": ""
     }
    ]
   },
